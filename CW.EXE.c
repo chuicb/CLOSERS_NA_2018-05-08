@@ -20,14 +20,7 @@ _Cvtvec **__stdcall sub_4012D0(_Cvtvec **a1);
 // _DWORD *__thiscall std::ctype_base::sub_401560(_DWORD *this, char a2);
 _Cvtvec *__thiscall sub_4015A0(int this, int a2);
 // int ***__thiscall std::ios_base::sub_401710(int ***this, char a2);
-bool __stdcall sub_4020E0(_DWORD *, int, int, int, int);
-char __stdcall sub_402130(int *, int);
-int __stdcall sub_4021D0(void *, _DWORD *, int);
-// DWORD __userpurge sub_402310@<eax>(__m64@<mm0>, __m64@<mm1>, double, float, int);
-// int __userpurge sub_402350@<eax>(__m64@<mm0>, __m64@<mm1>, int, unsigned int, int, int, char *, int);
-char __stdcall sub_402450(int, int, int, int);
 int *__thiscall sub_402610(int *this, char a2);
-// int __userpurge sub_402640@<eax>(int@<edi>, int@<esi>, int);
 int *__thiscall sub_402790(int *this, char a2);
 // int ***__thiscall std::wios::sub_4028C0(int ***this, char a2);
 _DWORD *__thiscall sub_402A90(int this);
@@ -40,12 +33,9 @@ int __thiscall sub_403680(_DWORD *this, char, char *);
 void __thiscall sub_4037D0(_DWORD *this);
 // void **__thiscall std::ios_base::failure::sub_403860(void **this, char a2);
 char CNKBLLogTraceNum::sub_403B00(int, int, wchar_t *Format, ...);
-int sub_403E40();
-int __stdcall sub_404020(int);
 // void __thiscall std::wstreambuf::possible_ctor_or_dtor(LPCRITICAL_SECTION *this);
 // LPCRITICAL_SECTION *__thiscall std::wstreambuf::sub_404A40(LPCRITICAL_SECTION *this, char a2);
 // LPCRITICAL_SECTION *__thiscall std::basic_stringbuf<wchar_t,struct std::char_traits<wchar_t>,class std::allocator<wchar_t>>::sub_404AD0(LPCRITICAL_SECTION *this, char a2);
-int __thiscall sub_404B40(_DWORD *this, unsigned int, unsigned int, _WORD *, unsigned int);
 void __thiscall sub_404C00(void **this, char a2, int a3);
 _DWORD *__thiscall sub_404DC0(_DWORD *this);
 int *__thiscall sub_404F40(int this, void *Src, char *, int);
@@ -56,30 +46,18 @@ unsigned __int16 __cdecl sub_4052E0(char, int, _Cvtvec *);
 void __thiscall sub_4057B0(void **this, char a2, size_t Size);
 void *__thiscall sub_405870(int this, unsigned int, size_t Size);
 void __thiscall sub_405D20(std::_Lockit *this);
-void __thiscall sub_405F90(void **this);
-int __thiscall sub_406010(unsigned int *this, unsigned __int16 *);
 LONG __thiscall sub_406070(_DWORD *this);
 BOOL __thiscall sub_406370(size_t *this, void *a2, char a3);
 BOOL __thiscall sub_4066C0(const void **this, unsigned int a2, char a3);
 // void *__thiscall std::numpunct<wchar_t>::sub_406D30(void *this, char a2);
-void __cdecl sub_406E50(void **, int, int, int, int, unsigned int, int, void **, int, int, int, int, unsigned int, int, void **, int, int, int, int, unsigned int, int, int);
 int __fastcall sub_407500(char *, int, char *Src, unsigned int);
 int __thiscall sub_4075F0(_DWORD **this, int);
 _BYTE *__cdecl sub_4076A0(_BYTE *, const unsigned __int16 *);
 _BYTE *__thiscall sub_408550(_BYTE *this, float);
 void __thiscall sub_4087F0(std::ios_base *this, int a2, char a3);
 int __thiscall sub_408A00(int this, char *Src);
-int __thiscall sub_408A70(char *this, char *Src);
 void **__thiscall sub_408AA0(void **this, void **Src);
-// int __usercall sub_409840@<eax>(int@<ecx>, __m64@<mm0>, __m64@<mm1>);
-// int __userpurge sub_409930@<eax>(__m64@<mm0>, __m64@<mm1>, void *, int, int);
-unsigned int __thiscall sub_409AE0(int this, unsigned int);
 void **__thiscall sub_40A5E0(void *this, void **);
-_QWORD *__thiscall sub_40A610(unsigned int *this, _QWORD *);
-void __cdecl sub_40A670(int, int, void *, int, int, int, int, unsigned int, int, int, int, void *, int, int, int, int, unsigned int);
-HANDLE sub_40A990();
-// float *__userpurge sub_40B390@<eax>(int@<ebx>, int@<edi>, int@<esi>, int, int, int, float, int);
-int __stdcall wWinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPWSTR lpCmdLine, int nShowCmd);
 void __cdecl __noreturn sub_40C260(_DWORD *pExceptionObject);
 // LPCRITICAL_SECTION __thiscall unknown_libname_22(LPCRITICAL_SECTION lpCriticalSection);
 struct _RTL_CRITICAL_SECTION *__thiscall sub_40D060(struct _RTL_CRITICAL_SECTION *this, char a2);
@@ -140,7 +118,6 @@ struct tm *__thiscall sub_460970(__time64_t *Time, struct tm *a2);
 char __thiscall sub_4609E0(__time64_t *Time, _WORD *a2);
 // _Cvtvec *__thiscall unknown_libname_11916(_DWORD *this, int a2);
 // _DWORD *__thiscall std::codecvt<wchar_t,char,int>::possible_ctor_or_dtor(_DWORD *this, int a2, int a3);
-// unsigned int __thiscall std::codecvt<wchar_t,char,int>::sub_466540(void *this, unsigned int *a2, char *a3, int a4, unsigned int a5);
 // _DWORD *__thiscall std::codecvt<wchar_t,char,int>::sub_4665F0(_DWORD *this, char a2);
 // void __thiscall std::locale::_Locimp::possible_ctor_or_dtor(void **this);
 // void **__thiscall std::locale::_Locimp::sub_46BDE0(void **this, char a2);
@@ -482,12 +459,9 @@ void *__thiscall sub_713380(int *this, void *, unsigned int);
 void *__thiscall sub_71D620(void *this, char a2);
 // void __usercall CCWCGameDungeon::possible_ctor_or_dtor(int@<ecx>, __m64@<mm0>, __m64@<mm1>);
 // void *__userpurge CCWCGameDungeon::sub_7255B0@<eax>(void *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char a4);
-// char __userpurge sub_726DC0@<al>(int@<ecx>, __m64@<mm0>, __m64@<mm1>, int);
 void __thiscall sub_7281A0(int this);
 void *__thiscall sub_728460(void *this, char a2);
 // void __usercall sub_72A6A0(int@<ecx>, __m64@<mm0>, __m64@<mm1>);
-int __thiscall sub_72C9A0(int this);
-char __fastcall sub_730C80(_BYTE *, int, char, char);
 void *__thiscall sub_733E10(void *this, char a2);
 void *__thiscall sub_733E40(void *this, char a2);
 // void *__userpurge sub_733E70@<eax>(void *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char a4);
@@ -580,15 +554,12 @@ void *__thiscall sub_7E24E0(void *this, char a2);
 // void *__userpurge sub_7E5560@<eax>(void *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char a4);
 void *__thiscall sub_7E5590(void *this, char a2);
 void *__thiscall sub_7E55C0(void *this, char a2);
-// void *__userpurge sub_7E5600@<eax>(int@<ecx>, __m64@<mm0>, __m64@<mm1>, void *);
 // int __usercall sub_7E5950@<eax>(int@<ecx>, __m64@<mm0>, __m64@<mm1>);
 void *__thiscall sub_7E59A0(void *this, char a2);
-void __thiscall sub_7E5A40(_BYTE *this);
 bool __thiscall sub_7E7850(_DWORD *this);
 int __thiscall sub_7E7E70(int this);
 const WCHAR *__thiscall sub_7E8C90(const WCHAR **this);
 int sub_7E91D0();
-void __thiscall sub_7EB140(int this, int, void *, int, int, int, int, unsigned int, int);
 void **__thiscall sub_7EC4F0(void **this, char a2);
 void __thiscall sub_7ECFF0(char *this, DWORD dwMilliseconds);
 unsigned int __stdcall StartAddress(char *a1);
@@ -626,11 +597,13 @@ _DWORD *__thiscall PCM::Proxy::sub_82ED90(_DWORD *this, char a2);
 _DWORD *__thiscall PCG::Proxy::sub_82EDC0(_DWORD *this, char a2);
 _DWORD *__thiscall Proud::CFastArray<int,0,int>::sub_82EE50(_DWORD *this, char a2);
 _DWORD *__thiscall CCWCNetGame::sub_82FC30(_DWORD *this, char a2);
+WCHAR *sub_83D7A0(WCHAR **, wchar_t *Format, ...);
 int *__thiscall sub_83DA30(int **this, int *, _DWORD *, _DWORD *);
 void **__thiscall sub_83E760(void **this, char a2);
 char *__thiscall sub_83FA50(char *this, char a2);
 void *__thiscall sub_840BA0(void *this, char a2);
 void *__thiscall com_error::sub_84C320(void *this, char a2);
+void __thiscall sub_84E910(_DWORD *this, int);
 _DWORD *__thiscall sub_84E9C0(_DWORD *this, _DWORD *Src, int Size);
 _DWORD *__thiscall Proud::CFastArray<unsigned char,1,int>::sub_84EB00(_DWORD *this, char a2);
 const CHAR *__thiscall sub_84EB50(const CHAR **this);
@@ -1601,7 +1574,6 @@ void *__thiscall sub_10BF130(void *this, char a2);
 void __thiscall sub_10BF240(int this);
 void *__thiscall sub_10BF760(void *this, char a2);
 void *__thiscall sub_10BF870(void *this, char a2);
-int sub_10C1040();
 // void __usercall CNKDGManager::possible_ctor_or_dtor(int@<ecx>, __m64@<mm0>, __m64@<mm1>);
 // void *__userpurge CNKDGManager::sub_10C3780@<eax>(void *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char a4);
 void __thiscall sub_10C37B0(_DWORD *this);
@@ -1874,28 +1846,7 @@ int sub_11F1110();
 void **__thiscall sub_11F2580(void **this, char a2);
 void __thiscall sub_11F25D0(_DWORD *this);
 _DWORD *__thiscall sub_11F2680(_DWORD *this, char a2);
-int sub_11F2DC0();
-void __stdcall sub_11F2F40(int, int);
-void __stdcall sub_11F3030(int, int);
-void __stdcall sub_11F3130(int, int);
-void __stdcall sub_11F31B0(int, int);
-void __stdcall sub_11F32E0(int, int);
-void __stdcall sub_11F3360(int, int);
-void __stdcall sub_11F33E0(int, int);
-void __stdcall sub_11F3460(int, int);
-void __stdcall sub_11F34E0(int, int);
-void __stdcall sub_11F3560(int, int);
-void __stdcall sub_11F35E0(int, int);
-int __stdcall sub_11F3A80(int, char, int, char);
-void *__stdcall sub_11F6F70(void *);
-BOOL __stdcall sub_11F7390(char, char);
-int sub_11F75F0();
-int __stdcall sub_11FD2D0(const WCHAR *, HINSTANCE hInst, HICON, HMENU, int, int);
-int __stdcall sub_11FD950(unsigned __int8, int, int);
-int __stdcall sub_11FE010(int *);
-int __stdcall sub_11FEBC0(HACCEL hAccTable); // idb
 int __cdecl CompareFunction(_DWORD *a1, _DWORD *a2);
-_DWORD *__thiscall sub_12005D0(int *this, int);
 void *__thiscall sub_12007C0(void *this, char a2);
 void __thiscall sub_1203EC0(int this);
 void __thiscall sub_12047F0(int this);
@@ -1912,9 +1863,6 @@ void __thiscall sub_1205960(int this);
 void __thiscall sub_1205DE0(int this);
 void *__thiscall sub_12063F0(void *this, char a2);
 void *__thiscall sub_1206420(void *this, char a2);
-void *__stdcall sub_12066C0(int);
-int __stdcall sub_1207490(int *, _DWORD *, int *Val);
-DWORD *__stdcall sub_1209700(int, DWORD *, DWORD *);
 void *sub_120A100();
 double __thiscall sub_120A1D0(__int64 *this);
 int __stdcall sub_120FAC0(int);
@@ -2011,8 +1959,6 @@ void __cdecl sub_125E520();
 // void __usercall sub_125E630(int a1@<ebx>, int a2@<edi>, int a3@<esi>);
 void __cdecl sub_125E6C0();
 // void __usercall sub_125E740(int a1@<ebx>, int a2@<edi>, int a3@<esi>);
-_crt_signal_t sub_125E7D0();
-_crt_signal_t sub_125E820();
 _DWORD *__thiscall CNKBLDownloader::sub_125E8B0(_DWORD *this, char a2);
 void __thiscall CNKBLFtp::possible_ctor_or_dtor(HINTERNET *this);
 HINTERNET *__thiscall CNKBLFtp::sub_125EC90(HINTERNET *this, char a2);
@@ -2021,13 +1967,11 @@ HINTERNET *__thiscall CNKBLHttp::sub_125FBB0(HINTERNET *this, char a2);
 void **__thiscall sub_1261620(void **this, char a2);
 int __stdcall sub_12619F0(int, _DWORD *);
 BOOL __stdcall sub_1261B70(int, int);
-void *sub_1263730();
 void **__thiscall sub_1263E00(void **this, char a2);
 void **__thiscall sub_12643D0(void **this, char a2);
 void **__thiscall sub_1264A00(void **this, char a2);
 HandlerType **__thiscall sub_1264B90(int this, char, char);
 HRESULT __thiscall sub_12653B0(LPVOID *ppvOut);
-char __thiscall sub_1265ED0(LPVOID *ppvOut);
 void __thiscall sub_126B480(int this);
 void *__thiscall sub_126B6B0(void *this, char a2);
 void *__thiscall sub_126BD90(void *this, char a2);
@@ -3204,7 +3148,6 @@ void *__thiscall CTypeLibCacheMap::sub_156DAD9(void *this, char a2);
 // _LocaleUpdate *__thiscall _LocaleUpdate::_LocaleUpdate(_LocaleUpdate *__hidden this, struct localeinfo_struct *); idb
 // wint_t __cdecl towupper(wint_t C);
 // int sprintf_s(char *const Buffer, const size_t BufferCount, const char *const Format, ...);
-// int __cdecl _wtoi(const wchar_t *String);
 // int __cdecl _vswprintf_l(wchar_t *const Buffer, const size_t BufferCount, const wchar_t *const Format, const _locale_t Locale, va_list ArgList);
 // int __cdecl _vswprintf(wchar_t *const Buffer, const wchar_t *const Format, va_list ArgList);
 // static errno_t __cdecl memcpy_s(void *const Destination, const rsize_t DestinationSize, const void *const Source, const rsize_t SourceSize);
@@ -3224,6 +3167,7 @@ void *__thiscall CTypeLibCacheMap::sub_156DAD9(void *this, char a2);
 // double __cdecl start_1(double X); weak
 // double __cdecl start_3(double X); weak
 // _DWORD __cdecl start_4(_DWORD); weak
+// void __noreturn _purecall(); weak
 // size_t __cdecl wcsnlen(const wchar_t *Source, size_t MaxCount);
 // void __cdecl _endthreadex(unsigned int ReturnCode);
 // void __noreturn _callthreadstartex(void); weak
@@ -3243,6 +3187,8 @@ void *__thiscall CTypeLibCacheMap::sub_156DAD9(void *this, char a2);
 // errno_t __cdecl _wfopen_s(FILE **Stream, const wchar_t *FileName, const wchar_t *Mode);
 // BOOL __usercall IsRootUNCName_0@<eax>(unsigned __int16 *a1@<esi>);
 // void **__cdecl __pxcptinfoptrs();
+// void __cdecl __noreturn abort();
+// unsigned int __cdecl _set_abort_behavior(unsigned int Flags, unsigned int Mask);
 // void __cdecl __noreturn _invoke_watson(const wchar_t *Expression, const wchar_t *FunctionName, const wchar_t *FileName, unsigned int LineNo, uintptr_t Reserved);
 // void __cdecl _invalid_parameter_noinfo();
 // int *__cdecl _errno();
@@ -3278,6 +3224,7 @@ int sub_1580B32();
 // int __usercall write_char_2@<eax>(FILE *File@<ecx>, int result@<eax>, _DWORD *a3@<esi>);
 // int __cdecl _filbuf(FILE *File);
 // int __cdecl __crtLCMapStringA(struct localeinfo_struct *, LCID Locale, DWORD dwMapFlags, LPCCH lpMultiByteStr, int cbMultiByte, LPWSTR lpDestStr, int cchDest, UINT CodePage, int); idb
+// _BYTE *__cdecl _NMSG_WRITE(int);
 // void _startTwoArgErrorHandling();
 // double __usercall _startOneArgErrorHandling@<st0>(int@<eax>, int@<edx>, int@<ecx>, double@<st0>, __int16, int, int, int);
 // void _load_CW();
@@ -3336,6 +3283,9 @@ const CHAR **sub_15AA7B0(const CHAR **, wchar_t *Format, ...);
 void __noreturn sub_15AA950();
 void __fastcall __noreturn sub_15AA980(_DWORD); // weak
 void *__thiscall Proud::ByteArray::possible_ctor_or_dtor(_DWORD *this);
+BOOL __cdecl sub_15AC580(int *lpMem);
+int **__thiscall sub_15AC690(int **this, int **);
+int **__cdecl sub_15AC7E0(int **, int, int, const WCHAR **, int *);
 BOOL __thiscall sub_15ACCE0(void *this);
 char *__thiscall sub_15AD060(char *this, char a2);
 void __cdecl __noreturn sub_15AD220(int, int);
@@ -3481,7 +3431,6 @@ _DWORD *__thiscall Proud::CRemotePeerReliableUdp::sub_161C3F0(_DWORD *this, char
 // void **__thiscall std::length_error::sub_161D06F(void **this, char a2);
 // void **__thiscall std::out_of_range::sub_161D090(void **this, char a2);
 // void **__thiscall std::overflow_error::sub_161D0B1(void **this, char a2);
-// int __cdecl _Mbrtowc(wchar_t *, const char *, size_t, mbstate_t *, const _Cvtvec *);
 // void __thiscall std::_Mutex::~_Mutex(LPCRITICAL_SECTION *this);
 // double __cdecl _Stofx(char *String, char **EndPtr, int, int *);
 // double __cdecl _Stodx(char *String, char **EndPtr, int, int *);
@@ -3506,7 +3455,6 @@ _DWORD *__thiscall Proud::CRemotePeerReliableUdp::sub_161C3F0(_DWORD *this, char
 // void __thiscall unknown_libname_11711(void **this);
 // void __thiscall unknown_libname_11712(_DWORD *this, void *Block);
 // _DWORD *__thiscall std::codecvt<unsigned short,char,int>::possible_ctor_or_dtor(_DWORD *this, int a2, int a3);
-// int __thiscall std::codecvt<unsigned short,char,int>::unknown_libname_11718(int this, unsigned int *a2, char *Str, const char *a4, unsigned int a5);
 // _DWORD *__thiscall std::codecvt<unsigned short,char,int>::sub_161F274(_DWORD *this, char a2);
 // void __thiscall std::ctype<wchar_t>::~ctype<wchar_t>(std::ctype<wchar_t> *__hidden this); idb
 // std::ctype<wchar_t> *__thiscall std::ctype<wchar_t>::`scalar deleting destructor'(std::ctype<wchar_t> *this, char a2);
@@ -3678,16 +3626,18 @@ LONG __thiscall Proud::CTcpLayer_C::possible_ctor_or_dtor(LONG *this);
 LONG *__thiscall Proud::CTcpLayer_C::sub_16A7370(LONG *this, char a2);
 _DWORD *__thiscall Proud::CLogWriter::sub_16AB1B0(_DWORD *this, char a2);
 void __thiscall sub_16ABE80(int this);
+LPVOID *sub_16AC7D0();
+int **__cdecl sub_16ACBE0(int **a1, _DWORD *lpMem, LPCWSTR a3, int *a4);
 void __thiscall sub_16ADE90(_DWORD *this);
 int __fastcall sub_16AFF70(_DWORD *, int);
 // int __usercall sub_16B0495@<eax>(char *a1@<ebp>, _DWORD *a2@<esi>, int a3, int a4, unsigned int a5);
+int __cdecl sub_16B1900(int, size_t Size, void *, unsigned int *, int, int, unsigned int, int, _DWORD *, int);
 int __stdcall sub_16B5B70(int, int, size_t Size); // idb
 // DWORD __usercall sub_16B5F90@<eax>(DWORD a1@<edi>, BYTE *pbBuffer);
 int __cdecl sub_16C5150(_DWORD *a1, unsigned __int8 **a2);
 // int __usercall sub_16C53D0@<eax>(int@<eax>);
 int __cdecl sub_16C5470(int *a1, int *a2);
 int __thiscall sub_1814660(char *cp);
-void __cdecl sub_1814A40(); // idb
 void __cdecl sub_1814B90(); // idb
 // int __stdcall BT_AddLogFile(_DWORD); weak
 // int __stdcall BT_SendSnapshotEx(_DWORD); weak
@@ -3719,6 +3669,7 @@ _UNKNOWN loc_1010101; // weak
 // extern DWORD (__stdcall *GetCurrentDirectoryW)(DWORD nBufferLength, LPWSTR lpBuffer);
 // extern void (__stdcall *Sleep)(DWORD dwMilliseconds);
 // extern HANDLE (__stdcall *CreateEventW)(LPSECURITY_ATTRIBUTES lpEventAttributes, BOOL bManualReset, BOOL bInitialState, LPCWSTR lpName);
+// extern LONG (__stdcall *InterlockedIncrement)(volatile LONG *lpAddend);
 // extern void (__stdcall *SetLastError)(DWORD dwErrCode);
 // extern BOOL (__stdcall *TerminateProcess)(HANDLE hProcess, UINT uExitCode);
 // extern HANDLE (__stdcall *GetCurrentProcess)();
@@ -3733,10 +3684,9 @@ _UNKNOWN loc_1010101; // weak
 // extern BOOL (__stdcall *HeapDestroy)(HANDLE hHeap);
 // extern HANDLE (__stdcall *CreateThread)(LPSECURITY_ATTRIBUTES lpThreadAttributes, SIZE_T dwStackSize, LPTHREAD_START_ROUTINE lpStartAddress, LPVOID lpParameter, DWORD dwCreationFlags, LPDWORD lpThreadId);
 // extern void (__stdcall __noreturn *ExitThread)(DWORD dwExitCode);
+// extern PVOID (__stdcall *DecodePointer)(PVOID Ptr);
 // extern UINT (__stdcall *SetErrorMode)(UINT uMode);
-// extern LPWSTR (__stdcall *GetCommandLineW)();
 // extern HLOCAL (__stdcall *LocalFree)(HLOCAL hMem);
-// extern UINT (__stdcall *GetPrivateProfileIntW)(LPCWSTR lpAppName, LPCWSTR lpKeyName, INT nDefault, LPCWSTR lpFileName);
 // extern HMODULE (__stdcall *GetModuleHandleW)(LPCWSTR lpModuleName);
 // extern int (__stdcall *GetLocaleInfoW)(LCID Locale, LCTYPE LCType, LPWSTR lpLCData, int cchData);
 // extern HMODULE (__stdcall *LoadLibraryExW)(LPCWSTR lpLibFileName, HANDLE hFile, DWORD dwFlags);
@@ -3755,7 +3705,6 @@ _UNKNOWN loc_1010101; // weak
 // extern void (__stdcall *EnterCriticalSection)(LPCRITICAL_SECTION lpCriticalSection);
 // extern void (__stdcall *DeleteCriticalSection)(LPCRITICAL_SECTION lpCriticalSection);
 // extern void (__stdcall *InitializeCriticalSection)(LPCRITICAL_SECTION lpCriticalSection);
-// extern HANDLE (__stdcall *CreateMutexW)(LPSECURITY_ATTRIBUTES lpMutexAttributes, BOOL bInitialOwner, LPCWSTR lpName);
 // extern UINT (__stdcall *GetACP)();
 // extern void (__stdcall *SysFreeString)(BSTR bstrString);
 // extern HRESULT (__stdcall *VarDateFromStr)(LPCOLESTR strIn, LCID lcid, ULONG dwFlags, DATE *pdateOut);
@@ -3765,7 +3714,6 @@ _UNKNOWN loc_1010101; // weak
 // extern HRESULT (__stdcall *VariantChangeType)(VARIANTARG *pvargDest, const VARIANTARG *pvarSrc, USHORT wFlags, VARTYPE vt);
 // extern SAFEARRAY *(__stdcall *SafeArrayCreate)(VARTYPE vt, UINT cDims, SAFEARRAYBOUND *rgsabound);
 // extern UINT (__stdcall *SafeArrayGetElemsize)(SAFEARRAY *psa);
-// extern LPWSTR *(__stdcall *CommandLineToArgvW)(LPCWSTR lpCmdLine, int *pNumArgs);
 // extern int (__stdcall *StrCmpW)(PCWSTR psz1, PCWSTR psz2);
 // extern BOOL (__stdcall *UnionRect)(LPRECT lprcDst, const RECT *lprcSrc1, const RECT *lprcSrc2);
 // extern HWND (__stdcall *WindowFromPoint)(POINT Point);
@@ -3794,7 +3742,6 @@ _UNKNOWN loc_1010101; // weak
 // extern LONG (__stdcall *SetWindowLongW)(HWND hWnd, int nIndex, LONG dwNewLong);
 // extern BOOL (__stdcall *GetClientRect)(HWND hWnd, LPRECT lpRect);
 // extern int (__stdcall *MessageBoxW)(HWND hWnd, LPCWSTR lpText, LPCWSTR lpCaption, UINT uType);
-// extern HICON (__stdcall *LoadIconW)(HINSTANCE hInstance, LPCWSTR lpIconName);
 // extern HWND (__stdcall *CreateWindowExW)(DWORD dwExStyle, LPCWSTR lpClassName, LPCWSTR lpWindowName, DWORD dwStyle, int X, int Y, int nWidth, int nHeight, HWND hWndParent, HMENU hMenu, HINSTANCE hInstance, LPVOID lpParam);
 // extern int (__stdcall *GetSystemMetrics)(int nIndex);
 // extern LRESULT (__stdcall *SendMessageW)(HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam);
@@ -3833,17 +3780,12 @@ void *std::wiostream::`vftable' = &std::basic_iostream<wchar_t,struct std::char_
 void *std::wios::`vftable' = &std::basic_ios<wchar_t,struct std::char_traits<wchar_t>>::sub_4028C0; // weak
 void *std::ctype<wchar_t>::`vftable' = &std::ctype<wchar_t>::sub_403590; // weak
 const WCHAR Read = 0u; // idb
-const WCHAR WindowName[] = L"CLOSERS"; // idb
 void *std::wstringbuf::`vftable' = &std::basic_stringbuf<wchar_t,struct std::char_traits<wchar_t>,class std::allocator<wchar_t>>::sub_404AD0; // weak
 void *std::num_put<wchar_t,std::ostreambuf_iterator<wchar_t>>::`vftable' = &std::num_put<wchar_t,class std::ostreambuf_iterator<wchar_t,struct std::char_traits<wchar_t>>>::sub_405480; // weak
 void *std::basic_stringstream<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::`vftable' = &std::basic_stringstream<wchar_t,struct std::char_traits<wchar_t>,class std::allocator<wchar_t>>::sub_406FC0; // weak
 void *std::numpunct<wchar_t>::`vftable' = &std::numpunct<wchar_t>::sub_406D30; // weak
 _UNKNOWN unk_181D41C; // weak
 _UNKNOWN unk_181D424; // weak
-const WCHAR AppName[] = L"OPTION"; // idb
-wchar_t aGameOptionLua[16] = L"GAME_OPTION.lua"; // weak
-wchar_t aNotLogin[14] = L"__NOT_LOGIN__"; // weak
-wchar_t aNotSelect[15] = L"__NOT_SELECT__"; // weak
 void *CNKBLLocker::`vftable' = &CNKBLLocker::sub_40D530; // weak
 void *CCWCUnitAstra::`vftable' = &CCWCUnitAstra::sub_419800; // weak
 void *std::ostream::`vftable' = &std::basic_ostream<char,struct std::char_traits<char>>::sub_43FF40; // weak
@@ -3856,7 +3798,7 @@ void *std::locale::_Locimp::`vftable' = &std::locale::_Locimp::sub_46BDE0; // we
 const wchar_t asc_182AF98[] = L">"; // idb
 void *CCWCDownloadThread::`vftable' = &CCWCDownloadThread::sub_4FEB80; // weak
 int (*off_182E5BC)() = &CCWCCamera::sub_490042; // weak
-_UNKNOWN *off_182F5F0 = (_UNKNOWN *)0x6C002E; // weak
+wchar_t aLua_0[5] = L".lua"; // weak
 void *CCWCGameFarm::`vftable' = &CCWCGameFarm::sub_52BB00; // weak
 void *CCWCMyRoomAI::`vftable' = &CCWCMyRoomAI::sub_57FD00; // weak
 void *CEventDetailUI::`vftable' = &CEventDetailUI::sub_58D270; // weak
@@ -3868,15 +3810,11 @@ void *CCWCDungeonEntranceManager::`vftable' = &CCWCDungeonEntranceManager::sub_6
 void *CCWCCamera::`vftable' = &CCWCCamera::sub_693F20; // weak
 int (*off_1849398)() = &CCWCCamera::sub_490042; // weak
 _UNKNOWN *off_184A2C4 = &loc_4C002E; // weak
-_UNKNOWN *off_184A2D8 = &loc_78002E; // weak
-wchar_t asc_184A2E0[4] = L"::: "; // weak
-_UNKNOWN *off_1862CEC = (_UNKNOWN *)0x430043; // weak
-_UNKNOWN *off_1862D68 = (_UNKNOWN *)0x430043; // weak
-const wchar_t aSy_2[] = L"Sy"; // idb
 void *Proud::INetClientEvent::`vftable' = &Proud::INetClientEvent::sub_81FF90; // weak
 void *Proud::CFastArray<int,0,int>::`vftable' = &Proud::CFastArray<int,0,int>::sub_82EE50; // weak
 void *_com_error::`vftable' = &com_error::sub_84C320; // weak
 void *Proud::CFastArray<unsigned char,1,int>::`vftable' = &Proud::CFastArray<unsigned char,1,int>::sub_84EB00; // weak
+void *Proud::ByteArray::`vftable' = &Proud::ByteArray::sub_854480; // weak
 void *CCWCNetRelayRoom::`vftable' = &CWC2CR::Stub::sub_9AAD70; // weak
 void *CCWCNetRelayRoom::`vftable' = &CCWCNetRelayRoom::sub_9AC1A0; // weak
 void *CCWCNPCAI::`vftable' = &CCWCNPCAI::sub_9B6A80; // weak
@@ -3973,11 +3911,11 @@ void *CNKBLDownloader::`vftable' = &CNKBLDownloader::sub_125E8B0; // weak
 void *CNKBLSplashWindow::`vftable' = &CNKBLSplashWindow::sub_13A6C10; // weak
 void *std::tr1::_Node_base::`vftable' = &std::tr1::_Node_base::sub_13AE0A0; // weak
 _UNKNOWN unk_1A0DA58; // weak
-const wchar_t aMa_9[] = L"Ma"; // idb
 const wchar_t aMa_8[] = L"Ma"; // idb
 const wchar_t aMa_7[] = L"Ma"; // idb
 const wchar_t aMa_6[] = L"Ma"; // idb
 const wchar_t aMa_5[] = L"Ma"; // idb
+const wchar_t aMa_1[] = L"Ma"; // idb
 void *COleException::`vftable' = &COleException::sub_13D736E; // weak
 void *CSimpleException::`vftable' = &CSimpleException::sub_13D8637; // weak
 void *ATL::CFixedStringMgr::`vftable' = &ATL::CFixedStringMgr::sub_13DE8D7; // weak
@@ -4246,13 +4184,6 @@ const _ThrowInfo _TI2?AVbad_alloc_std__ = { 0u, &sub_401100, NULL, &_CTA2?AVbad_
 const _ThrowInfo _TI2?AVException_Proud__ = { 0u, &sub_15AA4C0, NULL, &_CTA2?AVException_Proud__ }; // idb
 char byte_1D03E58 = '\x01'; // weak
 int (__stdcall *off_1D049E8[4])(int) = { &sub_120FAC0, &sub_120FAD0, &sub_120FAE0, &type_info::`vftable' }; // weak
-wchar_t *String = NULL; // idb
-void *dword_1D0FCF0 = NULL; // idb
-void *dword_1D0FD0C = NULL; // idb
-void *dword_1D0FD28 = NULL; // idb
-void *dword_1D0FD7C = NULL; // idb
-char dword_1D0FD8C[] = { '\0', '\0', '\0', '\0' }; // idb
-wchar_t *dword_1D0FD98 = NULL; // idb
 int dword_1D10CA0 = 1; // weak
 char *off_1D12BB8 = "CMFCToolBar"; // weak
 char *off_1D12FB4 = "CPaneFrameWnd"; // weak
@@ -4264,10 +4195,6 @@ const wchar_t Delimiter[] = L"\""; // idb
 const wchar_t asc_1D1C75C[] = L" "; // idb
 WCHAR szProvider = 77u; // idb
 WCHAR off_1D1D2F0 = 77u; // idb
-HINSTANCE hInst = NULL; // idb
-int dword_1D1D588 = 0; // weak
-_UNKNOWN unk_1D1EC80; // weak
-int dword_1D1EC84; // weak
 LPCRITICAL_SECTION dword_1D238C0; // idb
 void *dword_1D238C4; // idb
 struct _RTL_CRITICAL_SECTION CriticalSection; // idb
@@ -4300,7 +4227,6 @@ _UNKNOWN byte_1D2DCF3; // weak
 char byte_1D2DD0B; // weak
 UINT CodePage; // idb
 int (__cdecl *dword_1D2E000)(_DWORD); // weak
-int dword_1D2E030; // weak
 void *dword_1D2E058; // idb
 int dword_1D2E0C4; // weak
 int dword_1D2E1AC; // weak
@@ -4338,6 +4264,7 @@ _UNKNOWN dword_1D33810; // weak
 int TlsIndex; // weak
 void *dword_1D33868; // idb
 void *dword_1D33870; // idb
+PVOID dword_1D33E08; // idb
 int (__cdecl *dword_1D3465C)(_DWORD); // weak
 _UNKNOWN unk_1D3545C; // weak
 
@@ -25497,7 +25424,7 @@ void __usercall sub_416B50(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           v73 = 3;
           break;
         case 4:
-          sub_4076A0(v52, &off_181E240);
+          sub_4076A0(v52, &aStItemStringOr_3);
           v73 = 4;
           break;
         default:
@@ -25890,7 +25817,7 @@ void __userpurge sub_417400(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int *
           v39 = -1;
           sub_405F90(v38);
           v16 = sub_13A7290();
-          v18 = sub_13A7D30(v17, v16, v38, &off_181E290, v8);
+          v18 = sub_13A7D30(v17, v16, v38, &aStItemStringOr_2, v8);
           v39 = 1;
           if ( *(v18 + 5) >= 8u )
             v18 = *v18;
@@ -26861,10 +26788,10 @@ void __thiscall sub_418130(char *this)
   else
   {
     v30[0] = &CNKBLLogTraceNum::`vftable';
-    v30[1] = &off_181E2E0;
+    v30[1] = &aCcwcspecialord_1;
     v31[0] = 56;
     v31[1] = 1;
-    CNKBLLogTraceNum::sub_403B00(v30, 160011, aCa_4);
+    CNKBLLogTraceNum::sub_403B00(v30, 160011, L"Cannot Load GetSpecialOrderShopTemplet");
     v7 = v6 == nullptr;
   }
   if ( !v7 )
@@ -34140,10 +34067,10 @@ void __thiscall sub_421720(int *this)
   else
   {
     v46 = &CNKBLLogTraceNum::`vftable';
-    v47 = &off_181F298;
+    v47 = &aCcircleranking_2;
     v48 = 177;
     v49 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v46, 160005, aM_10);
+    CNKBLLogTraceNum::sub_403B00(&v46, 160005, L"m_pDLG_CIRCLE_RANKING_INFO == NULL");
   }
 }
 // 181D00C: using guessed type void *std::ios_base::`vftable';
@@ -34303,10 +34230,10 @@ char __usercall sub_421BB0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     if ( v4 == -1192 )
     {
       v119 = &CNKBLLogTraceNum::`vftable';
-      v120 = &off_181F3A8;
+      v120 = &aCcircleranking;
       v121 = 323;
       v122 = 1;
-      LOBYTE(v5) = CNKBLLogTraceNum::sub_403B00(&v119, 160005, aPu);
+      LOBYTE(v5) = CNKBLLogTraceNum::sub_403B00(&v119, 160005, L"pUserData->GetCircleData()  == NULL");
     }
     else
     {
@@ -34640,7 +34567,7 @@ LABEL_12:
                 if ( v64 == v126[327] )
                 {
                   v66 = sub_13A7290();
-                  v68 = sub_13A7D30(v67, v66, v130, &off_181F330);
+                  v68 = sub_13A7D30(v67, v66, v130, &aStCircleDropOu);
                   LOBYTE(v132) = 21;
                   if ( *(v68 + 20) >= 8u )
                     v68 = *v68;
@@ -34724,10 +34651,10 @@ LABEL_12:
   else
   {
     v119 = &CNKBLLogTraceNum::`vftable';
-    v120 = &off_181F3A8;
+    v120 = &aCcircleranking;
     v121 = 317;
     v122 = 1;
-    LOBYTE(v5) = CNKBLLogTraceNum::sub_403B00(&v119, 160005, aPu_0);
+    LOBYTE(v5) = CNKBLLogTraceNum::sub_403B00(&v119, 160005, L"pUserData == NULL");
   }
   return v5;
 }
@@ -34777,10 +34704,10 @@ void __thiscall sub_422700(int *this)
   if ( v2 == nullptr )
   {
     v15 = 450;
-    v10 = &off_181F4F0;
+    v10 = &aPuserdataNull_0;
 LABEL_3:
     v16 = 1;
-    v14 = &off_181F490;
+    v14 = &aCcircleranking_0;
     v13 = &CNKBLLogTraceNum::`vftable';
     CNKBLLogTraceNum::sub_403B00(&v13, 160005, v10);
     return;
@@ -34788,18 +34715,18 @@ LABEL_3:
   if ( v2 == -1192 )
   {
     v13 = &CNKBLLogTraceNum::`vftable';
-    v14 = &off_181F490;
+    v14 = &aCcircleranking_0;
     v15 = 456;
     v16 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v13, 160005, aPu);
+    CNKBLLogTraceNum::sub_403B00(&v13, 160005, L"pUserData->GetCircleData()  == NULL");
   }
   else
   {
-    v3 = sub_112FC50(*(this + 4), &off_181F464, nullptr);
+    v3 = sub_112FC50(*(this + 4), &aTextLastRankDa, nullptr);
     if ( v3 == nullptr )
     {
       v15 = 464;
-      v10 = &off_181F428;
+      v10 = &aPtextLastRankD;
       goto LABEL_3;
     }
     v4 = v2[520];
@@ -35171,10 +35098,10 @@ char __thiscall sub_422E30(int *this)
   if ( v2 == nullptr )
   {
     v23 = 272;
-    v14 = aPu_0;
+    v14 = L"pUserData == NULL";
 LABEL_3:
     v24 = 1;
-    v22 = &off_181F5E8;
+    v22 = &aCcircleranking_1;
     v21 = &CNKBLLogTraceNum::`vftable';
     LOBYTE(v3) = CNKBLLogTraceNum::sub_403B00(&v21, 160005, v14);
     return v3;
@@ -35182,19 +35109,19 @@ LABEL_3:
   if ( v2 == -1192 )
   {
     v21 = &CNKBLLogTraceNum::`vftable';
-    v22 = &off_181F5E8;
+    v22 = &aCcircleranking_1;
     v23 = 278;
     v24 = 1;
-    LOBYTE(v3) = CNKBLLogTraceNum::sub_403B00(&v21, 160005, aPu_1);
+    LOBYTE(v3) = CNKBLLogTraceNum::sub_403B00(&v21, 160005, L"pUserData->GetCircleData() == NULL");
     return v3;
   }
   if ( v2 == -2040 )
   {
     v23 = 284;
-    v14 = &off_181F540;
+    v14 = &aPuserdataGetci_0;
     goto LABEL_3;
   }
-  v3 = sub_112FC50(*(this + 4), &off_181F518, nullptr);
+  v3 = sub_112FC50(*(this + 4), &aTextNowRankDat, nullptr);
   v4 = v3;
   if ( v3 != nullptr )
   {
@@ -35286,7 +35213,7 @@ char __usercall sub_423090@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       if ( ((*(v4 + 604) - *(v4 + 600)) & 0xFFFFFFFC) > 4 && *(*(v4 + 600) + 4) != 0 )
       {
         v6 = sub_13A7290();
-        v8 = sub_13A7D30(v7, v6, v13, &off_181F650);
+        v8 = sub_13A7D30(v7, v6, v13, &aStDialogCircle_6);
         v9 = *(v8 + 20) < 8u;
         v15 = 0;
         if ( !v9 )
@@ -35313,7 +35240,7 @@ char __usercall sub_423090@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v12[1] = &off_181F6C0;
     v12[2] = 237;
     v12[3] = 1;
-    LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(v12, 160005, aM_10);
+    LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(v12, 160005, L"m_pDLG_CIRCLE_RANKING_INFO == NULL");
   }
   return v4;
 }
@@ -35380,7 +35307,7 @@ char __usercall sub_4231F0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v11 = &off_181F758;
       v12 = 127;
       v13 = 1;
-      LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(&v10, 160005, aM_10);
+      LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(&v10, 160005, L"m_pDLG_CIRCLE_RANKING_INFO == NULL");
     }
   }
   else
@@ -56003,7 +55930,7 @@ void **__fastcall sub_436C20(int a1, int a2, void **a3, int a4, int a5)
     {
       case 0x64:
         v10 = sub_13A7290();
-        v12 = sub_13A7D30(v11, v10, v237, &off_1820E14, v8);
+        v12 = sub_13A7D30(v11, v10, v237, &aStAchievementC, v8);
         v13 = *(v12 + 20) < 8u;
         LOBYTE(v252) = 1;
         if ( !v13 )
@@ -56013,7 +55940,7 @@ void **__fastcall sub_436C20(int a1, int a2, void **a3, int a4, int a5)
         break;
       case 0x65:
         v15 = sub_13A7290();
-        v16 = sub_13A7D30(v211, v15, v211, &off_1820DE0, v8);
+        v16 = sub_13A7D30(v211, v15, v211, &aStAchievementP, v8);
         v13 = *(v16 + 20) < 8u;
         LOBYTE(v252) = 3;
         if ( !v13 )
@@ -56043,7 +55970,7 @@ void **__fastcall sub_436C20(int a1, int a2, void **a3, int a4, int a5)
           {
             case 1:
               v35 = sub_13A7290();
-              v37 = sub_13A7D30(v36, v35, v197, &off_1820CDC);
+              v37 = sub_13A7D30(v36, v35, v197, &aStCulIntern);
               LOBYTE(v252) = 5;
               if ( *(v37 + 20) >= 8u )
                 v37 = *v37;
@@ -56053,7 +55980,7 @@ void **__fastcall sub_436C20(int a1, int a2, void **a3, int a4, int a5)
               break;
             case 2:
               v38 = sub_13A7290();
-              v39 = sub_13A7D30(v229, v38, v229, &off_1820CB8);
+              v39 = sub_13A7D30(v229, v38, v229, &aStCulAssistant_0);
               LOBYTE(v252) = 6;
               if ( *(v39 + 20) >= 8u )
                 v39 = *v39;
@@ -56063,7 +55990,7 @@ void **__fastcall sub_436C20(int a1, int a2, void **a3, int a4, int a5)
               break;
             case 3:
               v40 = sub_13A7290();
-              v42 = sub_13A7D30(v41, v40, v207, &off_1820C9C);
+              v42 = sub_13A7D30(v41, v40, v207, &aStCulAgent);
               LOBYTE(v252) = 7;
               if ( *(v42 + 20) >= 8u )
                 v42 = *v42;
@@ -56073,7 +56000,7 @@ void **__fastcall sub_436C20(int a1, int a2, void **a3, int a4, int a5)
               break;
             case 4:
               v43 = sub_13A7290();
-              v44 = sub_13A7D30(v227, v43, v227, &off_1820C7C);
+              v44 = sub_13A7D30(v227, v43, v227, &aStCulSpecial);
               LOBYTE(v252) = 8;
               if ( *(v44 + 20) >= 8u )
                 v44 = *v44;
@@ -56091,7 +56018,7 @@ void **__fastcall sub_436C20(int a1, int a2, void **a3, int a4, int a5)
           {
             case 1:
               v23 = sub_13A7290();
-              v24 = sub_13A7D30(v235, v23, v235, &off_1820DC0);
+              v24 = sub_13A7D30(v235, v23, v235, &aStCulIntern2);
               LOBYTE(v252) = 9;
               if ( *(v24 + 20) >= 8u )
                 v24 = *v24;
@@ -56101,7 +56028,7 @@ void **__fastcall sub_436C20(int a1, int a2, void **a3, int a4, int a5)
               break;
             case 2:
               v25 = sub_13A7290();
-              v27 = sub_13A7D30(v26, v25, v189, &off_1820D98);
+              v27 = sub_13A7D30(v26, v25, v189, &aStCulAssistant);
               LOBYTE(v252) = 10;
               if ( *(v27 + 20) >= 8u )
                 v27 = *v27;
@@ -56111,7 +56038,7 @@ void **__fastcall sub_436C20(int a1, int a2, void **a3, int a4, int a5)
               break;
             case 3:
               v28 = sub_13A7290();
-              v29 = sub_13A7D30(v233, v28, v233, &off_1820D78);
+              v29 = sub_13A7D30(v233, v28, v233, &aStCulAgent2);
               LOBYTE(v252) = 11;
               if ( *(v29 + 20) >= 8u )
                 v29 = *v29;
@@ -56121,7 +56048,7 @@ void **__fastcall sub_436C20(int a1, int a2, void **a3, int a4, int a5)
               break;
             case 4:
               v30 = sub_13A7290();
-              v32 = sub_13A7D30(v31, v30, v209, &off_1820D54);
+              v32 = sub_13A7D30(v31, v30, v209, &aStCulSpecial2);
               LOBYTE(v252) = 12;
               if ( *(v32 + 20) >= 8u )
                 v32 = *v32;
@@ -56137,7 +56064,7 @@ void **__fastcall sub_436C20(int a1, int a2, void **a3, int a4, int a5)
         {
           sub_408A70(Src, &Read);
           v180[0] = &CNKBLLogTraceNum::`vftable';
-          v180[1] = &off_1820CF8;
+          v180[1] = &aCwcachievement_1;
           v180[2] = 3625;
           v180[3] = 1;
           v33 = sub_1257C00();
@@ -56155,7 +56082,7 @@ void **__fastcall sub_436C20(int a1, int a2, void **a3, int a4, int a5)
           if ( v251 < 8 )
             v45 = ArgList;
           v46 = sub_13A7290();
-          v48 = sub_13A7D30(v47, v46, v191, &off_1820C48, v45);
+          v48 = sub_13A7D30(v47, v46, v191, &aStAchievementP_0, v45);
           LOBYTE(v252) = 14;
           if ( *(v48 + 20) >= 8u )
             v48 = *v48;
@@ -57369,7 +57296,7 @@ void __userpurge sub_4389B0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int *
             v144 = v20;
             v22 = sub_7899D0();
             sub_7AD620(v22, v13, v144, 0, -1, 0, 1, 0, 1);
-            sub_11207E0(v13, &off_1820FB8);
+            sub_11207E0(v13, &aIconEmptyPng);
             if ( (v21[24] & 0x20) != 0 )
               sub_436120(v13, *(v18 + 4));
             sub_1122730(v13, 1);
@@ -57645,7 +57572,7 @@ LABEL_75:
                 {
                   sub_407960(v199, v233);
                   if ( v203 != 3 )
-                    sub_4076A0(v199, &off_1820FAC);
+                    sub_4076A0(v199, &aGray);
                   v149 = v232;
                   v68 = sub_40A5E0(v198, v232);
                   v45 = v68[5] < 8;
@@ -57730,7 +57657,7 @@ LABEL_92:
             if ( v70 != 0 && *(v70 + 36) > 0 )
             {
               v72 = sub_13A7290();
-              v73 = sub_13A7D30(v218, v72, v218, &off_1820F74);
+              v73 = sub_13A7D30(v218, v72, v218, &aStAchievementN_0);
               v45 = *(v73 + 20) < 8u;
               LOBYTE(v239) = 15;
               if ( !v45 )
@@ -57752,13 +57679,13 @@ LABEL_92:
             if ( v203 == 2 )
             {
               v77 = sub_13A7290();
-              v79 = sub_13A7D30(v78, v77, v216, &off_1820F48);
+              v79 = sub_13A7D30(v78, v77, v216, &aStDialogAccept_0);
               v45 = v79[5] < 8u;
               LOBYTE(v239) = 17;
               if ( !v45 )
                 v79 = *v79;
               v149 = __PAIR64__("]#CX", v79);
-              v80 = sub_4076A0(v199, &off_1820F2C);
+              v80 = sub_4076A0(v199, &aCffcc00_1);
               v81 = sub_4076A0(v80, v149);
               sub_4309A0(v81, HIDWORD(v149));
               LOBYTE(v239) = 14;
@@ -57769,7 +57696,7 @@ LABEL_92:
             if ( sub_7E59D0(v82, 4) == 1 )
             {
               v149 = __PAIR64__(&asc_18203F8, v206[1]);
-              v148 = &off_1820F08;
+              v148 = &aAchievementid;
               v83 = sub_4076A0(v199, &OutputString);
               v84 = sub_4076A0(v83, v148);
               v85 = sub_430050(v84, v149);
@@ -57861,7 +57788,7 @@ LABEL_92:
                     if ( v94 != nullptr )
                     {
                       v149 = __PAIR64__(&asc_18203F8, *v94);
-                      v148 = &off_1820EF0;
+                      v148 = &aTaskid;
                       v101 = sub_4076A0(v199, &asc_181D540);
                       v102 = sub_4076A0(v101, v148);
                       v103 = sub_430050(v102, v149);
@@ -57925,7 +57852,7 @@ LABEL_167:
                 v110 = sub_13B2C60(v109, v217, v217, v204);
                 LOBYTE(v239) = 26;
                 v111 = sub_13A7290();
-                v113 = sub_13A7D30(v112, v111, v219, &off_1820EC0);
+                v113 = sub_13A7D30(v112, v111, v219, &aStClientString_155);
                 v45 = *(v113 + 20) < 8u;
                 LOBYTE(v239) = 27;
                 if ( !v45 )
@@ -58020,7 +57947,7 @@ LABEL_167:
                 sub_408A00(&Src, &Read);
                 LOBYTE(v239) = 32;
                 v130 = sub_13A7290();
-                v131 = sub_13A7D30(*(v123 + 40), v130, v211, &off_1820E80, *(v123 + 40));
+                v131 = sub_13A7D30(*(v123 + 40), v130, v211, &aStAchievementR, *(v123 + 40));
                 v45 = *(v131 + 20) < 8u;
                 LOBYTE(v239) = 33;
                 if ( !v45 )
@@ -58061,7 +57988,7 @@ LABEL_167:
                   if ( v227 < 8 )
                     v138 = ArgList;
                   v139 = sub_13A7290();
-                  v141 = sub_13A7D30(v140, v139, v222, &off_1820E48, v138);
+                  v141 = sub_13A7D30(v140, v139, v222, &aStAchievementR_0, v138);
                   v45 = *(v141 + 20) < 8u;
                   LOBYTE(v239) = 40;
                   if ( !v45 )
@@ -59372,7 +59299,7 @@ void __thiscall sub_43B250(int *this)
         v53 = **(v2 + 600);
         if ( v53 != 0 )
         {
-          v4 = sub_112FC50(*(this + 1), &off_1821010, nullptr);
+          v4 = sub_112FC50(*(this + 1), &aSlideStatInfo, nullptr);
           v55 = *&v4;
           if ( v4 != 0 )
           {
@@ -59549,7 +59476,7 @@ void __thiscall sub_43B250(int *this)
                       }
                       else
                       {
-                        v28 = sub_4076A0(v44, &off_1820FF8);
+                        v28 = sub_4076A0(v44, &aC00d9ff);
                         v29 = sub_407960(v28, &v25[v27]);
                         sub_4076A0(v29, off_18203C8);
                       }
@@ -59596,7 +59523,7 @@ void __thiscall sub_43B250(int *this)
             else
             {
               v38 = sub_13A7290();
-              v40 = sub_13A7D30(v39, v38, v56, &off_1820FD8);
+              v40 = sub_13A7D30(v39, v38, v56, &aStTitledesc0);
               v12 = *(v40 + 20) < 8u;
               v62 = 10;
               if ( !v12 )
@@ -59706,7 +59633,7 @@ void __thiscall sub_43B920(int *this)
 
   v2 = *(this + 1);
   v64 = *&this;
-  v3 = sub_112FC50(v2, &off_1821054, nullptr);
+  v3 = sub_112FC50(v2, &aPopupInfoText1, nullptr);
   if ( v3 != 0 )
   {
     v4 = *(v3 + 604) - *(v3 + 600);
@@ -59716,7 +59643,7 @@ void __thiscall sub_43B920(int *this)
       v59 = v5;
       if ( v5 != 0 )
       {
-        v6 = sub_112FC50(*(this + 1), &off_1821030, nullptr);
+        v6 = sub_112FC50(*(this + 1), &aSlideStatPopup, nullptr);
         v63 = v6;
         if ( v6 != nullptr )
         {
@@ -59857,7 +59784,7 @@ void __thiscall sub_43B920(int *this)
                       }
                       else
                       {
-                        v38 = sub_4076A0(v52, &off_1820FF8);
+                        v38 = sub_4076A0(v52, &aC00d9ff);
                         v39 = sub_407960(v38, &v36[v34]);
                         sub_4076A0(v39, off_18203C8);
                       }
@@ -59945,7 +59872,7 @@ void __thiscall sub_43B920(int *this)
             else
             {
               v48 = sub_13A7290();
-              v49 = sub_13A7D30(v65, v48, v65, &off_1820FD8);
+              v49 = sub_13A7D30(v65, v48, v65, &aStTitledesc0);
               v11 = *(v49 + 20) < 8u;
               v71 = 11;
               if ( !v11 )
@@ -60139,7 +60066,7 @@ char __usercall sub_43C040@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         if ( *(a1 + 4) == 0 )
         {
           *&v119 = COERCE_FLOAT(&CNKBLLogTraceNum::`vftable');
-          v120 = COERCE_FLOAT(&off_18210F0);
+          v120 = COERCE_FLOAT(&aCwcachievement_0);
           LODWORD(v121) = 2244;
           v122 = 1;
           LOBYTE(v5) = CNKBLLogTraceNum::sub_403B00(&v119, 90072, aDl_5);
@@ -60568,10 +60495,10 @@ LABEL_62:
             v83 = v126;
             sub_43B250(v126);
             sub_434B80(v83, v8, v9);
-            v84 = sub_112FC50(v83[1], &off_18210D4, nullptr);
-            v85 = sub_112FC50(v83[1], &off_18210B0, nullptr);
-            v86 = sub_112FC50(v83[1], &off_182109C, nullptr);
-            v5 = sub_112FC50(v126[1], &off_1821078, nullptr);
+            v84 = sub_112FC50(v83[1], &aBtnOkay, nullptr);
+            v85 = sub_112FC50(v83[1], &aBtnOkayDisable, nullptr);
+            v86 = sub_112FC50(v83[1], &aBtnSkin, nullptr);
+            v5 = sub_112FC50(v126[1], &aBtnSkinDisable, nullptr);
             v128 = *&v5;
             if ( v84 != 0 && v85 != 0 )
             {
@@ -61695,13 +61622,13 @@ void __userpurge sub_43DD60(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, __int1
         if ( *a1 == 0 )
         {
           v38[0] = &CNKBLLogTraceNum::`vftable';
-          v38[1] = &off_1821160;
+          v38[1] = &aCwcachievement;
           v38[2] = 1174;
           v38[3] = 1;
           CNKBLLogTraceNum::sub_403B00(v38, 90071, aDl_6);
           return;
         }
-        v12 = sub_112FC50(*a1, &off_182114C, nullptr);
+        v12 = sub_112FC50(*a1, &aScroll, nullptr);
         v40 = v12;
         if ( v12 != 0 )
         {
@@ -61730,7 +61657,7 @@ void __userpurge sub_43DD60(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, __int1
             *(a1 + 12) = 1;
             if ( *a1 != 0 )
             {
-              v16 = sub_112FC50(*a1, &off_1821138, nullptr);
+              v16 = sub_112FC50(*a1, &aBtnTab1, nullptr);
               if ( v16 != 0 )
                 sub_112EE30(*a1, v14, v15, v16, *(v16 + 1132), 1);
             }
@@ -61971,7 +61898,7 @@ void __usercall sub_43E150(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           {
             sub_42C8E0(a1);
             v10 = sub_13A7290();
-            v12 = sub_13A7D30(v11, v10, v25, &off_18211B4);
+            v12 = sub_13A7D30(v11, v10, v25, &aStAchievementN);
             v26 = 0;
             if ( *(v12 + 20) >= 8u )
               v12 = *v12;
@@ -62234,7 +62161,7 @@ char __userpurge sub_43E3A0@<al>(
           return 0;
         v35 = *a1;
         HIDWORD(v114) = 0;
-        LODWORD(v114) = &off_182114C;
+        LODWORD(v114) = &aScroll;
         *(v7 + 16) = v33;
         *(v7 + 20) = v34;
         v36 = sub_112FC50(v35, v114, HIDWORD(v114));
@@ -62277,7 +62204,7 @@ char __userpurge sub_43E3A0@<al>(
         }
         return 1;
       case 0x56Du:
-        v43 = sub_112FC50(*a1, &off_182114C, nullptr);
+        v43 = sub_112FC50(*a1, &aScroll, nullptr);
         v45 = v43;
         if ( v43 != nullptr )
         {
@@ -62326,7 +62253,7 @@ char __userpurge sub_43E3A0@<al>(
         v49 = *a1;
         if ( *(a7 + 8) != *v7 )
           return 0;
-        v50 = sub_112FC50(v49, &off_182114C, nullptr);
+        v50 = sub_112FC50(v49, &aScroll, nullptr);
         if ( v50 == nullptr )
           return 0;
         v118 = (v50[213] - 1);
@@ -62340,7 +62267,7 @@ char __userpurge sub_43E3A0@<al>(
         v51 = *a1;
         if ( *(a7 + 8) != *v7 )
           return 0;
-        v52 = sub_112FC50(v51, &off_182114C, nullptr);
+        v52 = sub_112FC50(v51, &aScroll, nullptr);
         if ( v52 == nullptr )
           return 0;
         v118 = (v52[213] + 1);
@@ -62355,7 +62282,7 @@ char __userpurge sub_43E3A0@<al>(
         {
           HIDWORD(v114) = -1;
           *&v118 = COERCE_FLOAT(v110);
-          sub_408A00(v110, &off_18211E4);
+          sub_408A00(v110, &aAchievement);
           v126 = 8;
           v109 = *(*(sub_7E91D0() + 196) + 412);
           v126 = -1;
@@ -62444,7 +62371,7 @@ char __userpurge sub_43E3A0@<al>(
           {
 LABEL_113:
             v72 = sub_13A7290();
-            v74 = sub_13A7D30(v73, v72, v119, &off_18211FC);
+            v74 = sub_13A7D30(v73, v72, v119, &aStClientString_154);
             v75 = v74[5] < 8u;
             v126 = 4;
             if ( !v75 )
@@ -62472,7 +62399,7 @@ LABEL_116:
         v105 = a1[1];
         if ( *(a7 + 8) != v105 )
           return 0;
-        v106 = sub_112FC50(v105, &off_1821010, nullptr);
+        v106 = sub_112FC50(v105, &aSlideStatInfo, nullptr);
         if ( v106 == nullptr )
           return 0;
         *(&v114 + 1) = (v106[213] - 1);
@@ -62485,7 +62412,7 @@ LABEL_116:
         v107 = a1[1];
         if ( *(a7 + 8) != v107 )
           return 0;
-        v108 = sub_112FC50(v107, &off_1821010, nullptr);
+        v108 = sub_112FC50(v107, &aSlideStatInfo, nullptr);
         if ( v108 == nullptr )
           return 0;
         *(&v114 + 1) = (v108[213] + 1);
@@ -62584,7 +62511,7 @@ LABEL_116:
         v59 = a1[1];
         if ( *(a7 + 8) != v59 )
           return 0;
-        v60 = sub_112FC50(v59, &off_1821030, nullptr);
+        v60 = sub_112FC50(v59, &aSlideStatPopup, nullptr);
         if ( v60 == nullptr )
           return 0;
         *(&v114 + 1) = (v60[213] - 1);
@@ -62597,7 +62524,7 @@ LABEL_116:
         v61 = a1[1];
         if ( *(a7 + 8) != v61 )
           return 0;
-        v62 = sub_112FC50(v61, &off_1821030, nullptr);
+        v62 = sub_112FC50(v61, &aSlideStatPopup, nullptr);
         if ( v62 == nullptr )
           return 0;
         *(&v114 + 1) = (v62[213] + 1);
@@ -62613,7 +62540,7 @@ LABEL_116:
       {
 LABEL_126:
         v86 = sub_13A7290();
-        v88 = sub_13A7D30(v87, v86, v121, &off_18211FC);
+        v88 = sub_13A7D30(v87, v86, v121, &aStClientString_154);
         v75 = v88[5] < 8u;
         v126 = 5;
         if ( !v75 )
@@ -62673,14 +62600,14 @@ LABEL_129:
             sub_43C040(v7, a2, a3);
             return 1;
           }
-          else if ( sub_425F80(v10, &off_1821010) )
+          else if ( sub_425F80(v10, &aSlideStatInfo) )
           {
             sub_43B250(v7);
             return 1;
           }
           else
           {
-            if ( sub_425F80(v10, &off_1821030) )
+            if ( sub_425F80(v10, &aSlideStatPopup) )
               sub_43B920(v7);
             return 1;
           }
@@ -63330,10 +63257,10 @@ char sub_43F7C0()
   int v1[4]; // [esp+0h] [ebp-10h] BYREF
 
   v1[0] = &CNKBLLogTraceNum::`vftable';
-  v1[1] = &off_182124C;
+  v1[1] = &aCcwcauthmanage_1;
   v1[2] = 141;
   v1[3] = 1;
-  CNKBLLogTraceNum::sub_403B00(v1, 30179, aN_6);
+  CNKBLLogTraceNum::sub_403B00(v1, 30179, L"[NEXON AUTH]INVALID AUTH APROACH!! - InitNM");
   return 0;
 }
 // 181D02C: using guessed type void *CNKBLLogTraceNum::`vftable';
@@ -64660,15 +64587,15 @@ char __usercall sub_440AC0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
   if ( dword_1D0FD38 != 0 )
   {
     v9[0] = &CNKBLLogTraceNum::`vftable';
-    v9[1] = &off_18213B0;
+    v9[1] = &aCcwcauthmanage_0;
     v9[2] = 224;
     v9[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v9, 30179, aN_7);
+    CNKBLLogTraceNum::sub_403B00(v9, 30179, L"[NEXON AUTH]INVALID AUTH APROACH!!");
   }
   else
   {
     v2 = sub_13A7290();
-    v4 = sub_13A7D30(v3, v2, &v10, &off_1821418);
+    v4 = sub_13A7D30(v3, v2, &v10, &aStNextonLoginA);
     v5 = *(v4 + 5) < 8u;
     v14 = 0;
     if ( !v5 )
@@ -64680,10 +64607,10 @@ char __usercall sub_440AC0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
     if ( v12 >= 8 )
       operator delete(v10);
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_18213B0;
+    v11[1] = &aCcwcauthmanage_0;
     v12 = 153;
     v13 = 1;
-    CNKBLLogTraceNum::sub_403B00(v11, 30179, &off_18213E8);
+    CNKBLLogTraceNum::sub_403B00(v11, 30179, &aNexonpassportI);
   }
   return 0;
 }
@@ -66648,9 +66575,9 @@ LABEL_15:
       v30[16] = 0;
       v26 = dword_1D2E030;
       v38 = 7;
-      v5 = sub_4076A0(v29, &off_1821578);
+      v5 = sub_4076A0(v29, &aHttpGamelogNex);
       v6 = sub_430050(v5, v26);
-      sub_4076A0(v6, &off_18215AC);
+      sub_4076A0(v6, &aHtml);
       v7 = sub_40A5E0(v28, v37);
       v8 = dword_1D0FD28;
       LOBYTE(v38) = 8;
@@ -66669,7 +66596,7 @@ LABEL_15:
       v26 = 7;
       v25 = 0;
       LOWORD(v21) = 0;
-      sub_407500(&v21, 0, &off_1821550, 0x13u);
+      sub_407500(&v21, 0, &aGamelogmanager, 0x13u);
       LOBYTE(v38) = 9;
       v10 = sub_7E91D0();
       LOBYTE(v38) = 7;
@@ -66678,7 +66605,7 @@ LABEL_15:
       v26 = 7;
       v25 = 0;
       LOWORD(v21) = 0;
-      sub_407500(&v21, v11, &off_1821538, 0xBu);
+      sub_407500(&v21, v11, &aClientInit, 0xBu);
       LOBYTE(v38) = 10;
       v12 = sub_7E91D0();
       LOBYTE(v38) = 7;
@@ -67582,7 +67509,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   *(v74 + 45) = 1;
   v80 = 0;
   v4 = sub_13A7290();
-  v6 = sub_13A7D30(v5, v4, v78, &off_18218B4);
+  v6 = sub_13A7D30(v5, v4, v78, &aStAuthResultCh);
   LOBYTE(v80) = 1;
   if ( v6[5] >= 8 )
     v6 = *v6;
@@ -67594,7 +67521,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v8 = sub_13A7290();
-  v9 = sub_13A7D30(v78, v8, v78, &off_1821888);
+  v9 = sub_13A7D30(v78, v8, v78, &aStAuthResultCh_0);
   LOBYTE(v80) = 2;
   if ( v9[5] >= 8 )
     v9 = *v9;
@@ -67606,7 +67533,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v11 = sub_13A7290();
-  v13 = sub_13A7D30(v12, v11, v78, &off_182185C);
+  v13 = sub_13A7D30(v12, v11, v78, &aStAuthResultCh_1);
   LOBYTE(v80) = 3;
   if ( v13[5] >= 8 )
     v13 = *v13;
@@ -67618,7 +67545,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v15 = sub_13A7290();
-  v16 = sub_13A7D30(v78, v15, v78, &off_1821830);
+  v16 = sub_13A7D30(v78, v15, v78, &aStAuthResultCh_2);
   LOBYTE(v80) = 4;
   if ( v16[5] >= 8 )
     v16 = *v16;
@@ -67630,7 +67557,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v18 = sub_13A7290();
-  v20 = sub_13A7D30(v19, v18, v78, &off_1821804);
+  v20 = sub_13A7D30(v19, v18, v78, &aStAuthResultCh_3);
   LOBYTE(v80) = 5;
   if ( v20[5] >= 8 )
     v20 = *v20;
@@ -67642,7 +67569,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v22 = sub_13A7290();
-  v23 = sub_13A7D30(v78, v22, v78, &off_18217D8);
+  v23 = sub_13A7D30(v78, v22, v78, &aStAuthResultCh_4);
   LOBYTE(v80) = 6;
   if ( v23[5] >= 8 )
     v23 = *v23;
@@ -67654,7 +67581,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v25 = sub_13A7290();
-  v27 = sub_13A7D30(v26, v25, v78, &off_18217AC);
+  v27 = sub_13A7D30(v26, v25, v78, &aStAuthResultCh_5);
   LOBYTE(v80) = 7;
   if ( v27[5] >= 8 )
     v27 = *v27;
@@ -67666,7 +67593,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v29 = sub_13A7290();
-  v30 = sub_13A7D30(v78, v29, v78, &off_1821780);
+  v30 = sub_13A7D30(v78, v29, v78, &aStAuthResultCh_6);
   LOBYTE(v80) = 8;
   if ( v30[5] >= 8 )
     v30 = *v30;
@@ -67678,7 +67605,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v32 = sub_13A7290();
-  v34 = sub_13A7D30(v33, v32, v78, &off_1821754);
+  v34 = sub_13A7D30(v33, v32, v78, &aStAuthResultCh_7);
   LOBYTE(v80) = 9;
   if ( v34[5] >= 8 )
     v34 = *v34;
@@ -67690,7 +67617,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v36 = sub_13A7290();
-  v37 = sub_13A7D30(v78, v36, v78, &off_1821728, ArgList);
+  v37 = sub_13A7D30(v78, v36, v78, &aStAuthResultCh_8, ArgList);
   LOBYTE(v80) = 10;
   if ( v37[5] >= 8 )
     v37 = *v37;
@@ -67702,7 +67629,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v39 = sub_13A7290();
-  v41 = sub_13A7D30(v40, v39, v78, &off_18216FC);
+  v41 = sub_13A7D30(v40, v39, v78, &aStAuthResultCh_9);
   LOBYTE(v80) = 11;
   if ( v41[5] >= 8 )
     v41 = *v41;
@@ -67714,7 +67641,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v43 = sub_13A7290();
-  v44 = sub_13A7D30(v78, v43, v78, &off_18216D0);
+  v44 = sub_13A7D30(v78, v43, v78, &aStAuthResultCh_10);
   LOBYTE(v80) = 12;
   if ( v44[5] >= 8 )
     v44 = *v44;
@@ -67726,7 +67653,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v46 = sub_13A7290();
-  v48 = sub_13A7D30(v47, v46, v78, &off_18216A4);
+  v48 = sub_13A7D30(v47, v46, v78, &aStAuthResultCh_11);
   LOBYTE(v80) = 13;
   if ( v48[5] >= 8 )
     v48 = *v48;
@@ -67738,7 +67665,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v50 = sub_13A7290();
-  v51 = sub_13A7D30(v78, v50, v78, &off_1821678);
+  v51 = sub_13A7D30(v78, v50, v78, &aStAuthResultCh_12);
   LOBYTE(v80) = 14;
   if ( v51[5] >= 8 )
     v51 = *v51;
@@ -67750,7 +67677,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v53 = sub_13A7290();
-  v55 = sub_13A7D30(v54, v53, v78, &off_182164C);
+  v55 = sub_13A7D30(v54, v53, v78, &aStAuthResultCh_13);
   LOBYTE(v80) = 15;
   if ( v55[5] >= 8 )
     v55 = *v55;
@@ -67762,7 +67689,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v57 = sub_13A7290();
-  v58 = sub_13A7D30(v78, v57, v78, &off_1821620);
+  v58 = sub_13A7D30(v78, v57, v78, &aStAuthResultCh_14);
   LOBYTE(v80) = 16;
   if ( v58[5] >= 8 )
     v58 = *v58;
@@ -67774,7 +67701,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v79 >= 8 )
     operator delete(v78[0]);
   v60 = sub_13A7290();
-  v62 = sub_13A7D30(v61, v60, v78, &off_18215F0);
+  v62 = sub_13A7D30(v61, v60, v78, &aStAuthResultCh_15);
   LOBYTE(v80) = 17;
   if ( v62[5] >= 8 )
     v62 = *v62;
@@ -67789,7 +67716,7 @@ bool __stdcall sub_443B70(int ArgList, char *a2)
   if ( v77 == v74 )
   {
     v64 = sub_13A7290();
-    v66 = sub_13A7D30(v65, v64, v78, &off_18215B8, ArgList);
+    v66 = sub_13A7D30(v65, v64, v78, &aStAuthResultCh_16, ArgList);
     LOBYTE(v80) = 18;
     if ( *(v66 + 20) < 8u )
       v67 = v66;
@@ -68046,7 +67973,7 @@ char __userpurge sub_444310@<al>(
          "SVG039") == 0 )
   {
     v20 = sub_13A7290();
-    v22 = sub_13A7D30(v21, v20, v179, &off_1821728, 1000001);
+    v22 = sub_13A7D30(v21, v20, v179, &aStAuthResultCh_8, 1000001);
     LOBYTE(v187) = 2;
     if ( *(v22 + 5) >= 8u )
       v22 = *v22;
@@ -68084,7 +68011,7 @@ char __userpurge sub_444310@<al>(
   if ( sub_107C1B0(v19, v24, 0, v134, &v129, &v131) == 0 )
   {
     v26 = sub_13A7290();
-    v27 = sub_13A7D30(v179, v26, v179, &off_1821728, 1000002);
+    v27 = sub_13A7D30(v179, v26, v179, &aStAuthResultCh_8, 1000002);
     LOBYTE(v187) = 6;
     if ( *(v27 + 5) >= 8u )
       v27 = *v27;
@@ -68159,7 +68086,7 @@ char __userpurge sub_444310@<al>(
   if ( sub_107DD20(v139, v35, v34, *ArgList, v33, &v132, &v128, &lpMultiByteStr) != 1 )
   {
     v113 = sub_13A7290();
-    v115 = sub_13A7D30(v114, v113, v179, &off_1821728, 1000003);
+    v115 = sub_13A7D30(v114, v113, v179, &aStAuthResultCh_8, 1000003);
     LOBYTE(v187) = 29;
     if ( *(v115 + 5) >= 8u )
       v115 = *v115;
@@ -68170,10 +68097,10 @@ char __userpurge sub_444310@<al>(
     if ( v180 >= 8 )
       operator delete(v179[0]);
     *&v134[1] = &CNKBLLogTraceNum::`vftable';
-    v135 = &off_182198C;
+    v135 = &aCcwcauthmanage;
     v136 = 403;
     v137 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v134[1], 30179, aAu);
+    CNKBLLogTraceNum::sub_403B00(&v134[1], 30179, L"AUTH Request Failed!");
     if ( v186 >= 8 )
       operator delete(v184[0]);
     v186 = 7;
@@ -68211,7 +68138,7 @@ char __userpurge sub_444310@<al>(
     *(v135 + 45) = 1;
     LOBYTE(v187) = 9;
     v37 = sub_13A7290();
-    v38 = sub_13A7D30(v162, v37, v162, &off_18218B4);
+    v38 = sub_13A7D30(v162, v37, v162, &aStAuthResultCh);
     LOBYTE(v187) = 10;
     if ( v38[5] >= 8 )
       v38 = *v38;
@@ -68226,7 +68153,7 @@ char __userpurge sub_444310@<al>(
     v162[4] = nullptr;
     LOWORD(v162[0]) = 0;
     v40 = sub_13A7290();
-    v42 = sub_13A7D30(v41, v40, v172, &off_1821888);
+    v42 = sub_13A7D30(v41, v40, v172, &aStAuthResultCh_0);
     LOBYTE(v187) = 11;
     if ( v42[5] >= 8 )
       v42 = *v42;
@@ -68241,7 +68168,7 @@ char __userpurge sub_444310@<al>(
     v172[4] = nullptr;
     LOWORD(v172[0]) = 0;
     v44 = sub_13A7290();
-    v46 = sub_13A7D30(v45, v44, v150, &off_182185C);
+    v46 = sub_13A7D30(v45, v44, v150, &aStAuthResultCh_1);
     LOBYTE(v187) = 12;
     if ( v46[5] >= 8 )
       v46 = *v46;
@@ -68256,7 +68183,7 @@ char __userpurge sub_444310@<al>(
     v150[4] = nullptr;
     LOWORD(v150[0]) = 0;
     v48 = sub_13A7290();
-    v50 = sub_13A7D30(v49, v48, v158, &off_1821830);
+    v50 = sub_13A7D30(v49, v48, v158, &aStAuthResultCh_2);
     LOBYTE(v187) = 13;
     if ( v50[5] >= 8 )
       v50 = *v50;
@@ -68271,7 +68198,7 @@ char __userpurge sub_444310@<al>(
     v158[4] = nullptr;
     LOWORD(v158[0]) = 0;
     v52 = sub_13A7290();
-    v54 = sub_13A7D30(v53, v52, v170, &off_1821804);
+    v54 = sub_13A7D30(v53, v52, v170, &aStAuthResultCh_3);
     LOBYTE(v187) = 14;
     if ( v54[5] >= 8 )
       v54 = *v54;
@@ -68286,7 +68213,7 @@ char __userpurge sub_444310@<al>(
     v170[4] = nullptr;
     LOWORD(v170[0]) = 0;
     v56 = sub_13A7290();
-    v58 = sub_13A7D30(v57, v56, v168, &off_18217D8);
+    v58 = sub_13A7D30(v57, v56, v168, &aStAuthResultCh_4);
     LOBYTE(v187) = 15;
     if ( v58[5] >= 8 )
       v58 = *v58;
@@ -68301,7 +68228,7 @@ char __userpurge sub_444310@<al>(
     v168[4] = nullptr;
     LOWORD(v168[0]) = 0;
     v60 = sub_13A7290();
-    v62 = sub_13A7D30(v61, v60, v142, &off_18217AC);
+    v62 = sub_13A7D30(v61, v60, v142, &aStAuthResultCh_5);
     LOBYTE(v187) = 16;
     if ( v62[5] >= 8 )
       v62 = *v62;
@@ -68316,7 +68243,7 @@ char __userpurge sub_444310@<al>(
     v142[4] = nullptr;
     LOWORD(v142[0]) = 0;
     v64 = sub_13A7290();
-    v66 = sub_13A7D30(v65, v64, v154, &off_1821780);
+    v66 = sub_13A7D30(v65, v64, v154, &aStAuthResultCh_6);
     LOBYTE(v187) = 17;
     if ( v66[5] >= 8 )
       v66 = *v66;
@@ -68331,7 +68258,7 @@ char __userpurge sub_444310@<al>(
     v154[4] = nullptr;
     LOWORD(v154[0]) = 0;
     v68 = sub_13A7290();
-    v70 = sub_13A7D30(v69, v68, v166, &off_1821754);
+    v70 = sub_13A7D30(v69, v68, v166, &aStAuthResultCh_7);
     LOBYTE(v187) = 18;
     if ( v70[5] >= 8 )
       v70 = *v70;
@@ -68346,7 +68273,7 @@ char __userpurge sub_444310@<al>(
     v166[4] = nullptr;
     LOWORD(v166[0]) = 0;
     v72 = sub_13A7290();
-    v73 = sub_13A7D30(v164, v72, v164, &off_1821728, *ArgList);
+    v73 = sub_13A7D30(v164, v72, v164, &aStAuthResultCh_8, *ArgList);
     LOBYTE(v187) = 19;
     if ( v73[5] >= 8 )
       v73 = *v73;
@@ -68361,7 +68288,7 @@ char __userpurge sub_444310@<al>(
     v164[4] = nullptr;
     LOWORD(v164[0]) = 0;
     v75 = sub_13A7290();
-    v77 = sub_13A7D30(v76, v75, v160, &off_18216FC);
+    v77 = sub_13A7D30(v76, v75, v160, &aStAuthResultCh_9);
     LOBYTE(v187) = 20;
     if ( v77[5] >= 8 )
       v77 = *v77;
@@ -68376,7 +68303,7 @@ char __userpurge sub_444310@<al>(
     v160[4] = nullptr;
     LOWORD(v160[0]) = 0;
     v79 = sub_13A7290();
-    v81 = sub_13A7D30(v80, v79, v156, &off_18216D0);
+    v81 = sub_13A7D30(v80, v79, v156, &aStAuthResultCh_10);
     LOBYTE(v187) = 21;
     if ( v81[5] >= 8 )
       v81 = *v81;
@@ -68391,7 +68318,7 @@ char __userpurge sub_444310@<al>(
     v156[4] = nullptr;
     LOWORD(v156[0]) = 0;
     v83 = sub_13A7290();
-    v85 = sub_13A7D30(v84, v83, v152, &off_18216A4);
+    v85 = sub_13A7D30(v84, v83, v152, &aStAuthResultCh_11);
     LOBYTE(v187) = 22;
     if ( v85[5] >= 8 )
       v85 = *v85;
@@ -68406,7 +68333,7 @@ char __userpurge sub_444310@<al>(
     v152[4] = nullptr;
     LOWORD(v152[0]) = 0;
     v87 = sub_13A7290();
-    v89 = sub_13A7D30(v88, v87, v148, &off_1821678);
+    v89 = sub_13A7D30(v88, v87, v148, &aStAuthResultCh_12);
     LOBYTE(v187) = 23;
     if ( v89[5] >= 8 )
       v89 = *v89;
@@ -68421,7 +68348,7 @@ char __userpurge sub_444310@<al>(
     v148[4] = nullptr;
     LOWORD(v148[0]) = 0;
     v91 = sub_13A7290();
-    v93 = sub_13A7D30(v92, v91, v144, &off_182164C);
+    v93 = sub_13A7D30(v92, v91, v144, &aStAuthResultCh_13);
     LOBYTE(v187) = 24;
     if ( v93[5] >= 8 )
       v93 = *v93;
@@ -68436,7 +68363,7 @@ char __userpurge sub_444310@<al>(
     v144[4] = nullptr;
     LOWORD(v144[0]) = 0;
     v95 = sub_13A7290();
-    v97 = sub_13A7D30(v96, v95, v140, &off_1821620);
+    v97 = sub_13A7D30(v96, v95, v140, &aStAuthResultCh_14);
     LOBYTE(v187) = 25;
     if ( v97[5] >= 8 )
       v97 = *v97;
@@ -68451,7 +68378,7 @@ char __userpurge sub_444310@<al>(
     v140[4] = nullptr;
     LOWORD(v140[0]) = 0;
     v99 = sub_13A7290();
-    v101 = sub_13A7D30(v100, v99, v146, &off_18215F0);
+    v101 = sub_13A7D30(v100, v99, v146, &aStAuthResultCh_15);
     LOBYTE(v187) = 26;
     if ( v101[5] >= 8 )
       v101 = *v101;
@@ -68469,7 +68396,7 @@ char __userpurge sub_444310@<al>(
     if ( v139 == v135 )
     {
       v103 = sub_13A7290();
-      v104 = sub_13A7D30(*ArgList, v103, v179, &off_18215B8, *ArgList);
+      v104 = sub_13A7D30(*ArgList, v103, v179, &aStAuthResultCh_16, *ArgList);
       LOBYTE(v187) = 27;
       if ( *(v104 + 20) < 8u )
         v105 = v104;
@@ -68501,12 +68428,12 @@ char __userpurge sub_444310@<al>(
       sub_11387C0(v107, a2, a3, v120, nullptr);
       v108 = v184[0];
       *&v134[1] = &CNKBLLogTraceNum::`vftable';
-      v135 = &off_182198C;
+      v135 = &aCcwcauthmanage;
       v136 = 388;
       v137 = 1;
       if ( v186 < 8 )
         v108 = v184;
-      CNKBLLogTraceNum::sub_403B00(&v134[1], 30179, aAu_0, v108);
+      CNKBLLogTraceNum::sub_403B00(&v134[1], 30179, L"AUTH Request Success with invalid Result!\n %s", v108);
       sub_405F90(v184);
       sub_405EF0(v181);
       sub_405EF0(v176);
@@ -68527,10 +68454,10 @@ LABEL_145:
     sub_11387C0(v110, a2, a3, v121, nullptr);
   }
   *&v134[1] = &CNKBLLogTraceNum::`vftable';
-  v135 = &off_182198C;
+  v135 = &aCcwcauthmanage;
   v136 = 397;
   v137 = 2;
-  CNKBLLogTraceNum::sub_403B00(&v134[1], 30179, aLo_2);
+  CNKBLLogTraceNum::sub_403B00(&v134[1], 30179, L"LoginT1 Success!!");
   sub_13AF510();
   v111 = sub_4429F0(v179, lpMultiByteStr, -1);
   LOBYTE(v187) = 30;
@@ -70957,7 +70884,7 @@ int __usercall sub_447230@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v6 = sub_13D6EF6(0x278u);
   if ( v6 != nullptr )
-    v7 = sub_11347C0(v6, a2, a3, &off_1821A6C, 1);
+    v7 = sub_11347C0(v6, a2, a3, &aDlgClosetLua, 1);
   else
     v7 = 0;
   v8 = a1[1] == 0;
@@ -70976,7 +70903,7 @@ int __usercall sub_447230@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v11 = sub_13D6EF6(0x278u);
   if ( v11 != nullptr )
   {
-    result = sub_11347C0(v11, a2, a3, &off_1821A38, 1);
+    result = sub_11347C0(v11, a2, a3, &aDlgClosetAvata, 1);
     a1[1] = result;
   }
   else
@@ -72641,11 +72568,11 @@ void __usercall sub_4488B0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v8 = sub_126E670();
     if ( sub_126EB90(v8, 769, 1) == 0 )
     {
-      v9 = sub_112FC50(a1[1], &off_1821A9C, nullptr);
+      v9 = sub_112FC50(a1[1], &aEpAvatarOnePie, nullptr);
       if ( v9 != 0 )
       {
         (*(*v9 + 52))(v9, 0);
-        sub_112D380(a1[1], &off_1821A9C);
+        sub_112D380(a1[1], &aEpAvatarOnePie);
       }
       v10 = sub_112FC50(a1[1], L"SLOT_BG", nullptr);
       if ( v10 != nullptr && ((v10[147] - v10[146]) & 0xFFFFFFFC) > 68 && *(v10[146] + 68) != 0 )
@@ -72692,7 +72619,7 @@ char sub_4489B0()
     if ( result == 1 )
     {
       v6[0] = &CNKBLLogTraceNum::`vftable';
-      v6[1] = &off_1821AC8;
+      v6[1] = &aCcwcavatarclos;
       v6[2] = 2249;
       v6[3] = 3;
       CNKBLLogTraceNum::sub_403B00(v6, 1040146, &Read);
@@ -73645,12 +73572,12 @@ char __usercall sub_4496D0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
     if ( result == 1 )
     {
       *ArgList = &CNKBLLogTraceNum::`vftable';
-      v13 = &off_1821B70;
+      v13 = &aCcwcavatarclos_0;
       v14 = 2216;
       v15 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1040115, &Read);
       v6 = sub_13A7290();
-      v7 = sub_13A7D30(v17, v6, v17, &off_1821B30);
+      v7 = sub_13A7D30(v17, v6, v17, &aStDialogCloset);
       v19 = 0;
       if ( *(v7 + 5) >= 8u )
         v7 = *v7;
@@ -73764,7 +73691,7 @@ void __userpurge sub_449820(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, _D
     if ( (v42 | v9) == 0 && ((a1[5] - a1[4]) / 72) >= 0x3E8 )
     {
       v11 = sub_13A7290();
-      v13 = sub_13A7D30(v12, v11, v47, &off_1821CD8);
+      v13 = sub_13A7D30(v12, v11, v47, &aStDialogCloset_1);
       v14 = v13[5] < 8u;
       v52 = 0;
       if ( !v14 )
@@ -73787,12 +73714,12 @@ LABEL_24:
     if ( (*(*v24 + 4984))(v24, 1, v37, v39) == 1 )
     {
       *ArgList = &CNKBLLogTraceNum::`vftable';
-      v49 = &off_1821C30;
+      v49 = &aCcwcavatarclos_1;
       v50 = 2375;
       v51 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1040117, &Read);
       v25 = sub_13A7290();
-      v27 = sub_13A7D30(v26, v25, v46, &off_1821BFC);
+      v27 = sub_13A7D30(v26, v25, v46, &aStDialogCommon);
       v14 = *(v27 + 5) < 8u;
       v52 = 3;
       if ( !v14 )
@@ -73821,7 +73748,7 @@ LABEL_24:
     if ( !v16 )
     {
       v19 = sub_13A7290();
-      v13 = sub_13A7D30(v20, v19, v47, &off_1821C90);
+      v13 = sub_13A7D30(v20, v19, v47, &aStDialogCloset_0);
       v14 = v13[5] < 8u;
       v52 = 1;
       if ( !v14 )
@@ -73840,7 +73767,7 @@ LABEL_24:
     goto LABEL_24;
   }
   v30 = sub_13A7290();
-  v32 = sub_13A7D30(v31, v30, v47, &off_1821BD0);
+  v32 = sub_13A7D30(v31, v30, v47, &aStClientString_153);
   v14 = v32[5] < 8u;
   v52 = 2;
   if ( !v14 )
@@ -76996,7 +76923,7 @@ void __thiscall sub_44C880(int *this)
       v3 = 0;
       v73 = 0;
     }
-    v4 = sub_112FC50(v2, &off_1821D3C, nullptr);
+    v4 = sub_112FC50(v2, &aSlideItem, nullptr);
     v5 = v4;
     if ( v4 != nullptr )
     {
@@ -77050,7 +76977,7 @@ void __thiscall sub_44C880(int *this)
       v63 = 0;
       v79 = 7;
       v69 = v8 + 1;
-      v10 = sub_4076A0(v52, &off_1821D28);
+      v10 = sub_4076A0(v52, &aBtnItem);
       sub_408170(v10, v8 + 1);
       v11 = sub_40A5E0(v51, v76);
       v12 = v11[5] < 8;
@@ -77131,7 +77058,7 @@ void __thiscall sub_44C880(int *this)
     }
     while ( v69 < 40 );
     v24 = v71;
-    v25 = sub_112FC50(*v71, &off_1821D10, nullptr);
+    v25 = sub_112FC50(*v71, &aTextCount, nullptr);
     v26 = v25;
     if ( v25 != 0 )
     {
@@ -77284,7 +77211,7 @@ void __usercall sub_44CEE0(int **a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v59 = sub_7E7E70(v4);
   if ( v59 == 0 )
     return;
-  v5 = sub_112FC50(v3[1], &off_1821E04, nullptr);
+  v5 = sub_112FC50(v3[1], &aTextPage, nullptr);
   v6 = v5;
   if ( v5 != 0 )
   {
@@ -77312,7 +77239,7 @@ void __usercall sub_44CEE0(int **a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       std::ios_base::_Ios_base_dtor(v53);
     }
   }
-  v11 = sub_112FC50(v3[1], &off_1821DE8, nullptr);
+  v11 = sub_112FC50(v3[1], &aVisualSlot, nullptr);
   if ( v11 != 0 )
   {
     v12 = 0;
@@ -77374,7 +77301,7 @@ void __usercall sub_44CEE0(int **a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       if ( !v20 )
       {
         v21 = sub_1257C00();
-        v22 = sub_1259110(v21, v68, &off_1821DC8, i);
+        v22 = sub_1259110(v21, v68, &aEquipPosition, i);
         v9 = *(v22 + 20) < 8u;
         v70 = 2;
         if ( !v9 )
@@ -77439,7 +77366,7 @@ LABEL_54:
       }
     }
   }
-  v33 = sub_112FC50(v3[1], &off_1821DB4, nullptr);
+  v33 = sub_112FC50(v3[1], &aBtnSave, nullptr);
   v34 = v33;
   if ( v33 != 0 )
   {
@@ -77470,7 +77397,7 @@ LABEL_54:
       v34[64] = v36;
     }
   }
-  v37 = sub_112FC50(v3[1], &off_1821D8C, nullptr);
+  v37 = sub_112FC50(v3[1], &aBtnAddClosetSe, nullptr);
   if ( v37 != nullptr )
   {
     v38 = sub_A381E0();
@@ -77507,8 +77434,8 @@ LABEL_67:
     v37[460] = 0;
   }
 LABEL_70:
-  v43 = sub_112FC50(v3[1], &off_1821D70, nullptr);
-  v44 = sub_112FC50(v3[1], &off_1821D54, nullptr);
+  v43 = sub_112FC50(v3[1], &aBtnPrevSet, nullptr);
+  v44 = sub_112FC50(v3[1], &aBtnNextSet, nullptr);
   v45 = v44;
   if ( v43 != 0 && v44 != 0 )
   {
@@ -77601,7 +77528,7 @@ char __userpurge sub_44D4D0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
   if ( v12 != 0 && v12 != *(*(v11 + 4) + 28) )
   {
     v13 = sub_13A7290();
-    v15 = sub_13A7D30(v14, v13, v40, &off_18211FC);
+    v15 = sub_13A7D30(v14, v13, v40, &aStClientString_154);
     v44 = 0;
 LABEL_34:
     if ( *(v15 + 5) >= 8u )
@@ -77615,14 +77542,14 @@ LABEL_34:
   if ( (*(v9 + 98) & 1) != 0 || (v16 = sub_FA4AE0(), sub_FA51E0(v16, v7[2])) )
   {
     v30 = sub_13A7290();
-    v15 = sub_13A7D30(v31, v30, v40, &off_1821E18);
+    v15 = sub_13A7D30(v31, v30, v40, &aStDialogCloset_2);
     v44 = 1;
     goto LABEL_34;
   }
   if ( *(v9 + 228) != 0 && *(v7 + 20) == 0 )
   {
     v17 = sub_13A7290();
-    v15 = sub_13A7D30(v18, v17, v40, &off_1821E60);
+    v15 = sub_13A7D30(v18, v17, v40, &aStDialogCloset_3);
     v44 = 2;
     goto LABEL_34;
   }
@@ -78161,7 +78088,7 @@ char __userpurge sub_44E070@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, _
     if ( *(sub_7899D0() + 48) != 5 )
     {
       v10 = sub_13A7290();
-      v12 = sub_13A7D30(v11, v10, v34, &off_1821C90);
+      v12 = sub_13A7D30(v11, v10, v34, &aStDialogCloset_0);
       v13 = *(v12 + 5) < 8u;
       v34[10] = 0;
       if ( !v13 )
@@ -78573,12 +78500,12 @@ void __usercall sub_44E4E0(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     if ( (*(*v27 + 5000))(v27, 1, v34, v40) == 1 )
     {
       LODWORD(ArgList) = &CNKBLLogTraceNum::`vftable';
-      HIDWORD(ArgList) = &off_1821EA8;
+      HIDWORD(ArgList) = &aCcwcavatarclos_2;
       v48 = 2612;
       v49 = 3;
       CNKBLLogTraceNum::sub_403B00(&ArgList, 1040119, &Read);
       v28 = sub_13A7290();
-      v29 = sub_13A7D30(&v51, v28, &v51, &off_1821BFC);
+      v29 = sub_13A7D30(&v51, v28, &v51, &aStDialogCommon);
       LOBYTE(v55) = 2;
       if ( *(v29 + 5) >= 8u )
         v29 = *v29;
@@ -78767,12 +78694,12 @@ void __usercall sub_44E910(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       if ( (*(*v31 + 5016))(v31, 1, v42, &v44) == 1 )
       {
         *ArgList = &CNKBLLogTraceNum::`vftable';
-        v49 = &off_1821F10;
+        v49 = &aCcwcavatarclos_3;
         v50[0] = 2691;
         v50[1] = 3;
         CNKBLLogTraceNum::sub_403B00(ArgList, 1040121, &Read);
         v32 = sub_13A7290();
-        v34 = sub_13A7D30(v33, v32, &v53, &off_1821BFC);
+        v34 = sub_13A7D30(v33, v32, &v53, &aStDialogCommon);
         LOBYTE(v59) = 2;
         if ( *(v34 + 5) >= 8u )
           v34 = *v34;
@@ -79159,7 +79086,7 @@ char __userpurge sub_44F220@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, _
       if ( v19 != v18 && v19 + 51 != v18 )
       {
         v20 = sub_13A7290();
-        v21 = sub_13A7D30(v52, v20, v52, &off_1821F80);
+        v21 = sub_13A7D30(v52, v20, v52, &aStDialogInvali_1);
         v15 = *(v21 + 5) < 8u;
         v53 = 1;
         if ( !v15 )
@@ -79224,7 +79151,7 @@ LABEL_15:
           return 0;
         }
         v33 = sub_13A7290();
-        v21 = sub_13A7D30(v52, v33, v52, &off_1821C90);
+        v21 = sub_13A7D30(v52, v33, v52, &aStDialogCloset_0);
         v15 = *(v21 + 5) < 8u;
         v53 = 2;
         if ( !v15 )
@@ -79241,7 +79168,7 @@ LABEL_15:
         if ( v34 != v18 && v34 + 51 != v18 )
         {
           v35 = sub_13A7290();
-          v21 = sub_13A7D30(v36, v35, v52, &off_1821F80);
+          v21 = sub_13A7D30(v36, v35, v52, &aStDialogInvali_1);
           v15 = *(v21 + 5) < 8u;
           v53 = 3;
           if ( !v15 )
@@ -79273,7 +79200,7 @@ LABEL_26:
       return 1;
     }
     v39 = sub_13A7290();
-    v41 = sub_13A7D30(v40, v39, v51, &off_1821F80);
+    v41 = sub_13A7D30(v40, v39, v51, &aStDialogInvali_1);
     v15 = *(v41 + 5) < 8u;
     v53 = 4;
     if ( !v15 )
@@ -79953,7 +79880,7 @@ LABEL_95:
       v61 = v185;
       if ( v185 != v186 )
       {
-        v65 = sub_112FC50(*v194, &off_1821138, nullptr);
+        v65 = sub_112FC50(*v194, &aBtnTab1, nullptr);
         if ( v65 != 0 )
         {
           v66 = sub_13A7290();
@@ -80064,7 +79991,7 @@ LABEL_95:
           LOBYTE(v208) = 36;
           v85 = sub_1257C00();
           v86 = *v193;
-          v87 = sub_1259110(v85, v198, &off_1821DC8, **v193);
+          v87 = sub_1259110(v85, v198, &aEquipPosition, **v193);
           v20 = *(v87 + 5) < 8u;
           LOBYTE(v208) = 37;
           if ( !v20 )
@@ -92037,7 +91964,7 @@ void __thiscall sub_45CD00(_DWORD *this, int a2)
           v2 = v33;
         }
         v9 = v33;
-        v10 = sub_112FC50(v33[2], &off_1821E04, nullptr);
+        v10 = sub_112FC50(v33[2], &aTextPage, nullptr);
         v11 = v10;
         if ( v10 != 0 )
         {
@@ -111189,7 +111116,7 @@ void __thiscall sub_46F500(_DWORD *this, int ArgList, unsigned __int16 a3)
     v9[1] = &off_1823348;
     v9[2] = 4067;
     v9[3] = 3;
-    CNKBLLogTraceNum::sub_403B00(v9, 30190, aNp_13, ArgList, a3);
+    CNKBLLogTraceNum::sub_403B00(v9, 30190, L"NPSD_DEV_CREATE_ITEM_REQ [%d][%d]", ArgList, a3);
     v5 = v10;
     v6 = v10[155];
     v7 = *v6;
@@ -111222,10 +111149,10 @@ char __userpurge sub_46F5C0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
     if ( sub_7E7E70(v7) == 0 )
     {
       v10[0] = &CNKBLLogTraceNum::`vftable';
-      v10[1] = &off_1823400;
+      v10[1] = &aCcwcchattingma_4;
       v10[2] = 4136;
       v10[3] = 1;
-      CNKBLLogTraceNum::sub_403B00(v10, 10330, aSi_0);
+      CNKBLLogTraceNum::sub_403B00(v10, 10330, L"SICCWCMain()->GetMyUnitData() is NULL");
       return 1;
     }
     v9 = sub_7899D0();
@@ -111266,7 +111193,7 @@ void __stdcall sub_46F680(wchar_t *String, int a2)
   if ( sub_7E59D0(v2, 4) != 0 )
   {
     v10 = &CNKBLLogTraceNum::`vftable';
-    v11 = &off_1823518;
+    v11 = &aCcwcchattingma_3;
     v12 = 4443;
     v13 = 3;
     CNKBLLogTraceNum::sub_403B00(&v10, 1000014, aQu_4, String);
@@ -111283,10 +111210,10 @@ void __stdcall sub_46F680(wchar_t *String, int a2)
       if ( sub_9E98B0(v4, v3) == nullptr )
       {
         v10 = &CNKBLLogTraceNum::`vftable';
-        v11 = &off_1823518;
+        v11 = &aCcwcchattingma_3;
         v12 = 4454;
         v13 = 1;
-        CNKBLLogTraceNum::sub_403B00(&v10, 10338, aNo_14, v3);
+        CNKBLLogTraceNum::sub_403B00(&v10, 10338, L"Not Registered Quest : %d", v3);
         goto LABEL_8;
       }
     }
@@ -111296,10 +111223,10 @@ void __stdcall sub_46F680(wchar_t *String, int a2)
       if ( (*(v5 + 8) - *(v5 + 4)) / 20 == 0 )
       {
         v10 = &CNKBLLogTraceNum::`vftable';
-        v11 = &off_1823518;
+        v11 = &aCcwcchattingma_3;
         v12 = 4462;
         v13 = 1;
-        CNKBLLogTraceNum::sub_403B00(&v10, 10339, aNo_13);
+        CNKBLLogTraceNum::sub_403B00(&v10, 10339, L"No Registered Quest");
         goto LABEL_8;
       }
     }
@@ -113126,7 +113053,7 @@ char __userpurge sub_471820@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
         v48 = 0;
         v35 = v59;
         v62 = 8;
-        v24 = sub_4076A0(v37, &off_1823594);
+        v24 = sub_4076A0(v37, &aChatTab);
         sub_408170(v24, v35);
         v25 = sub_40A5E0(v36, v60);
         LOBYTE(v62) = 9;
@@ -113338,7 +113265,7 @@ void *__thiscall sub_471D00(_DWORD *this, void *a2, _DWORD *a3, __int16 a4)
       if ( v10 )
       {
         v11 = sub_13A7290();
-        v12 = sub_13A7D30(a4, v11, v58, &off_18235C0, a4);
+        v12 = sub_13A7D30(a4, v11, v58, &aStChannelNotic, a4);
         v13 = *(v12 + 20) < 8u;
         LOBYTE(v62) = 12;
         if ( !v13 )
@@ -113355,7 +113282,7 @@ void *__thiscall sub_471D00(_DWORD *this, void *a2, _DWORD *a3, __int16 a4)
       else
       {
         v19 = sub_13A7290();
-        v20 = sub_13A7D30(v57, v19, v57, &off_18235C0, a4);
+        v20 = sub_13A7D30(v57, v19, v57, &aStChannelNotic, a4);
         v13 = *(v20 + 20) < 8u;
         LOBYTE(v62) = 13;
         if ( !v13 )
@@ -113398,7 +113325,7 @@ LABEL_24:
   if ( v10 )
   {
     v28 = sub_13A7290();
-    v29 = sub_13A7D30(v56, v28, v56, &off_18235C0, a4);
+    v29 = sub_13A7D30(v56, v28, v56, &aStChannelNotic, a4);
     v13 = *(v29 + 20) < 8u;
     LOBYTE(v62) = 10;
     if ( !v13 )
@@ -113415,7 +113342,7 @@ LABEL_24:
   else
   {
     v35 = sub_13A7290();
-    v36 = sub_13A7D30(v55, v35, v55, &off_18235C0, a4);
+    v36 = sub_13A7D30(v55, v35, v55, &aStChannelNotic, a4);
     v13 = *(v36 + 20) < 8u;
     LOBYTE(v62) = 11;
     if ( !v13 )
@@ -113429,7 +113356,7 @@ LABEL_24:
   }
 LABEL_40:
   v41 = sub_407960(v45, v59);
-  sub_4076A0(v41, &off_18235A8);
+  sub_4076A0(v41, &aCx_11);
   v42 = v52;
   sub_40A5E0(v44, v52);
   v53 = 3;
@@ -113505,7 +113432,7 @@ char __thiscall sub_4722B0(int *this)
   v2 = *(*(this + 8) + 4 * *(this + 13));
   v3 = *this;
   v35 = *&v2;
-  v33 = sub_112FC50(v3, &off_182360C, nullptr);
+  v33 = sub_112FC50(v3, &aBtnInputType, nullptr);
   if ( v33 != nullptr )
   {
     v43 = 7;
@@ -113536,7 +113463,7 @@ char __thiscall sub_4722B0(int *this)
     v27[16] = 0;
     LOBYTE(v44) = 8;
     v5 = sub_1257C00();
-    v6 = sub_1259110(v5, v39, &off_18235F8, v2);
+    v6 = sub_1259110(v5, v39, &aChatType, v2);
     LOBYTE(v44) = 9;
     if ( *(v6 + 5) >= 8u )
       v6 = *v6;
@@ -113772,11 +113699,11 @@ char __thiscall sub_472770(
 
   v49 = this;
   v55 = 1;
-  if ( sub_404B40(&a2, 0, a6, &off_18236A8, 5u) != 0 )
+  if ( sub_404B40(&a2, 0, a6, &aMgpn, 5u) != 0 )
   {
-    if ( sub_404B40(&a2, 0, a6, &off_182369C, 5u) != 0 )
+    if ( sub_404B40(&a2, 0, a6, &aMgpm, 5u) != 0 )
     {
-      if ( sub_404B40(&a2, 0, a6, &off_1823690, 5u) != 0 )
+      if ( sub_404B40(&a2, 0, a6, &aMgpr, 5u) != 0 )
       {
         if ( a7 >= 8 )
           operator delete(a2);
@@ -113817,7 +113744,7 @@ LABEL_8:
   if ( a13 == 0 )
   {
     v18 = sub_13A7290();
-    v20 = sub_13A7D30(v19, v18, v53, &off_1823650);
+    v20 = sub_13A7D30(v19, v18, v53, &aStMegaphoneStr);
     LOBYTE(v55) = 2;
 LABEL_15:
     if ( *(v20 + 20) >= 8u )
@@ -113839,7 +113766,7 @@ LABEL_15:
   if ( a13 > 0x23 )
   {
     v22 = sub_13A7290();
-    v20 = sub_13A7D30(v23, v22, v53, &off_1823650);
+    v20 = sub_13A7D30(v23, v22, v53, &aStMegaphoneStr);
     LOBYTE(v55) = 3;
     goto LABEL_15;
   }
@@ -113888,7 +113815,7 @@ LABEL_15:
       else
         v35 = *v34;
       v36 = sub_13A7290();
-      v38 = sub_13A7D30(v37, v36, v53, &off_182362C, v35);
+      v38 = sub_13A7D30(v37, v36, v53, &aStItemNoExist, v35);
       LOBYTE(v55) = 8;
       if ( *(v38 + 20) >= 8u )
         v38 = *v38;
@@ -114053,7 +113980,7 @@ LABEL_13:
         else
           v16 = v10[10];
         v17 = sub_13A7290();
-        v18 = sub_13A7D30(v39, v17, v39, &off_18236B4, v16);
+        v18 = sub_13A7D30(v39, v17, v39, &aStDiceString, v16);
         LOBYTE(v41) = 10;
         if ( *(v18 + 20) >= 8u )
           v18 = *v18;
@@ -114079,7 +114006,7 @@ LABEL_13:
     }
   }
   v22 = sub_407960(v27, v37 + 17);
-  sub_4076A0(v22, &off_18235A8);
+  sub_4076A0(v22, &aCx_11);
   v23 = v34;
   sub_40A5E0(v26, v34);
   v36 = 3;
@@ -114210,7 +114137,7 @@ LABEL_29:
   }
   sub_408A00(v35, &Read);
   LOBYTE(v38) = 1;
-  if ( v33 < 2 || sub_42D890(v32, asc_18236D4, 0x100000000uLL) != 0 )
+  if ( v33 < 2 || sub_42D890(v32, L"/", 0x100000000uLL) != 0 )
     goto LABEL_26;
   v7 = sub_42CBA0(v32, &OutputString, 0, 1);
   if ( v7 == -1 )
@@ -124335,7 +124262,7 @@ void __thiscall sub_47FC40(int this, char a2, char a3)
   if ( v4 == 0 )
     return;
   v5 = sub_112FC50(v4, &off_1822CD0, nullptr);
-  v6 = sub_112FC50(*this, &off_182114C, nullptr);
+  v6 = sub_112FC50(*this, &aScroll, nullptr);
   v7 = *(v5 + 604) - *(v5 + 600);
   v38 = v6;
   v37 = v7 < 0 || (v7 & 0xFFFFFFFC) == 0 ? 0 : **(v5 + 600);
@@ -124609,7 +124536,7 @@ void __usercall sub_47FF60(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v6 = a1[146];
   v7 = v5;
   v131 = v5;
-  v8 = sub_112FC50(v6, &off_182114C, nullptr);
+  v8 = sub_112FC50(v6, &aScroll, nullptr);
   v9 = v8;
   if ( v7 == 0 || v8 == 0 )
   {
@@ -125205,7 +125132,7 @@ void __thiscall sub_480A50(int this)
       v54 = 0;
       v15 = v13 + 1;
       v71 = 7;
-      v16 = sub_4076A0(v43, &off_1823594);
+      v16 = sub_4076A0(v43, &aChatTab);
       sub_408170(v16, v13 + 1);
       v17 = sub_40A5E0(v42, v69);
       v18 = v17[5] < 8;
@@ -125286,7 +125213,7 @@ void __thiscall sub_480A50(int this)
       v28[22] = v67;
       (*(*v28 + 68))(v28);
     }
-    v30 = sub_112FC50(*v27, &off_182114C, nullptr);
+    v30 = sub_112FC50(*v27, &aScroll, nullptr);
     if ( v30 != 0 )
     {
       v66 = 11.0;
@@ -126108,12 +126035,12 @@ char __userpurge sub_481DD0@<al>(unsigned int *a1@<ecx>, __m64 a2@<mm0>, __m64 a
   if ( sub_1237F90(v4, a2, a3, ArgList, v64, 0, nullptr, 0) == 0 )
   {
     v58 = &CNKBLLogTraceNum::`vftable';
-    v59 = &off_1823FE0;
+    v59 = &aCcwcchattingma_0;
     v60[0] = 141;
     v60[1] = 1;
-    CNKBLLogTraceNum::sub_403B00(&v58, 10318, aS_30, ArgList);
+    CNKBLLogTraceNum::sub_403B00(&v58, 10318, L"%s load fail", ArgList);
   }
-  if ( sub_123C600(v64, &off_1823FBC) == 1 )
+  if ( sub_123C600(v64, &aMMapchatcolor) == 1 )
   {
     v5 = v62;
     v6 = 1;
@@ -126141,12 +126068,12 @@ char __userpurge sub_481DD0@<al>(unsigned int *a1@<ecx>, __m64 a2@<mm0>, __m64 a
         sub_407500(v82, v7, &Read, 0);
         LOBYTE(v87) = 3;
         v57 = 0;
-        v9 = sub_123C300(v64, v8, 1, &off_18235F8, &v57);
+        v9 = sub_123C300(v64, v8, 1, &aChatType, &v57);
         v76 = v9 != 0 ? v57 : 0;
         if ( sub_123BE30(v64, 2, v77, 0) == 0 )
           sub_407500(v77, v10, &off_1823334, 8u);
         if ( sub_123BE30(v64, 3, v82, 0) == 0 )
-          sub_407500(v82, v11, &off_1823FA8, 8u);
+          sub_407500(v82, v11, &aC9bf0ff, 8u);
         sub_43AFD0(&v58, v77);
         sub_43AFD0(&v58, v82);
         v12 = sub_481B50(v5 + 75, &v76);
@@ -126192,7 +126119,7 @@ char __userpurge sub_481DD0@<al>(unsigned int *a1@<ecx>, __m64 a2@<mm0>, __m64 a
     }
     sub_1239CF0(v64);
   }
-  if ( sub_123C600(v64, &off_1823F84) == 1 )
+  if ( sub_123C600(v64, &aMMappenaltytim) == 1 )
   {
     *v63 = 0.0;
     v15 = 1;
@@ -126211,7 +126138,7 @@ char __userpurge sub_481DD0@<al>(unsigned int *a1@<ecx>, __m64 a2@<mm0>, __m64 a
     }
     sub_1239CF0(v64);
   }
-  if ( sub_123C600(v64, &off_1823F60) == 1 )
+  if ( sub_123C600(v64, &aMVeccommandhel) == 1 )
   {
     LOWORD(v82[0]) = 0;
     v86 = 7;
@@ -126234,7 +126161,7 @@ char __userpurge sub_481DD0@<al>(unsigned int *a1@<ecx>, __m64 a2@<mm0>, __m64 a
     if ( v86 >= 8 )
       operator delete(v82[0]);
   }
-  if ( sub_123C600(v64, &off_1823F34) == 1 )
+  if ( sub_123C600(v64, &aMMaplocalisedc) == 1 )
   {
     *v63 = 1;
     if ( sub_1239C90(v64, 1) == 1 )
@@ -126302,7 +126229,7 @@ LABEL_44:
     sub_1239CF0(v64);
   }
   v28 = v62;
-  if ( sub_123C600(v64, &off_1823F0C) == 1 )
+  if ( sub_123C600(v64, &aMMapemotionstr) == 1 )
   {
     v57 = 1;
     if ( sub_1239C90(v64, 1) != 1 )
@@ -126318,7 +126245,7 @@ LABEL_44:
       v59 = nullptr;
       v60[0] = 0;
       LOBYTE(v87) = 9;
-      if ( sub_123C600(v64, &off_1823EE0) == 1 )
+      if ( sub_123C600(v64, &aMEmotionstring) == 1 )
       {
         v80 = 7;
         v79 = nullptr;
@@ -126397,12 +126324,12 @@ LABEL_77:
         {
           v39 = v82[0];
           v73 = &CNKBLLogTraceNum::`vftable';
-          v74 = &off_1823FE0;
+          v74 = &aCcwcchattingma_0;
           *v75 = 245;
           v76 = 1;
           if ( v86 < 8 )
             v39 = v82;
-          CNKBLLogTraceNum::sub_403B00(&v73, 10319, aDu_7, v39);
+          CNKBLLogTraceNum::sub_403B00(&v73, 10319, L"Duplication key!! strStateName: %s", v39);
           v61 = 1;
         }
 LABEL_83:
@@ -126478,7 +126405,7 @@ LABEL_104:
       }
     }
   }
-  if ( sub_123C600(v64, &off_1823E68) == 1 )
+  if ( sub_123C600(v64, &aMVecchangetabs) == 1 )
   {
     *v63 = 1;
     if ( sub_1239C90(v64, 1) == 1 )
@@ -126487,13 +126414,13 @@ LABEL_104:
       {
         v57 = 0;
         *&v76 = 0.0;
-        if ( sub_123D330(v64, v44, &off_1823E50, &off_18235F8, &v76) != 0 )
+        if ( sub_123D330(v64, v44, &aMChattype, &aChatType, &v76) != 0 )
           v57 = v76;
         v58 = nullptr;
         v59 = nullptr;
         v60[0] = 0;
         LOBYTE(v87) = 14;
-        if ( sub_123C600(v64, &off_1823E2C) == 1 )
+        if ( sub_123C600(v64, &aMChangetabstri) == 1 )
         {
           *v75 = 7;
           v74 = nullptr;
@@ -126523,7 +126450,7 @@ LABEL_104:
           if ( v57 == *v48 )
           {
             v78 = &CNKBLLogTraceNum::`vftable';
-            v79 = &off_1823FE0;
+            v79 = &aCcwcchattingma_0;
             v80 = 293;
             v81 = 1;
             CNKBLLogTraceNum::sub_403B00(&v78, 10319, aDu_8, v50);
@@ -127282,7 +127209,7 @@ void __userpurge sub_483900(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
     v30[16] = 0;
     v27 = v4[12] + 1;
     v45 = 7;
-    v5 = sub_4076A0(v29, &off_1823594);
+    v5 = sub_4076A0(v29, &aChatTab);
     sub_408170(v5, v27);
     v6 = sub_40A5E0(v28, v43);
     LOBYTE(v45) = 8;
@@ -127298,7 +127225,7 @@ void __userpurge sub_483900(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
     if ( v7 != 0 )
       sub_112EE30(*v4, a2, a3, v7, *(v7 + 1132), 0);
     v8 = sub_112FC50(*v4, &off_1822CD0, nullptr);
-    v9 = sub_112FC50(*v4, &off_182114C, nullptr);
+    v9 = sub_112FC50(*v4, &aScroll, nullptr);
     if ( v8 == nullptr || v9 == 0 )
     {
       v45 = -1;
@@ -127545,7 +127472,7 @@ char __userpurge sub_483D10@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, c
       v71 = 0;
       v77 = v7 + 1;
       v88 = 7;
-      v9 = sub_4076A0(v62, &off_1823594);
+      v9 = sub_4076A0(v62, &aChatTab);
       sub_408170(v9, v7 + 1);
       v10 = sub_40A5E0(v61, v83);
       v11 = v10[5] < 8;
@@ -127626,7 +127553,7 @@ char __userpurge sub_483D10@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, c
           v22 = *v18;
           LOBYTE(v88) = 25;
           v23 = sub_1257C00();
-          v24 = sub_1259110(v23, v85, &off_18235F8, *(v22 + v17));
+          v24 = sub_1259110(v23, v85, &aChatType, *(v22 + v17));
           LOBYTE(v88) = 26;
           if ( *(v24 + 5) >= 8u )
             v24 = *v24;
@@ -127717,8 +127644,8 @@ char __userpurge sub_483D10@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, c
       v5 = v80;
     }
     v33 = v80;
-    v34 = sub_112FC50(*v80, &off_1824040, nullptr);
-    v35 = sub_112FC50(*v33, &off_182360C, nullptr);
+    v34 = sub_112FC50(*v80, &aInputBg, nullptr);
+    v35 = sub_112FC50(*v33, &aBtnInputType, nullptr);
     v36 = *v33;
     v81 = v35;
     v37 = sub_112FC50(v36, &off_1822CEC, nullptr);
@@ -127808,7 +127735,7 @@ char __userpurge sub_484620@<al>(
   v10 = *a1;
   if ( *a1 != 0 && *(v10 + 348) == 1 )
   {
-    v11 = sub_112FC50(v10, &off_1824040, nullptr);
+    v11 = sub_112FC50(v10, &aInputBg, nullptr);
     v12 = v11;
     if ( v11 != 0 && *(v11 + 73) == 1 )
     {
@@ -128746,7 +128673,7 @@ LABEL_146:
       }
     }
   }
-  v80 = sub_42D890(v148, &off_1824064, 0x200000000uLL);
+  v80 = sub_42D890(v148, &asc_1824064, 0x200000000uLL);
   v81 = v135;
   v139 = v135;
   if ( v135 != v18 )
@@ -128798,9 +128725,9 @@ LABEL_146:
         v125 = 0;
         v109 = v139 + 10;
         LOBYTE(v207) = 36;
-        v89 = sub_4076A0(v114, off_1824054);
+        v89 = sub_4076A0(v114, asc_1824054);
         v90 = sub_407960(v89, v109);
-        sub_4076A0(v90, off_182405C);
+        sub_4076A0(v90, asc_182405C);
         v91 = sub_40A5E0(v111, v157);
         v92 = v91[5] < 8;
         LOBYTE(v207) = 37;
@@ -128808,12 +128735,12 @@ LABEL_146:
           v93 = v91;
         else
           v93 = *v91;
-        v94 = sub_42D890(v148, &off_1824064, 0x200000000uLL);
+        v94 = sub_42D890(v148, &asc_1824064, 0x200000000uLL);
         v95 = wcslen(v93);
         sub_4303F0(v148, v96, v94, 2u, v93, v95);
         if ( v158 >= 8 )
           operator delete(v157[0]);
-        v80 = sub_42D890(v148, &off_1824064, 0x200000000uLL);
+        v80 = sub_42D890(v148, &asc_1824064, 0x200000000uLL);
         LOBYTE(v207) = 6;
         sub_406070(v126);
         v126[0] = &std::ios_base::`vftable';
@@ -129248,7 +129175,7 @@ char __thiscall sub_486020(int **this, int a2, int a3, int a4, unsigned int *a5,
       sub_474310(v93);
     }
   }
-  v38 = sub_42D890(v88, &off_1824064, 0x200000000uLL);
+  v38 = sub_42D890(v88, &asc_1824064, 0x200000000uLL);
   v39 = v73;
   if ( v73 != v74 )
   {
@@ -129260,9 +129187,9 @@ char __thiscall sub_486020(int **this, int a2, int a3, int a4, unsigned int *a5,
       {
         sub_40A4B0(v60, 3, 1);
         LOBYTE(v118) = 19;
-        v40 = sub_4076A0(v61, off_1824054);
+        v40 = sub_4076A0(v61, asc_1824054);
         v41 = sub_407960(v40, v39 + 10);
-        sub_4076A0(v41, off_182405C);
+        sub_4076A0(v41, asc_182405C);
         v42 = sub_40A5E0(v60, v109);
         v43 = v42[5] < 8;
         LOBYTE(v118) = 20;
@@ -129270,12 +129197,12 @@ char __thiscall sub_486020(int **this, int a2, int a3, int a4, unsigned int *a5,
           v44 = v42;
         else
           v44 = *v42;
-        v45 = sub_42D890(v88, &off_1824064, 0x200000000uLL);
+        v45 = sub_42D890(v88, &asc_1824064, 0x200000000uLL);
         v46 = wcslen(v44);
         sub_4303F0(v88, v47, v45, 2u, v44, v46);
         if ( v110 >= 8 )
           operator delete(v109[0]);
-        v38 = sub_42D890(v88, &off_1824064, 0x200000000uLL);
+        v38 = sub_42D890(v88, &asc_1824064, 0x200000000uLL);
         LOBYTE(v118) = 2;
         sub_406070(v63);
         v63[0] = &std::ios_base::`vftable';
@@ -129484,7 +129411,7 @@ char __userpurge sub_486C00@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
     v8 = v53;
     for ( i = 0; v7 != v8[16]; v7 += 44 )
     {
-      if ( sub_42D890(Src, &off_1824064, 0x200000000uLL) == -1 )
+      if ( sub_42D890(Src, &asc_1824064, 0x200000000uLL) == -1 )
         break;
       v9 = sub_E4B230();
       v54 = (*(*v9 + 16))(v9, *v7, 0, 0);
@@ -129535,7 +129462,7 @@ char __userpurge sub_486C00@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
           v17 = v16;
         else
           v17 = *v16;
-        v18 = sub_42D890(Src, &off_1824064, 0x200000000uLL);
+        v18 = sub_42D890(Src, &asc_1824064, 0x200000000uLL);
         v19 = wcslen(v17);
         sub_4303F0(Src, v20, v18, 2u, v17, v19);
         if ( v60 >= 8 )
@@ -129677,7 +129604,7 @@ char __userpurge sub_487110@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
   v18 = 0;
   v13[0] = 6;
   v4 = sub_1257C00();
-  v5 = sub_1259110(v4, v15, &off_1824084, *a4);
+  v5 = sub_1259110(v4, v15, &aPnetReturnCode, *a4);
   LOBYTE(v18) = 1;
   if ( *(v5 + 20) < 8u )
     v6 = v5;
@@ -129777,7 +129704,7 @@ int __usercall sub_487390@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v13 = 0;
   v10[0] = 5;
   v3 = sub_13A7290();
-  v5 = sub_13A7D30(v4, v3, v12, &off_18240A8);
+  v5 = sub_13A7D30(v4, v3, v12, &aStClientAuctio_0);
   v6 = *(v5 + 20) < 8u;
   LOBYTE(v13) = 1;
   if ( v6 )
@@ -129888,7 +129815,7 @@ LABEL_7:
       v28 = 3;
       v16 = 6;
       v7 = sub_13A7290();
-      v9 = sub_13A7D30(v8, v7, v26, &off_18240E4);
+      v9 = sub_13A7D30(v8, v7, v26, &aStNotActivated);
       v10 = *(v9 + 20) < 8u;
       LOBYTE(v28) = 4;
       if ( v10 )
@@ -130060,10 +129987,10 @@ char __userpurge sub_487AA0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
       *(v7 + 136) = *(a4 + 4);
       if ( *(a4 + 4) != 0 )
       {
-        sub_487830(a1, v5, v6, &off_1824138);
+        sub_487830(a1, v5, v6, &aPcCafeOn);
         return 1;
       }
-      sub_487830(a1, v5, v6, &off_1824120);
+      sub_487830(a1, v5, v6, &aPcCafeOff);
     }
   }
   return 1;
@@ -130168,11 +130095,11 @@ void __userpurge sub_487B10(__m64 a1@<mm0>, __m64 a2@<mm1>, char *Src)
           }
           v12 = sub_7E91D0();
           sub_6EC850(*(v12 + 196), a1, a2, v25);
-          v17 = &off_1824150;
+          v17 = &aEntancePointZe;
         }
         else
         {
-          v17 = &off_182417C;
+          v17 = &aInvalidType;
         }
         v13 = sub_401DD0();
         sub_487830(v13, a1, a2, v17);
@@ -130212,7 +130139,7 @@ char __userpurge sub_487DA0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
   {
     sub_B5B2D0(v8, *(a4 + 8));
     sub_B5B2B0(v9, *(a4 + 4));
-    sub_4878D0(v5, v6, a1, aSe_53, *(a4 + 4));
+    sub_4878D0(v5, v6, a1, L"Set PvP level : %d", *(a4 + 4));
   }
   return 1;
 }
@@ -130307,16 +130234,16 @@ LABEL_19:
           sub_4362C0(&v17);
           return;
         }
-        v14 = &off_18241C4;
+        v14 = &aChipCreateComm;
       }
       else
       {
-        v14 = &off_18241FC;
+        v14 = &aQuantityIsZero;
       }
     }
     else
     {
-      v14 = &off_1824220;
+      v14 = &aNotExistChipid;
     }
     sub_487830(v21, a2, a3, v14);
     goto LABEL_19;
@@ -130432,11 +130359,11 @@ void __userpurge sub_488020(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
         v12 = v7[13];
         if ( v10 == v12[4 * v24] )
         {
-          v19 = &off_18242C4;
+          v19 = &aChiptypeIsSame;
         }
         else if ( *&v12[4 * v24 + 2] != 0 )
         {
-          v19 = &off_18242AC;
+          v19 = &aChipExist;
         }
         else
         {
@@ -130450,7 +130377,7 @@ void __userpurge sub_488020(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
               if ( v13 >= v11 )
                 goto LABEL_26;
             }
-            v19 = &off_1824244;
+            v19 = &aAlreadyExistCh;
           }
           else
           {
@@ -130464,18 +130391,18 @@ LABEL_29:
               sub_4362C0(&v26);
               return;
             }
-            v19 = &off_1824274;
+            v19 = &aSlotChangeComm;
           }
         }
       }
       else
       {
-        v19 = &off_18242E8;
+        v19 = &aPoweradapterSl_0;
       }
     }
     else
     {
-      v19 = &off_1824320;
+      v19 = &aItemNotFound;
     }
     sub_487830(v33, a2, a3, v19);
     goto LABEL_29;
@@ -130601,7 +130528,7 @@ void __userpurge sub_4882D0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
         {
           if ( v11 == *(v12 + 4 * v26 + 2) )
           {
-            v21 = &off_18243F4;
+            v21 = &aSameChipid;
           }
           else
           {
@@ -130610,14 +130537,14 @@ void __userpurge sub_4882D0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
               v13 = sub_FB8DB0();
               if ( sub_FBAB30(v13, v27) == nullptr )
               {
-                v21 = &off_18243CC;
+                v21 = &aChipDataNotFou;
                 goto LABEL_29;
               }
               v14 = (v7[13] + 4 * v26);
               v15 = sub_FB8DB0();
               if ( !sub_FBABB0(v15, v27, *v14, *(v35 + 5)) )
               {
-                v21 = &off_1824388;
+                v21 = &aChiptypeOrItem;
                 goto LABEL_29;
               }
             }
@@ -130630,22 +130557,22 @@ LABEL_30:
               sub_4362C0(&v31);
               return;
             }
-            v21 = &off_1824340;
+            v21 = &aSlotChipInsert;
           }
         }
         else
         {
-          v21 = &off_18242E8;
+          v21 = &aPoweradapterSl_0;
         }
       }
       else
       {
-        v21 = &off_182440C;
+        v21 = &aItemtempletNot;
       }
     }
     else
     {
-      v21 = &off_1824320;
+      v21 = &aItemNotFound;
     }
 LABEL_29:
     sub_487830(v36, a2, a3, v21);
@@ -130763,26 +130690,26 @@ LABEL_20:
               sub_4362C0(&String);
               return;
             }
-            v16 = &off_1824438;
+            v16 = &aSlotOpenComman;
           }
           else
           {
-            v16 = &off_182446C;
+            v16 = &aSlotCountOver;
           }
         }
         else
         {
-          v16 = &off_182448C;
+          v16 = &aItemtypeNotAbl;
         }
       }
       else
       {
-        v16 = &off_182440C;
+        v16 = &aItemtempletNot;
       }
     }
     else
     {
-      v16 = &off_1824320;
+      v16 = &aItemNotFound;
     }
     sub_487830(v29, a2, a3, v16);
     goto LABEL_20;
@@ -130875,7 +130802,7 @@ void __userpurge sub_488830(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
     {
       if ( (v22 - 1) > 5 )
       {
-        v14 = &off_18244B0;
+        v14 = &aRankTypeInvali;
       }
       else
       {
@@ -130888,12 +130815,12 @@ LABEL_19:
           sub_4362C0(&v17);
           return;
         }
-        v14 = &off_18244D4;
+        v14 = &aDungeonRankCom;
       }
     }
     else
     {
-      v14 = &off_1824510;
+      v14 = &aDungeonidInval;
     }
     sub_487830(v23, a2, a3, v14);
     goto LABEL_19;
@@ -130991,16 +130918,16 @@ LABEL_19:
           sub_4362C0(&v17);
           return;
         }
-        v14 = &off_1824538;
+        v14 = &aPremiumbuffIns;
       }
       else
       {
-        v14 = &off_1824580;
+        v14 = &aRemainTimeMinI;
       }
     }
     else
     {
-      v14 = &off_18245B0;
+      v14 = &aPremiumbuffidI;
     }
     sub_487830(v21, a2, a3, v14);
     goto LABEL_19;
@@ -131070,7 +130997,7 @@ void __userpurge sub_488C50(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
       v7 = sub_81FDB0(v6);
       qmemcpy(v12, (sub_82FA70() + 88), sizeof(v12));
       if ( (*(*v7 + 5504))(v7, 1, v12, &v19) == 1 )
-        sub_487830(v13, a2, a3, &off_18245E0);
+        sub_487830(v13, a2, a3, &aBingoNumberOpe);
       v5 = String;
       v11 = v18;
       v10 = &v17;
@@ -131150,7 +131077,7 @@ void __userpurge sub_488E20(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
       v7 = sub_81FDB0(v6);
       qmemcpy(v12, (sub_82FA70() + 88), sizeof(v12));
       if ( (*(*v7 + 5512))(v7, 1, v12, &v19) == 1 )
-        sub_487830(v13, a2, a3, &off_1824628);
+        sub_487830(v13, a2, a3, &aBingoResetOpen);
       v5 = String;
       v11 = v18;
       v10 = &v17;
@@ -131257,7 +131184,7 @@ void __userpurge sub_488FF0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char *
       v10 = sub_81FDB0(v9);
       qmemcpy(v11, (sub_82FA70() + 88), sizeof(v11));
       if ( (*(*v10 + 688))(v10, 1, v11, &v12) == 1 )
-        sub_4878D0(a2, a3, v14, aMa_1, *ArgList);
+        sub_4878D0(a2, a3, v14, L"Mail Request Success : Remain Time [ %d min ]", *ArgList);
       if ( v27 >= 8 )
         operator delete(String[0]);
     }
@@ -131357,7 +131284,7 @@ void __userpurge sub_489260(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char *
       v10 = sub_81FDB0(v9);
       qmemcpy(v11, (sub_82FA70() + 88), sizeof(v11));
       if ( (*(*v10 + 6128))(v10, 1, v11, &v12) == 1 )
-        sub_4878D0(a2, a3, v14, aPn_1, *ArgList);
+        sub_4878D0(a2, a3, v14, L"PNA Material Add Quantity Request Success : AddQuantity [ %d ]", *ArgList);
       if ( v27 >= 8 )
         operator delete(String[0]);
     }
@@ -131567,7 +131494,7 @@ void __userpurge sub_4894D0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char *
   v6 = v137;
   if ( ((v138 - v137) / 28) < 2 )
   {
-    sub_487830(v141, a2, a3, &off_1824944);
+    sub_487830(v141, a2, a3, &aGachaRandomGac);
     if ( v6 == nullptr )
       return;
     goto LABEL_5;
@@ -131583,7 +131510,7 @@ void __userpurge sub_4894D0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char *
   v143 = _wtoi(v8);
   if ( v143 <= 0 )
   {
-    sub_487830(v141, a2, a3, &off_1824924);
+    sub_487830(v141, a2, a3, &aTryCountError);
 LABEL_5:
     v91 = v145;
     v90 = &v140;
@@ -131596,7 +131523,7 @@ LABEL_5:
   v11 = (*(*v9 + 32))(v9, *ArgList);
   if ( v11 == nullptr )
   {
-    sub_4878D0(a2, a3, v141, aRa_5, v10);
+    sub_4878D0(a2, a3, v141, L"Random Group not found[%d]", v10);
     sub_4362C0(&v137);
     return;
   }
@@ -131665,12 +131592,12 @@ LABEL_5:
   v89 = L", TryCount, ";
   v88 = *ArgList;
   LOBYTE(v165) = 13;
-  v16 = sub_4076A0(v115, &off_18248BC);
+  v16 = sub_4076A0(v115, &aGachaid);
   v17 = sub_408170(v16, v88);
   v18 = sub_4076A0(v17, v89);
   v19 = sub_408170(v18, v90);
   sub_4076A0(v19, v91);
-  sub_4076A0(v115, &off_182487C);
+  sub_4076A0(v115, &aItemidItemname);
   v20 = *v133;
   if ( *v133 != v133 )
   {
@@ -131700,7 +131627,7 @@ LABEL_5:
       }
       else
       {
-        sub_4076A0(v115, &off_1824868);
+        sub_4076A0(v115, &aNoName);
       }
       v91 = L", ";
       v28 = sub_408170(v115, v22);
@@ -131742,10 +131669,10 @@ LABEL_5:
           sub_13AF510();
           v41 = sub_422940(v158, *k);
           v91 = &asc_181D540;
-          v90 = &off_18247FC;
+          v90 = &aCredit;
           v89 = v41;
           LOBYTE(v165) = 15;
-          v42 = sub_4076A0(v115, &off_18247EC);
+          v42 = sub_4076A0(v115, &aGold_1);
           v43 = sub_407960(v42, v89);
           v44 = sub_4076A0(v43, v90);
           sub_4076A0(v44, v91);
@@ -131762,7 +131689,7 @@ LABEL_5:
           v91 = &asc_181D540;
           v90 = v38;
           LOBYTE(v165) = 16;
-          v39 = sub_4076A0(v115, &off_182480C);
+          v39 = sub_4076A0(v115, &aStrthenMateria);
           v40 = sub_407960(v39, v90);
           sub_4076A0(v40, v91);
           LOBYTE(v165) = 13;
@@ -131778,7 +131705,7 @@ LABEL_5:
           v91 = &asc_181D540;
           v90 = v34;
           LOBYTE(v165) = 17;
-          v35 = sub_4076A0(v115, &off_1824834);
+          v35 = sub_4076A0(v115, &aSpecialMateria);
           v36 = sub_407960(v35, v90);
           sub_4076A0(v36, v91);
           LOBYTE(v165) = 13;
@@ -131840,7 +131767,7 @@ LABEL_54:
     v98 = &std::wstringbuf::`vftable';
     v107 = 0;
     v108 = 0;
-    v91 = &off_18247E0;
+    v91 = &aCsv;
     v90 = v143;
     v89 = L"_";
     v88 = *ArgList;
@@ -131912,7 +131839,7 @@ LABEL_54:
     LOBYTE(v165) = 32;
     if ( v74[5] >= 8 )
       v74 = *v74;
-    sub_4878D0(a2, a3, v141, aGa_6, v74);
+    sub_4878D0(a2, a3, v141, L"Gacha test file created. Path[%s]", v74);
     if ( v159 >= 8 )
       operator delete(v158[0]);
     LOBYTE(v165) = 26;
@@ -131976,7 +131903,7 @@ LABEL_54:
     v157 = 0;
     LOBYTE(v165) = 38;
     v148 = 5;
-    sub_407500(v152, 0, &off_1824750, 9u);
+    sub_407500(v152, 0, &aNoResult, 9u);
     sub_486C00(v141, a2, a3, &v148);
     sub_47E4C0(&v148);
   }
@@ -132436,12 +132363,12 @@ LABEL_25:
       *(this + 92) = 3.0;
       *(this + 153) = 0.0;
       *(this + 616) = 0;
-      sub_407500(this + 408, v33, &off_1824A24, 8u);
-      sub_407500(this + 436, v36, &off_1824A10, 8u);
-      sub_407500(this + 464, v37, &off_18249FC, 8u);
-      sub_407500(this + 492, v38, &off_18249E8, 8u);
-      sub_407500(this + 520, v39, &off_18249D4, 8u);
-      sub_407500(this + 548, v40, &off_18249C0, 8u);
+      sub_407500(this + 408, v33, &aCced02a, 8u);
+      sub_407500(this + 436, v36, &aCf7f939, 8u);
+      sub_407500(this + 464, v37, &aCec60ea, 8u);
+      sub_407500(this + 492, v38, &aCff9afe, 8u);
+      sub_407500(this + 520, v39, &aCff8019, 8u);
+      sub_407500(this + 548, v40, &aCfe9752, 8u);
       *(this + 147) = 0;
       *(this + 91) = 5;
       sub_47EA50(this + 97, v49, *(this + 97), *(this + 98));
@@ -132860,7 +132787,7 @@ char __userpurge sub_48ACB0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, c
   }
   v14 = v270 < 2;
   *(a1 + 260) = (*(a1 + 248) - *(a1 + 244)) / 28;
-  if ( v14 || sub_42D890(String, asc_18236D4, 0x100000000uLL) != 0 )
+  if ( v14 || sub_42D890(String, L"/", 0x100000000uLL) != 0 )
     goto LABEL_601;
   v15 = sub_42CBA0(String, &OutputString, 0, 1);
   v16 = v15;
@@ -132921,7 +132848,7 @@ LABEL_36:
     }
   }
   sub_46F900(a1, v272);
-  if ( sub_404B40(v272, 0, v273, &off_1825844, 7u) == 0 || sub_404B40(v272, 0, v273, "/", 3u) == 0 )
+  if ( sub_404B40(v272, 0, v273, &aInvite, 7u) == 0 || sub_404B40(v272, 0, v273, L"/초대", 3u) == 0 )
   {
     if ( v270 != 0 )
     {
@@ -132943,7 +132870,7 @@ LABEL_36:
     else
     {
       v235 = sub_13A7290();
-      v237 = sub_13A7D30(v236, v235, v259, &off_1824A38);
+      v237 = sub_13A7D30(v236, v235, v259, &aStCantFindNick);
       LOBYTE(v275) = 6;
       if ( *(v237 + 20) >= 8u )
         v237 = *v237;
@@ -132964,7 +132891,7 @@ LABEL_36:
       LOBYTE(v275) = 7;
       v254[0] = 6;
       v239 = sub_13A7290();
-      v241 = sub_13A7D30(v240, v239, v259, &off_1824A38);
+      v241 = sub_13A7D30(v240, v239, v259, &aStCantFindNick);
       LOBYTE(v275) = 8;
       if ( *(v241 + 20) < 8u )
         v242 = v241;
@@ -132994,7 +132921,7 @@ LABEL_36:
     }
     return 1;
   }
-  if ( sub_404B40(v272, 0, v273, &off_182582C, 7u) == 0 || sub_406010(v272, word_1825824) == 0 )
+  if ( sub_404B40(v272, 0, v273, &aSysnot, 7u) == 0 || sub_406010(v272, asc_1825824) == 0 )
   {
     if ( *(*(sub_7E91D0() + 128) + 100) != 3 )
       goto LABEL_577;
@@ -133008,7 +132935,7 @@ LABEL_576:
     sub_47E5E0(&v257);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, &off_1825818) == 0 || sub_406010(v272, word_1825810) == 0 )
+  if ( sub_406010(v272, &aKick) == 0 || sub_406010(v272, asc_1825810) == 0 )
   {
     if ( *(sub_9BCCD0() + 152) != 0 )
     {
@@ -133020,7 +132947,7 @@ LABEL_576:
         goto LABEL_577;
       }
       v226 = sub_13A7290();
-      v228 = sub_13A7D30(v227, v226, v259, &off_1824A68);
+      v228 = sub_13A7D30(v227, v226, v259, &aStCantSecedePa);
       LOBYTE(v275) = 13;
       if ( *(v228 + 20) >= 8u )
         v228 = *v228;
@@ -133040,7 +132967,7 @@ LABEL_576:
       LOBYTE(v275) = 14;
       v254[0] = 6;
       v230 = sub_13A7290();
-      v231 = sub_13A7D30(v259, v230, v259, &off_1824A68);
+      v231 = sub_13A7D30(v259, v230, v259, &aStCantSecedePa);
       LOBYTE(v275) = 15;
       if ( *(v231 + 20) >= 8u )
         v231 = *v231;
@@ -133050,7 +132977,7 @@ LABEL_576:
     else
     {
       v219 = sub_13A7290();
-      v221 = sub_13A7D30(v220, v219, v259, &off_1824AA8);
+      v221 = sub_13A7D30(v220, v219, v259, &aStNotInParty);
       LOBYTE(v275) = 10;
       if ( *(v221 + 20) >= 8u )
         v221 = *v221;
@@ -133070,7 +132997,7 @@ LABEL_576:
       LOBYTE(v275) = 11;
       v254[0] = 6;
       v223 = sub_13A7290();
-      v224 = sub_13A7D30(v259, v223, v259, &off_1824AA8);
+      v224 = sub_13A7D30(v259, v223, v259, &aStNotInParty);
       LOBYTE(v275) = 12;
       if ( *(v224 + 20) >= 8u )
         v224 = *v224;
@@ -133079,10 +133006,10 @@ LABEL_576:
     }
     goto LABEL_566;
   }
-  if ( sub_406010(v272, off_1825808) == 0 || sub_406010(v272, word_1825800) == 0 )
+  if ( sub_406010(v272, aIg) == 0 || sub_406010(v272, asc_1825800) == 0 )
   {
     v213 = sub_13A7290();
-    v215 = sub_13A7D30(v214, v213, v259, &off_1824AC8);
+    v215 = sub_13A7D30(v214, v213, v259, &aStMaintenanced);
     LOBYTE(v275) = 16;
     if ( *(v215 + 20) >= 8u )
       v215 = *v215;
@@ -133102,7 +133029,7 @@ LABEL_576:
     LOBYTE(v275) = 17;
     v254[0] = 6;
     v217 = sub_13A7290();
-    v218 = sub_13A7D30(v259, v217, v259, &off_1824AC8);
+    v218 = sub_13A7D30(v259, v217, v259, &aStMaintenanced);
     LOBYTE(v275) = 18;
     if ( *(v218 + 20) >= 8u )
       v218 = *v218;
@@ -133110,7 +133037,7 @@ LABEL_576:
     LOBYTE(v275) = 17;
     goto LABEL_566;
   }
-  if ( sub_406010(v272, off_18257F8) == 0 || sub_406010(v272, word_18257F0) == 0 )
+  if ( sub_406010(v272, aTr) == 0 || sub_406010(v272, asc_18257F0) == 0 )
   {
     v190 = sub_7E91D0();
     if ( sub_7EA2D0(v190, 0) != 0 )
@@ -133136,7 +133063,7 @@ LABEL_576:
         }
       }
       v201 = sub_13A7290();
-      v203 = sub_13A7D30(v202, v201, v259, &off_1824B24);
+      v203 = sub_13A7D30(v202, v201, v259, &aStTradeUserNot);
       LOBYTE(v275) = 19;
       if ( *(v203 + 20) >= 8u )
         v203 = *v203;
@@ -133156,7 +133083,7 @@ LABEL_576:
       LOBYTE(v275) = 20;
       v254[0] = 6;
       v205 = sub_13A7290();
-      v206 = sub_13A7D30(v259, v205, v259, &off_1824B24);
+      v206 = sub_13A7D30(v259, v205, v259, &aStTradeUserNot);
       LOBYTE(v275) = 21;
       if ( *(v206 + 20) >= 8u )
         v206 = *v206;
@@ -133166,7 +133093,7 @@ LABEL_576:
     else
     {
       v207 = sub_13A7290();
-      v209 = sub_13A7D30(v208, v207, v259, &off_1824AFC);
+      v209 = sub_13A7D30(v208, v207, v259, &aStTradeOnlyTow);
       LOBYTE(v275) = 22;
       if ( *(v209 + 20) >= 8u )
         v209 = *v209;
@@ -133186,7 +133113,7 @@ LABEL_576:
       LOBYTE(v275) = 23;
       v254[0] = 6;
       v211 = sub_13A7290();
-      v212 = sub_13A7D30(v259, v211, v259, &off_1824AFC);
+      v212 = sub_13A7D30(v259, v211, v259, &aStTradeOnlyTow);
       LOBYTE(v275) = 24;
       if ( *(v212 + 20) >= 8u )
         v212 = *v212;
@@ -133195,7 +133122,7 @@ LABEL_576:
     }
     goto LABEL_566;
   }
-  if ( sub_406010(v272, &off_18257E4) == 0 || sub_406010(v272, word_18257DC) == 0 )
+  if ( sub_406010(v272, &aInfo_1) == 0 || sub_406010(v272, asc_18257DC) == 0 )
   {
     v171 = sub_7E91D0();
     if ( sub_7EA2D0(v171, 0) != 0 )
@@ -133217,7 +133144,7 @@ LABEL_576:
         }
       }
       v178 = sub_13A7290();
-      v180 = sub_13A7D30(v179, v178, v259, &off_1824B24);
+      v180 = sub_13A7D30(v179, v178, v259, &aStTradeUserNot);
       LOBYTE(v275) = 25;
       if ( *(v180 + 20) >= 8u )
         v180 = *v180;
@@ -133237,7 +133164,7 @@ LABEL_576:
       LOBYTE(v275) = 26;
       v254[0] = 6;
       v182 = sub_13A7290();
-      v183 = sub_13A7D30(v259, v182, v259, &off_1824B24);
+      v183 = sub_13A7D30(v259, v182, v259, &aStTradeUserNot);
       LOBYTE(v275) = 27;
       if ( *(v183 + 20) >= 8u )
         v183 = *v183;
@@ -133247,7 +133174,7 @@ LABEL_576:
     else
     {
       v184 = sub_13A7290();
-      v186 = sub_13A7D30(v185, v184, v259, &off_1824AFC);
+      v186 = sub_13A7D30(v185, v184, v259, &aStTradeOnlyTow);
       LOBYTE(v275) = 28;
       if ( *(v186 + 20) >= 8u )
         v186 = *v186;
@@ -133267,7 +133194,7 @@ LABEL_576:
       LOBYTE(v275) = 29;
       v254[0] = 6;
       v188 = sub_13A7290();
-      v189 = sub_13A7D30(v259, v188, v259, &off_1824AFC);
+      v189 = sub_13A7D30(v259, v188, v259, &aStTradeOnlyTow);
       LOBYTE(v275) = 30;
       if ( *(v189 + 20) >= 8u )
         v189 = *v189;
@@ -133280,7 +133207,7 @@ LABEL_566:
     sub_47E4C0(v254);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, off_18257D4) == 0 || sub_406010(v272, &off_18257C8) == 0 )
+  if ( sub_406010(v272, asc_18257D4) == 0 || sub_406010(v272, &aHelp_2) == 0 )
   {
     for ( i = *(a1 + 332); i != *(a1 + 336); i += 7 )
     {
@@ -133294,7 +133221,7 @@ LABEL_566:
     }
     goto LABEL_577;
   }
-  if ( sub_406010(v272, &off_18257BC) == 0 )
+  if ( sub_406010(v272, &aCls) == 0 )
   {
     sub_48AC60(a1, a2, a3);
 LABEL_577:
@@ -133303,10 +133230,10 @@ LABEL_577:
     sub_405F90(String);
     return 1;
   }
-  if ( sub_406010(v272, word_18257B0) == 0
-    || sub_406010(v272, word_18257A8) == 0
-    || sub_406010(v272, "/") == 0
-    || sub_406010(v272, &off_182578C) == 0 )
+  if ( sub_406010(v272, asc_18257B0) == 0
+    || sub_406010(v272, asc_18257A8) == 0
+    || sub_406010(v272, L"/비상탈출") == 0
+    || sub_406010(v272, &aEscape) == 0 )
   {
     if ( *(sub_7E91D0() + 196) == 0 || (v166 = *(*(sub_7E91D0() + 196) + 28)) == 0 || *((*(*v166 + 136))(v166) + 4) != 5 )
     {
@@ -133314,7 +133241,7 @@ LABEL_577:
       goto LABEL_577;
     }
     v167 = sub_13A7290();
-    v33 = sub_13A7D30(v168, v167, v259, &off_1824B54);
+    v33 = sub_13A7D30(v168, v167, v259, &aStCannotEscAtD);
     LOBYTE(v275) = 32;
     goto LABEL_516;
   }
@@ -133350,7 +133277,7 @@ LABEL_577:
     if ( v268 < 8 )
       v26 = v266;
     v27 = sub_1257C00();
-    v28 = sub_12591D0(v27, &off_1825778, v26);
+    v28 = sub_12591D0(v27, &aSkillId, v26);
     if ( *(sub_7E91D0() + 196) != 0 )
     {
       v29 = *(*(sub_7E91D0() + 196) + 28);
@@ -133359,7 +133286,7 @@ LABEL_577:
     }
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825744) == 0 )
+  if ( sub_406010(v272, L"/서클원추가") == 0 || sub_406010(v272, &aAddcirclemembe) == 0 )
   {
     v165 = String[0];
     if ( v271 < 8 )
@@ -133369,7 +133296,7 @@ LABEL_577:
     sub_4A5A40(a2, a3, SLODWORD(v251));
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 && *(sub_126E670() + 48) == 1 )
+  if ( sub_406010(v272, L"/채팅방") == 0 && *(sub_126E670() + 48) == 1 )
   {
     v30 = *(sub_7E91D0() + 196);
     if ( v30 != 0 )
@@ -133378,7 +133305,7 @@ LABEL_577:
       goto LABEL_577;
     }
     v31 = sub_13A7290();
-    v33 = sub_13A7D30(v32, v31, v259, &off_182570C);
+    v33 = sub_13A7D30(v32, v31, v259, &aStPchatFailNoG);
     LOBYTE(v275) = 34;
 LABEL_516:
     if ( *(v33 + 20) >= 8u )
@@ -133396,7 +133323,7 @@ LABEL_516:
     sub_405F90(v259);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, word_1825700) == 0 || sub_406010(v272, &off_18256F4) == 0 )
+  if ( sub_406010(v272, asc_1825700) == 0 || sub_406010(v272, &aDice) == 0 )
   {
     sub_47F8E0(&v257);
     v251 = COERCE_FLOAT(&v257);
@@ -133405,7 +133332,7 @@ LABEL_516:
     sub_401DD0();
     goto LABEL_576;
   }
-  if ( sub_406010(v272, &off_18256E0) == 0 )
+  if ( sub_406010(v272, &aItemlist) == 0 )
   {
     v34 = v272[0];
     if ( v274 < 8 )
@@ -133416,7 +133343,7 @@ LABEL_516:
     sub_477B40(a1, a2, a3, v35, v34);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_18256C8) == 0 )
+  if ( sub_406010(v272, L"/아이템") == 0 || sub_406010(v272, &aItem) == 0 )
   {
     v163 = v272[0];
     if ( v274 < 8 )
@@ -133427,7 +133354,7 @@ LABEL_516:
     sub_477E70(v164, v163);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, off_18256C0) == 0 )
+  if ( sub_406010(v272, aSp_3) == 0 )
   {
     v36 = v272[0];
     if ( v274 < 8 )
@@ -133438,7 +133365,7 @@ LABEL_516:
     sub_467F40(v37, v36);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, &off_18256B0) == 0 )
+  if ( sub_406010(v272, &aLevel_0) == 0 )
   {
     v38 = v272[0];
     if ( v274 < 8 )
@@ -133449,7 +133376,7 @@ LABEL_516:
     sub_47D9D0(a2, a3, v39, v38);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, &off_18256A4) == 0 )
+  if ( sub_406010(v272, &aGold_2) == 0 )
   {
     v40 = v272[0];
     if ( v274 < 8 )
@@ -133460,7 +133387,7 @@ LABEL_516:
     sub_467FF0(v41, v40);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, &off_182568C) == 0 )
+  if ( sub_406010(v272, &aClasslevel) == 0 )
   {
     v42 = v272[0];
     if ( v274 < 8 )
@@ -133471,7 +133398,7 @@ LABEL_516:
     sub_468100(v43, v42);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, &off_1825674) == 0 || sub_406010(v272, &off_1825664) == 0 )
+  if ( sub_406010(v272, &aQueststart) == 0 || sub_406010(v272, &aQuest_0) == 0 )
   {
     v161 = v272[0];
     if ( v274 < 8 )
@@ -133482,7 +133409,7 @@ LABEL_516:
     sub_4681F0(v162, v161);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, &off_1825650) == 0 )
+  if ( sub_406010(v272, &aQuestend) == 0 )
   {
     v44 = v272[0];
     if ( v274 < 8 )
@@ -133493,7 +133420,7 @@ LABEL_516:
     sub_46F680(v45, v44);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825628) == 0 )
+  if ( sub_406010(v272, L"/부활석") == 0 || sub_406010(v272, &aRebirthcoin) == 0 )
   {
     v159 = v272[0];
     if ( v274 < 8 )
@@ -133504,7 +133431,7 @@ LABEL_516:
     sub_468330(v160, v159);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, &off_182560C) == 0 )
+  if ( sub_406010(v272, &aInvenupgrade) == 0 )
   {
     v46 = v272[0];
     if ( v274 < 8 )
@@ -133515,7 +133442,7 @@ LABEL_516:
     sub_478150(v47, v46);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, &off_1825600) == 0 )
+  if ( sub_406010(v272, &aPna_3) == 0 )
   {
     v48 = v272[0];
     if ( v274 < 8 )
@@ -133526,7 +133453,7 @@ LABEL_516:
     sub_4683D0(v49, v48);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, &off_18255EC) == 0 )
+  if ( sub_406010(v272, &aPnalevel) == 0 )
   {
     v50 = v272[0];
     if ( v274 < 8 )
@@ -133537,7 +133464,7 @@ LABEL_516:
     sub_468490(v51, v50);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, L"/ADDFRIEND") == 0 )
+  if ( sub_406010(v272, L"/친구추가") == 0 || sub_406010(v272, L"/ADDFRIEND") == 0 )
   {
     if ( *(sub_7FD110() + 44) != 0 )
     {
@@ -133549,7 +133476,7 @@ LABEL_516:
     }
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_18255AC) == 0 )
+  if ( sub_406010(v272, L"/오염") == 0 || sub_406010(v272, &aPolluted) == 0 )
   {
     v156 = v272[0];
     if ( v274 < 8 )
@@ -133560,7 +133487,7 @@ LABEL_516:
     sub_468620(v157, v156);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825580) == 0 )
+  if ( sub_406010(v272, L"/오염해제") == 0 || sub_406010(v272, &aAntipollutant) == 0 )
   {
     v154 = v272[0];
     if ( v274 < 8 )
@@ -133571,7 +133498,7 @@ LABEL_516:
     sub_478330(v155, v154);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825558) == 0 )
+  if ( sub_406010(v272, L"/코어강화") == 0 || sub_406010(v272, &aEnchantcore) == 0 )
   {
     v152 = v272[0];
     if ( v274 < 8 )
@@ -133582,7 +133509,7 @@ LABEL_516:
     sub_46A890(v153, 1, v152);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_182552C) == 0 )
+  if ( sub_406010(v272, L"/모듈강화") == 0 || sub_406010(v272, &aEnchantmodule) == 0 )
   {
     v150 = v272[0];
     if ( v274 < 8 )
@@ -133593,7 +133520,7 @@ LABEL_516:
     sub_46A890(v151, 2, v150);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825500) == 0 )
+  if ( sub_406010(v272, L"/실드강화") == 0 || sub_406010(v272, &aEnchantshield) == 0 )
   {
     v148 = v272[0];
     if ( v274 < 8 )
@@ -133604,7 +133531,7 @@ LABEL_516:
     sub_46A890(v149, 3, v148);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_18254CC) == 0 )
+  if ( sub_406010(v272, L"/리시버강화") == 0 || sub_406010(v272, &aEnchantreceive) == 0 )
   {
     v146 = v272[0];
     if ( v274 < 8 )
@@ -133615,7 +133542,7 @@ LABEL_516:
     sub_46A890(v147, 4, v146);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825494) == 0 )
+  if ( sub_406010(v272, L"/그대로멈춰라!") == 0 || sub_406010(v272, &aRingaringarose) == 0 )
   {
     v144 = *(*(sub_7E91D0() + 128) + 100);
     sub_7E91D0();
@@ -133627,7 +133554,7 @@ LABEL_516:
     }
     goto LABEL_577;
   }
-  if ( sub_406010(v272, word_182548C) == 0 || sub_406010(v272, off_1825484) == 0 )
+  if ( sub_406010(v272, asc_182548C) == 0 || sub_406010(v272, aHp_1) == 0 )
   {
     v142 = v272[0];
     if ( v274 < 8 )
@@ -133638,7 +133565,7 @@ LABEL_516:
     sub_478640(v143, v142);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, word_1825478) == 0 || sub_406010(v272, &off_182546C) == 0 )
+  if ( sub_406010(v272, asc_1825478) == 0 || sub_406010(v272, &aExp_2) == 0 )
   {
     v140 = v272[0];
     if ( v274 < 8 )
@@ -133649,7 +133576,7 @@ LABEL_516:
     sub_4787E0(a2, a3, v141, v140);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_182544C) == 0 )
+  if ( sub_406010(v272, L"/적체력") == 0 || sub_406010(v272, &aEnemyhp) == 0 )
   {
     v138 = v272[0];
     if ( v274 < 8 )
@@ -133660,7 +133587,7 @@ LABEL_516:
     sub_478A90(v139, v138);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825428) == 0 )
+  if ( sub_406010(v272, L"/인벤정리") == 0 || sub_406010(v272, &aInvenclear) == 0 )
   {
     v136 = v272[0];
     if ( v274 < 8 )
@@ -133671,7 +133598,7 @@ LABEL_516:
     sub_478C30(v137, v136);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, &off_1825410) == 0 )
+  if ( sub_406010(v272, &aLogontime) == 0 )
   {
     v253 = nullptr;
     v52 = String[0];
@@ -133682,7 +133609,7 @@ LABEL_516:
     sub_6C36B0(&v253);
     goto LABEL_601;
   }
-  if ( sub_406010(v272, word_1825404) == 0 )
+  if ( sub_406010(v272, asc_1825404) == 0 )
   {
     if ( *(sub_126E670() + 48) == 1 )
     {
@@ -133728,16 +133655,16 @@ LABEL_516:
     }
     goto LABEL_601;
   }
-  if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_18253D4) == 0 )
+  if ( sub_406010(v272, L"/열려라참깨") == 0 || sub_406010(v272, &aUnlockdungeon) == 0 )
   {
     sub_4706A0(a1);
     goto LABEL_577;
   }
-  if ( sub_406010(v272, "/") != 0 && sub_406010(v272, &off_18253B4) != 0 )
+  if ( sub_406010(v272, L"/뒈짓!") != 0 && sub_406010(v272, &aKillall) != 0 )
   {
-    if ( sub_406010(v272, "/") != 0 && sub_406010(v272, &off_1825388) != 0 )
+    if ( sub_406010(v272, L"/져버모르나?") != 0 && sub_406010(v272, &aUnlockvisual) != 0 )
     {
-      if ( sub_406010(v272, &off_1825378) == 0 )
+      if ( sub_406010(v272, &aPccafe) == 0 )
       {
         v57 = String[0];
         if ( v271 < 8 )
@@ -133745,7 +133672,7 @@ LABEL_516:
         sub_478E10(v57);
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825340) == 0 )
+      if ( sub_406010(v272, L"/피로도만땅") == 0 || sub_406010(v272, &aFullenterancep) == 0 )
       {
         v126 = String[0];
         if ( v271 < 8 )
@@ -133753,7 +133680,7 @@ LABEL_516:
         sub_468770(v126);
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_182530C) == 0 )
+      if ( sub_406010(v272, L"/피로도빵") == 0 || sub_406010(v272, &aZeroenterancep) == 0 )
       {
         v125 = String[0];
         if ( v271 < 8 )
@@ -133761,7 +133688,7 @@ LABEL_516:
         sub_487B10(a2, a3, v125);
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_18252D4) == 0 )
+      if ( sub_406010(v272, L"/일퀘달성도") == 0 || sub_406010(v272, &aDailyquestprog) == 0 )
       {
         v124 = String[0];
         if ( v271 < 8 )
@@ -133769,7 +133696,7 @@ LABEL_516:
         sub_479090(v124);
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_18252A8) == 0 )
+      if ( sub_406010(v272, L"/일퀘완료") == 0 || sub_406010(v272, &aDailyquestend) == 0 )
       {
         v123 = String[0];
         if ( v271 < 8 )
@@ -133777,17 +133704,17 @@ LABEL_516:
         sub_479260(v123);
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_182526C) == 0 )
+      if ( sub_406010(v272, L"/일퀘추가보상") == 0 || sub_406010(v272, &aDailyquestplus) == 0 )
       {
         sub_472F10(a2, a3);
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825244) == 0 )
+      if ( sub_406010(v272, L"/버프지우기") == 0 || sub_406010(v272, &aDeletebuff) == 0 )
       {
         sub_4687E0();
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825218) == 0 )
+      if ( sub_406010(v272, L"/서클생성일") == 0 || sub_406010(v272, &aCirclecreate) == 0 )
       {
         v121 = String[0];
         if ( v271 < 8 )
@@ -133798,7 +133725,7 @@ LABEL_516:
         sub_4C75E0(v122, a2, a3, v250, LODWORD(v251));
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_18251D8) == 0 )
+      if ( sub_406010(v272, L"/서클마스터변경일") == 0 || sub_406010(v272, &aCirclerechange) == 0 )
       {
         v119 = String[0];
         if ( v271 < 8 )
@@ -133809,7 +133736,7 @@ LABEL_516:
         sub_4C75E0(v120, a2, a3, v250, LODWORD(v251));
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_18251AC) == 0 )
+      if ( sub_406010(v272, L"/서클아지트변경") == 0 || sub_406010(v272, &aCircleagit) == 0 )
       {
         v117 = String[0];
         if ( v271 < 8 )
@@ -133820,7 +133747,7 @@ LABEL_516:
         sub_4C75E0(v118, a2, a3, v250, LODWORD(v251));
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825184) == 0 )
+      if ( sub_406010(v272, L"/서클경험치") == 0 || sub_406010(v272, &aCircleexp) == 0 )
       {
         v115 = String[0];
         if ( v271 < 8 )
@@ -133830,7 +133757,7 @@ LABEL_516:
         sub_4C78C0(v116, a2, a3, LODWORD(v251));
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825160) == 0 )
+      if ( sub_406010(v272, L"/서클골드") == 0 || sub_406010(v272, &aCirclegold) == 0 )
       {
         v114 = String[0];
         if ( v271 < 8 )
@@ -133840,7 +133767,7 @@ LABEL_516:
         sub_4C80D0(a2, a3, LODWORD(v251));
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825138) == 0 )
+      if ( sub_406010(v272, L"/서클레벨") == 0 || sub_406010(v272, &aCirclelevel) == 0 )
       {
         v113 = String[0];
         if ( v271 < 8 )
@@ -133850,7 +133777,7 @@ LABEL_516:
         sub_4C7BB0(a2, a3, LODWORD(v251));
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825100) == 0 )
+      if ( sub_406010(v272, L"/서클날짜초기화") == 0 || sub_406010(v272, &aCircledaterese) == 0 )
       {
         v112 = String[0];
         if ( v271 < 8 )
@@ -133860,7 +133787,7 @@ LABEL_516:
         sub_497D30(SLODWORD(v251));
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_18250C8) == 0 )
+      if ( sub_406010(v272, L"/서클구매초기화") == 0 || sub_406010(v272, &aCircleskillres) == 0 )
       {
         v111 = String[0];
         if ( v271 < 8 )
@@ -133870,7 +133797,7 @@ LABEL_516:
         sub_497DE0(SLODWORD(v251));
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_18250A4) == 0 )
+      if ( sub_406010(v272, L"/서클버프") == 0 || sub_406010(v272, &aCirclebuff) == 0 )
       {
         v110 = String[0];
         if ( v271 < 8 )
@@ -133880,7 +133807,7 @@ LABEL_516:
         sub_4C7E60(a2, a3, LODWORD(v251));
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_182508C) == 0 )
+      if ( sub_406010(v272, L"/치트") == 0 || sub_406010(v272, &aCheat) == 0 )
       {
         v109 = String[0];
         if ( v271 < 8 )
@@ -133888,13 +133815,13 @@ LABEL_516:
         sub_4793D0(v109);
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825068) == 0 )
+      if ( sub_406010(v272, L"/이벤트로그") == 0 || sub_406010(v272, &aEventlog) == 0 )
       {
         sub_586140();
         sub_5861E0();
         goto LABEL_577;
       }
-      if ( sub_406010(v272, &off_1825058) == 0 )
+      if ( sub_406010(v272, &aAscmd) == 0 )
       {
         v58 = String[0];
         if ( v271 < 8 )
@@ -133902,7 +133829,7 @@ LABEL_516:
         sub_47A750(v58);
         goto LABEL_577;
       }
-      if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1825024) == 0 )
+      if ( sub_406010(v272, L"/업적보상") == 0 || sub_406010(v272, &aAchievementrew) == 0 )
       {
         v108 = String[0];
         if ( v271 < 8 )
@@ -133910,15 +133837,15 @@ LABEL_516:
         sub_47AAF0(a2, a3, v108);
         goto LABEL_577;
       }
-      if ( sub_406010(v272, &off_1825008) != 0 )
+      if ( sub_406010(v272, &aGachaRandom) != 0 )
       {
-        if ( sub_406010(v272, &off_1824FEC) != 0 )
+        if ( sub_406010(v272, &aGachaInven) != 0 )
         {
-          if ( sub_406010(v272, &off_1824FD8) != 0 )
+          if ( sub_406010(v272, &aDungeon_1) != 0 )
           {
-            if ( sub_406010(v272, &off_1824FCC) != 0 )
+            if ( sub_406010(v272, &aTown_3) != 0 )
             {
-              if ( sub_406010(v272, &off_1824FC0) == 0 )
+              if ( sub_406010(v272, &aDrc) == 0 )
               {
                 v67 = *(*(sub_7E91D0() + 128) + 100);
                 sub_7E91D0();
@@ -133931,7 +133858,7 @@ LABEL_516:
                 }
                 goto LABEL_601;
               }
-              if ( sub_406010(v272, &off_1824FB4) == 0 )
+              if ( sub_406010(v272, &aDrca) == 0 )
               {
                 v69 = *(*(sub_7E91D0() + 128) + 100);
                 sub_7E91D0();
@@ -133944,7 +133871,7 @@ LABEL_516:
                 }
                 goto LABEL_601;
               }
-              if ( sub_406010(v272, &off_1824FA8) == 0 )
+              if ( sub_406010(v272, &aDri) == 0 )
               {
                 v71 = *(*(sub_7E91D0() + 128) + 100);
                 sub_7E91D0();
@@ -133960,7 +133887,7 @@ LABEL_516:
                 }
                 goto LABEL_601;
               }
-              if ( sub_406010(v272, &off_1824F8C) == 0 )
+              if ( sub_406010(v272, &aDungeonlimit) == 0 )
               {
                 v74 = *(*(sub_7E91D0() + 128) + 100);
                 sub_7E91D0();
@@ -133971,7 +133898,7 @@ LABEL_516:
                 }
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1824F64) == 0 )
+              if ( sub_406010(v272, L"/아이템옵션") == 0 || sub_406010(v272, &aItemoption) == 0 )
               {
                 v107 = String[0];
                 if ( v271 < 8 )
@@ -133979,7 +133906,7 @@ LABEL_516:
                 sub_47AF90(v107);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, word_1824F5C) == 0 || sub_406010(v272, &off_1824F50) == 0 )
+              if ( sub_406010(v272, asc_1824F5C) == 0 || sub_406010(v272, &aPet_1) == 0 )
               {
                 v106 = String[0];
                 if ( v271 < 8 )
@@ -133987,7 +133914,7 @@ LABEL_516:
                 sub_47B290(v106);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, word_1824F44) == 0 || sub_406010(v272, &off_1824F30) == 0 )
+              if ( sub_406010(v272, asc_1824F44) == 0 || sub_406010(v272, &aPetlevel) == 0 )
               {
                 v105 = String[0];
                 if ( v271 < 8 )
@@ -133995,7 +133922,7 @@ LABEL_516:
                 sub_47B4A0(v105);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1824F14) == 0 )
+              if ( sub_406010(v272, L"/펫행동력") == 0 || sub_406010(v272, &aPetap) == 0 )
               {
                 v104 = String[0];
                 if ( v271 < 8 )
@@ -134003,7 +133930,7 @@ LABEL_516:
                 sub_47B690(v104);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, "/") == 0 || sub_406010(v272, &off_1824EF8) == 0 )
+              if ( sub_406010(v272, L"/핍승점") == 0 || sub_406010(v272, &aPvpwp) == 0 )
               {
                 v103 = String[0];
                 if ( v271 < 8 )
@@ -134011,7 +133938,7 @@ LABEL_516:
                 sub_47B870(v103);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824EE0) == 0 || sub_406010(v272, "/") == 0 )
+              if ( sub_406010(v272, &aDailyreset) == 0 || sub_406010(v272, L"/일일초기화") == 0 )
               {
                 v102 = String[0];
                 if ( v271 < 8 )
@@ -134019,7 +133946,7 @@ LABEL_516:
                 sub_47A930(v102);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824EBC) == 0 || sub_406010(v272, off_1824EAC) == 0 )
+              if ( sub_406010(v272, &aPvplevel) == 0 || sub_406010(v272, aPvp) == 0 )
               {
                 v101 = String[0];
                 if ( v271 < 8 )
@@ -134027,7 +133954,7 @@ LABEL_516:
                 sub_47BA30(v101);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824E98) == 0 )
+              if ( sub_406010(v272, &aExquest) == 0 )
               {
                 v75 = String[0];
                 if ( v271 < 8 )
@@ -134035,7 +133962,7 @@ LABEL_516:
                 sub_47BC00(v75);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824E8C) == 0 || sub_406010(v272, "/") == 0 )
+              if ( sub_406010(v272, &aChip_1) == 0 || sub_406010(v272, L"/칩생성") == 0 )
               {
                 v100 = String[0];
                 if ( v271 < 8 )
@@ -134043,7 +133970,7 @@ LABEL_516:
                 sub_487E10(a1, a2, a3, v100);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824E68) == 0 || sub_406010(v272, "/") == 0 )
+              if ( sub_406010(v272, &aSlotchange) == 0 || sub_406010(v272, L"/슬롯변경") == 0 )
               {
                 v99 = String[0];
                 if ( v271 < 8 )
@@ -134051,7 +133978,7 @@ LABEL_516:
                 sub_488020(a1, a2, a3, v99);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824E48) == 0 || sub_406010(v272, "/") == 0 )
+              if ( sub_406010(v272, &aSlotchip) == 0 || sub_406010(v272, L"/슬롯칩") == 0 )
               {
                 v98 = String[0];
                 if ( v271 < 8 )
@@ -134059,7 +133986,7 @@ LABEL_516:
                 sub_4882D0(a1, a2, a3, v98);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824E28) == 0 || sub_406010(v272, "/") == 0 )
+              if ( sub_406010(v272, &aSlotopen) == 0 || sub_406010(v272, L"/슬롯오픈") == 0 )
               {
                 v97 = String[0];
                 if ( v271 < 8 )
@@ -134067,7 +133994,7 @@ LABEL_516:
                 sub_4885D0(a1, a2, a3, v97);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824E00) == 0 || sub_406010(v272, "/") == 0 )
+              if ( sub_406010(v272, &aDungeonrank) == 0 || sub_406010(v272, L"/던전랭크") == 0 )
               {
                 v96 = String[0];
                 if ( v271 < 8 )
@@ -134075,7 +134002,7 @@ LABEL_516:
                 sub_488830(a1, a2, a3, v96);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824DD8) == 0 || sub_406010(v272, "/") == 0 )
+              if ( sub_406010(v272, &aPremiumbuff) == 0 || sub_406010(v272, L"/프리미엄버프") == 0 )
               {
                 v95 = String[0];
                 if ( v271 < 8 )
@@ -134083,7 +134010,7 @@ LABEL_516:
                 sub_488A40(a1, a2, a3, v95);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824D98) == 0 )
+              if ( sub_406010(v272, &aPp878890456123) == 0 )
               {
                 v76 = sub_7E91D0();
                 if ( sub_7EA4F0(v76, 0) != 0 )
@@ -134091,37 +134018,37 @@ LABEL_516:
                   v77 = sub_697330();
                   *(v77 + 168) = *(v77 + 168) == 0;
                   v262 = &CNKBLLogTraceNum::`vftable';
-                  v263 = &off_1824D48;
+                  v263 = &aCcwcchattingma_1;
                   v264 = 3019;
                   v265 = 2;
                   v78 = sub_697330();
-                  (*v262)(&v262, 30188, &off_1824D14, *(v78 + 168));
+                  (*v262)(&v262, 30188, &aSetprintdamage, *(v78 + 168));
                   *(sub_697330() + 256) = 1;
                   v262 = &CNKBLLogTraceNum::`vftable';
-                  v263 = &off_1824D48;
+                  v263 = &aCcwcchattingma_1;
                   v264 = 3021;
                   v265 = 2;
                   v79 = sub_697330();
-                  (*v262)(&v262, 30188, &off_1824CEC, *(v79 + 256));
+                  (*v262)(&v262, 30188, &aSetpinstdamage, *(v79 + 256));
                 }
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824CB8) == 0 )
+              if ( sub_406010(v272, &aRhdrurrmaksgow) == 0 )
               {
                 v80 = sub_7E91D0();
                 if ( sub_7EA4F0(v80, 0) != 0 )
                 {
                   *(sub_697330() + 256) = 1;
                   v262 = &CNKBLLogTraceNum::`vftable';
-                  v263 = &off_1824D48;
+                  v263 = &aCcwcchattingma_1;
                   v264 = 3031;
                   v265 = 2;
                   v81 = sub_697330();
-                  (*v262)(&v262, 30188, &off_1824CEC, *(v81 + 256));
+                  (*v262)(&v262, 30188, &aSetpinstdamage, *(v81 + 256));
                 }
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824CA0) == 0 || sub_406010(v272, "/") == 0 )
+              if ( sub_406010(v272, &aBingoopen) == 0 || sub_406010(v272, L"/빙고오픈") == 0 )
               {
                 v94 = String[0];
                 if ( v271 < 8 )
@@ -134129,7 +134056,7 @@ LABEL_516:
                 sub_488C50(a1, a2, a3, v94);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824C7C) == 0 || sub_406010(v272, "/") == 0 )
+              if ( sub_406010(v272, &aBingoreset) == 0 || sub_406010(v272, L"/빙고초기화") == 0 )
               {
                 v93 = String[0];
                 if ( v271 < 8 )
@@ -134137,7 +134064,7 @@ LABEL_516:
                 sub_488E20(a1, a2, a3, v93);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824C50) == 0 || sub_406010(v272, "/") == 0 )
+              if ( sub_406010(v272, &aRequestmail) == 0 || sub_406010(v272, L"/메일요청") == 0 )
               {
                 v92 = String[0];
                 if ( v271 < 8 )
@@ -134145,9 +134072,7 @@ LABEL_516:
                 sub_488FF0(a1, a2, a3, v92);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824C28) == 0
-                || sub_406010(v272, word_1824C18) == 0
-                || sub_406010(v272, off_1824C08) == 0 )
+              if ( sub_406010(v272, &aPnamaterial) == 0 || sub_406010(v272, aEi) == 0 || sub_406010(v272, aPna_2) == 0 )
               {
                 v91 = String[0];
                 if ( v271 < 8 )
@@ -134155,7 +134080,7 @@ LABEL_516:
                 sub_489260(a1, a2, a3, v91);
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824BF4) == 0 )
+              if ( sub_406010(v272, &aEffect1) == 0 )
               {
                 v82 = *(sub_7E91D0() + 196);
                 if ( v82 != 0 )
@@ -134166,7 +134091,7 @@ LABEL_516:
                 }
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824BE0) == 0 )
+              if ( sub_406010(v272, &aEffect2) == 0 )
               {
                 v84 = *(sub_7E91D0() + 196);
                 if ( v84 != 0 )
@@ -134177,7 +134102,7 @@ LABEL_516:
                 }
                 goto LABEL_577;
               }
-              if ( sub_406010(v272, &off_1824BC8) == 0 || sub_406010(v272, word_1824BB8) == 0 )
+              if ( sub_406010(v272, &aUnioncamp) == 0 || sub_406010(v272, asc_1824BB8) == 0 )
               {
                 v89 = *(*(sub_7E91D0() + 128) + 100);
                 sub_7E91D0();
@@ -134189,7 +134114,7 @@ LABEL_516:
                 }
                 goto LABEL_601;
               }
-              if ( sub_406010(v272, "/") != 0 && sub_406010(v272, &off_1824B88) != 0 )
+              if ( sub_406010(v272, L"/아이템생성창") != 0 && sub_406010(v272, &aItemcreatedlg) != 0 )
               {
 LABEL_601:
                 *(a1 + 272) = *(a1 + 368);
@@ -134681,7 +134606,7 @@ char __usercall sub_48DCA0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v18 = v6;
   v19 = 0;
   if ( v6 != nullptr )
-    v7 = sub_11347C0(v6, v4, v5, &off_1825904, 0);
+    v7 = sub_11347C0(v6, v4, v5, &aDlgChatLua, 0);
   else
     v7 = 0;
   v19 = -1;
@@ -134701,7 +134626,7 @@ char __usercall sub_48DCA0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v18 = v11;
     v19 = 1;
     if ( v11 != nullptr )
-      v8 = sub_11347C0(v11, v4, v5, &off_1825854, 0);
+      v8 = sub_11347C0(v11, v4, v5, &aDlgMegaphoneBo, 0);
     else
       v8 = 0;
     v19 = -1;
@@ -134711,7 +134636,7 @@ char __usercall sub_48DCA0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v12 = sub_11361F0();
       sub_1137860(v12, *(a1 + 584), 0);
       sub_112C1A0(*(a1 + 584), 0);
-      v13 = sub_112FC50(*(a1 + 584), &off_182114C, nullptr);
+      v13 = sub_112FC50(*(a1 + 584), &aScroll, nullptr);
       if ( v13 != nullptr )
         sub_1145EC0(v13, 0.0);
       v14 = sub_112FC50(*(a1 + 584), L"MEGAPHONE_CHANNEL", nullptr);
@@ -134729,10 +134654,10 @@ char __usercall sub_48DCA0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   else
   {
     v17[0] = &CNKBLLogTraceNum::`vftable';
-    v17[1] = &off_1825888;
+    v17[1] = &aCcwcchattingma_2;
     v17[2] = 960;
     v17[3] = 1;
-    LOBYTE(v8) = CNKBLLogTraceNum::sub_403B00(v17, 10342, aDl_8);
+    LOBYTE(v8) = CNKBLLogTraceNum::sub_403B00(v17, 10342, L"DLG_CHAT Create Fail!!");
   }
   return v8;
 }
@@ -134922,7 +134847,7 @@ void __usercall sub_48DE90(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             HIDWORD(v87) = wcslen(v12);
             LODWORD(v87) = 0;
             v13 = sub_42D890(Src, v12, v87);
-            sub_4303F0(Src, v14, v13, v11, &off_1824064, 2u);
+            sub_4303F0(Src, v14, v13, v11, &asc_1824064, 2u);
             v123 = nullptr;
             v124[0] = 0;
             v124[1] = 0;
@@ -134968,10 +134893,10 @@ void __usercall sub_48DE90(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         sub_40A4B0(v88, 3, 1);
         LOBYTE(v126) = 6;
         v22 = sub_13A7290();
-        v23 = sub_13A7D30(v124, v22, v124, &off_1825A64);
+        v23 = sub_13A7D30(v124, v22, v124, &aStClientString_157);
         LOBYTE(v126) = 7;
         v24 = sub_13A7290();
-        v26 = sub_13A7D30(v25, v24, ArgList, &off_1825A38);
+        v26 = sub_13A7D30(v25, v24, ArgList, &aStClientString_156);
         LOBYTE(v126) = 8;
         if ( v23[5] < 8u )
           v27 = v23;
@@ -135029,7 +134954,7 @@ void __usercall sub_48DE90(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           if ( v112 == 0 )
           {
             v39 = sub_13A7290();
-            v41 = sub_13A7D30(v40, v39, v124, &off_18259FC);
+            v41 = sub_13A7D30(v40, v39, v124, &aStClientWhispe_1);
             v42 = v41[5] < 8u;
             LOBYTE(v126) = 12;
             if ( !v42 )
@@ -135061,7 +134986,7 @@ void __usercall sub_48DE90(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             LOBYTE(v126) = 14;
             v106[0] = 6;
             v44 = sub_13A7290();
-            v45 = sub_13A7D30(v124, v44, v124, &off_18259CC);
+            v45 = sub_13A7D30(v124, v44, v124, &aStChatInputSiz);
             v42 = *(v45 + 20) < 8u;
             LOBYTE(v126) = 15;
             if ( !v42 )
@@ -135095,7 +135020,7 @@ LABEL_36:
           if ( v113 < 8 )
             v51 = ArgList;
           v52 = sub_13A7290();
-          v53 = sub_13A7D30(v124, v52, v124, &off_18259A0, v51);
+          v53 = sub_13A7D30(v124, v52, v124, &aStClientWhispe_0, v51);
           LOBYTE(v126) = 18;
           if ( *(v53 + 20) >= 8u )
             v53 = *v53;
@@ -135118,7 +135043,7 @@ LABEL_36:
           if ( sub_41C010(v103, ArgList) == 0 )
           {
             v59 = sub_13A7290();
-            v61 = sub_13A7D30(v60, v59, v124, &off_1825970);
+            v61 = sub_13A7D30(v60, v59, v124, &aStClientWhispe);
             LOBYTE(v126) = 20;
             if ( v61[5] >= 8u )
               v61 = *v61;
@@ -135173,7 +135098,7 @@ LABEL_36:
         LOBYTE(v126) = 22;
         v106[0] = 6;
         v66 = sub_13A7290();
-        v67 = sub_13A7D30(v124, v66, v124, &off_18259CC);
+        v67 = sub_13A7D30(v124, v66, v124, &aStChatInputSiz);
         LOBYTE(v126) = 23;
         if ( *(v67 + 20) >= 8u )
           v67 = *v67;
@@ -135206,7 +135131,7 @@ LABEL_71:
           LOBYTE(v126) = 26;
           v106[0] = 6;
           v77 = sub_13A7290();
-          v76 = sub_13A7D30(v78, v77, v124, &off_1825948);
+          v76 = sub_13A7D30(v78, v77, v124, &aStClientNoPart);
           LOBYTE(v126) = 27;
           goto LABEL_83;
         }
@@ -135223,7 +135148,7 @@ LABEL_87:
         LOBYTE(v126) = 24;
         v106[0] = 6;
         v74 = sub_13A7290();
-        v76 = sub_13A7D30(v75, v74, v124, &off_1825948);
+        v76 = sub_13A7D30(v75, v74, v124, &aStClientNoPart);
         LOBYTE(v126) = 25;
       }
       else
@@ -135245,7 +135170,7 @@ LABEL_76:
         LOBYTE(v126) = 28;
         v106[0] = 6;
         v79 = sub_13A7290();
-        v76 = sub_13A7D30(v80, v79, v124, &off_1825920);
+        v76 = sub_13A7D30(v80, v79, v124, &aStClientNoCirc);
         LOBYTE(v126) = 29;
       }
 LABEL_83:
@@ -135471,7 +135396,7 @@ char __userpurge sub_48EA30@<al>(
           if ( v111 == 0.0 )
           {
             v48 = sub_13A7290();
-            v50 = sub_13A7D30(v49, v48, v92, &off_1825A90);
+            v50 = sub_13A7D30(v49, v48, v92, &aStNotLoginChar);
             LOBYTE(v118) = 8;
             if ( *(v50 + 5) >= 8u )
               v50 = *v50;
@@ -135520,7 +135445,7 @@ char __userpurge sub_48EA30@<al>(
           if ( *(v12 + 19) == 0 )
           {
             v16 = sub_13A7290();
-            v18 = sub_13A7D30(v17, v16, v95, &off_1825AC0);
+            v18 = sub_13A7D30(v17, v16, v95, &aStNotIdentifyI_3);
             v19 = *(v18 + 5) < 8u;
             v118 = 1;
             if ( !v19 )
@@ -135739,7 +135664,7 @@ char __userpurge sub_48EA30@<al>(
         return 0;
       if ( *(a7 + 8) != *a1 )
         return 0;
-      v77 = sub_112FC50(*a1, &off_182114C, nullptr);
+      v77 = sub_112FC50(*a1, &aScroll, nullptr);
       if ( v77 == nullptr )
         return 0;
       *&v90 = v77[213] - 1.0;
@@ -135750,7 +135675,7 @@ char __userpurge sub_48EA30@<al>(
         return 0;
       if ( *(a7 + 8) != *a1 )
         return 0;
-      v77 = sub_112FC50(*a1, &off_182114C, nullptr);
+      v77 = sub_112FC50(*a1, &aScroll, nullptr);
       if ( v77 == nullptr )
         return 0;
       *&v90 = v77[213] + 1.0;
@@ -135963,7 +135888,7 @@ void __thiscall sub_48F720(int *this)
   v1 = *(this + 4);
   if ( v1 != 0 )
   {
-    v2 = sub_112FC50(v1, &off_182114C, nullptr);
+    v2 = sub_112FC50(v1, &aScroll, nullptr);
     if ( v2 != nullptr )
       sub_1145EC0(v2, 0.0);
   }
@@ -135992,7 +135917,7 @@ void __thiscall sub_48F790(int *this)
   if ( v2 != 0 )
   {
     sub_112CD40(v2, 0.3f, 3);
-    v3 = sub_112FC50(*(this + 14), &off_1825AFC, nullptr);
+    v3 = sub_112FC50(*(this + 14), &aInputDonateBox, nullptr);
     if ( v3 != 0 )
       sub_1143AF0(v3);
   }
@@ -141552,7 +141477,7 @@ void __thiscall sub_494220(int *this)
   v2 = *(this + 1);
   if ( v2 != 0 )
   {
-    v3 = sub_112FC50(v2, &off_1825B60, nullptr);
+    v3 = sub_112FC50(v2, &aBtnMoveRoom, nullptr);
     if ( v3 != 0 )
     {
       if ( *(sub_7E91D0() + 80) == 9 || (v4 = sub_CBDBA0(), sub_CC2F50(v4) == 0) || (v5 = *(this + 37)) == 2 || v5 == 3 )
@@ -141603,10 +141528,10 @@ void __thiscall sub_4942D0(int *this)
     else
     {
       v3[0] = &CNKBLLogTraceNum::`vftable';
-      v3[1] = &off_1825B80;
+      v3[1] = &aCcwccirclemana_2;
       v3[2] = 8362;
       v3[3] = 1;
-      CNKBLLogTraceNum::sub_403B00(v3, 50053, aCi);
+      CNKBLLogTraceNum::sub_403B00(v3, 50053, L"circle My UserData is NULL");
     }
   }
 }
@@ -141685,7 +141610,7 @@ char __userpurge sub_4944E0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int *a3)
   if ( sub_7EC7A0(a1, a2, *a3, 1) == 1 )
   {
     v5 = sub_467DF0();
-    sub_487670(v5, v3, v4, &off_1825C14);
+    sub_487670(v5, v3, v4, &aCommandCircleD);
   }
   return 1;
 }
@@ -142035,10 +141960,10 @@ void __userpurge sub_494AA0(__m64 a1@<mm0>, __m64 a2@<mm1>, int **a3)
   else
   {
     v7[0] = &CNKBLLogTraceNum::`vftable';
-    v7[1] = &off_1825C50;
+    v7[1] = &aCcwccirclemana_3;
     v7[2] = 13362;
     v7[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v7, 160004, aP_6);
+    CNKBLLogTraceNum::sub_403B00(v7, 160004, L" pUserData is NULL ");
   }
 }
 // 181D02C: using guessed type void *CNKBLLogTraceNum::`vftable';
@@ -142080,10 +142005,10 @@ char __userpurge sub_494B40@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, _DWORD *a3)
   else
   {
     v9[0] = &CNKBLLogTraceNum::`vftable';
-    v9[1] = &off_1825D00;
+    v9[1] = &aCcwccirclemana_4;
     v9[2] = 13405;
     v9[3] = 1;
-    LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(v9, 160006, aP_6);
+    LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(v9, 160006, L" pUserData is NULL ");
   }
   return v4;
 }
@@ -142123,10 +142048,10 @@ char __userpurge sub_494C00@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, _DWORD *a3)
   else
   {
     v9[0] = &CNKBLLogTraceNum::`vftable';
-    v9[1] = &off_1825D70;
+    v9[1] = &aCcwccirclemana_5;
     v9[2] = 13455;
     v9[3] = 1;
-    LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(v9, 160006, aP_6);
+    LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(v9, 160006, L" pUserData is NULL ");
   }
   return v4;
 }
@@ -145413,14 +145338,14 @@ char __usercall sub_4975F0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     sub_494370(v42, v43, a1 + 22, &off_1825FB8);
     sub_494370(v48, v49, a1 + 23, &off_1825F8C);
     sub_494370(v50, v51, a1 + 24, &off_1825F48);
-    sub_494370(v52, v53, a1 + 25, &off_1825EF8);
-    sub_494370(v54, v55, a1 + 27, &off_1825EB4);
-    sub_494370(v56, v57, a1 + 26, &off_1825E70);
-    sub_494370(v58, v59, a1 + 28, &off_1825E34);
+    sub_494370(v52, v53, a1 + 25, &aDlgCircleSearc_2);
+    sub_494370(v54, v55, a1 + 27, &aDlgCircleSearc_1);
+    sub_494370(v56, v57, a1 + 26, &aDlgCircleSearc_0);
+    sub_494370(v58, v59, a1 + 28, &aDlgCircleSearc);
   }
   v60 = sub_126E670();
   if ( sub_126EB90(v60, 782, 1) == 1 )
-    sub_494370(v42, v43, a1 + 29, &off_1825DFC);
+    sub_494370(v42, v43, a1 + 29, &aDlgCircleNameC);
   v61 = sub_126E670();
   LOBYTE(v62) = sub_126EB90(v61, 797, 1);
   if ( v62 == 1 )
@@ -146282,7 +146207,7 @@ char __stdcall sub_498620(_BYTE *a1)
     v3[1] = &off_1826AC0;
     v3[2] = 13504;
     v3[3] = 1;
-    LOBYTE(v1) = CNKBLLogTraceNum::sub_403B00(v3, 160006, aP_6);
+    LOBYTE(v1) = CNKBLLogTraceNum::sub_403B00(v3, 160006, L" pUserData is NULL ");
   }
   return v1;
 }
@@ -148291,7 +148216,7 @@ void __usercall sub_49A340(__m64 a1@<mm0>, __m64 a2@<mm1>)
       LODWORD(v25) = &off_1826C60;
       HIDWORD(v25) = 5715;
       v26 = 1;
-      CNKBLLogTraceNum::sub_403B00(&v24, 50053, aCi);
+      CNKBLLogTraceNum::sub_403B00(&v24, 50053, L"circle My UserData is NULL");
       return;
     }
     v3 = sub_7E91D0();
@@ -148874,7 +148799,7 @@ void __usercall sub_49AEF0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v6 += 1192;
     if ( *(v6 + 24) != 0 )
     {
-      v11 = sub_112FC50(*(a1 + 52), &off_182114C, nullptr);
+      v11 = sub_112FC50(*(a1 + 52), &aScroll, nullptr);
       if ( v11 != nullptr )
         sub_1145EC0(v11, 0.0);
       if ( *(a1 + 52) != 0 )
@@ -152032,7 +151957,7 @@ void __userpurge sub_49DE20(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
     v23[1] = &off_18272E0;
     v23[2] = 13225;
     v23[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v23, 160004, aP_6);
+    CNKBLLogTraceNum::sub_403B00(v23, 160004, L" pUserData is NULL ");
   }
 }
 // 49DF9C: variable 'a2' is possibly undefined
@@ -154939,7 +154864,7 @@ char __userpurge sub_4A1540@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, unsigned int a3
         v16 = &off_1827550;
         v17 = 761;
         v18 = 1;
-        return CNKBLLogTraceNum::sub_403B00(&v15, 50053, aCi);
+        return CNKBLLogTraceNum::sub_403B00(&v15, 50053, L"circle My UserData is NULL");
       }
     }
   }
@@ -155165,7 +155090,7 @@ LABEL_9:
       v27[1] = &off_1827700;
       v28 = 1201;
       v29 = 1;
-      CNKBLLogTraceNum::sub_403B00(v27, 50053, aCi);
+      CNKBLLogTraceNum::sub_403B00(v27, 50053, L"circle My UserData is NULL");
     }
   }
 }
@@ -155238,7 +155163,7 @@ void __userpurge sub_4A1AD0(__m64 a1@<mm0>, __m64 a2@<mm1>, __int64 ArgList)
       LODWORD(v46) = &off_18278B0;
       HIDWORD(v46) = 1237;
       v47 = 1;
-      CNKBLLogTraceNum::sub_403B00(&v45, 50053, aCi);
+      CNKBLLogTraceNum::sub_403B00(&v45, 50053, L"circle My UserData is NULL");
       return;
     }
     if ( *(v4 + 8) != ArgList )
@@ -155428,10 +155353,10 @@ void __userpurge sub_4A1EF0(__m64 a1@<mm0>, __m64 a2@<mm1>, _DWORD *ArgList, int
   if ( v6 == 0 )
   {
     v52 = &CNKBLLogTraceNum::`vftable';
-    v53 = &off_1827AC0;
+    v53 = &aCcwccirclemana_6;
     v54 = 1387;
     v55 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v52, 50053, aCi);
+    CNKBLLogTraceNum::sub_403B00(&v52, 50053, L"circle My UserData is NULL");
     return;
   }
   v7 = *(sub_7E91D0() + 128);
@@ -155460,7 +155385,7 @@ LABEL_9:
   if ( v13 == a4 && v14 == a5 )
   {
     v15 = sub_13A7290();
-    v17 = sub_13A7D30(v16, v15, v51, &off_1827A78);
+    v17 = sub_13A7D30(v16, v15, v51, &aStCannotExchan);
     v18 = *(v17 + 5) < 8u;
     v56 = 1;
     if ( !v18 )
@@ -155520,10 +155445,10 @@ LABEL_32:
   if ( v31 == nullptr )
   {
     v52 = &CNKBLLogTraceNum::`vftable';
-    v53 = &off_1827AC0;
+    v53 = &aCcwccirclemana_6;
     v54 = 1433;
     v55 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v52, 50066, aCa_0);
+    CNKBLLogTraceNum::sub_403B00(&v52, 50066, L"Cannot Find CircleLevelData Table!!");
     return;
   }
   v32 = *(v26 + 116);
@@ -155540,15 +155465,19 @@ LABEL_32:
   if ( v48 == v31[34] )
   {
     v52 = &CNKBLLogTraceNum::`vftable';
-    v53 = &off_1827AC0;
+    v53 = &aCcwccirclemana_6;
     v54 = 1457;
     v55 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v52, 50066, aCa_1, ArgList);
+    CNKBLLogTraceNum::sub_403B00(
+      &v52,
+      50066,
+      L"Cannot Find CircleLevelData Table - m_mapMemberGradeAbleCount %d",
+      ArgList);
   }
   else if ( v49 >= *(v48 + 8) )
   {
     v34 = sub_13A7290();
-    v36 = sub_13A7D30(v35, v34, v51, &off_18279F4);
+    v36 = sub_13A7D30(v35, v34, v51, &aStCircleMember_1);
     v18 = *(v36 + 5) < 8u;
     v56 = 5;
     if ( !v18 )
@@ -155560,7 +155489,7 @@ LABEL_32:
     return;
   }
   v52 = &CNKBLLogTraceNum::`vftable';
-  v53 = &off_1827AC0;
+  v53 = &aCcwccirclemana_6;
   v54 = 1460;
   v55 = 4;
   CNKBLLogTraceNum::sub_403B00(&v52, 1050050, aCh_2, ArgList, a4, a5);
@@ -155573,7 +155502,7 @@ LABEL_32:
   if ( (*(*v39 + 3752))(v39, 1, v44, v45) == 1 )
   {
     v47[0] = &CNKBLLogTraceNum::`vftable';
-    v47[1] = &off_1827AC0;
+    v47[1] = &aCcwccirclemana_6;
     v47[2] = 1468;
     v47[3] = 3;
     CNKBLLogTraceNum::sub_403B00(v47, 1050026, &Read);
@@ -155634,7 +155563,7 @@ void __thiscall sub_4A23A0(_DWORD *this, char a2)
       if ( (*(*v7 + 3600))(v7, 1, v9, v11) == 1 )
       {
         v10[0] = &CNKBLLogTraceNum::`vftable';
-        v10[1] = &off_1827B40;
+        v10[1] = &aCcwccirclemana_7;
         v10[2] = 5921;
         v10[3] = 3;
         CNKBLLogTraceNum::sub_403B00(v10, 1050017, &Read);
@@ -155823,7 +155752,7 @@ LABEL_37:
       if ( v12 == -2040 )
       {
         v75 = &CNKBLLogTraceNum::`vftable';
-        v76 = &off_1827CE0;
+        v76 = &aCcwccirclemana_8;
         v77 = 6772;
         v78 = 1;
         CNKBLLogTraceNum::sub_403B00(&v75, 160007, aPm_2);
@@ -155855,7 +155784,7 @@ LABEL_37:
             goto LABEL_43;
         }
         v42 = sub_13A7290();
-        v41 = sub_13A7D30(v69, v42, v69, &off_1827C90);
+        v41 = sub_13A7D30(v69, v42, v69, &aStRequireCircl);
         v20 = *(v41 + 5) < 8u;
         LOBYTE(v79) = 7;
         if ( !v20 )
@@ -155898,7 +155827,7 @@ LABEL_70:
       if ( v43 > v44 )
       {
         v47 = sub_13A7290();
-        v41 = sub_13A7D30(v48, v47, v69, &off_1827C68);
+        v41 = sub_13A7D30(v48, v47, v69, &aPrcCashNotEnou);
         v20 = *(v41 + 5) < 8u;
         LOBYTE(v79) = 9;
         if ( !v20 )
@@ -155911,10 +155840,10 @@ LABEL_70:
       if ( v50 == v64[93] )
       {
         v70 = &CNKBLLogTraceNum::`vftable';
-        v71 = &off_1827CE0;
+        v71 = &aCcwccirclemana_8;
         v72 = 6826;
         v73 = 1;
-        CNKBLLogTraceNum::sub_403B00(&v70, 1050037, aM_9);
+        CNKBLLogTraceNum::sub_403B00(&v70, 1050037, L"m_vecCircleItemList is empty");
         goto LABEL_70;
       }
       v52 = v64[93];
@@ -155936,10 +155865,10 @@ LABEL_70:
       if ( (*(*v55 + 3952))(v55, 1, v63, &v66) != 1 )
         goto LABEL_70;
       v70 = &CNKBLLogTraceNum::`vftable';
-      v71 = &off_1827CE0;
+      v71 = &aCcwccirclemana_8;
       v72 = 6841;
       v73 = 3;
-      CNKBLLogTraceNum::sub_403B00(&v70, 1050037, aNp_1);
+      CNKBLLogTraceNum::sub_403B00(&v70, 1050037, L"NPSD_CIRCLE_BUY_CASH_SKILL_REQ()");
       v62 = 2492;
     }
     else
@@ -155951,10 +155880,10 @@ LABEL_70:
       if ( (*(*v57 + 3808))(v57, 1, v63, &v67) != 1 )
         goto LABEL_70;
       v70 = &CNKBLLogTraceNum::`vftable';
-      v71 = &off_1827CE0;
+      v71 = &aCcwccirclemana_8;
       v72 = 6851;
       v73 = 3;
-      CNKBLLogTraceNum::sub_403B00(&v70, 1050037, aNp_0);
+      CNKBLLogTraceNum::sub_403B00(&v70, 1050037, L"NPSD_CIRCLE_BUY_SKILL_REQ()");
       v62 = 2474;
     }
     v58 = sub_7E91D0();
@@ -160244,7 +160173,7 @@ void __usercall sub_4A81F0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         v13 = sub_112FC50(*(a1 + 48), &off_182000C, nullptr);
         v14 = *(a1 + 48);
         v34 = v13;
-        v35 = sub_112FC50(v14, &off_18210D4, nullptr);
+        v35 = sub_112FC50(v14, &aBtnOkay, nullptr);
         v15 = *(a1 + 440);
         if ( v15 != 0 )
         {
@@ -160961,7 +160890,7 @@ int __thiscall sub_4A8ED0(int *this)
 
   v86 = this;
   v87 = 0;
-  v1 = sub_112FC50(*(this + 4), &off_182114C, nullptr);
+  v1 = sub_112FC50(*(this + 4), &aScroll, nullptr);
   if ( v1 != 0 )
   {
     (*(*v1 + 52))(v1, 0);
@@ -161313,7 +161242,7 @@ int __thiscall sub_4A96B0(int *this)
 
   v86 = this;
   v87 = 0;
-  v1 = sub_112FC50(*(this + 4), &off_182114C, nullptr);
+  v1 = sub_112FC50(*(this + 4), &aScroll, nullptr);
   if ( v1 != 0 )
   {
     (*(*v1 + 52))(v1, 0);
@@ -163240,7 +163169,7 @@ void __thiscall sub_4AB850(int *this)
       v1 = v96;
     }
     v26 = v96;
-    v27 = sub_112FC50(v96[24], &off_1821E04, nullptr);
+    v27 = sub_112FC50(v96[24], &aTextPage, nullptr);
     if ( v27 != 0 )
     {
       v37[0] = &unk_181D424;
@@ -163618,7 +163547,7 @@ void __thiscall sub_4AC2D0(_DWORD *this)
       std::ios_base::_Ios_base_dtor(v53);
       v1 = v74;
     }
-    v22 = sub_112FC50(v74[25], &off_1821E04, nullptr);
+    v22 = sub_112FC50(v74[25], &aTextPage, nullptr);
     if ( v22 != 0 )
       (*(*v22 + 52))(v22, 0);
     v23 = sub_112FC50(v1[25], &off_1828D90, nullptr);
@@ -166967,7 +166896,7 @@ void __thiscall sub_4B0950(int *this)
     }
     v28 = v157[22];
     i = 0;
-    v29 = sub_112FC50(v28, &off_182114C, nullptr);
+    v29 = sub_112FC50(v28, &aScroll, nullptr);
     v30 = v29;
     if ( v29 != nullptr )
     {
@@ -167671,7 +167600,7 @@ char __userpurge sub_4B2160@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, _DWORD *a3)
     v9[1] = &off_18291E8;
     v9[2] = 13480;
     v9[3] = 1;
-    LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(v9, 160006, aP_6);
+    LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(v9, 160006, L" pUserData is NULL ");
   }
   return v4;
 }
@@ -169778,7 +169707,7 @@ char __thiscall sub_4B4D40(int *this)
   LOBYTE(v3) = sub_CC2F00(v2);
   if ( v3 != 0 )
   {
-    v3 = sub_112FC50(*(this + 4), &off_182114C, nullptr);
+    v3 = sub_112FC50(*(this + 4), &aScroll, nullptr);
     if ( v3 != 0 )
       LOBYTE(v3) = (*(*v3 + 52))(v3, 0);
   }
@@ -169997,7 +169926,7 @@ void __usercall sub_4B4D80(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           while ( v153 != *(v10 + 4) );
           v5 = v145;
         }
-        v16 = sub_112FC50(v154[4], &off_182114C, nullptr);
+        v16 = sub_112FC50(v154[4], &aScroll, nullptr);
         v17 = v16;
         if ( v16 != 0 )
         {
@@ -170366,7 +170295,7 @@ LABEL_152:
                         v162[0] = &CNKBLLogTraceNum::`vftable';
                         v162[1] = &off_1829420;
                         *&v163 = 0x1000013ADLL;
-                        CNKBLLogTraceNum::sub_403B00(v162, 160007, aCi);
+                        CNKBLLogTraceNum::sub_403B00(v162, 160007, L"circle My UserData is NULL");
                         sub_405F90(v159);
                         LOBYTE(v164) = 16;
                         sub_406F20(v107);
@@ -170759,7 +170688,7 @@ void __usercall sub_4B5DF0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           while ( HIDWORD(v160) != *(v8 + 1) );
           v3 = v142;
         }
-        v14 = sub_112FC50(v146[4], &off_182114C, nullptr);
+        v14 = sub_112FC50(v146[4], &aScroll, nullptr);
         v15 = v14;
         if ( v14 != 0 )
         {
@@ -171133,7 +171062,7 @@ LABEL_146:
                         v159[0] = &CNKBLLogTraceNum::`vftable';
                         v159[1] = &off_18295D8;
                         *&v160 = 0x1000014A7LL;
-                        CNKBLLogTraceNum::sub_403B00(v159, 160007, aCi);
+                        CNKBLLogTraceNum::sub_403B00(v159, 160007, L"circle My UserData is NULL");
                         sub_405F90(v156);
                         LOBYTE(v161) = 16;
                         sub_406F20(v104);
@@ -172172,7 +172101,7 @@ void __usercall sub_4B7F90(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v60 = &off_18297D8;
       v61 = 7755;
       v62 = 1;
-      CNKBLLogTraceNum::sub_403B00(ArgList, 50053, aCi);
+      CNKBLLogTraceNum::sub_403B00(ArgList, 50053, L"circle My UserData is NULL");
       return;
     }
     v6 = sub_7E91D0();
@@ -172216,7 +172145,7 @@ LABEL_52:
         CNKBLLogTraceNum::sub_403B00(ArgList, 50073, aCa_2);
         return;
       }
-      v15 = sub_112FC50(*(a1 + 56), &off_1825AFC, nullptr);
+      v15 = sub_112FC50(*(a1 + 56), &aInputDonateBox, nullptr);
       v54 = v15;
       if ( v15 == 0 )
         goto LABEL_45;
@@ -172342,7 +172271,7 @@ LABEL_45:
           v62 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1050042, &Read);
           v36 = sub_13A7290();
-          v37 = sub_13A7D30(v56, v36, v56, &off_1821BFC);
+          v37 = sub_13A7D30(v56, v36, v56, &aStDialogCommon);
           v22 = *(v37 + 20) < 8u;
           v63 = 9;
           if ( !v22 )
@@ -172426,7 +172355,7 @@ void __userpurge sub_4B84D0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int *
         {
           v27 = &v25;
           sub_1131260(a1[14], 0, COERCE_INT(1.0), COERCE_INT(1.0), COERCE_INT(1.0), COERCE_INT(1.0), 0.3f, 3);
-          v16 = sub_112FC50(a1[14], &off_1825AFC, nullptr);
+          v16 = sub_112FC50(a1[14], &aInputDonateBox, nullptr);
           v17 = v16;
           if ( v16 != 0 )
           {
@@ -172456,7 +172385,7 @@ void __userpurge sub_4B84D0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int *
       if ( v23 != 0 )
       {
         sub_112CD40(v23, 0.3f, 3);
-        v24 = sub_112FC50(a1[14], &off_1825AFC, nullptr);
+        v24 = sub_112FC50(a1[14], &aInputDonateBox, nullptr);
         if ( v24 != 0 )
           sub_1143AF0(v24);
       }
@@ -172534,7 +172463,7 @@ void __usercall sub_4B86D0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         {
           v37 = &v32;
           sub_1131260(*(a1 + 56), 0, COERCE_INT(1.0), COERCE_INT(1.0), COERCE_INT(1.0), COERCE_INT(1.0), 0.3f, 3);
-          v12 = sub_112FC50(*(a1 + 56), &off_1825AFC, nullptr);
+          v12 = sub_112FC50(*(a1 + 56), &aInputDonateBox, nullptr);
           v13 = v12;
           if ( v12 != 0 )
           {
@@ -172618,7 +172547,7 @@ LABEL_9:
       v40[1] = &off_1829898;
       v41 = 8311;
       v42 = 1;
-      CNKBLLogTraceNum::sub_403B00(v40, 50053, aCi);
+      CNKBLLogTraceNum::sub_403B00(v40, 50053, L"circle My UserData is NULL");
     }
   }
 }
@@ -172786,7 +172715,7 @@ LABEL_31:
                   v64[1] = 3;
                   CNKBLLogTraceNum::sub_403B00(ArgList, 1040142, &Read);
                   v41 = sub_13A7290();
-                  v43 = sub_13A7D30(v42, v41, v65, &off_1821BFC);
+                  v43 = sub_13A7D30(v42, v41, v65, &aStDialogCommon);
                   LOBYTE(v67) = 9;
                   if ( *(v43 + 5) >= 8u )
                     v43 = *v43;
@@ -172960,7 +172889,7 @@ void __usercall sub_4B8F00(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v5 = sub_CBDBA0();
       if ( sub_CC2F00(v5) != 0 )
       {
-        v6 = sub_112FC50(a1[4], &off_182114C, nullptr);
+        v6 = sub_112FC50(a1[4], &aScroll, nullptr);
         if ( v6 != 0 )
           (*(*v6 + 52))(v6, 0);
       }
@@ -173360,7 +173289,7 @@ LABEL_35:
     }
     else
     {
-      v21 = sub_13A7D30(v26, v25, v235, &off_1827C68);
+      v21 = sub_13A7D30(v26, v25, v235, &aPrcCashNotEnou);
       v22 = *(v21 + 20) < 8u;
       v241 = 3;
       if ( !v22 )
@@ -175185,7 +175114,7 @@ void __usercall sub_4BB150(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         }
         while ( v112 != v110[116] );
       }
-      v45 = sub_112FC50(v110[24], &off_1821E04, nullptr);
+      v45 = sub_112FC50(v110[24], &aTextPage, nullptr);
       if ( v45 != 0 )
       {
         v96[0] = &unk_181D424;
@@ -175793,7 +175722,7 @@ void __usercall sub_4BBF90(float *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         }
         while ( v114 != *(v112 + 120) );
       }
-      v47 = sub_112FC50(*(v112 + 25), &off_1821E04, nullptr);
+      v47 = sub_112FC50(*(v112 + 25), &aTextPage, nullptr);
       if ( v47 != 0 )
       {
         v98[0] = &unk_181D424;
@@ -178502,7 +178431,7 @@ unsigned __int8 __userpurge sub_4BFB80@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 
     v12[1] = &off_1829E98;
     v12[2] = 13288;
     v12[3] = 1;
-    return CNKBLLogTraceNum::sub_403B00(v12, 160004, aP_6);
+    return CNKBLLogTraceNum::sub_403B00(v12, 160004, L" pUserData is NULL ");
   }
   return result;
 }
@@ -178572,7 +178501,7 @@ void __userpurge sub_4BFC90(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, _DWORD
     v16[1] = &off_1829F20;
     v16[2] = 13328;
     v16[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v16, 160004, aP_6);
+    CNKBLLogTraceNum::sub_403B00(v16, 160004, L" pUserData is NULL ");
   }
 }
 // 4BFDAB: variable 'a2' is possibly undefined
@@ -178620,7 +178549,7 @@ char __userpurge sub_4BFDC0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, void **a3)
     v10[1] = &off_1829FB0;
     v10[2] = 13429;
     v10[3] = 1;
-    LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(v10, 160006, aP_6);
+    LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(v10, 160006, L" pUserData is NULL ");
   }
   return v4;
 }
@@ -179513,7 +179442,7 @@ void __usercall sub_4C0EA0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           sub_112EE30(a1[22], a2, a3, v5, *(v5 + 1132), 1);
       }
     }
-    v8 = sub_112FC50(a1[22], &off_182114C, nullptr);
+    v8 = sub_112FC50(a1[22], &aScroll, nullptr);
     if ( v8 != nullptr )
       sub_1145EC0(v8, 0.0);
     sub_4BED50(*(a1[124] + 4));
@@ -181172,7 +181101,7 @@ void __fastcall sub_4C2950(int a1)
       v224 = &off_182A4D0;
       v225 = 7971;
       v226 = 1;
-      CNKBLLogTraceNum::sub_403B00(&v223, 50075, aCa_0);
+      CNKBLLogTraceNum::sub_403B00(&v223, 50075, L"Cannot Find CircleLevelData Table!!");
       return;
     }
     v7 = sub_7E91D0();
@@ -181192,7 +181121,7 @@ void __fastcall sub_4C2950(int a1)
           v224 = &off_182A4D0;
           v225 = 7989;
           v226 = 1;
-          CNKBLLogTraceNum::sub_403B00(&v223, 50079, aCa_0);
+          CNKBLLogTraceNum::sub_403B00(&v223, 50079, L"Cannot Find CircleLevelData Table!!");
           return;
         }
         sub_40A4B0(v180, 3, 1);
@@ -181813,7 +181742,7 @@ void __fastcall sub_4C2950(int a1)
         v212[0] = &std::ios_base::`vftable';
         std::ios_base::_Ios_base_dtor(v212);
       }
-      v146 = sub_112FC50(*(v222 + 52), &off_182114C, nullptr);
+      v146 = sub_112FC50(*(v222 + 52), &aScroll, nullptr);
       v229 = v146[213];
       v222 = v229;
       v147 = *(*v146 + 52);
@@ -183231,7 +183160,7 @@ void __thiscall sub_4C5990(int *this)
     return;
   if ( v3 == -1192 )
     return;
-  v4 = sub_112FC50(*(this + 15), &off_182114C, nullptr);
+  v4 = sub_112FC50(*(this + 15), &aScroll, nullptr);
   v5 = v4;
   if ( v4 == 0 )
     return;
@@ -186365,7 +186294,7 @@ void __usercall sub_4CA000(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       }
       v13 = *(a1 + 80);
       v104 = 0;
-      v14 = sub_112FC50(v13, &off_182114C, nullptr);
+      v14 = sub_112FC50(v13, &aScroll, nullptr);
       if ( v14 != nullptr )
       {
         v15 = *(sub_7E91D0() + 128);
@@ -187163,7 +187092,7 @@ void __userpurge sub_4CAF00(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int *a
     v14[1] = &off_182AC28;
     v14[2] = 13307;
     v14[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v14, 160004, aP_6);
+    CNKBLLogTraceNum::sub_403B00(v14, 160004, L" pUserData is NULL ");
   }
 }
 // 181D02C: using guessed type void *CNKBLLogTraceNum::`vftable';
@@ -188619,7 +188548,7 @@ void __thiscall sub_4CCA00(int *this)
       v4 = *(sub_7E91D0() + 128);
       if ( v4 != 0 && v4 != -1192 )
       {
-        v5 = sub_112FC50(*(this + 2), &off_182114C, nullptr);
+        v5 = sub_112FC50(*(this + 2), &aScroll, nullptr);
         v6 = v5;
         if ( v5 != 0 )
         {
@@ -189272,7 +189201,7 @@ void __thiscall sub_4CD5D0(int *this, char a2)
   v6 = this + 96;
   sub_4C4E90(this + 96);
   sub_4CC1A0(this + 96);
-  v7 = sub_112FC50(*(this + 3), &off_182114C, nullptr);
+  v7 = sub_112FC50(*(this + 3), &aScroll, nullptr);
   v156 = v7;
   if ( v7 == 0 )
     return;
@@ -191230,7 +191159,7 @@ void __userpurge sub_4D0390(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int *
         v15 = &off_182B338;
         v16 = 7724;
         v17 = 1;
-        CNKBLLogTraceNum::sub_403B00(&v14, 160003, aP_6);
+        CNKBLLogTraceNum::sub_403B00(&v14, 160003, L" pUserData is NULL ");
         return;
       }
       sub_4C49D0((v8 + 2000), a4);
@@ -191766,7 +191695,7 @@ int __userpurge sub_4D0DB0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
       else
         v8 = *(a4 + 36);
       v9 = sub_13A7290();
-      v10 = sub_13A7D30(v50, v9, v50, &off_182B4C0, v8, v5);
+      v10 = sub_13A7D30(v50, v9, v50, &aStCircleMember_2, v8, v5);
       LOBYTE(v54) = 8;
       if ( *(v10 + 20) >= 8u )
         v10 = *v10;
@@ -191848,12 +191777,18 @@ int __userpurge sub_4D0DB0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
         {
           v30 = v38[0];
           v51[0] = &CNKBLLogTraceNum::`vftable';
-          v51[1] = &off_182B450;
+          v51[1] = &aCcwccirclemana_9;
           v52 = 565;
           v53 = 1;
           if ( v38[5] < 8u )
             v30 = v38;
-          CNKBLLogTraceNum::sub_403B00(v51, 50040, aCi_3, *ArgList, v36, v30);
+          CNKBLLogTraceNum::sub_403B00(
+            v51,
+            50040,
+            L"circleMember InsertFail!! m_UserUID [ %I64d ] userName [ %s ]",
+            *ArgList,
+            v36,
+            v30);
         }
         v31 = sub_7E91D0();
         if ( sub_7E7850(v31) )
@@ -191977,10 +191912,10 @@ LABEL_13:
     if ( v13 == 0 )
     {
       v15[0] = &CNKBLLogTraceNum::`vftable';
-      v15[1] = &off_182B4F0;
+      v15[1] = &aCcwccirclemana_10;
       v15[2] = 1307;
       v15[3] = 1;
-      CNKBLLogTraceNum::sub_403B00(v15, 50053, aCi);
+      CNKBLLogTraceNum::sub_403B00(v15, 50053, L"circle My UserData is NULL");
       return;
     }
     v14 = sub_49F520(*(v13 + 8));
@@ -192237,7 +192172,7 @@ void __userpurge sub_4D1400(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
       else
         v32 = *(v31 + 56);
       v33 = sub_13A7290();
-      v34 = sub_13A7D30(v75, v33, v75, &off_182B564, v32, v29);
+      v34 = sub_13A7D30(v75, v33, v75, &aStCircleChange, v32, v29);
       LOBYTE(v80) = 28;
       if ( *(v34 + 20) >= 8u )
         v34 = *v34;
@@ -192274,10 +192209,10 @@ void __userpurge sub_4D1400(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
       else
       {
         v76 = &CNKBLLogTraceNum::`vftable';
-        v77 = &off_182B598;
+        v77 = &aCcwccirclemana_11;
         v78 = 1366;
         v79 = 1;
-        CNKBLLogTraceNum::sub_403B00(&v76, 50053, aCi);
+        CNKBLLogTraceNum::sub_403B00(&v76, 50053, L"circle My UserData is NULL");
       }
       LOBYTE(v80) = 15;
       sub_406070(v63);
@@ -192295,10 +192230,10 @@ void __userpurge sub_4D1400(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
     else
     {
       v72[0] = &CNKBLLogTraceNum::`vftable';
-      v72[1] = &off_182B598;
+      v72[1] = &aCcwccirclemana_11;
       v73 = 1342;
       v74 = 1;
-      CNKBLLogTraceNum::sub_403B00(v72, 50068, aCa_5);
+      CNKBLLogTraceNum::sub_403B00(v72, 50068, L"Cannot Find New Master");
     }
   }
 }
@@ -192493,7 +192428,7 @@ void __userpurge sub_4D1B10(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int *a
     else
       v17 = v52[2];
     v18 = sub_13A7290();
-    v19 = sub_13A7D30(v56, v18, v56, &off_182B63C, v17, v16);
+    v19 = sub_13A7D30(v56, v18, v56, &aStCircleChange_0, v17, v16);
     LOBYTE(v61) = 28;
     if ( *(v19 + 20) >= 8u )
       v19 = *v19;
@@ -192539,10 +192474,10 @@ void __userpurge sub_4D1B10(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int *a
     v26 = a4[1];
     v25 = *a4;
     v57 = &CNKBLLogTraceNum::`vftable';
-    v58 = &off_182B670;
+    v58 = &aCcwccirclemana_12;
     v59 = 1490;
     v60 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v57, 50054, aIn_10, v25, v26);
+    CNKBLLogTraceNum::sub_403B00(&v57, 50054, L"invalid circle member UserID [ %I64d ] ", v25, v26);
   }
 }
 // 4D200F: variable 'v22' is possibly undefined
@@ -192626,7 +192561,7 @@ void __usercall sub_4D20D0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   if ( !sub_7E7850(v9) )
   {
     v10 = sub_13A7290();
-    v12 = sub_13A7D30(v11, v10, v38, &off_182B740);
+    v12 = sub_13A7D30(v11, v10, v38, &aStCircleDialog);
     v40 = 0;
     if ( *(v12 + 20) >= 8u )
       v12 = *v12;
@@ -192812,7 +192747,7 @@ void __usercall sub_4D24E0(__m64 a1@<mm0>, __m64 a2@<mm1>)
       v44 = &off_182B7F8;
       v45 = 7481;
       v46 = 1;
-      CNKBLLogTraceNum::sub_403B00(&v43, 50053, aCi);
+      CNKBLLogTraceNum::sub_403B00(&v43, 50053, L"circle My UserData is NULL");
       return;
     }
     v3 = sub_7E91D0();
@@ -192944,7 +192879,7 @@ LABEL_25:
             v37 = &off_182B7F8;
             v38 = 7535;
             v39 = 1;
-            CNKBLLogTraceNum::sub_403B00(&v36, 50076, aC_3);
+            CNKBLLogTraceNum::sub_403B00(&v36, 50076, L" Circle Level Up Item not Required!");
             sub_4A5120(&v43);
           }
         }
@@ -192954,7 +192889,7 @@ LABEL_25:
           v44 = &off_182B7F8;
           v45 = 7523;
           v46 = 1;
-          CNKBLLogTraceNum::sub_403B00(&v43, 50066, aCa_0);
+          CNKBLLogTraceNum::sub_403B00(&v43, 50066, L"Cannot Find CircleLevelData Table!!");
         }
         sub_4CC030(v33);
       }
@@ -193261,7 +193196,7 @@ LABEL_94:
           else
           {
             v45 = sub_13A7290();
-            v46 = sub_13A7D30(v183, v45, v183, &off_182B740);
+            v46 = sub_13A7D30(v183, v45, v183, &aStCircleDialog);
             v47 = *(v46 + 5) < 8u;
             v190 = 1;
             if ( !v47 )
@@ -193356,7 +193291,7 @@ LABEL_94:
           if ( sub_800530(v62, __SPAIR64__(v61, v59)) != nullptr && v174 == 0 )
           {
             v63 = sub_13A7290();
-            v65 = sub_13A7D30(v64, v63, v181, &off_1825A90);
+            v65 = sub_13A7D30(v64, v63, v181, &aStNotLoginChar);
             v47 = *(v65 + 5) < 8u;
             v190 = 2;
             if ( !v47 )
@@ -193616,7 +193551,7 @@ LABEL_170:
           return 0;
         if ( a7 != sub_112FC50(*(a1 + 16), &off_1823BB4, nullptr) )
           return 0;
-        v154 = sub_112FC50(*(a1 + 16), &off_182114C, nullptr);
+        v154 = sub_112FC50(*(a1 + 16), &aScroll, nullptr);
         if ( v154 == nullptr )
           return 0;
         v155 = *(a1 + 152);
@@ -193636,7 +193571,7 @@ LABEL_170:
           return 0;
         if ( a7 != sub_112FC50(*(a1 + 16), &off_182B860, nullptr) )
           return 0;
-        v154 = sub_112FC50(*(a1 + 16), &off_182114C, nullptr);
+        v154 = sub_112FC50(*(a1 + 16), &aScroll, nullptr);
         if ( v154 == nullptr )
           return 0;
         v158 = *(a1 + 152);
@@ -200480,7 +200415,7 @@ void __thiscall sub_4DA5E0(int *this, int a2)
         }
         break;
       case 4:
-        v42 = sub_112FC50(v3, &off_182114C, nullptr);
+        v42 = sub_112FC50(v3, &aScroll, nullptr);
         v43 = *(this + 8);
         v44 = v42;
         i = v42;
@@ -200721,7 +200656,7 @@ int __thiscall sub_4DAF70(int *this, char a2)
     result = (*(v5 + 1) - *v5) / 40;
     if ( result > 0 )
     {
-      v6 = sub_112FC50(*(this + 8), &off_182114C, nullptr);
+      v6 = sub_112FC50(*(this + 8), &aScroll, nullptr);
       v7 = sub_112FC50(*(this + 8), &off_1823BB4, nullptr);
       v8 = *(this + 8);
       v84 = v7;
@@ -201008,10 +200943,10 @@ void __thiscall sub_4DB610(int *this, int a2)
   if ( v3 )
   {
     v51 = 3906;
-    v39 = &aM_11;
+    v39 = &aMPdlgCircleInf;
 LABEL_3:
     v52 = 1;
-    v50 = &off_182C1F0;
+    v50 = &aCwccirclemissi_2;
     v49 = &CNKBLLogTraceNum::`vftable';
     CNKBLLogTraceNum::sub_403B00(&v49, 160003, v39);
     return;
@@ -201022,10 +200957,10 @@ LABEL_3:
     if ( v4 == -1192 )
     {
       v49 = &CNKBLLogTraceNum::`vftable';
-      v50 = &off_182C1F0;
+      v50 = &aCwccirclemissi_2;
       v51 = 3920;
       v52 = 1;
-      CNKBLLogTraceNum::sub_403B00(&v49, 160003, aPu_2);
+      CNKBLLogTraceNum::sub_403B00(&v49, 160003, L"pUserData->GetCircleData() is NULL...");
     }
     else
     {
@@ -201137,7 +201072,7 @@ LABEL_3:
           while ( v25 < 5 );
           break;
         case 3:
-          v5 = sub_112FC50(*(this + 9), &off_182114C, nullptr);
+          v5 = sub_112FC50(*(this + 9), &aScroll, nullptr);
           v6 = sub_112FC50(*(this + 9), &off_1823BB4, nullptr);
           v7 = *(this + 9);
           v8 = v6;
@@ -201191,10 +201126,10 @@ LABEL_3:
   else
   {
     v49 = &CNKBLLogTraceNum::`vftable';
-    v50 = &off_182C1F0;
+    v50 = &aCwccirclemissi_2;
     v51 = 3914;
     v52 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v49, 160003, aPu_3);
+    CNKBLLogTraceNum::sub_403B00(&v49, 160003, L"pUserData is NULL...");
   }
 }
 // 181D00C: using guessed type void *std::ios_base::`vftable';
@@ -201262,19 +201197,19 @@ char __thiscall sub_4DBB40(int *this, int a2)
   if ( v2 == 0 )
   {
     v42 = &CNKBLLogTraceNum::`vftable';
-    v43 = &off_182C380;
+    v43 = &aCwccirclemissi;
     v44 = 4104;
     v45 = 1;
-    LOBYTE(v3) = CNKBLLogTraceNum::sub_403B00(&v42, 160003, aM_11);
+    LOBYTE(v3) = CNKBLLogTraceNum::sub_403B00(&v42, 160003, L"m_pDLG_CIRCLE_INFO_DUNGEON is NULL...");
     return v3;
   }
   if ( a2 == 0 )
   {
     v42 = &CNKBLLogTraceNum::`vftable';
-    v43 = &off_182C380;
+    v43 = &aCwccirclemissi;
     v44 = 4110;
     v45 = 1;
-    LOBYTE(v3) = CNKBLLogTraceNum::sub_403B00(&v42, 160003, aPu_3);
+    LOBYTE(v3) = CNKBLLogTraceNum::sub_403B00(&v42, 160003, L"pUserData is NULL...");
     return v3;
   }
   v3 = sub_112FC50(v2, L"TEXT_DUNGEON_INFO", nullptr);
@@ -201347,7 +201282,7 @@ LABEL_30:
     if ( ((v4[151] - v17) & 0xFFFFFFFC) > 20 && *(v17 + 20) != 0 )
     {
       v18 = sub_13A7290();
-      v19 = sub_13A7D30(v39, v18, v41, &off_182C344, v39);
+      v19 = sub_13A7D30(v39, v18, v41, &aStDialogCircle_8, v39);
       v46 = 1;
       if ( *(v19 + 20) >= 8u )
         v19 = *v19;
@@ -201370,7 +201305,7 @@ LABEL_30:
     v34 = L"pCircleDungeonData is NULL...";
 LABEL_41:
     v45 = 1;
-    v43 = &off_182C380;
+    v43 = &aCwccirclemissi;
     v42 = &CNKBLLogTraceNum::`vftable';
     LOBYTE(v3) = CNKBLLogTraceNum::sub_403B00(&v42, 160003, v34);
     return v3;
@@ -201388,7 +201323,7 @@ LABEL_41:
     if ( v3 != 0 )
     {
       v29 = sub_13A7290();
-      v30 = sub_13A7D30(v40, v29, v40, &off_182C29C, v38, *(v23 + 4));
+      v30 = sub_13A7D30(v40, v29, v40, &aStDialogCircle_7, v38, *(v23 + 4));
       v8 = *(v30 + 5) < 8u;
       v46 = 3;
       if ( !v8 )
@@ -201404,7 +201339,7 @@ LABEL_41:
   else if ( v3 != 0 )
   {
     v25 = sub_13A7290();
-    v27 = sub_13A7D30(v26, v25, v41, &off_182C29C, 0, 0);
+    v27 = sub_13A7D30(v26, v25, v41, &aStDialogCircle_7, 0, 0);
     v8 = *(v27 + 5) < 8u;
     v46 = 2;
     if ( !v8 )
@@ -201570,10 +201505,10 @@ char __userpurge sub_4DBF50@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, _
       if ( a4 == -1192 )
       {
         v115 = &CNKBLLogTraceNum::`vftable';
-        v116 = &off_182C3E8;
+        v116 = &aCwccirclemissi_0;
         v117 = 4248;
         v118 = 1;
-        return CNKBLLogTraceNum::sub_403B00(&v115, 160003, aPu_2);
+        return CNKBLLogTraceNum::sub_403B00(&v115, 160003, L"pUserData->GetCircleData() is NULL...");
       }
       else
       {
@@ -201895,7 +201830,7 @@ LABEL_14:
                   if ( v61 == v121[327] )
                   {
                     v63 = sub_13A7290();
-                    v65 = sub_13A7D30(v64, v63, v126, &off_181F330);
+                    v65 = sub_13A7D30(v64, v63, v126, &aStCircleDropOu);
                     LOBYTE(v128) = 21;
                     if ( *(v65 + 20) >= 8u )
                       v65 = *v65;
@@ -201979,19 +201914,19 @@ LABEL_14:
     else
     {
       v115 = &CNKBLLogTraceNum::`vftable';
-      v116 = &off_182C3E8;
+      v116 = &aCwccirclemissi_0;
       v117 = 4242;
       v118 = 1;
-      return CNKBLLogTraceNum::sub_403B00(&v115, 160003, aPu_3);
+      return CNKBLLogTraceNum::sub_403B00(&v115, 160003, L"pUserData is NULL...");
     }
   }
   else
   {
     v115 = &CNKBLLogTraceNum::`vftable';
-    v116 = &off_182C3E8;
+    v116 = &aCwccirclemissi_0;
     v117 = 4236;
     v118 = 1;
-    return CNKBLLogTraceNum::sub_403B00(&v115, 160003, aM_11);
+    return CNKBLLogTraceNum::sub_403B00(&v115, 160003, L"m_pDLG_CIRCLE_INFO_DUNGEON is NULL...");
   }
   return result;
 }
@@ -202077,10 +202012,10 @@ char __thiscall sub_4DCA60(int *this, int a2)
   if ( v3 == 0 )
   {
     LODWORD(v52) = 4375;
-    v37 = aM_11;
+    v37 = L"m_pDLG_CIRCLE_INFO_DUNGEON is NULL...";
 LABEL_3:
     v50 = &CNKBLLogTraceNum::`vftable';
-    v51 = &off_182C510;
+    v51 = &aCwccirclemissi_1;
     HIDWORD(v52) = 1;
     LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(&v50, 160003, v37);
     return v4;
@@ -202088,18 +202023,18 @@ LABEL_3:
   if ( a2 == 0 )
   {
     v50 = &CNKBLLogTraceNum::`vftable';
-    v51 = &off_182C510;
+    v51 = &aCwccirclemissi_1;
     v52 = 0x10000111DLL;
-    LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(&v50, 160003, aPu_3);
+    LOBYTE(v4) = CNKBLLogTraceNum::sub_403B00(&v50, 160003, L"pUserData is NULL...");
     return v4;
   }
   if ( a2 == -1192 )
   {
     LODWORD(v52) = 4387;
-    v37 = aPu_2;
+    v37 = L"pUserData->GetCircleData() is NULL...";
     goto LABEL_3;
   }
-  v5 = sub_112FC50(v3, &off_182114C, nullptr);
+  v5 = sub_112FC50(v3, &aScroll, nullptr);
   v6 = sub_112FC50(*(this + 9), &off_1823BB4, nullptr);
   v7 = *(this + 9);
   v49 = v6;
@@ -202107,20 +202042,20 @@ LABEL_3:
   v48 = v8;
   if ( v5 == 0 )
   {
-    v37 = &off_182C4E4;
+    v37 = &aPscrollIsNull;
     LODWORD(v52) = 4397;
     goto LABEL_3;
   }
   if ( v49 == 0 )
   {
-    v37 = &off_182C4B0;
+    v37 = &aPbtnScrollUpIs;
     LODWORD(v52) = 4403;
     goto LABEL_3;
   }
   if ( v8 == nullptr )
   {
     LODWORD(v52) = 4409;
-    v37 = &off_182C478;
+    v37 = &aPbtnScrollDown;
     goto LABEL_3;
   }
   *(&v52 + 1) = *(v5 + 852);
@@ -202180,10 +202115,10 @@ LABEL_3:
         sub_40A4B0(v44, 3, 1);
         LOBYTE(v57) = 3;
         v21 = sub_13A7290();
-        v23 = sub_13A7D30(v22, v21, v56, &off_182C44C);
+        v23 = sub_13A7D30(v22, v21, v56, &aStClientString_158);
         LOBYTE(v57) = 4;
         v24 = sub_13A7290();
-        v25 = sub_13A7D30(v53, v24, v53, &off_182C344, v20);
+        v25 = sub_13A7D30(v53, v24, v53, &aStDialogCircle_8, v20);
         LOBYTE(v57) = 5;
         if ( *(v23 + 20) >= 8u )
           v23 = *v23;
@@ -203191,7 +203126,7 @@ void __usercall sub_4DD160(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
                 if ( v66 == 0 )
                 {
                   v273 = sub_1257C00();
-                  sub_1259110(v273, v424, &off_182C574, *&v65[v58 + 8]);
+                  sub_1259110(v273, v424, &aMissionlisttyp, *&v65[v58 + 8]);
                   if ( v424[5] >= 8 )
                     operator delete(v424[0]);
                   goto LABEL_247;
@@ -203621,7 +203556,7 @@ void __usercall sub_4DD160(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
                                 SLOBYTE(v279),
                                 SLOWORD(v280),
                                 SLOBYTE(v281));
-                              sub_11207E0(v173, &off_1820FB8);
+                              sub_11207E0(v173, &aIconEmptyPng);
                               if ( (v182[24] & 0x20) != 0 )
                                 sub_436120(v173, *(v367 + 4));
                               (*(*v369 + 52))(v369, 1);
@@ -204011,7 +203946,7 @@ void __usercall sub_4DD160(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
                     {
                       v281 = 0.0;
                       v368 = COERCE_FLOAT(&v274);
-                      sub_408A00(&v274, &off_182C594);
+                      sub_408A00(&v274, &aListUp);
 LABEL_238:
                       v269 = sub_40D570(v213, 1);
                       sub_40EA10(
@@ -204921,7 +204856,7 @@ LABEL_75:
                 if ( v51 == 0 )
                 {
                   v248 = sub_1257C00();
-                  sub_1259110(v248, v372, &off_182C574, *(v52 + 2));
+                  sub_1259110(v248, v372, &aMissionlisttyp, *(v52 + 2));
                   if ( v372[5] >= 8 )
                     operator delete(v372[0]);
                   goto LABEL_267;
@@ -205613,7 +205548,7 @@ LABEL_75:
                     {
                       v253 = 0.0;
                       v320 = v250;
-                      sub_408A00(v250, &off_182C594);
+                      sub_408A00(v250, &aListUp);
 LABEL_248:
                       v230 = sub_40D570(v171, 1);
                       sub_40EA10(v230, v250[0], v250[1], v250[2], v250[3], v250[4], v251, v252, SLOBYTE(v253));
@@ -207803,7 +207738,7 @@ void __thiscall sub_4E3CB0(int *this, int a2, int a3)
                     if ( sub_40D5A0(v31, 2) != 0 )
                     {
                       v78 = sub_13A7290();
-                      v79 = sub_13A7D30(v132, v78, v132, &off_181F330);
+                      v79 = sub_13A7D30(v132, v78, v132, &aStCircleDropOu);
                       LOBYTE(v151) = 26;
                       if ( *(v79 + 20) >= 8u )
                         v79 = *v79;
@@ -208128,7 +208063,7 @@ char __userpurge sub_4E49E0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
       v8 = &off_182CAE0;
       v9 = 4070;
       v10 = 1;
-      return CNKBLLogTraceNum::sub_403B00(&v7, 160003, aPu_3);
+      return CNKBLLogTraceNum::sub_403B00(&v7, 160003, L"pUserData is NULL...");
     }
   }
   else
@@ -208137,7 +208072,7 @@ char __userpurge sub_4E49E0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
     v8 = &off_182CAE0;
     v9 = 4062;
     v10 = 1;
-    return CNKBLLogTraceNum::sub_403B00(&v7, 160003, aM_11);
+    return CNKBLLogTraceNum::sub_403B00(&v7, 160003, L"m_pDLG_CIRCLE_INFO_DUNGEON is NULL...");
   }
   return result;
 }
@@ -208410,7 +208345,7 @@ char __userpurge sub_4E5010@<al>(
             return 0;
           if ( a7 != sub_112FC50(a1[8], &off_1823BB4, nullptr) )
             return 0;
-          v46 = sub_112FC50(v7[8], &off_182114C, nullptr);
+          v46 = sub_112FC50(v7[8], &aScroll, nullptr);
           if ( v46 == nullptr )
             return 0;
           v60 = v46[213] - 1.0;
@@ -208421,7 +208356,7 @@ char __userpurge sub_4E5010@<al>(
             return 0;
           if ( a7 != sub_112FC50(a1[8], &off_182B860, nullptr) )
             return 0;
-          v46 = sub_112FC50(v7[8], &off_182114C, nullptr);
+          v46 = sub_112FC50(v7[8], &aScroll, nullptr);
           if ( v46 == nullptr )
             return 0;
           v60 = v46[213] + 1.0;
@@ -208493,7 +208428,7 @@ LABEL_153:
             return 0;
           if ( a7 != sub_112FC50(a1[9], &off_1823BB4, nullptr) )
             return 0;
-          v52 = sub_112FC50(v7[9], &off_182114C, nullptr);
+          v52 = sub_112FC50(v7[9], &aScroll, nullptr);
           if ( v52 == nullptr )
             return 0;
           v60 = v52[213] - 1.0;
@@ -208504,7 +208439,7 @@ LABEL_153:
             return 0;
           if ( a7 != sub_112FC50(a1[9], &off_182B860, nullptr) )
             return 0;
-          v52 = sub_112FC50(v7[9], &off_182114C, nullptr);
+          v52 = sub_112FC50(v7[9], &aScroll, nullptr);
           if ( v52 == nullptr )
             return 0;
           v60 = v52[213] + 1.0;
@@ -213209,7 +213144,7 @@ void __userpurge sub_4E9210(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3)
           v28 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1110004, &Read);
           v13 = sub_13A7290();
-          v14 = sub_13A7D30(v22, v13, v22, &off_1821BFC);
+          v14 = sub_13A7D30(v22, v13, v22, &aStDialogCommon);
           v29 = 1;
           if ( *(v14 + 5) >= 8u )
             v14 = *v14;
@@ -213297,7 +213232,7 @@ void __userpurge sub_4E9450(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3)
         v27 = 3;
         CNKBLLogTraceNum::sub_403B00(ArgList, 1110036, aSe_40);
         v11 = sub_13A7290();
-        v13 = sub_13A7D30(v12, v11, v21, &off_1821BFC);
+        v13 = sub_13A7D30(v12, v11, v21, &aStDialogCommon);
         v28 = 1;
         if ( *(v13 + 5) >= 8u )
           v13 = *v13;
@@ -218642,7 +218577,7 @@ void __thiscall sub_4EE840(int *this)
     v13 = sub_112FC50(*(this + 1), L"HELP_FRAME", nullptr);
     if ( v13 != 0 )
       (*(*v13 + 52))(v13, v30);
-    v14 = sub_112FC50(*(this + 1), &off_1821E04, nullptr);
+    v14 = sub_112FC50(*(this + 1), &aTextPage, nullptr);
     v15 = v14;
     if ( v14 != 0 )
     {
@@ -220937,7 +220872,7 @@ void __userpurge sub_4F1740(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3, _DWORD *a4, 
             v39 = 3;
             CNKBLLogTraceNum::sub_403B00(ArgList, 1120012, &Read);
             v23 = sub_13A7290();
-            v25 = sub_13A7D30(v24, v23, v35, &off_1821BFC);
+            v25 = sub_13A7D30(v24, v23, v35, &aStDialogCommon);
             v16 = *(v25 + 5) < 8u;
             LOBYTE(v40) = 4;
             if ( !v16 )
@@ -227689,7 +227624,7 @@ LABEL_42:
   }
   LOBYTE(v87) = 0;
   sub_4EDCE0(*(a1 + 12), *(a1 + 16), (*(a1 + 16) - *(a1 + 12)) >> 2, v87);
-  v35 = sub_112FC50(*a1, &off_1821138, nullptr);
+  v35 = sub_112FC50(*a1, &aBtnTab1, nullptr);
   if ( v35 != nullptr )
   {
     (*(*v35 + 52))(v35, 1);
@@ -227983,7 +227918,7 @@ void __userpurge sub_4FA2F0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char a
             *(*(a1 + 168) + 12) = 0;
             v14 = *a1;
             v20 = 0;
-            v19 = COERCE_FLOAT(&off_1821138);
+            v19 = COERCE_FLOAT(&aBtnTab1);
             *(a1 + 284) = -1;
             *(a1 + 288) = -1;
             v15 = sub_112FC50(v14, LODWORD(v19), v20);
@@ -228467,7 +228402,7 @@ LABEL_94:
       v83 = sub_7E7E70(v49);
       if ( v83 == 0 )
         return 0;
-      v50 = sub_112FC50(*a1, &off_1821138, nullptr);
+      v50 = sub_112FC50(*a1, &aBtnTab1, nullptr);
       if ( v50 == 0 )
         return 0;
       a1[13] = 1;
@@ -229285,7 +229220,7 @@ char __stdcall sub_4FB9D0(char a1)
             *(v3 + 136) = 6;
             *(sub_4FB410() + 176) = 100.0;
             v4 = sub_13A7290();
-            v6 = sub_13A7D30(v5, v4, v15, &off_182D88C);
+            v6 = sub_13A7D30(v5, v4, v15, &aStDialogUinonW);
             v7 = *(v6 + 20) < 8u;
             v17 = 0;
             if ( v7 )
@@ -229488,7 +229423,7 @@ char __thiscall sub_4FBB40(int *this)
   v151 = this;
   if ( v2 != 0 )
   {
-    v4 = sub_112FC50(v2, &off_182D978, nullptr);
+    v4 = sub_112FC50(v2, &aBtnPlusRewardI, nullptr);
     v5 = v4;
     if ( v4 != 0 )
     {
@@ -229508,7 +229443,7 @@ char __thiscall sub_4FBB40(int *this)
           sub_40ED50(v9, &Read);
       }
     }
-    v10 = sub_112FC50(*this, &off_182D948, nullptr);
+    v10 = sub_112FC50(*this, &aBtnPlusRewardA, nullptr);
     v11 = v10;
     if ( v10 != nullptr )
     {
@@ -229598,11 +229533,11 @@ char __thiscall sub_4FBB40(int *this)
         v16 = v154;
         v17 = v154 + 1;
         LOBYTE(v158) = 23;
-        v18 = sub_4076A0(v61, &off_182D930);
+        v18 = sub_4076A0(v61, &aQuestDesc);
         sub_408170(v18, v17);
-        v19 = sub_4076A0(v69, &off_182D908);
+        v19 = sub_4076A0(v69, &aBtnRewardAccep);
         sub_408170(v19, v17);
-        v20 = sub_4076A0(v119, &off_182D8EC);
+        v20 = sub_4076A0(v119, &aQuestClear_0);
         sub_408170(v20, v17);
         v21 = sub_40A5E0(v60, v155);
         v22 = v21[5] < 8;
@@ -229754,7 +229689,7 @@ char __thiscall sub_4FBB40(int *this)
           *(v34 + 100) = -1;
           sub_1122730(v34, 0);
         }
-        v39 = sub_112FC50(*v151, &off_182D8BC, nullptr);
+        v39 = sub_112FC50(*v151, &aQuestClearEffe, nullptr);
         if ( v39 != 0 && (*(v39 + 588) - *(v39 + 584)) >> 2 > v16 )
         {
           v40 = *(v39 + 584);
@@ -229938,10 +229873,10 @@ char __thiscall sub_4FBB40(int *this)
   else
   {
     *&v147 = COERCE_FLOAT(&CNKBLLogTraceNum::`vftable');
-    v148 = COERCE_FLOAT(&off_182D9A8);
+    v148 = COERCE_FLOAT(&aCcwcdailyquest);
     v149 = 62;
     v150 = 1;
-    LOBYTE(v3) = CNKBLLogTraceNum::sub_403B00(&v147, 90011, aM_5);
+    LOBYTE(v3) = CNKBLLogTraceNum::sub_403B00(&v147, 90011, L"m_pDLG_QUEST_DAILY_MISSION is NULL");
   }
   return v3;
 }
@@ -230034,7 +229969,7 @@ char __userpurge sub_4FC9E0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
         sub_11489C0(v7);
       }
     }
-    v9 = sub_112FC50(*a1, &off_182D978, nullptr);
+    v9 = sub_112FC50(*a1, &aBtnPlusRewardI, nullptr);
     if ( v9 != nullptr )
     {
       v10 = sub_E4B230();
@@ -230061,12 +229996,12 @@ char __userpurge sub_4FC9E0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
           *(v16 + 204) = 0;
       }
     }
-    v17 = sub_112FC50(*a1, &off_182D948, nullptr);
+    v17 = sub_112FC50(*a1, &aBtnPlusRewardA, nullptr);
     v18 = v17;
     if ( v17 != nullptr )
     {
       v19 = sub_13A7290();
-      v21 = sub_13A7D30(v20, v19, &v50, &off_182DA84);
+      v21 = sub_13A7D30(v20, v19, &v50, &aStDialogQuestR_0);
       v55 = 0;
       if ( *(v21 + 20) >= 8u )
         v21 = *v21;
@@ -230123,7 +230058,7 @@ char __userpurge sub_4FC9E0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
         sub_114A2A0(v31, a2, a3);
       }
     }
-    v32 = sub_112FC50(*a1, &off_182D978, nullptr);
+    v32 = sub_112FC50(*a1, &aBtnPlusRewardI, nullptr);
     v33 = v32;
     if ( v32 != 0 )
     {
@@ -230142,7 +230077,7 @@ char __userpurge sub_4FC9E0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
         if ( v37 != 0 )
         {
           v38 = sub_13A7290();
-          v40 = sub_13A7D30(v39, v38, v48, &off_182DA40);
+          v40 = sub_13A7D30(v39, v38, v48, &aStDialogQuestR);
           v55 = 1;
           if ( *(v40 + 20) >= 8u )
             v40 = *v40;
@@ -230157,7 +230092,7 @@ char __userpurge sub_4FC9E0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
         }
       }
     }
-    v17 = sub_112FC50(*a1, &off_182D948, nullptr);
+    v17 = sub_112FC50(*a1, &aBtnPlusRewardA, nullptr);
     v41 = v17;
     if ( v17 != nullptr )
     {
@@ -230426,7 +230361,7 @@ char __usercall sub_4FCDC0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v197 = &off_182DF58;
     v198 = 170;
     v199 = 1;
-    LOBYTE(v3) = CNKBLLogTraceNum::sub_403B00(&v196, 90012, aM_5);
+    LOBYTE(v3) = CNKBLLogTraceNum::sub_403B00(&v196, 90012, L"m_pDLG_QUEST_DAILY_MISSION is NULL");
     return v3;
   }
   v4 = sub_9EB470();
@@ -230527,13 +230462,13 @@ char __usercall sub_4FCDC0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             v17 = (v202 + 1);
             v151 = v17;
             LOBYTE(v239) = 23;
-            v18 = sub_4076A0(v171, &off_182D930);
+            v18 = sub_4076A0(v171, &aQuestDesc);
             sub_408170(v18, v151);
             v151 = v17;
-            v19 = sub_4076A0(v179, &off_182D908);
+            v19 = sub_4076A0(v179, &aBtnRewardAccep);
             sub_408170(v19, v151);
             v151 = v17;
-            v20 = sub_4076A0(v187, &off_182D8EC);
+            v20 = sub_4076A0(v187, &aQuestClear_0);
             sub_408170(v20, v151);
             v21 = sub_40A5E0(v170, &v225);
             v22 = v21[5] < 8;
@@ -230766,7 +230701,7 @@ LABEL_92:
                   break;
                 case 7:
                   v60 = sub_13A7290();
-                  v61 = sub_13A7D30(v13, v60, v218, &off_182DCE8, v13, v206);
+                  v61 = sub_13A7D30(v13, v60, v218, &aStDialogDailyQ_5, v13, v206);
                   LOBYTE(v239) = 42;
                   if ( *(v61 + 20) >= 8u )
                     v61 = *v61;
@@ -230776,7 +230711,7 @@ LABEL_92:
                   goto LABEL_92;
                 case 8:
                   v62 = sub_13A7290();
-                  v63 = sub_13A7D30(v219, v62, v219, &off_182DCB0, v13, v206);
+                  v63 = sub_13A7D30(v219, v62, v219, &aStDialogDailyQ_4, v13, v206);
                   LOBYTE(v239) = 43;
                   if ( *(v63 + 20) >= 8u )
                     v63 = *v63;
@@ -230786,7 +230721,7 @@ LABEL_92:
                   goto LABEL_92;
                 case 9:
                   v64 = sub_13A7290();
-                  v65 = sub_13A7D30(v13, v64, v224, &off_182DC74, v13, v206);
+                  v65 = sub_13A7D30(v13, v64, v224, &aStDialogDailyQ_3, v13, v206);
                   LOBYTE(v239) = 44;
                   if ( *(v65 + 20) >= 8u )
                     v65 = *v65;
@@ -230796,7 +230731,7 @@ LABEL_92:
                   goto LABEL_92;
                 case 10:
                   v66 = sub_13A7290();
-                  v67 = sub_13A7D30(v230, v66, v230, &off_182DC40, v13, v206);
+                  v67 = sub_13A7D30(v230, v66, v230, &aStDialogDailyQ_2, v13, v206);
                   LOBYTE(v239) = 45;
                   if ( *(v67 + 20) >= 8u )
                     v67 = *v67;
@@ -230967,7 +230902,7 @@ LABEL_92:
               if ( v201 >= v206 || *(v205 + 32) == 1 )
               {
                 v103 = sub_13A7290();
-                v104 = sub_13A7D30(v230, v103, v230, &off_182DB58);
+                v104 = sub_13A7D30(v230, v103, v230, &aStDialogDailyQ_1);
                 LOBYTE(v239) = 65;
                 if ( *(v104 + 20) >= 8u )
                   v104 = *v104;
@@ -230994,7 +230929,7 @@ LABEL_92:
               else
               {
                 v100 = sub_13A7290();
-                v102 = sub_13A7D30(v101, v100, v230, &off_182DBB4);
+                v102 = sub_13A7D30(v101, v100, v230, &aStDialogQuestR_1);
                 LOBYTE(v239) = 66;
                 if ( *(v102 + 20) >= 8u )
                   v102 = *v102;
@@ -231024,10 +230959,10 @@ LABEL_137:
                   sub_40A4B0(v152, 3, 1);
                   LOBYTE(v239) = 67;
                   v110 = sub_13A7290();
-                  v112 = sub_13A7D30(v111, v110, v224, &off_182DB10);
+                  v112 = sub_13A7D30(v111, v110, v224, &aStDialogDailyQ_0);
                   LOBYTE(v239) = 68;
                   v113 = sub_13A7290();
-                  v114 = sub_13A7D30(v230, v113, v230, &off_182DBB4);
+                  v114 = sub_13A7D30(v230, v113, v230, &aStDialogQuestR_1);
                   v22 = *(v112 + 20) < 8u;
                   LOBYTE(v239) = 69;
                   if ( !v22 )
@@ -231047,10 +230982,10 @@ LABEL_137:
                   LOBYTE(v239) = 67;
                   sub_405F90(v224);
                   v119 = sub_13A7290();
-                  v121 = sub_13A7D30(v120, v119, v224, &off_182DAC0);
+                  v121 = sub_13A7D30(v120, v119, v224, &aStDialogDailyQ);
                   LOBYTE(v239) = 70;
                   v122 = sub_13A7290();
-                  v123 = sub_13A7D30(v230, v122, v230, &off_182DBB4);
+                  v123 = sub_13A7D30(v230, v122, v230, &aStDialogQuestR_1);
                   v22 = v121[5] < 8u;
                   LOBYTE(v239) = 71;
                   if ( !v22 )
@@ -231084,7 +231019,7 @@ LABEL_137:
                 }
               }
             }
-            v128 = sub_112FC50(*v98, &off_182D8BC, nullptr);
+            v128 = sub_112FC50(*v98, &aQuestClearEffe, nullptr);
             if ( v128 != nullptr )
             {
               v129 = sub_40D570(v128, v200);
@@ -243513,7 +243448,7 @@ char __usercall sub_50B890@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
         v16 = 3;
         CNKBLLogTraceNum::sub_403B00(ArgList, 1110004, &Read);
         v7 = sub_13A7290();
-        v8 = sub_13A7D30(v18, v7, v18, &off_1821BFC);
+        v8 = sub_13A7D30(v18, v7, v18, &aStDialogCommon);
         v20 = 0;
         if ( *(v8 + 5) >= 8u )
           v8 = *v8;
@@ -243591,7 +243526,7 @@ char __usercall sub_50BA00@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           v23 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1110004, &Read);
           v13 = sub_13A7290();
-          v14 = sub_13A7D30(v25, v13, v25, &off_1821BFC);
+          v14 = sub_13A7D30(v25, v13, v25, &aStDialogCommon);
           v15 = *(v14 + 5) < 8u;
           v26 = 0;
           if ( !v15 )
@@ -245784,7 +245719,7 @@ void __usercall sub_50E6E0(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v121 = 0;
       v68 = v131;
       v141 = 7;
-      v3 = sub_4076A0(v110, &off_182EA60);
+      v3 = sub_4076A0(v110, &aItemName);
       sub_408170(v3, v68);
       v4 = sub_40A5E0(v107, v138);
       v5 = v4[5] < 8;
@@ -246140,7 +246075,7 @@ void __usercall sub_50E6E0(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             v79[16] = 0;
             v68 = v45;
             LOBYTE(v141) = 55;
-            v48 = sub_4076A0(v70, &off_182EA60);
+            v48 = sub_4076A0(v70, &aItemName);
             sub_408170(v48, v68);
             v68 = v45;
             v49 = sub_4076A0(v78, &off_181FFD4);
@@ -246404,10 +246339,10 @@ void __userpurge sub_50F790(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a
         v9 = *(sub_D7FF70() + 800);
         v10 = *v7;
         LOBYTE(v22) = v9;
-        (*(v10 + 248))(v7, v22, v8, &off_182EAB0, 0);
+        (*(v10 + 248))(v7, v22, v8, &aBtWind, 0);
       }
       v11 = sub_13A7290();
-      v13 = sub_13A7D30(v12, v11, v23, &off_182EA78);
+      v13 = sub_13A7D30(v12, v11, v23, &aStGlobalBuffUp);
       v25 = 1;
       if ( v13[5] >= 8u )
         v13 = *v13;
@@ -260240,10 +260175,10 @@ int __thiscall sub_51B670(int **this, int ArgList)
   if ( v5 != *(this + 9) )
     return v5[4];
   v4[0] = &CNKBLLogTraceNum::`vftable';
-  v4[1] = &off_182EAC8;
+  v4[1] = &aCcwceffectmana;
   v4[2] = 523;
   v4[3] = 1;
-  CNKBLLogTraceNum::sub_403B00(v4, 40215, aGe_1, ArgList);
+  CNKBLLogTraceNum::sub_403B00(v4, 40215, L"GetEffectTemplet Index Invalid : %d", ArgList);
   return 0;
 }
 // 181D02C: using guessed type void *CNKBLLogTraceNum::`vftable';
@@ -261014,7 +260949,7 @@ int __thiscall sub_51C420(int this)
   *(this + 64) = 1.0;
   *(this + 72) = 1.0;
   *(this + 68) = 0.8000001f;
-  sub_407500((this + 76), COERCE_INT(1.0), &off_182EB58, 0x10u);
+  sub_407500((this + 76), COERCE_INT(1.0), &aSwordLight1Png, 0x10u);
   *(this + 104) = 1;
   return this;
 }
@@ -261815,9 +261750,9 @@ LABEL_7:
       {
         v10[3] = 1;
         v10[0] = &CNKBLLogTraceNum::`vftable';
-        v10[1] = &off_182EAC8;
+        v10[1] = &aCcwceffectmana;
         v10[2] = 510;
-        CNKBLLogTraceNum::sub_403B00(v10, 40214, aEf_2, ArgList);
+        CNKBLLogTraceNum::sub_403B00(v10, 40214, L"EffectTemplet NotFound : %s", ArgList);
       }
       return 0;
     }
@@ -262111,7 +262046,7 @@ void __thiscall sub_51D650(int this, int a2, void *a3, int a4, int a5, int a6, i
       break;
     case 3:
       v39 = 0x100000000LL;
-      v38 = &off_182EBB4;
+      v38 = &aBip01;
       v37 = 1;
       v36 = 1;
       v35 = 0;
@@ -263922,12 +263857,12 @@ void __fastcall CCWCPrivateChattingRoom::sub_51F970(int a1, int a2)
   {
     v4 = Src[0];
     v164 = &CNKBLLogTraceNum::`vftable';
-    v165 = &off_182ECC0;
+    v165 = &aCcwceffectmana_0;
     v166 = 292;
     v167 = 1;
     if ( v169 < 8 )
       v4 = Src;
-    CNKBLLogTraceNum::sub_403B00(&v164, 40249, aIn_5, v4);
+    CNKBLLogTraceNum::sub_403B00(&v164, 40249, L"Invalid File : %s", v4);
     if ( v169 >= 8 )
       operator delete(Src[0]);
     return;
@@ -264060,7 +263995,7 @@ LABEL_245:
           if ( v172 < 8 )
             v22 = v170;
           v23 = sub_4076A0(v149, v22);
-          sub_4076A0(v23, &off_182EC20);
+          sub_4076A0(v23, &aMEventsound_1);
           v24 = v170[0];
           if ( v172 < 8 )
             v24 = v170;
@@ -264270,7 +264205,7 @@ LABEL_102:
           if ( v172 < 8 )
             v61 = v170;
           v142 = sub_4076A0(v149, v61);
-          sub_4076A0(v142, &off_182EBF0);
+          sub_4076A0(v142, &aMDieeventsound_1);
           v62 = v170[0];
           if ( v172 < 8 )
             v62 = v170;
@@ -264527,7 +264462,7 @@ LABEL_197:
           if ( v172 < 8 )
             v104 = v170;
           v105 = sub_4076A0(v149, v104);
-          sub_4076A0(v105, &off_182EBC8);
+          sub_4076A0(v105, &aMHiteventsound_1);
           v106 = v170[0];
           if ( v172 < 8 )
             v106 = v170;
@@ -264626,12 +264561,12 @@ LABEL_197:
   }
   v9 = Src[0];
   v164 = &CNKBLLogTraceNum::`vftable';
-  v165 = &off_182ECC0;
+  v165 = &aCcwceffectmana_0;
   v166 = 300;
   v167 = 1;
   if ( v169 < 8 )
     v9 = Src;
-  CNKBLLogTraceNum::sub_403B00(&v164, 40249, aNo_5, v9);
+  CNKBLLogTraceNum::sub_403B00(&v164, 40249, L"Not CheckOut : %s", v9);
   v10 = v169 < 8;
 LABEL_263:
   if ( !v10 )
@@ -268588,10 +268523,10 @@ LABEL_65:
       if ( v41 != 0 )
         break;
       v16[0] = &CNKBLLogTraceNum::`vftable';
-      v16[1] = &off_182EE70;
+      v16[1] = &aCcwceffectmana_1;
       v16[2] = 177;
       v16[3] = 1;
-      CNKBLLogTraceNum::sub_403B00(v16, 40247, aEf_4);
+      CNKBLLogTraceNum::sub_403B00(v16, 40247, L"Effect 이름이 정해져 있지 않습니다.");
       ++v36;
       sub_1239CF0(v37);
       LOBYTE(v43) = 2;
@@ -268758,12 +268693,12 @@ LABEL_64:
     {
       v10 = v40[0];
       v17[0] = &CNKBLLogTraceNum::`vftable';
-      v17[1] = &off_182EE70;
+      v17[1] = &aCcwceffectmana_1;
       v17[2] = 185;
       v17[3] = 1;
       if ( v42 < 8 )
         v10 = v40;
-      CNKBLLogTraceNum::sub_403B00(v17, 40248, aEf_5, v10);
+      CNKBLLogTraceNum::sub_403B00(v17, 40248, L"Effect Templet Not Found [%s]", v10);
     }
     ++v36;
     sub_1239CF0(v37);
@@ -268776,12 +268711,12 @@ LABEL_63:
   }
   v7 = v38[0];
   v31 = &CNKBLLogTraceNum::`vftable';
-  v32 = &off_182EE70;
+  v32 = &aCcwceffectmana_1;
   v33 = 163;
   v34 = 1;
   if ( v39 < 8 )
     v7 = v38;
-  CNKBLLogTraceNum::sub_403B00(&v31, 40211, aEf_6, v7);
+  CNKBLLogTraceNum::sub_403B00(&v31, 40211, L"Effect Sound Templet Script Load Fail : %s", v7);
 LABEL_66:
   LOBYTE(v43) = 0;
   sub_12399B0(v37);
@@ -269837,13 +269772,18 @@ LABEL_72:
             v56 = v78[0];
             v70 = 1;
             v68[0] = &CNKBLLogTraceNum::`vftable';
-            v68[1] = &off_182EF4C;
+            v68[1] = &aEffecttempletL;
             v68[2] = 1099;
             v68[3] = 1;
             if ( v81 < 8 )
               v56 = v78;
             v57 = sub_404530(v72);
-            CNKBLLogTraceNum::sub_403B00(v68, 40246, aDu_0, v56, v57);
+            CNKBLLogTraceNum::sub_403B00(
+              v68,
+              40246,
+              L"Duplicate SwordLightData Name [%s], in EffectTemplet [%s]",
+              v56,
+              v57);
           }
           v53 += 108;
         }
@@ -270420,7 +270360,7 @@ void __fastcall sub_5281B0(unsigned __int16 *a1, int a2, int a3, int a4)
         v13 = v462;
       v438 = v12;
       v14 = sub_4076A0(v11, v13);
-      v15 = sub_4076A0(v14, &off_182F458);
+      v15 = sub_4076A0(v14, &aMEffectname_0);
       v16 = sub_4076A0(v15, L" = \"");
       v17 = sub_4076A0(v16, v438);
       sub_4076A0(v17, L"\",\n");
@@ -270438,7 +270378,7 @@ void __fastcall sub_5281B0(unsigned __int16 *a1, int a2, int a3, int a4)
       v20 = v462;
     v439 = v18;
     v21 = sub_4076A0(v19, v20);
-    v22 = sub_4076A0(v21, &off_182F42C);
+    v22 = sub_4076A0(v21, &aMUcfileindex);
     v23 = sub_4076A0(v22, L" = ");
     v24 = sub_408170(v23, v439);
     sub_4076A0(v24, L",\n");
@@ -270454,7 +270394,7 @@ void __fastcall sub_5281B0(unsigned __int16 *a1, int a2, int a3, int a4)
       v26 = v462;
     v440 = *(v5 + 9);
     v27 = sub_4076A0(v25, v26);
-    v28 = sub_4076A0(v27, &off_182F414);
+    v28 = sub_4076A0(v27, &aMUniqueid_0);
     v29 = sub_4076A0(v28, L" = ");
     v30 = sub_408170(v29, v440);
     sub_4076A0(v30, L",\n");
@@ -270470,7 +270410,7 @@ void __fastcall sub_5281B0(unsigned __int16 *a1, int a2, int a3, int a4)
       v32 = v462;
     v441 = *(v5 + 10);
     v33 = sub_4076A0(v31, v32);
-    v34 = sub_4076A0(v33, &off_182F3F0);
+    v34 = sub_4076A0(v33, &aMMaxdamagecoun_2);
     v35 = sub_4076A0(v34, L" = ");
     v36 = sub_408170(v35, v441);
     sub_4076A0(v36, L",\n");
@@ -270501,7 +270441,7 @@ void __fastcall sub_5281B0(unsigned __int16 *a1, int a2, int a3, int a4)
       v447 = L" = FALSE,\n";
     }
     v40 = sub_4076A0(v38, v39);
-    v41 = sub_4076A0(v40, &off_182F39C);
+    v41 = sub_4076A0(v40, &aMMaxdamagecoun_1);
     sub_4076A0(v41, v447);
   }
   if ( v456 != *(v5 + 12) )
@@ -270515,7 +270455,7 @@ void __fastcall sub_5281B0(unsigned __int16 *a1, int a2, int a3, int a4)
       v43 = v462;
     v442 = *(v5 + 12);
     v44 = sub_4076A0(v42, v43);
-    v45 = sub_4076A0(v44, &off_182F384);
+    v45 = sub_4076A0(v44, &aMFlifetime_0);
     v46 = sub_4076A0(v45, L" = ");
     v47 = sub_408550(v46, v442);
     sub_4076A0(v47, L",\n");
@@ -270531,7 +270471,7 @@ void __fastcall sub_5281B0(unsigned __int16 *a1, int a2, int a3, int a4)
       v49 = v462;
     v443 = *(v5 + 13);
     v50 = sub_4076A0(v48, v49);
-    v51 = sub_4076A0(v50, &off_182F364);
+    v51 = sub_4076A0(v50, &aMFlifetimemin_0);
     v52 = sub_4076A0(v51, L" = ");
     v53 = sub_408550(v52, v443);
     sub_4076A0(v53, L",\n");
@@ -270562,7 +270502,7 @@ void __fastcall sub_5281B0(unsigned __int16 *a1, int a2, int a3, int a4)
       v448 = L" = FALSE,\n";
     }
     v57 = sub_4076A0(v55, v56);
-    v58 = sub_4076A0(v57, &off_182F33C);
+    v58 = sub_4076A0(v57, &aMBapplyattacks_0);
     sub_4076A0(v58, v448);
   }
   if ( v459 != *(v5 + 15) )
@@ -270576,7 +270516,7 @@ void __fastcall sub_5281B0(unsigned __int16 *a1, int a2, int a3, int a4)
       v60 = v462;
     v444 = *(v5 + 15);
     v61 = sub_4076A0(v59, v60);
-    v62 = sub_4076A0(v61, &off_182F324);
+    v62 = sub_4076A0(v61, &aMFgravity_0);
     v63 = sub_4076A0(v62, L" = ");
     v64 = sub_408550(v63, v444);
     sub_4076A0(v64, L",\n");
@@ -270605,7 +270545,7 @@ void __fastcall sub_5281B0(unsigned __int16 *a1, int a2, int a3, int a4)
         v69 = v462;
       v445 = v68;
       v70 = sub_4076A0(v67, v69);
-      v71 = sub_4076A0(v70, &off_182F2F8);
+      v71 = sub_4076A0(v70, &aMTransformeven_1);
       v72 = sub_4076A0(v71, L" = \"");
       v73 = sub_4076A0(v72, v445);
       sub_4076A0(v73, L"\",\n");
@@ -270635,7 +270575,7 @@ void __fastcall sub_5281B0(unsigned __int16 *a1, int a2, int a3, int a4)
         v78 = v462;
       v446 = v77;
       v79 = sub_4076A0(v76, v78);
-      v80 = sub_4076A0(v79, &off_182F2DC);
+      v80 = sub_4076A0(v79, &aMRendername_0);
       v81 = sub_4076A0(v80, L" = \"");
       v82 = sub_4076A0(v81, v446);
       sub_4076A0(v82, L"\",\n");
@@ -270648,7 +270588,7 @@ void __fastcall sub_5281B0(unsigned __int16 *a1, int a2, int a3, int a4)
     else
       v83 = 0;
     v84 = sub_407960(v83, v462);
-    sub_4076A0(v84, &off_182F2B8);
+    sub_4076A0(v84, &aMEventeffect_0);
     if ( a3 != 0 )
       v85 = (a3 + 16);
     else
@@ -270876,7 +270816,7 @@ LABEL_211:
     else
       v126 = 0;
     v127 = sub_407960(v126, v462);
-    sub_4076A0(v127, &off_182F28C);
+    sub_4076A0(v127, &aMDieeventeffec_0);
     if ( v4 != 0 )
       v128 = (v4 + 16);
     else
@@ -271159,7 +271099,7 @@ LABEL_321:
     else
       v177 = 0;
     v178 = sub_407960(v177, v462);
-    sub_4076A0(v178, &off_182F260);
+    sub_4076A0(v178, &aMHiteventeffec_0);
     if ( v4 != 0 )
       v179 = (v4 + 16);
     else
@@ -271263,7 +271203,7 @@ LABEL_321:
     else
       v206 = 0;
     v207 = sub_407960(v206, v462);
-    sub_4076A0(v207, &off_182F23C);
+    sub_4076A0(v207, &aMEventattack_0);
     if ( v4 != 0 )
       v208 = (v4 + 16);
     else
@@ -271367,7 +271307,7 @@ LABEL_321:
     else
       v235 = 0;
     v236 = sub_407960(v235, v462);
-    sub_4076A0(v236, &off_182F20C);
+    sub_4076A0(v236, &aMEventcameracr_0);
     if ( v4 != 0 )
       v237 = (v4 + 16);
     else
@@ -271471,7 +271411,7 @@ LABEL_321:
     else
       v264 = 0;
     v265 = sub_407960(v264, v462);
-    sub_4076A0(v265, &off_182F1D8);
+    sub_4076A0(v265, &aMDieeventcamer_0);
     if ( v4 != 0 )
       v266 = (v4 + 16);
     else
@@ -271575,7 +271515,7 @@ LABEL_321:
     else
       v293 = 0;
     v294 = sub_407960(v293, v462);
-    sub_4076A0(v294, &off_182F1A4);
+    sub_4076A0(v294, &aMHiteventcamer_0);
     if ( v4 != 0 )
       v295 = (v4 + 16);
     else
@@ -271679,7 +271619,7 @@ LABEL_321:
     else
       v322 = 0;
     v323 = sub_407960(v322, v462);
-    sub_4076A0(v323, &off_182F184);
+    sub_4076A0(v323, &aMEventbuff_0);
     if ( v4 != 0 )
       v324 = (v4 + 16);
     else
@@ -271783,7 +271723,7 @@ LABEL_321:
     else
       v351 = 0;
     v352 = sub_407960(v351, v462);
-    sub_4076A0(v352, &off_182F150);
+    sub_4076A0(v352, &aMEventparticle_1);
     if ( v4 != 0 )
       v353 = (v4 + 16);
     else
@@ -271887,7 +271827,7 @@ LABEL_321:
     else
       v380 = 0;
     v381 = sub_407960(v380, v462);
-    sub_4076A0(v381, &off_182F124);
+    sub_4076A0(v381, &aMEventswordlig_0);
     if ( v4 != 0 )
       v382 = (v4 + 16);
     else
@@ -271991,7 +271931,7 @@ LABEL_321:
     else
       v409 = 0;
     v410 = sub_407960(v409, v462);
-    sub_4076A0(v410, &off_182F0F4);
+    sub_4076A0(v410, &aMVecswordlight_0);
     if ( v4 != 0 )
       v411 = (v4 + 16);
     else
@@ -272315,7 +272255,7 @@ char __usercall sub_52A310@<al>(int **a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     LOBYTE(v102) = 9;
     v11 = sub_4076A0(v61, L"EFFECT_TEMPLET_");
     v12 = sub_408170(v11, v3);
-    sub_4076A0(v12, &off_182F5F0);
+    sub_4076A0(v12, &aLua_0);
     v13 = sub_40A5E0(v60, &v94);
     v14 = v13[5] < 8;
     LOBYTE(v102) = 10;
@@ -272525,14 +272465,14 @@ LABEL_67:
               else
               {
                 v58[0] = &CNKBLLogTraceNum::`vftable';
-                v58[1] = &off_182F578;
+                v58[1] = &aCcwceffectmana_2;
                 v58[2] = 80;
                 v58[3] = 1;
                 if ( v33[5] < 8 )
                   v49 = v33;
                 else
                   v49 = *v33;
-                CNKBLLogTraceNum::sub_403B00(v58, 40212, aEf_7, v49);
+                CNKBLLogTraceNum::sub_403B00(v58, 40212, L"EffectTemplet EffectName Duplicate : %s", v49);
                 sub_526860(v33);
                 operator delete(v33);
               }
@@ -272540,10 +272480,10 @@ LABEL_67:
               {
                 v55 = v34[12];
                 v95[0] = &CNKBLLogTraceNum::`vftable';
-                v95[1] = &off_182F578;
+                v95[1] = &aCcwceffectmana_2;
                 v96 = 86;
                 v97 = 1;
-                CNKBLLogTraceNum::sub_403B00(v95, 40213, aEf_8, v55);
+                CNKBLLogTraceNum::sub_403B00(v95, 40213, L"EffectTempletIndex Overflow %d", v55);
               }
               v50 = ++v88;
               sub_1239CF0(v85);
@@ -272558,14 +272498,14 @@ LABEL_67:
       else
       {
         v59[0] = &CNKBLLogTraceNum::`vftable';
-        v59[1] = &off_182F578;
+        v59[1] = &aCcwceffectmana_2;
         v59[2] = 52;
         v59[3] = 1;
         if ( *(v28 + 5) < 8u )
           v31 = v28;
         else
           v31 = *v28;
-        CNKBLLogTraceNum::sub_403B00(v59, 40211, aEf_9, v31);
+        CNKBLLogTraceNum::sub_403B00(v59, 40211, L"Effect Templet Script Load Fail : %s", v31);
       }
       LOBYTE(v102) = 0;
       sub_12399B0(v85);
@@ -272761,14 +272701,14 @@ void __userpurge sub_52AB60(int a1@<edx>, int **a2@<ecx>, __m64 a3@<mm0>, __m64 
       if ( sub_124C2D0(v10, v9) == 0 )
       {
         v74[0] = &CNKBLLogTraceNum::`vftable';
-        v74[1] = &off_182F620;
+        v74[1] = &aCcwceffectmana_3;
         v74[2] = 112;
         v74[3] = 1;
         if ( *(v8 + 5) < 8u )
           v11 = v8;
         else
           v11 = *v8;
-        CNKBLLogTraceNum::sub_403B00(v74, 40239, aIn_5, v11);
+        CNKBLLogTraceNum::sub_403B00(v74, 40239, L"Invalid File : %s", v11);
         goto LABEL_128;
       }
       if ( *(v8 + 5) < 8u )
@@ -272785,14 +272725,14 @@ void __userpurge sub_52AB60(int a1@<edx>, int **a2@<ecx>, __m64 a3@<mm0>, __m64 
       if ( (FileAttributesW & 1) == 0 )
         break;
       v75[0] = &CNKBLLogTraceNum::`vftable';
-      v75[1] = &off_182F620;
+      v75[1] = &aCcwceffectmana_3;
       v75[2] = 120;
       v75[3] = 1;
       if ( *(v8 + 5) < 8u )
         v16 = v8;
       else
         v16 = *v8;
-      CNKBLLogTraceNum::sub_403B00(v75, 40240, aNo_5, v16);
+      CNKBLLogTraceNum::sub_403B00(v75, 40240, L"Not CheckOut : %s", v16);
 LABEL_127:
       v6 = v98;
 LABEL_128:
@@ -273205,7 +273145,7 @@ void __usercall CCWCGameFarm::sub_52B520(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@
   v4 = *(a1 + 272);
   if ( v4 != 0 )
   {
-    v5 = sub_112FC50(v4, &off_182F824, nullptr);
+    v5 = sub_112FC50(v4, &aBtnUnioncampEx, nullptr);
     if ( v5 != 0 )
     {
       (*(*v5 + 52))(v5, 0);
@@ -273826,7 +273766,7 @@ char __usercall CCWCGameFarm::sub_52BBB0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m
   }
   v6 = sub_13D6EF6(0x278u);
   if ( v6 != nullptr )
-    v7 = sub_11347C0(v6, a2, a3, &off_182F888, 1);
+    v7 = sub_11347C0(v6, a2, a3, &aDlgUnioncampFa_0, 1);
   else
     v7 = 0;
   v8 = a1[394] == 0;
@@ -273848,7 +273788,7 @@ char __usercall CCWCGameFarm::sub_52BBB0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m
   {
     v13 = sub_13D6EF6(0x278u);
     if ( v13 != nullptr )
-      v14 = sub_11347C0(v13, a2, a3, &off_182F850, 1);
+      v14 = sub_11347C0(v13, a2, a3, &aDlgUnioncampFa, 1);
     else
       v14 = 0;
     a1[394] = v14;
@@ -274465,15 +274405,15 @@ void __thiscall sub_52C430(int this, int a2, int a3)
       else
       {
         v13[0] = &CNKBLLogTraceNum::`vftable';
-        v13[1] = &off_182F9C0;
+        v13[1] = &aCcwcgamefarmCh;
         v13[2] = 188;
         v13[3] = 1;
         v10 = sub_1257C00();
-        v11 = sub_1259110(v10, v16, &off_182F99C, a2);
+        v11 = sub_1259110(v10, v16, &aMyRoomPosition, a2);
         v18 = 1;
         if ( v11[5] >= 8u )
           v11 = *v11;
-        (*v13[0])(v13, 1100058, &off_182F8C8, v11);
+        (*v13[0])(v13, 1100058, &aChangeseedmasc, v11);
         if ( v16[5] >= 8 )
           operator delete(v16[0]);
       }
@@ -274481,15 +274421,15 @@ void __thiscall sub_52C430(int this, int a2, int a3)
     else
     {
       v14[0] = &CNKBLLogTraceNum::`vftable';
-      v14[1] = &off_182F9C0;
+      v14[1] = &aCcwcgamefarmCh;
       v14[2] = 182;
       v15 = 1;
       v8 = sub_1257C00();
-      v9 = sub_1259110(v8, v17, &off_182F99C, a2);
+      v9 = sub_1259110(v8, v17, &aMyRoomPosition, a2);
       v18 = 0;
       if ( v9[5] >= 8u )
         v9 = *v9;
-      (*v14[0])(v14, 1100058, &off_182F930, v9);
+      (*v14[0])(v14, 1100058, &aChangeseedmasc_0, v9);
       if ( v17[5] >= 8 )
         operator delete(v17[0]);
     }
@@ -275305,7 +275245,7 @@ void __thiscall CCWCGameFarm::sub_52CD70(_DWORD *this)
             sub_408170(v10, v7);
             v11 = sub_4076A0(v92, L"INFO_DUNGEON_LIST_LOCK_");
             sub_408170(v11, v7);
-            v12 = sub_4076A0(v76, &off_182FBA4);
+            v12 = sub_4076A0(v76, &aButton_2);
             sub_408170(v12, v7);
             v13 = sub_40A5E0(v83, v112);
             LOBYTE(v117) = 24;
@@ -275391,7 +275331,7 @@ LABEL_92:
               LOBYTE(v117) = 28;
               sub_405F90(v116);
               v35 = sub_13A7290();
-              v29 = sub_13A7D30(v36, v35, v116, &off_182FB18);
+              v29 = sub_13A7D30(v36, v35, v116, &aStDialogUnoinc_0);
               v30 = *(v29 + 20) < 8u;
               LOBYTE(v117) = 32;
               goto LABEL_76;
@@ -275412,7 +275352,7 @@ LABEL_92:
             LOBYTE(v117) = 28;
             sub_405F90(v116);
             v27 = sub_13A7290();
-            v29 = sub_13A7D30(v28, v27, v116, &off_182FB60);
+            v29 = sub_13A7D30(v28, v27, v116, &aStDialogUnoinc_1);
             v30 = *(v29 + 20) < 8u;
             LOBYTE(v117) = 30;
             goto LABEL_76;
@@ -275423,10 +275363,14 @@ LABEL_92:
           {
             v66 = *v22;
             v99[0] = &CNKBLLogTraceNum::`vftable';
-            v99[1] = &off_182FA58;
+            v99[1] = &aCcwcgamefarmUp;
             v99[2] = 326;
             v99[3] = 1;
-            CNKBLLogTraceNum::sub_403B00(v99, 1100058, aUp_11, v66);
+            CNKBLLogTraceNum::sub_403B00(
+              v99,
+              1100058,
+              L"UpdateUnionCampInfoUI pMascotDataTemplet Data NULL [ %d ] ",
+              v66);
             LOBYTE(v117) = 27;
             sub_406F20(v72);
             LOBYTE(v117) = 23;
@@ -275448,7 +275392,7 @@ LABEL_92:
               v40 = *v40;
             sub_4076A0(v70, v40);
             v41 = sub_13A7290();
-            v42 = sub_13A7D30(v114, v41, v114, &off_182FA08);
+            v42 = sub_13A7D30(v114, v41, v114, &aStDialogUnoinc);
             LOBYTE(v117) = 33;
             if ( *(v42 + 20) >= 8u )
               v42 = *v42;
@@ -275789,7 +275733,7 @@ void __usercall CCWCGameFarm::sub_52D900(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@
           if ( v27 != 0 )
           {
             v28 = sub_13A7290();
-            v29 = sub_13A7D30(*ArgList, v28, v97, &off_182FD98, *ArgList);
+            v29 = sub_13A7D30(*ArgList, v28, v97, &aStUnioncampRoo_7, *ArgList);
             v71 = *(v29 + 20) < 8u;
             v101 = 3;
             if ( !v71 )
@@ -275870,7 +275814,7 @@ void __usercall CCWCGameFarm::sub_52D900(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@
             else
               v55 = *v54;
             v56 = sub_13A7290();
-            v58 = sub_13A7D30(v57, v56, v97, &off_182FD50, v55);
+            v58 = sub_13A7D30(v57, v56, v97, &aStUnioncampRoo_6, v55);
             LOBYTE(v101) = 6;
             if ( *(v58 + 20) >= 8u )
               v58 = *v58;
@@ -275896,7 +275840,7 @@ void __usercall CCWCGameFarm::sub_52D900(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@
               if ( sub_126D9C0(v63, 3) )
                 v62 *= 7;
               v64 = sub_13A7290();
-              v66 = sub_13A7D30(v65, v64, v100, &off_182FD10, v62);
+              v66 = sub_13A7D30(v65, v64, v100, &aStUnioncampRoo_5, v62);
               v71 = *(v66 + 20) < 8u;
               v101 = 7;
               if ( !v71 )
@@ -275912,20 +275856,20 @@ void __usercall CCWCGameFarm::sub_52D900(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@
           v33 = v94;
         }
         v67 = v93;
-        v68 = sub_112FC50(*(v93 + 1600), &off_182FCF4, nullptr);
+        v68 = sub_112FC50(*(v93 + 1600), &aButtonSwitch, nullptr);
         if ( v68 != nullptr )
         {
           if ( *(v67 + 1384) == 1 )
           {
             v69 = sub_13A7290();
-            v70 = sub_13A7D30(v100, v69, v100, &off_182FCA8);
+            v70 = sub_13A7D30(v100, v69, v100, &aStDialogUnionc_11);
             v71 = *(v70 + 20) < 8u;
             v101 = 8;
           }
           else
           {
             v72 = sub_13A7290();
-            v70 = sub_13A7D30(v73, v72, v100, &off_182FC58);
+            v70 = sub_13A7D30(v73, v72, v100, &aStDialogUnionc_10);
             v71 = *(v70 + 20) < 8u;
             v101 = 9;
           }
@@ -275969,7 +275913,7 @@ void __usercall CCWCGameFarm::sub_52D900(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@
             if ( v99 < 8 )
               v79 = v98;
             v80 = sub_13A7290();
-            v81 = sub_13A7D30(v96, v80, v96, &off_182FBF0, v79);
+            v81 = sub_13A7D30(v96, v80, v96, &aStUnioncampOwn, v79);
             v71 = *(v81 + 20) < 8u;
             LOBYTE(v101) = 11;
             if ( !v71 )
@@ -284920,7 +284864,7 @@ char __usercall sub_535230@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           if ( v14 == 0 )
           {
             v27 = 3770;
-            v24 = &off_1830420;
+            v24 = &aStarttalkscrip;
 LABEL_21:
             v28 = 1;
             v26 = &off_1830380;
@@ -284968,7 +284912,7 @@ LABEL_19:
         if ( v18 == 0 )
         {
           v27 = 3783;
-          v24 = &off_18303C8;
+          v24 = &aStarttalkscrip_0;
           goto LABEL_21;
         }
         sub_13AF510();
@@ -285029,10 +284973,10 @@ void __usercall sub_535400(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       else
       {
         v10[0] = &CNKBLLogTraceNum::`vftable';
-        v10[1] = &off_1830480;
+        v10[1] = &aCcwcgameunionc;
         v10[2] = 4683;
         v10[3] = 1;
-        CNKBLLogTraceNum::sub_403B00(v10, 1100058, aOp_2);
+        CNKBLLogTraceNum::sub_403B00(v10, 1100058, L"OpenSettingListUI IsRoomMyWorld() == false");
       }
     }
   }
@@ -285130,7 +285074,7 @@ void __thiscall sub_535520(unsigned __int8 *this)
       v9 = sub_112FC50(*(this + 400), L"INFO_DUNGEON_LIST", nullptr);
       if ( v9 != 0 )
         (*(*v9 + 52))(v9, *(this + 1240));
-      v10 = sub_112FC50(*(this + 400), &off_183058C, nullptr);
+      v10 = sub_112FC50(*(this + 400), &aBgInfo, nullptr);
       if ( v10 != 0 )
       {
         (*(*v10 + 52))(v10, *(this + 1240));
@@ -285180,7 +285124,7 @@ void __thiscall sub_535520(unsigned __int8 *this)
           sub_1122730(v17, 0);
         }
       }
-      v19 = sub_112FC50(*(this + 400), &off_182FCF4, nullptr);
+      v19 = sub_112FC50(*(this + 400), &aButtonSwitch, nullptr);
       v20 = v19;
       if ( v19 != nullptr )
       {
@@ -285353,7 +285297,7 @@ LABEL_17:
   }
   else
   {
-    result = sub_112FC50(*(this + 1612), &off_1830610, nullptr);
+    result = sub_112FC50(*(this + 1612), &aBtnRotateRight, nullptr);
     if ( result != 0 && *(result + 334) == 1 )
     {
       *(*(this + 1448) + 172) = *(*(this + 1448) + 172) - 1.5;
@@ -296557,7 +296501,7 @@ void __userpurge sub_53F810(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, float 
                       if ( (*(*v25 + 5632))(v25, 1, v37, &v39) == 1 )
                       {
                         v26 = sub_13A7290();
-                        *&v28 = COERCE_FLOAT(sub_13A7D30(v27, v26, v45, &off_1821BFC));
+                        *&v28 = COERCE_FLOAT(sub_13A7D30(v27, v26, v45, &aStDialogCommon));
                         v13 = *(v28 + 20) < 8u;
                         v50 = 2;
                         if ( !v13 )
@@ -296723,7 +296667,7 @@ void __userpurge sub_53FBA0(__m64 a1@<mm0>, __m64 a2@<mm1>, int ArgList, int a4)
               if ( (*(*v16 + 5648))(v16, 1, v24, &v26) == 1 )
               {
                 v17 = sub_13A7290();
-                v19 = sub_13A7D30(v18, v17, v28, &off_1821BFC);
+                v19 = sub_13A7D30(v18, v17, v28, &aStDialogCommon);
                 v11 = *(v19 + 5) < 8u;
                 v33 = 1;
                 if ( !v11 )
@@ -296822,7 +296766,7 @@ char __stdcall sub_53FE20(int a1)
   v10[2] = 12841;
   v10[3] = 3;
   v5 = sub_1257C00();
-  v6 = sub_1259110(v5, v13, &off_182F99C, v11);
+  v6 = sub_1259110(v5, v13, &aMyRoomPosition, v11);
   v15 = 0;
   if ( v6[5] >= 8u )
     v6 = *v6;
@@ -296897,7 +296841,7 @@ void __userpurge CCWCPVECharacterInfoUI::sub_53FF90(__m64 a1@<mm0>, __m64 a2@<mm
             if ( (*(*v15 + 5720))(v15, 1, v24, &v26) == 1 )
             {
               v16 = sub_13A7290();
-              v18 = sub_13A7D30(v17, v16, v28, &off_1821BFC);
+              v18 = sub_13A7D30(v17, v16, v28, &aStDialogCommon);
               v9 = *(v18 + 5) < 8u;
               v29 = 1;
               if ( !v9 )
@@ -297086,7 +297030,7 @@ LABEL_22:
   if ( (*(*v31 + 5872))(v31, 1, v43, &v48) == 1 )
   {
     v32 = sub_13A7290();
-    *&v34 = COERCE_FLOAT(sub_13A7D30(v33, v32, v50, &off_1821BFC));
+    *&v34 = COERCE_FLOAT(sub_13A7D30(v33, v32, v50, &aStDialogCommon));
     v24 = *(v34 + 20) < 8u;
     v51 = 3;
     if ( !v24 )
@@ -297268,7 +297212,7 @@ LABEL_32:
   if ( (*(*v31 + 5952))(v31, 1, v47, &v53) == 1 )
   {
     v32 = sub_13A7290();
-    v34 = sub_13A7D30(v33, v32, v55, &off_1821BFC);
+    v34 = sub_13A7D30(v33, v32, v55, &aStDialogCommon);
     v35 = *(v34 + 20) < 8u;
     v56 = 3;
     if ( !v35 )
@@ -309703,7 +309647,7 @@ LABEL_28:
   HIDWORD(v31) = 6499;
   v32 = 1;
   v8 = sub_1257C00();
-  v9 = sub_1259110(v8, v34, &off_182F99C, a2);
+  v9 = sub_1259110(v8, v34, &aMyRoomPosition, a2);
   v34[10] = nullptr;
   if ( v9[5] >= 8u )
     v9 = *v9;
@@ -309863,7 +309807,7 @@ LABEL_16:
         v16[2] = 9016;
         v16[3] = 1;
         v5 = sub_1257C00();
-        v6 = sub_1259110(v5, v19, &off_182F99C, *a2);
+        v6 = sub_1259110(v5, v19, &aMyRoomPosition, *a2);
         v19[10] = nullptr;
         if ( v6[5] >= 8u )
           v6 = *v6;
@@ -309936,7 +309880,7 @@ void __thiscall sub_54BAD0(int this, int a2, int a3)
       v14[2] = 11942;
       v14[3] = 1;
       v7 = sub_1257C00();
-      v8 = sub_1259110(v7, v17, &off_182F99C, a2);
+      v8 = sub_1259110(v7, v17, &aMyRoomPosition, a2);
       v17[10] = nullptr;
       if ( v8[5] >= 8u )
         v8 = *v8;
@@ -310033,7 +309977,7 @@ void __thiscall sub_54BC50(int **this, int *a2)
       v42[2] = 13021;
       v42[3] = 1;
       v9 = sub_1257C00();
-      v10 = sub_1259110(v9, v52, &off_182F99C, v7);
+      v10 = sub_1259110(v9, v52, &aMyRoomPosition, v7);
       v54 = 0;
       if ( v10[5] >= 8u )
         v10 = *v10;
@@ -310087,7 +310031,7 @@ LABEL_9:
         v40[2] = 13051;
         v40[3] = 1;
         v18 = sub_1257C00();
-        v19 = sub_1259110(v18, v52, &off_182F99C, v7);
+        v19 = sub_1259110(v18, v52, &aMyRoomPosition, v7);
         v54 = 1;
         if ( v19[5] >= 8u )
           v19 = *v19;
@@ -312390,7 +312334,7 @@ void __userpurge sub_54E8C0(__m64 a1@<mm0>, __m64 a2@<mm1>, void **a3)
       v17 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1110039, aSe_20);
       v6 = sub_13A7290();
-      v7 = sub_13A7D30(v13, v6, v13, &off_1821BFC);
+      v7 = sub_13A7D30(v13, v6, v13, &aStDialogCommon);
       LOBYTE(v18) = 2;
       if ( *(v7 + 5) >= 8u )
         v7 = *v7;
@@ -316152,7 +316096,7 @@ LABEL_10:
         }
         while ( v6 - 4 != v135 );
       }
-      v13 = sub_112FC50(v139[390], &off_182114C, nullptr);
+      v13 = sub_112FC50(v139[390], &aScroll, nullptr);
       v14 = v13;
       if ( v13 != 0 )
       {
@@ -316995,7 +316939,7 @@ void __thiscall sub_554C30(_DWORD *this, int a2)
     v48 = 5899;
     v49 = 1;
     v7 = sub_1257C00();
-    v8 = sub_1259110(v7, v54, &off_182F99C, a2);
+    v8 = sub_1259110(v7, v54, &aMyRoomPosition, a2);
     v55 = 0;
     if ( v8[5] >= 8u )
       v8 = *v8;
@@ -317503,7 +317447,7 @@ void __thiscall sub_555140(int this)
       sub_408170(v10, v29);
       v11 = sub_4076A0(v31, L"INFO_DUNGEON_LIST_LOCK_");
       sub_408170(v11, v9);
-      v12 = sub_4076A0(v49, &off_182FBA4);
+      v12 = sub_4076A0(v49, &aButton_2);
       sub_408170(v12, v9);
       v13 = sub_40A5E0(v66, v93);
       LOBYTE(v99) = 24;
@@ -317765,7 +317709,7 @@ void __userpurge sub_555B10(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, in
         v45 = 6455;
         v46 = 1;
         v17 = sub_1257C00();
-        v18 = sub_1259110(v17, v53, &off_182F99C, v8);
+        v18 = sub_1259110(v17, v53, &aMyRoomPosition, v8);
         v55 = 1;
         if ( v18[5] >= 8u )
           v18 = *v18;
@@ -317869,7 +317813,7 @@ void __userpurge sub_555B10(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, in
       v45 = 6437;
       v46 = 1;
       v10 = sub_1257C00();
-      v11 = sub_1259110(v10, v53, &off_182F99C, v8);
+      v11 = sub_1259110(v10, v53, &aMyRoomPosition, v8);
       v55 = 0;
       if ( v11[5] >= 8u )
         v11 = *v11;
@@ -318811,7 +318755,7 @@ void __usercall sub_556A80(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           sub_40A4B0(v117, 3, 1);
           v106 = v164;
           LOBYTE(v178) = 27;
-          v52 = sub_4076A0(v118, &off_182FBA4);
+          v52 = sub_4076A0(v118, &aButton_2);
           sub_408170(v52, v106);
           v53 = sub_40A5E0(v117, v168);
           v11 = v53[5] < 8;
@@ -319104,7 +319048,7 @@ LABEL_129:
   v161 = &off_1833298;
   v162 = 0x100001D38LL;
   v9 = sub_1257C00();
-  v10 = sub_1259110(v9, v176, &off_182F99C, *(a1 + 1312));
+  v10 = sub_1259110(v9, v176, &aMyRoomPosition, *(a1 + 1312));
   v11 = v10[5] < 8u;
   v178 = 0;
   if ( !v11 )
@@ -319330,7 +319274,7 @@ LABEL_15:
       v5 = v91;
     }
   }
-  v23 = sub_112FC50(v100[393], &off_182114C, nullptr);
+  v23 = sub_112FC50(v100[393], &aScroll, nullptr);
   v24 = v23;
   if ( v23 != 0 )
   {
@@ -319669,7 +319613,7 @@ LABEL_11:
     v31 = 9184;
     v32 = 1;
     v8 = sub_1257C00();
-    v9 = sub_1259110(v8, v36, &off_182F99C, *a3);
+    v9 = sub_1259110(v8, v36, &aMyRoomPosition, *a3);
     v10 = v9[5] < 8u;
     v40 = 0;
     if ( !v10 )
@@ -320487,7 +320431,7 @@ LABEL_38:
     goto LABEL_38;
   }
 LABEL_49:
-  v33 = sub_112FC50(*(v72 + 1600), &off_182FCF4, nullptr);
+  v33 = sub_112FC50(*(v72 + 1600), &aButtonSwitch, nullptr);
   if ( v33 != 0 )
   {
     v34 = sub_10ADFF0();
@@ -324375,7 +324319,7 @@ void __thiscall sub_55E040(int *this)
           v1 = v78;
         }
       }
-      v43 = sub_112FC50(v1[68], &off_182F824, nullptr);
+      v43 = sub_112FC50(v1[68], &aBtnUnioncampEx, nullptr);
       v44 = v43;
       if ( v43 != 0 )
       {
@@ -325208,7 +325152,7 @@ void __userpurge sub_55F560(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, in
   if ( v5 != 0 )
   {
     a1[329] = a4;
-    v6 = sub_112FC50(v5, &off_182114C, nullptr);
+    v6 = sub_112FC50(v5, &aScroll, nullptr);
     if ( v6 != nullptr )
       sub_1145EC0(v6, 0.0);
     v7 = sub_112FC50(a1[393], &off_183472C, nullptr);
@@ -325502,7 +325446,7 @@ char __thiscall sub_55F7D0(int this, int a2)
       v39 = &off_1834A50;
       v40 = 0x100002398LL;
       v16 = sub_1257C00();
-      v17 = sub_1259110(v16, &v41[7], &off_182F99C, *a2);
+      v17 = sub_1259110(v16, &v41[7], &aMyRoomPosition, *a2);
       v18 = v17[5] < 8u;
       v42 = 1;
       if ( !v18 )
@@ -325518,7 +325462,7 @@ char __thiscall sub_55F7D0(int this, int a2)
     v39 = &off_1834A50;
     v40 = 0x10000238ALL;
     v14 = sub_1257C00();
-    v15 = sub_1259110(v14, &v41[7], &off_182F99C, *a2);
+    v15 = sub_1259110(v14, &v41[7], &aMyRoomPosition, *a2);
     v42 = 0;
     if ( v15[5] >= 8u )
       v15 = *v15;
@@ -326281,7 +326225,7 @@ LABEL_14:
     v153[0] = &std::wstringbuf::`vftable';
     v153[15] = 0;
     v153[16] = 0;
-    v113 = &off_1820FAC;
+    v113 = &aGray;
     v112 = v21;
     LOBYTE(v220) = 17;
     v25 = sub_4076A0(v152, L"ROOM_IMAGE_");
@@ -326467,7 +326411,7 @@ LABEL_14:
     v169[16] = 0;
     v113 = v21;
     LOBYTE(v220) = 62;
-    v42 = sub_4076A0(v168, &off_182FBA4);
+    v42 = sub_4076A0(v168, &aButton_2);
     sub_408170(v42, v113);
     v43 = sub_40A5E0(v167, v206);
     LOBYTE(v220) = 63;
@@ -326819,7 +326763,7 @@ LABEL_134:
     sub_405F90(v218);
   }
   v100 = v200;
-  v101 = sub_112FC50(v200[401], &off_1821E04, nullptr);
+  v101 = sub_112FC50(v200[401], &aTextPage, nullptr);
   v102 = v101;
   if ( v101 != 0 )
   {
@@ -330781,7 +330725,7 @@ LABEL_26:
           v21 = sub_13A7290();
           if ( v32 )
           {
-            v10 = sub_13A7D30(v34, v21, v34, &off_1827C68);
+            v10 = sub_13A7D30(v34, v21, v34, &aPrcCashNotEnou);
             v11 = *(v10 + 5) < 8u;
             v39 = 2;
             if ( !v11 )
@@ -331928,7 +331872,7 @@ void __thiscall sub_5682B0(_DWORD *this, int a2, int a3)
       *v19 = 8467;
       v20 = 1;
       v8 = sub_1257C00();
-      v9 = sub_1259110(v8, v21, &off_182F99C, v6);
+      v9 = sub_1259110(v8, v21, &aMyRoomPosition, v6);
       v22 = 0;
       if ( v9[5] >= 8u )
         v9 = *v9;
@@ -338165,7 +338109,7 @@ void __thiscall sub_56FA10(_DWORD *this)
               v43[2] = 7413;
               v43[3] = 1;
               v20 = sub_1257C00();
-              v21 = sub_1259110(v20, v59, &off_182F99C, *v8);
+              v21 = sub_1259110(v20, v59, &aMyRoomPosition, *v8);
               v60 = 4;
               if ( v21[5] >= 8u )
                 v21 = *v21;
@@ -338680,7 +338624,7 @@ LABEL_88:
   v87 = 7989;
   v88 = 1;
   v9 = sub_1257C00();
-  v10 = sub_1259110(v9, v92, &off_182F99C, *(a1 + 1312));
+  v10 = sub_1259110(v9, v92, &aMyRoomPosition, *(a1 + 1312));
   v94 = 0;
   if ( v10[5] >= 8u )
     v10 = *v10;
@@ -340046,7 +339990,7 @@ void __usercall sub_571EF0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v16[2] = 6713;
       v16[3] = 1;
       v7 = sub_1257C00();
-      v8 = sub_1259110(v7, v21, &off_182F99C, v19);
+      v8 = sub_1259110(v7, v21, &aMyRoomPosition, v19);
       v21[10] = nullptr;
       if ( v8[5] >= 8u )
         v8 = *v8;
@@ -341753,10 +341697,10 @@ void __userpurge sub_574580(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3)
     if ( (*(*v8 + 680))(v8, *(v9 + 216), v10, v11) == 1 )
     {
       v17[0] = &CNKBLLogTraceNum::`vftable';
-      v17[1] = &off_1836EE0;
+      v17[1] = &aCcwcgameunionc_1;
       v17[2] = 12872;
       v17[3] = 3;
-      CNKBLLogTraceNum::sub_403B00(v17, 1100034, aSe_63);
+      CNKBLLogTraceNum::sub_403B00(v17, 1100034, L"Sender_NPSD_MY_ROOM_FARM_HARVEST_NOT RelayRoom");
     }
     if ( v14 != nullptr )
     {
@@ -342851,17 +342795,17 @@ int *__userpurge CCWCGameUnionCamp::sub_575AC0@<eax>(
   if ( a62 != 0 )
   {
     v104 = &a63;
-    v84 = sub_4076A0(v110, &off_1836FB0);
+    v84 = sub_4076A0(v110, &aTownuserCreate);
     v103 = sub_407960(v84, &a13);
     v85 = sub_4076A0(v103, L", circleName ");
   }
   else
   {
     v104 = &a13;
-    v85 = sub_4076A0(v110, &off_1836FB0);
+    v85 = sub_4076A0(v110, &aTownuserCreate);
   }
   v86 = sub_407960(v85, v104);
-  v87 = sub_4076A0(v86, asc_1821D04);
+  v87 = sub_4076A0(v86, L"(");
   v88 = sub_408360(v87, v107, v108);
   sub_4076A0(v88, asc_18203F8);
   sub_40A5E0(v109, Src);
@@ -343136,12 +343080,12 @@ LABEL_14:
   {
     v83 = a10;
     LODWORD(v87) = &CNKBLLogTraceNum::`vftable';
-    HIDWORD(v87) = &off_1837050;
+    HIDWORD(v87) = &aCcwcgameunionc_0;
     v88 = 8689;
     v89 = 1;
     if ( a15 < 8 )
       v83 = &a10;
-    CNKBLLogTraceNum::sub_403B00(&v87, 1100058, aCr_4, ArgList, v83);
+    CNKBLLogTraceNum::sub_403B00(&v87, 1100058, L"CreateTownUnitNPC 중복 m_UnitUID : %I64d, %s", ArgList, v83);
     (*(*a1 + 288))(a1, ArgList, HIDWORD(ArgList));
     v91 = -1;
     sub_574B90(&ArgList);
@@ -343284,12 +343228,12 @@ float *__userpurge CCWCGameUnionCamp::sub_576320@<eax>(
   {
     v73 = a10;
     LODWORD(v77) = &CNKBLLogTraceNum::`vftable';
-    HIDWORD(v77) = &off_18370F0;
+    HIDWORD(v77) = &aCcwcgameunionc_2;
     v78 = 8720;
     v79 = 1;
     if ( a15 < 8 )
       v73 = &a10;
-    CNKBLLogTraceNum::sub_403B00(&v77, 1100058, aCr_5, ArgList, v73);
+    CNKBLLogTraceNum::sub_403B00(&v77, 1100058, L"CreateUnitPet 중복 m_UnitUID : %I64d, %s", ArgList, v73);
     (*(*a1 + 288))(a1, ArgList, HIDWORD(ArgList));
     v81 = -1;
     sub_574B90(&ArgList);
@@ -343328,10 +343272,10 @@ void __stdcall sub_576530(int *a1)
     if ( (*(*v3 + 5616))(v3, 1, v5, &v7) == 1 )
     {
       v6[0] = &CNKBLLogTraceNum::`vftable';
-      v6[1] = &off_1837138;
+      v6[1] = &aCcwcgameunionc_3;
       v6[2] = 13092;
       v6[3] = 3;
-      CNKBLLogTraceNum::sub_403B00(v6, 1100053, aSe_5);
+      CNKBLLogTraceNum::sub_403B00(v6, 1100053, L"Sender_NPSD_MY_ROOM_MASCOT_UNIT_POSITION_REQ");
       v4 = sub_7E91D0();
       sub_7ED420(v4, 2700, 1);
     }
@@ -343497,7 +343441,7 @@ void __userpurge sub_576660(__m64 a1@<mm0>, __m64 a2@<mm1>, int *a3)
               v62 = 13120;
               v63 = 1;
               v8 = sub_1257C00();
-              v9 = sub_1259110(v8, &v66, &off_182F99C, v6);
+              v9 = sub_1259110(v8, &v66, &aMyRoomPosition, v6);
               LOBYTE(v69) = 1;
               if ( v9[5] >= 8u )
                 v9 = *v9;
@@ -343618,7 +343562,7 @@ void __userpurge sub_576660(__m64 a1@<mm0>, __m64 a2@<mm1>, int *a3)
           v61 = &off_18373C0;
           v62 = 13187;
           v63 = 3;
-          CNKBLLogTraceNum::sub_403B00(&v60, 1100034, aSe_65);
+          CNKBLLogTraceNum::sub_403B00(&v60, 1100034, L"Sender_NPSD_MY_ROOM_MASCOT_UNIT_POSITION_NOT RelayRoom");
         }
         v36 = v56;
         LOBYTE(v69) = 0;
@@ -345856,7 +345800,7 @@ void __userpurge sub_5790A0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, unsign
         v57[2] = 13212;
         v57[3] = 1;
         v13 = sub_1257C00();
-        v14 = sub_1259110(v13, v72, &off_182F99C, v11);
+        v14 = sub_1259110(v13, v72, &aMyRoomPosition, v11);
         LOBYTE(v73) = 2;
         if ( v14[5] >= 8u )
           v14 = *v14;
@@ -346226,7 +346170,7 @@ void __userpurge sub_579670(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, _D
             v40 = 13389;
             v41 = 1;
             v15 = sub_1257C00();
-            v16 = sub_1259110(v15, v46, &off_182F99C, v14);
+            v16 = sub_1259110(v15, v46, &aMyRoomPosition, v14);
             LOBYTE(v47) = 2;
             if ( v16[5] >= 8u )
               v16 = *v16;
@@ -346549,7 +346493,7 @@ void __userpurge sub_579F40(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, in
             v35 = 7133;
             v36 = 1;
             v19 = sub_1257C00();
-            v20 = sub_1259110(v19, v31, &off_182F99C, v17);
+            v20 = sub_1259110(v19, v31, &aMyRoomPosition, v17);
             v15 = v20[5] < 8u;
             v37 = 1;
             if ( !v15 )
@@ -348345,7 +348289,7 @@ int __thiscall sub_57C270(int *this)
             while ( HIDWORD(v161) != v5[14] );
             v4 = v154;
           }
-          v10 = sub_112FC50(v158[390], &off_182114C, nullptr);
+          v10 = sub_112FC50(v158[390], &aScroll, nullptr);
           v11 = v10;
           if ( v10 != 0 )
           {
@@ -349356,7 +349300,7 @@ void __userpurge sub_57DC30(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a
       if ( v19 )
         sub_54E600(a1);
     }
-    v13 = sub_112FC50(a1[390], &off_182114C, nullptr);
+    v13 = sub_112FC50(a1[390], &aScroll, nullptr);
     if ( v13 != nullptr )
       sub_1145EC0(v13, 0.0);
     v14 = sub_112FC50(a1[390], L"BUTTON_LIST_1", nullptr);
@@ -349425,7 +349369,7 @@ void __userpurge sub_57DDF0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a
         v32[0] = &CNKBLLogTraceNum::`vftable';
         v32[1] = &off_1838738;
         v33 = 0x100001203LL;
-        CNKBLLogTraceNum::sub_403B00(v32, 1100058, aOp_2);
+        CNKBLLogTraceNum::sub_403B00(v32, 1100058, L"OpenSettingListUI IsRoomMyWorld() == false");
         return;
       }
       v8 = *(sub_7E91D0() + 128);
@@ -349562,7 +349506,7 @@ void __userpurge sub_57E090(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int *a
     v31 = 4510;
     v32 = 1;
     v6 = sub_1257C00();
-    v7 = sub_1259110(v6, v38, &off_182F99C, a5);
+    v7 = sub_1259110(v6, v38, &aMyRoomPosition, a5);
     v39 = 0;
     if ( v7[5] >= 8u )
       v7 = *v7;
@@ -349918,7 +349862,7 @@ bool __userpurge CCWCGameUnionCamp::sub_57E320@<al>(
           v158[2] = 957;
           v158[3] = 1;
           v45 = sub_1257C00();
-          v46 = sub_1259110(v45, v161, &off_182F99C, v44);
+          v46 = sub_1259110(v45, v161, &aMyRoomPosition, v44);
           v31 = v46[5] < 8u;
           v183 = 3;
           if ( !v31 )
@@ -371845,7 +371789,7 @@ LABEL_36:
               else
               {
                 v26 = sub_1257C00();
-                v27 = sub_1259110(v26, v63, &off_1824084, 231);
+                v27 = sub_1259110(v26, v63, &aPnetReturnCode, 231);
                 v66 = 1;
                 if ( *(v27 + 20) < 8u )
                   v28 = v27;
@@ -373039,7 +372983,7 @@ int __usercall sub_596DF0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v6 = sub_13D6EF6(0x278u);
   if ( v6 != nullptr )
-    v7 = sub_11347C0(v6, a2, a3, &off_1839A40, 1);
+    v7 = sub_11347C0(v6, a2, a3, &aDlgExchangeSho_1, 1);
   else
     v7 = 0;
   *a1 = v7;
@@ -373056,7 +373000,7 @@ int __usercall sub_596DF0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v10 = sub_13D6EF6(0x278u);
   if ( v10 != nullptr )
-    v11 = sub_11347C0(v10, a2, a3, &off_1839A08, 1);
+    v11 = sub_11347C0(v10, a2, a3, &aDlgExchangeSho, 1);
   else
     v11 = 0;
   a1[1] = v11;
@@ -373073,7 +373017,7 @@ int __usercall sub_596DF0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v14 = sub_13D6EF6(0x278u);
   if ( v14 != nullptr )
-    v15 = sub_11347C0(v14, a2, a3, &off_18399D4, 1);
+    v15 = sub_11347C0(v14, a2, a3, &aDlgExchangeSho_0, 1);
   else
     v15 = 0;
   a1[2] = v15;
@@ -373090,7 +373034,7 @@ int __usercall sub_596DF0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v18 = sub_13D6EF6(0x278u);
   if ( v18 != nullptr )
-    v19 = sub_11347C0(v18, a2, a3, &off_1839990, 1);
+    v19 = sub_11347C0(v18, a2, a3, &aDlgExchangeSho_2, 1);
   else
     v19 = 0;
   a1[3] = v19;
@@ -373107,7 +373051,7 @@ int __usercall sub_596DF0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v22 = sub_13D6EF6(0x278u);
   if ( v22 != nullptr )
-    v23 = sub_11347C0(v22, a2, a3, &off_1839950, 1);
+    v23 = sub_11347C0(v22, a2, a3, &aDlgExchangeSho_3, 1);
   else
     v23 = 0;
   a1[4] = v23;
@@ -373124,7 +373068,7 @@ int __usercall sub_596DF0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v26 = sub_13D6EF6(0x278u);
   if ( v26 != nullptr )
-    v27 = sub_11347C0(v26, a2, a3, &off_18398F8, 1);
+    v27 = sub_11347C0(v26, a2, a3, &aDlgExchangeSho_4, 1);
   else
     v27 = 0;
   a1[5] = v27;
@@ -373141,7 +373085,7 @@ int __usercall sub_596DF0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v30 = sub_13D6EF6(0x278u);
   if ( v30 != nullptr )
-    v31 = sub_11347C0(v30, a2, a3, &off_18398A0, 1);
+    v31 = sub_11347C0(v30, a2, a3, &aDlgExchangeSho_5, 1);
   else
     v31 = 0;
   a1[6] = v31;
@@ -373765,7 +373709,7 @@ void __usercall sub_5979F0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       sub_7ED420(v8, 2583, 1);
     }
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_1839B08;
+    v10[1] = &aCcwcexchangesh_3;
     v10[2] = 1292;
     v10[3] = 3;
     CNKBLLogTraceNum::sub_403B00(v10, 120005, &Read);
@@ -373825,7 +373769,7 @@ char __usercall sub_597AD0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         sub_7ED420(v10, 2585, 1);
       }
       v13[0] = &CNKBLLogTraceNum::`vftable';
-      v13[1] = &off_1839B78;
+      v13[1] = &aCcwcexchangesh_2;
       v13[2] = 1398;
       v13[3] = 3;
       LOBYTE(v5) = CNKBLLogTraceNum::sub_403B00(v13, 120007, &Read);
@@ -374509,7 +374453,7 @@ void __usercall sub_598710(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             sub_7ED420(v21, 2589, 1);
           }
           v25[0] = &CNKBLLogTraceNum::`vftable';
-          v25[1] = &off_1839C00;
+          v25[1] = &aCcwcexchangesh_1;
           v25[2] = 1542;
           v25[3] = 3;
           CNKBLLogTraceNum::sub_403B00(v25, 120011, &Read);
@@ -374744,7 +374688,7 @@ void __usercall sub_598B60(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             sub_7ED420(v16, 2587, 1);
           }
           v21[0] = &CNKBLLogTraceNum::`vftable';
-          v21[1] = &off_1839CA8;
+          v21[1] = &aCcwcexchangesh_0;
           v21[2] = 1476;
           v21[3] = 3;
           CNKBLLogTraceNum::sub_403B00(v21, 120009, &Read);
@@ -374752,7 +374696,7 @@ void __usercall sub_598B60(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         else
         {
           v9 = sub_13A7290();
-          v10 = sub_13A7D30(&v25[13], v9, &v25[13], &off_1821BD0);
+          v10 = sub_13A7D30(&v25[13], v9, &v25[13], &aStClientString_153);
           v25[23] = nullptr;
           if ( *(v10 + 5) >= 8u )
             v10 = *v10;
@@ -375881,7 +375825,7 @@ void __thiscall sub_59A240(int *this)
     v90 = v95 + 1;
     v14 = sub_4076A0(v67, &off_181FF64);
     sub_408170(v14, v46);
-    v15 = sub_4076A0(v49, &off_1839D28);
+    v15 = sub_4076A0(v49, &aBtnCancel);
     sub_408170(v15, v13);
     v16 = sub_40A5E0(v66, v98);
     LOBYTE(v102) = 18;
@@ -376175,7 +376119,7 @@ void __thiscall sub_59ACD0(int *this)
       sub_1122730(v4, 1);
     }
   }
-  v5 = sub_112FC50(*(this + 1), &off_1821E04, nullptr);
+  v5 = sub_112FC50(*(this + 1), &aTextPage, nullptr);
   v6 = v5;
   if ( v5 != nullptr )
   {
@@ -376661,7 +376605,7 @@ void __thiscall sub_59B390(int *this)
     v93 = v98 + 1;
     v14 = sub_4076A0(v70, &off_181FF64);
     sub_408170(v14, v49);
-    v15 = sub_4076A0(v52, &off_1839D60);
+    v15 = sub_4076A0(v52, &aBtnReceive);
     sub_408170(v15, v13);
     v16 = sub_40A5E0(v69, v102);
     LOBYTE(v106) = 18;
@@ -377406,7 +377350,7 @@ void __usercall sub_59C9E0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
               sub_7ED420(v19, 2591, 1);
             }
             v21[0] = &CNKBLLogTraceNum::`vftable';
-            v21[1] = &off_1839E20;
+            v21[1] = &aCcwcexchangesh;
             v21[2] = 1634;
             v21[3] = 3;
             CNKBLLogTraceNum::sub_403B00(v21, 120013, &Read);
@@ -377899,10 +377843,10 @@ void __usercall sub_59D240(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         v35 = -1;
         sub_405F90(v34);
       }
-      v12 = sub_112FC50(*a1, &off_1839F34, nullptr);
+      v12 = sub_112FC50(*a1, &aBg2, nullptr);
       if ( v12 != 0 )
         (*(*v12 + 52))(v12, 1);
-      v13 = sub_112FC50(*a1, &off_1839F28, nullptr);
+      v13 = sub_112FC50(*a1, &aBg3, nullptr);
       if ( v13 != 0 )
         (*(*v13 + 52))(v13, 0);
       v32 = v29;
@@ -377936,10 +377880,10 @@ void __usercall sub_59D240(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         v35 = -1;
         sub_405F90(v33);
       }
-      v21 = sub_112FC50(*a1, &off_1839F34, nullptr);
+      v21 = sub_112FC50(*a1, &aBg2, nullptr);
       if ( v21 != 0 )
         (*(*v21 + 52))(v21, 0);
-      v22 = sub_112FC50(*a1, &off_1839F28, nullptr);
+      v22 = sub_112FC50(*a1, &aBg3, nullptr);
       if ( v22 != 0 )
         (*(*v22 + 52))(v22, 1);
       v31 = 3;
@@ -380030,12 +379974,12 @@ char __userpurge sub_59F970@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
   if ( sub_1237F90(v5, a2, a3, ArgList, v30, 0, nullptr, 0) == 0 )
   {
     v26 = &CNKBLLogTraceNum::`vftable';
-    v27 = &off_183A4D8;
+    v27 = &aCcwcflowpreven;
     v28 = 335;
     v29 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v26, 100000, aS_30, v6);
+    CNKBLLogTraceNum::sub_403B00(&v26, 100000, L"%s load fail", v6);
   }
-  if ( sub_123C600(v30, &off_183A4A0) != 1 )
+  if ( sub_123C600(v30, &aMVecflowpreven) != 1 )
     goto LABEL_33;
   ArgList = 1;
   if ( sub_1239C90(v30, 1) != 1 )
@@ -380178,10 +380122,10 @@ void __thiscall sub_59FC50(float *this, int a2)
   v5 = (60 * a2);
   v4[0] = &CNKBLLogTraceNum::`vftable';
   *(this + 6) = v5;
-  v4[1] = &off_183A560;
+  v4[1] = &aCcwcflowpreven_0;
   v4[2] = 631;
   v4[3] = 2;
-  CNKBLLogTraceNum::sub_403B00(v4, 80045, aPr_1, v5);
+  CNKBLLogTraceNum::sub_403B00(v4, 80045, L"Prevent Total Play Time [%f]", v5);
   if ( a2 >= 60 )
     sub_59FBC0(this, 1);
 }
@@ -380414,7 +380358,7 @@ void __userpurge sub_5A0150(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, float 
     v7 = *(a1 + 8);
     if ( v7 != 0 )
     {
-      v8 = sub_112FC50(v7, &off_183A658, nullptr);
+      v8 = sub_112FC50(v7, &aHudGamePlayTim, nullptr);
       sub_112C1A0(*(a1 + 8), 1);
       if ( v8 != nullptr && sub_40D5A0(v8, 0) != 0 )
       {
@@ -381157,7 +381101,7 @@ int __usercall sub_5A0AF0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v12 = sub_13D6EF6(0x278u);
   if ( v12 != nullptr )
-    v13 = sub_11347C0(v12, a2, a3, &off_183A75C, 1);
+    v13 = sub_11347C0(v12, a2, a3, &aDlgGachaShopCh, 1);
   else
     v13 = 0;
   a1[28] = v13;
@@ -381166,13 +381110,13 @@ int __usercall sub_5A0AF0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   {
     v15 = sub_13D6EF6(0x278u);
     if ( v15 != nullptr )
-      v16 = sub_11347C0(v15, a2, a3, &off_183A72C, 1);
+      v16 = sub_11347C0(v15, a2, a3, &aDlgGachaShopIt, 1);
     else
       v16 = 0;
     a1[27] = v16;
     v17 = sub_13D6EF6(0x278u);
     if ( v17 != nullptr )
-      a1[29] = sub_11347C0(v17, a2, a3, &off_183A6E8, 1);
+      a1[29] = sub_11347C0(v17, a2, a3, &aDlgGachaShopCh_0, 1);
     else
       a1[29] = 0;
   }
@@ -381180,14 +381124,14 @@ int __usercall sub_5A0AF0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   {
     v18 = sub_13D6EF6(0x278u);
     if ( v18 != nullptr )
-      v19 = sub_11347C0(v18, a2, a3, &off_183A6BC, 1);
+      v19 = sub_11347C0(v18, a2, a3, &aDlgGachaShopLu, 1);
     else
       v19 = 0;
     a1[27] = v19;
   }
   v20 = sub_13D6EF6(0x278u);
   if ( v20 != nullptr )
-    result = sub_11347C0(v20, a2, a3, &off_183A690, 1);
+    result = sub_11347C0(v20, a2, a3, &aDlgGachaResult, 1);
   else
     result = 0;
   a1[30] = result;
@@ -381379,15 +381323,15 @@ void __thiscall sub_5A0EA0(int this)
   {
     if ( *(this + 160) == 1 )
     {
-      sub_11257F0(v15, &off_183A7F0, 0);
-      sub_111F500(v16, &off_183A7D0);
-      sub_111F550(v16, &off_183A7F0);
+      sub_11257F0(v15, &aBtnZoomin, 0);
+      sub_111F500(v16, &aBtnZoominOver);
+      sub_111F550(v16, &aBtnZoomin);
     }
     else
     {
-      sub_11257F0(v15, &off_183A7B8, 0);
-      sub_111F500(v16, &off_183A794);
-      sub_111F550(v16, &off_183A7B8);
+      sub_11257F0(v15, &aBtnZoomout, 0);
+      sub_111F500(v16, &aBtnZoomoutOver);
+      sub_111F550(v16, &aBtnZoomout);
     }
   }
 }
@@ -381975,7 +381919,7 @@ LABEL_15:
   }
 LABEL_16:
   v8 = sub_112FC50(*(this + 108), &off_1830640, nullptr);
-  result = sub_112FC50(*(this + 108), &off_1830610, nullptr);
+  result = sub_112FC50(*(this + 108), &aBtnRotateRight, nullptr);
   if ( v8 != 0 && *(v8 + 334) == 1 )
   {
     v9 = *(this + 132);
@@ -382396,10 +382340,10 @@ unsigned __int8 __userpurge sub_5A2080@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 
   if ( v6 == nullptr )
   {
     v39 = 3487;
-    v27 = &off_183A910;
+    v27 = &aNoShoptempletS;
 LABEL_3:
     v40 = 1;
-    v38 = COERCE_FLOAT(&off_183A8B8);
+    v38 = COERCE_FLOAT(&aCcwcgachamanag);
     v37 = &CNKBLLogTraceNum::`vftable';
     return CNKBLLogTraceNum::sub_403B00(&v37, 30190, v27);
   }
@@ -382408,17 +382352,17 @@ LABEL_3:
   if ( v34 == 0.0 )
   {
     v37 = &CNKBLLogTraceNum::`vftable';
-    v38 = COERCE_FLOAT(&off_183A8B8);
+    v38 = COERCE_FLOAT(&aCcwcgachamanag);
     v39 = 3494;
     v40 = 1;
-    return CNKBLLogTraceNum::sub_403B00(&v37, 30190, aNo_7);
+    return CNKBLLogTraceNum::sub_403B00(&v37, 30190, L"No GachaBox ItemTemplet!");
   }
   v9 = sub_7E91D0();
   v10 = sub_7E7E70(v9);
   if ( v10 == nullptr )
   {
     v39 = 3501;
-    v27 = &off_183A854;
+    v27 = &aMyUnitdataIsNu;
     goto LABEL_3;
   }
   v30 = -1;
@@ -382427,7 +382371,7 @@ LABEL_3:
   if ( sub_792360(v11, *ArgList, &v30, &v35, a4, 1, 0.0) == 0 )
   {
     v12 = sub_13A7290();
-    v14 = sub_13A7D30(v13, v12, v36, &off_1821BD0);
+    v14 = sub_13A7D30(v13, v12, v36, &aStClientString_153);
     v41 = 0;
 LABEL_10:
     if ( *(v14 + 5) >= 8u )
@@ -382460,10 +382404,10 @@ LABEL_13:
     *&v39 = 0.0;
     *&v40 = 0.0;
     v16 = sub_118B020();
-    return sub_118CC00(v16, &off_183A838, 0, SLODWORD(v38), v39, v40, 10, 0);
+    return sub_118CC00(v16, &aItemFailOgg, 0, SLODWORD(v38), v39, v40, 10, 0);
   }
   v29[0] = &CNKBLLogTraceNum::`vftable';
-  v29[1] = &off_183A8B8;
+  v29[1] = &aCcwcgachamanag;
   v29[2] = 3528;
   v29[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v29, 30190, &Read);
@@ -382817,7 +382761,7 @@ void __thiscall sub_5A28E0(int this)
   v2 = *(this + 108);
   if ( v2 != 0 )
   {
-    v3 = sub_112FC50(v2, &off_183A950, nullptr);
+    v3 = sub_112FC50(v2, &aBgBanner, nullptr);
     v4 = *(*v3 + 52);
     if ( *(this + 124) != 0 )
     {
@@ -382966,11 +382910,11 @@ void __usercall sub_5A2AF0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         sub_B503F0(v12, a2, a3, v13, 0, 1, 0);
         *(*(a1 + 132) + 248) = 0;
         *(*(a1 + 132) + 488) = 1;
-        v14 = sub_11691B0(*(*(a1 + 132) + 384), &off_183A964);
+        v14 = sub_11691B0(*(*(a1 + 132) + 384), &aAstandTown);
         v33 = 0.0;
         v15 = *(*(a1 + 132) + 384);
         if ( v14 == 1 )
-          sub_116C330(v15, &off_183A964, 1, v33);
+          sub_116C330(v15, &aAstandTown, 1, v33);
         else
           sub_116C330(v15, &off_1834F3C, 1, v33);
         sub_1164670(*(*(a1 + 132) + 384), 0);
@@ -383127,12 +383071,12 @@ char __usercall sub_5A2EA0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         if ( v5 == 1 )
         {
           *ArgList = &CNKBLLogTraceNum::`vftable';
-          v19 = &off_183A980;
+          v19 = &aCcwcgachamanag_0;
           v20 = 3197;
           v21 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1040036, &Read);
           v9 = sub_13A7290();
-          v11 = sub_13A7D30(v10, v9, v23, &off_1821BFC);
+          v11 = sub_13A7D30(v10, v9, v23, &aStDialogCommon);
           v12 = *(v11 + 5) < 8u;
           v24 = 0;
           if ( !v12 )
@@ -383372,8 +383316,8 @@ void __usercall sub_5A31E0(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v9 = (*(*v8 + 16))(v8, a1[21], 0, 0);
   v10 = a1[27];
   v44 = v9;
-  v11 = sub_112FC50(v10, &off_183AA04, nullptr);
-  v12 = sub_112FC50(a1[27], &off_183A9E4, nullptr);
+  v11 = sub_112FC50(v10, &aBtnMyItemKey, nullptr);
+  v12 = sub_112FC50(a1[27], &aBtnMyItemBox, nullptr);
   v45 = v12;
   if ( v11 != 0 )
   {
@@ -383615,7 +383559,7 @@ void __fastcall sub_5A37E0(int a1, int a2)
     case 0:
       sub_407500(Src, a2, &off_1834F3C, 6u);
       if ( v4 == 100005 || v4 == 100012 || v4 == 100013 || v4 == 100021 )
-        sub_407500(Src, v7, &off_183A964, 0xBu);
+        sub_407500(Src, v7, &aAstandTown, 0xBu);
       break;
     case 1:
       sub_407500(Src, a2, &off_183AB00, 4u);
@@ -383965,7 +383909,7 @@ void __userpurge CCWCGachaManager::sub_5A40C0(
       if ( (*(*v21 + 6424))(v21, 1, v28, v29) == 1 )
       {
         v22 = sub_13A7290();
-        v24 = sub_13A7D30(v23, v22, &v31, &off_1821BFC);
+        v24 = sub_13A7D30(v23, v22, &v31, &aStDialogCommon);
         LOBYTE(v35) = 3;
         if ( *(v24 + 5) >= 8u )
           v24 = *v24;
@@ -383979,7 +383923,7 @@ void __userpurge CCWCGachaManager::sub_5A40C0(
         v32[1] = &off_183AB70;
         v33 = 3469;
         v34 = 3;
-        CNKBLLogTraceNum::sub_403B00(v32, 30189, aNp_8);
+        CNKBLLogTraceNum::sub_403B00(v32, 30189, L"NPSD_CHN_WEB_ARGUMENT_REQ");
         v26 = sub_7E91D0();
         sub_7ED420(v26, 2801, 1);
       }
@@ -384998,9 +384942,9 @@ void __usercall sub_5A4AE0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v11 = v211;
       v101 = v211;
       LOBYTE(v233) = 33;
-      v12 = sub_4076A0(v170, &off_183AD00);
+      v12 = sub_4076A0(v170, &aBtnSlotDescIte_0);
       sub_408170(v12, v101);
-      v13 = sub_4076A0(v188, &off_183ACD0);
+      v13 = sub_4076A0(v188, &aBtnSlotDescIte);
       sub_408170(v13, v11);
       v14 = sub_40A5E0(v169, v224);
       LOBYTE(v233) = 34;
@@ -385283,9 +385227,9 @@ void __usercall sub_5A4AE0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         LOBYTE(v233) = 48;
         sub_40A4B0(v115, 3, 1);
         LOBYTE(v233) = 49;
-        v48 = sub_4076A0(v113, &off_183AD00);
+        v48 = sub_4076A0(v113, &aBtnSlotDescIte_0);
         sub_408170(v48, v42);
-        v49 = sub_4076A0(v116, &off_183ACD0);
+        v49 = sub_4076A0(v116, &aBtnSlotDescIte);
         sub_408170(v49, v42);
         v50 = sub_40A5E0(v112, v230);
         LOBYTE(v233) = 50;
@@ -385353,14 +385297,14 @@ void __usercall sub_5A4AE0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             {
               (*(*v51 + 52))(v51, 1);
               sub_1122730(v51, 0);
-              sub_1128190(v51, &off_183AC0C);
+              sub_1128190(v51, &aDlgCoinPng);
               sub_11257F0(v51, &off_1828AB0, 0);
             }
             if ( v53 != 0 )
             {
               (*(*v53 + 52))(v53, 1);
               sub_1122730(v53, 0);
-              sub_1128190(v53, &off_183AC0C);
+              sub_1128190(v53, &aDlgCoinPng);
               sub_11257F0(v53, &off_1828A98, 0);
             }
           }
@@ -385553,10 +385497,10 @@ LABEL_184:
           goto LABEL_185;
         }
         v220 = &CNKBLLogTraceNum::`vftable';
-        v221 = &off_183AC28;
+        v221 = &aCcwcgachamanag_1;
         v222 = 1458;
         v223 = 1;
-        CNKBLLogTraceNum::sub_403B00(&v220, 40062, aGa);
+        CNKBLLogTraceNum::sub_403B00(&v220, 40062, L"GachaItemTemplet Is NULL !!");
         LOBYTE(v233) = 48;
         sub_406F20(v115);
         LOBYTE(v233) = 45;
@@ -387341,9 +387285,9 @@ void __usercall sub_5A8730(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
                       v36 = &off_183AFF8;
                       v37 = 3358;
                       v38 = 3;
-                      CNKBLLogTraceNum::sub_403B00(ArgList, 1040036, aNp_2);
+                      CNKBLLogTraceNum::sub_403B00(ArgList, 1040036, L"NPSD_GACHA_SHOP_BUY_ITEM_REQ");
                       v23 = sub_13A7290();
-                      v24 = sub_13A7D30(v34, v23, v34, &off_1821BFC);
+                      v24 = sub_13A7D30(v34, v23, v34, &aStDialogCommon);
                       v16 = *(v24 + 5) < 8u;
                       LOBYTE(v39) = 3;
                       if ( !v16 )
@@ -390672,7 +390616,7 @@ char __userpurge sub_5AC7F0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
   if ( sub_126D9C0(v6, 2) && *a4 == 272 )
   {
     v7 = sub_1257C00();
-    v8 = sub_1259110(v7, v66, &off_1824084, *a4);
+    v8 = sub_1259110(v7, v66, &aPnetReturnCode, *a4);
     v69 = 0;
     if ( *(v8 + 20) < 8u )
       v9 = v8;
@@ -393661,7 +393605,7 @@ void __usercall sub_5AFDC0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           v32 = *(a1 + 1648);
           v42 = 2;
           v15 = sub_408170(v34, v14);
-          v16 = sub_4076A0(v15, asc_18236D4);
+          v16 = sub_4076A0(v15, L"/");
           sub_408170(v16, v32);
           v17 = sub_40A5E0(v33, v41);
           LOBYTE(v42) = 3;
@@ -403590,7 +403534,7 @@ char __thiscall CCWCGameDefence::sub_5BACD0(int this, int a2)
     v17 = *(this + 1644) - 1;
     v29 = 7;
     v10 = sub_408170(v19, v9);
-    v11 = sub_4076A0(v10, asc_18236D4);
+    v11 = sub_4076A0(v10, L"/");
     sub_408170(v11, v17);
     v12 = sub_40A5E0(v18, v27);
     v13 = v12[5] < 8;
@@ -405744,7 +405688,7 @@ void __thiscall sub_5BD850(int this)
         v33 = *(*(this + 1056) + 406);
         v41 = 0;
         v6 = sub_408170(v35, v5);
-        v7 = sub_4076A0(v6, asc_18236D4);
+        v7 = sub_4076A0(v6, L"/");
         sub_408170(v7, v33);
         v8 = sub_40A5E0(v34, v39);
         LOBYTE(v41) = 1;
@@ -405769,7 +405713,7 @@ void __thiscall sub_5BD850(int this)
         v33 = *(*(this + 1056) + 407);
         v41 = 2;
         v11 = sub_408170(v35, v10);
-        v12 = sub_4076A0(v11, asc_18236D4);
+        v12 = sub_4076A0(v11, L"/");
         sub_408170(v12, v33);
         v13 = sub_40A5E0(v34, v39);
         LOBYTE(v41) = 3;
@@ -405938,7 +405882,7 @@ void __thiscall sub_5BDC80(int this)
     v42 = *(*(this + 1056) + 406);
     v50 = 0;
     v6 = sub_408170(v44, v5);
-    v7 = sub_4076A0(v6, asc_18236D4);
+    v7 = sub_4076A0(v6, L"/");
     sub_408170(v7, v42);
     v8 = sub_40A5E0(v43, v48);
     LOBYTE(v50) = 1;
@@ -405965,7 +405909,7 @@ void __thiscall sub_5BDC80(int this)
     v42 = *(*(this + 1056) + 407);
     v50 = 2;
     v13 = sub_408170(v44, v12);
-    v14 = sub_4076A0(v13, asc_18236D4);
+    v14 = sub_4076A0(v13, L"/");
     sub_408170(v14, v42);
     v15 = sub_40A5E0(v43, v48);
     LOBYTE(v50) = 3;
@@ -406631,7 +406575,7 @@ void __usercall sub_5BEA90(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         v37 = *(*(a1 + 1056) + 406);
         v73 = 0;
         v9 = sub_408170(v43, v8);
-        v10 = sub_4076A0(v9, asc_18236D4);
+        v10 = sub_4076A0(v9, L"/");
         sub_408170(v10, v37);
         v11 = sub_40A5E0(v42, v71);
         v12 = v11[5] < 8;
@@ -406654,7 +406598,7 @@ void __usercall sub_5BEA90(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         v39 = *(*(a1 + 1056) + 407);
         v73 = 2;
         v15 = sub_408170(v43, v14);
-        v16 = sub_4076A0(v15, asc_18236D4);
+        v16 = sub_4076A0(v15, L"/");
         sub_408170(v16, v39);
         v17 = sub_40A5E0(v42, v71);
         v12 = v17[5] < 8;
@@ -408157,7 +408101,7 @@ void __usercall CCWCGameMyRoom::sub_5C06B0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a
             if ( v26 != 0 )
             {
               v27 = sub_13A7290();
-              v28 = sub_13A7D30(v105, v27, v105, &off_182FD98, *ArgList);
+              v28 = sub_13A7D30(v105, v27, v105, &aStUnioncampRoo_7, *ArgList);
               v69 = *(v28 + 20) < 8u;
               v109 = 3;
               if ( !v69 )
@@ -408295,7 +408239,7 @@ LABEL_54:
               if ( sub_126D9C0(v61, 3) )
                 v60 *= 7;
               v62 = sub_13A7290();
-              v64 = sub_13A7D30(v63, v62, v105, &off_182FD10, v60);
+              v64 = sub_13A7D30(v63, v62, v105, &aStUnioncampRoo_5, v60);
               v69 = *(v64 + 20) < 8u;
               v109 = 7;
               if ( !v69 )
@@ -408306,20 +408250,20 @@ LABEL_54:
             }
           }
           v65 = v95;
-          v66 = sub_112FC50(*(v95 + 1600), &off_182FCF4, nullptr);
+          v66 = sub_112FC50(*(v95 + 1600), &aButtonSwitch, nullptr);
           if ( v66 != nullptr )
           {
             if ( *(v65 + 1384) == 1 )
             {
               v67 = sub_13A7290();
-              v68 = sub_13A7D30(v105, v67, v105, &off_182FCA8);
+              v68 = sub_13A7D30(v105, v67, v105, &aStDialogUnionc_11);
               v69 = *(v68 + 20) < 8u;
               v109 = 8;
             }
             else
             {
               v70 = sub_13A7290();
-              v68 = sub_13A7D30(v71, v70, v105, &off_182FC58);
+              v68 = sub_13A7D30(v71, v70, v105, &aStDialogUnionc_10);
               v69 = *(v68 + 20) < 8u;
               v109 = 9;
             }
@@ -408362,7 +408306,7 @@ LABEL_54:
                 if ( v104 < 8 )
                   v78 = v103;
                 v79 = sub_13A7290();
-                v81 = sub_13A7D30(v80, v79, v102, &off_182FBF0, v78);
+                v81 = sub_13A7D30(v80, v79, v102, &aStUnioncampOwn, v78);
                 LOBYTE(v109) = 11;
                 if ( *(v81 + 20) >= 8u )
                   v81 = *v81;
@@ -408635,7 +408579,7 @@ void __thiscall CCWCGameMyRoom::sub_5C0DF0(_DWORD *this)
                 sub_408170(v13, v10 + 1);
                 v14 = sub_4076A0(v103, L"INFO_DUNGEON_LIST_LOCK_");
                 sub_408170(v14, v10 + 1);
-                v15 = sub_4076A0(v101, &off_182FBA4);
+                v15 = sub_4076A0(v101, &aButton_2);
                 sub_408170(v15, v10 + 1);
                 v16 = sub_40A5E0(v98, v163);
                 v17 = v16[5] < 8;
@@ -414152,10 +414096,16 @@ char __thiscall sub_5C69A0(_BYTE *this, int a2)
     if ( (*(*v5 + 576))(v5, 1, v7, &v9) == 1 )
     {
       v8[0] = &CNKBLLogTraceNum::`vftable';
-      v8[1] = &off_183DFA0;
+      v8[1] = &aCcwcgamepvpRec;
       v8[2] = 5262;
       v8[3] = 3;
-      CNKBLLogTraceNum::sub_403B00(v8, 30188, aNp_34, *ArgList, v9, v11);
+      CNKBLLogTraceNum::sub_403B00(
+        v8,
+        30188,
+        L"NPSD_PVP_GAME_ROUND_FINISH_REQ send OK : Counter[%u/%u/%u]",
+        *ArgList,
+        v9,
+        v11);
     }
   }
   return 1;
@@ -415328,10 +415278,16 @@ LABEL_7:
               goto LABEL_7;
             }
             v83[0] = &CNKBLLogTraceNum::`vftable';
-            v83[1] = &off_183E0EC;
+            v83[1] = &aCcwcgamepvpKey;
             v83[2] = 844;
             v84 = 1;
-            CNKBLLogTraceNum::sub_403B00(v83, 30182, aRe_8, v23, v24, v27);
+            CNKBLLogTraceNum::sub_403B00(
+              v83,
+              30182,
+              L"Rematch Request : Unit is NULL Observer[%p] Blue[%p], Red[%p]",
+              v23,
+              v24,
+              v27);
             return false;
           }
         }
@@ -428271,7 +428227,7 @@ void __usercall sub_5D65D0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           v236[16] = 0;
           v233 = ++v185;
           v255 = 37;
-          v187 = sub_4076A0(v235, &off_1821D28);
+          v187 = sub_4076A0(v235, &aBtnItem);
           sub_408170(v187, v233);
           v188 = sub_40A5E0(v234, v250);
           v34 = v188[5] < 8;
@@ -428319,7 +428275,7 @@ void __usercall sub_5D65D0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             sub_40A4B0(v234, 3, 1);
             v233 = 1;
             v255 = 39;
-            v196 = sub_4076A0(v235, &off_1821D28);
+            v196 = sub_4076A0(v235, &aBtnItem);
             sub_408170(v196, v233);
             v197 = sub_40A5E0(v234, v250);
             v34 = v197[5] < 8;
@@ -435592,7 +435548,7 @@ void __usercall sub_5E0F10(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         v30 = *(a1 + 1632);
         v40 = 2;
         v17 = sub_408170(v32, v16);
-        v18 = sub_4076A0(v17, asc_18236D4);
+        v18 = sub_4076A0(v17, L"/");
         sub_408170(v18, v30);
         v19 = sub_40A5E0(v31, v38);
         v13 = v19[5] < 8;
@@ -436980,7 +436936,7 @@ char __userpurge sub_5E2710@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3)
           v21 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1040085, &Read);
           v9 = sub_13A7290();
-          v11 = sub_13A7D30(v10, v9, v23, &off_1821BFC);
+          v11 = sub_13A7D30(v10, v9, v23, &aStDialogCommon);
           v12 = *(v11 + 5) < 8u;
           v24 = 0;
           if ( !v12 )
@@ -438729,7 +438685,7 @@ LABEL_130:
   v179 = *(v168[37] + 4 * v170 - 4);
   v172 = sub_4076A0(v183, off_183FADC);
   v173 = sub_408170(v172, v171);
-  v174 = sub_4076A0(v173, asc_18236D4);
+  v174 = sub_4076A0(v173, L"/");
   v175 = sub_408170(v174, v179);
   sub_4076A0(v175, L"] #CX");
   v176 = sub_D2E450();
@@ -442414,10 +442370,10 @@ void __userpurge sub_5E8A40(int **a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int 
         v10 = sub_D7FF70();
         v11 = *(*v8 + 248);
         ArgList[0] = v10[800];
-        v11(v8, *ArgList, v9, &off_182EAB0, 0);
+        v11(v8, *ArgList, v9, &aBtWind, 0);
       }
       v12 = sub_13A7290();
-      v14 = sub_13A7D30(v13, v12, v72, &off_182EA78);
+      v14 = sub_13A7D30(v13, v12, v72, &aStGlobalBuffUp);
       v78 = 0;
       if ( *(v14 + 20) >= 8u )
         v14 = *v14;
@@ -448889,10 +448845,10 @@ char __thiscall sub_5EF6C0(int *this, _DWORD *a2, unsigned int *a3)
     || (*(**(this + 1) + 76))(*(this + 1)) == 0 )
   {
     v29 = &CNKBLLogTraceNum::`vftable';
-    v30[0] = &off_183FED0;
+    v30[0] = &aCcwcmonsteraiM;
     v30[1] = 1316;
     v30[2] = 1;
-    CNKBLLogTraceNum::sub_403B00(&v29, 10720, aM_12);
+    CNKBLLogTraceNum::sub_403B00(&v29, 10720, L"m_pMasterNPC FAIL");
     return 0;
   }
   v6 = sub_13AF510();
@@ -450426,7 +450382,7 @@ void *__usercall sub_5F10B0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v34 = sub_13D6EF6(0x278u);
   if ( v34 != nullptr )
-    v35 = sub_11347C0(v34, a2, a3, &off_1840060, 0);
+    v35 = sub_11347C0(v34, a2, a3, &aDlgUnioncampEx_3, 0);
   else
     v35 = 0;
   a1[9] = v35;
@@ -450443,7 +450399,7 @@ void *__usercall sub_5F10B0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v38 = sub_13D6EF6(0x278u);
   if ( v38 != nullptr )
-    v39 = sub_11347C0(v38, a2, a3, &off_1840018, 0);
+    v39 = sub_11347C0(v38, a2, a3, &aDlgUnioncampEx_2, 0);
   else
     v39 = 0;
   a1[10] = v39;
@@ -450460,7 +450416,7 @@ void *__usercall sub_5F10B0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v42 = sub_13D6EF6(0x278u);
   if ( v42 != nullptr )
-    v43 = sub_11347C0(v42, a2, a3, &off_183FFD8, 0);
+    v43 = sub_11347C0(v42, a2, a3, &aDlgUnioncampEx_1, 0);
   else
     v43 = 0;
   a1[11] = v43;
@@ -450477,7 +450433,7 @@ void *__usercall sub_5F10B0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v46 = sub_13D6EF6(0x278u);
   if ( v46 != nullptr )
-    v47 = sub_11347C0(v46, a2, a3, &off_183FF90, 0);
+    v47 = sub_11347C0(v46, a2, a3, &aDlgUnioncampEx_0, 0);
   else
     v47 = 0;
   a1[1] = v47;
@@ -450495,7 +450451,7 @@ void *__usercall sub_5F10B0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   result = sub_13D6EF6(0x278u);
   if ( result != nullptr )
   {
-    result = sub_11347C0(result, a2, a3, &off_183FF38, 0);
+    result = sub_11347C0(result, a2, a3, &aDlgUnioncampEx, 0);
     a1[2] = result;
   }
   else
@@ -451247,7 +451203,7 @@ char __userpurge sub_5F2040@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, char a3)
     if ( result == 1 )
     {
       v7 = sub_13A7290();
-      v9 = sub_13A7D30(v8, v7, v16, &off_1821BFC);
+      v9 = sub_13A7D30(v8, v7, v16, &aStDialogCommon);
       v17 = 0;
       if ( *(v9 + 5) >= 8u )
         v9 = *v9;
@@ -451411,7 +451367,7 @@ LABEL_20:
                   if ( (*(*v38 + 5832))(v38, 1, v63, &v68) == 1 )
                   {
                     v39 = sub_13A7290();
-                    v41 = sub_13A7D30(v40, v39, v71, &off_1821BFC);
+                    v41 = sub_13A7D30(v40, v39, v71, &aStDialogCommon);
                     v73 = 4;
                     if ( *(v41 + 5) >= 8u )
                       v41 = *v41;
@@ -451593,7 +451549,7 @@ void __userpurge sub_5F25D0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
         if ( (*(*v12 + 5808))(v12, 1, v25, v27) == 1 )
         {
           v13 = sub_13A7290();
-          v15 = sub_13A7D30(v14, v13, v34, &off_1821BFC);
+          v15 = sub_13A7D30(v14, v13, v34, &aStDialogCommon);
           v16 = *(v15 + 5) < 8u;
           v35 = 1;
           if ( !v16 )
@@ -451842,7 +451798,7 @@ void __usercall sub_5F2A30(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             if ( (*(*v18 + 5856))(v18, 1, v26, &v29) == 1 )
             {
               v19 = sub_13A7290();
-              v21 = sub_13A7D30(v20, v19, v30, &off_1821BFC);
+              v21 = sub_13A7D30(v20, v19, v30, &aStDialogCommon);
               v12 = *(v21 + 5) < 8u;
               v31 = 1;
               if ( !v12 )
@@ -452813,7 +452769,7 @@ void __thiscall sub_5F32D0(int *this)
             }
             while ( LODWORD(v228) != *(v223 + 4) );
           }
-          *&v226 = COERCE_FLOAT(sub_112FC50(v225[3], &off_182114C, nullptr));
+          *&v226 = COERCE_FLOAT(sub_112FC50(v225[3], &aScroll, nullptr));
           if ( *&v226 == 0.0 )
           {
             v41 = v246;
@@ -453346,7 +453302,7 @@ LABEL_7:
         if ( (*(*v10 + 5776))(v10, 1, v20, v21) == 1 )
         {
           v11 = sub_13A7290();
-          v13 = sub_13A7D30(v12, v11, &v32, &off_1821BFC);
+          v13 = sub_13A7D30(v12, v11, &v32, &aStDialogCommon);
           LOBYTE(v35) = 5;
           if ( *(v13 + 5) >= 8u )
             v13 = *v13;
@@ -455622,7 +455578,7 @@ LABEL_114:
           *(&v180 + 1) = (v172 - 10000.0) / 10000.0 * v174[78];
           *(&v180 + 1) = *(&v180 + 1) / 100.0;
           v107 = sub_13A7290();
-          v109 = sub_13A7D30(v108, v107, v175, &off_182DA84);
+          v109 = sub_13A7D30(v108, v107, v175, &aStDialogQuestR_0);
           v71 = v109[5] < 8u;
           LOBYTE(v181) = 27;
           v110 = v71 ? v109 : *v109;
@@ -461887,7 +461843,7 @@ void __thiscall sub_5FFC50(int *this)
             v25 = v199;
             v26 = v198;
           }
-          v38 = sub_112FC50(v206[4], &off_182114C, nullptr);
+          v38 = sub_112FC50(v206[4], &aScroll, nullptr);
           v39 = v38;
           if ( v38 != nullptr )
           {
@@ -472433,7 +472389,7 @@ void __userpurge sub_60C740(__m64 a1@<mm0>, __m64 a2@<mm1>, int **a3)
             v55 = 1500;
             v56 = 1;
             v24 = sub_1257C00();
-            v25 = sub_1259110(v24, &v62[6] + 4, &off_182F99C, v22);
+            v25 = sub_1259110(v24, &v62[6] + 4, &aMyRoomPosition, v22);
             LOBYTE(v68) = 3;
             if ( v25[5] >= 8u )
               v25 = *v25;
@@ -473188,7 +473144,7 @@ char __userpurge sub_60D8B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3, int a4,
       v43 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1100058, aNp_3);
       v30 = sub_13A7290();
-      v32 = sub_13A7D30(v31, v30, v48, &off_1821BFC);
+      v32 = sub_13A7D30(v31, v30, v48, &aStDialogCommon);
       LOBYTE(v55) = 4;
       if ( *(v32 + 5) >= 8u )
         v32 = *v32;
@@ -473832,7 +473788,7 @@ LABEL_11:
               v46 = 3;
               CNKBLLogTraceNum::sub_403B00(ArgList, 1040081, &Read);
               v27 = sub_13A7290();
-              v29 = sub_13A7D30(v28, v27, v40, &off_1821BFC);
+              v29 = sub_13A7D30(v28, v27, v40, &aStDialogCommon);
               v47 = 4;
               if ( *(v29 + 5) >= 8u )
                 v29 = *v29;
@@ -477211,7 +477167,7 @@ void __userpurge sub_611B20(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3, int a4, int 
         if ( (*(*v15 + 4400))(v15, 1, v23, &a3) == 1 )
         {
           v16 = sub_13A7290();
-          v18 = sub_13A7D30(v17, v16, v25, &off_1821BFC);
+          v18 = sub_13A7D30(v17, v16, v25, &aStDialogCommon);
           v26 = 1;
           if ( *(v18 + 5) >= 8u )
             v18 = *v18;
@@ -477374,7 +477330,7 @@ void __userpurge sub_611E40(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
         if ( (*(*v17 + 4448))(v17, 1, v25, &a4) == 1 )
         {
           v18 = sub_13A7290();
-          v20 = sub_13A7D30(v19, v18, v27, &off_1821BFC);
+          v20 = sub_13A7D30(v19, v18, v27, &aStDialogCommon);
           v28 = 1;
           if ( *(v20 + 5) >= 8u )
             v20 = *v20;
@@ -477532,7 +477488,7 @@ char __userpurge sub_612140@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3)
       if ( v4 == 1 )
       {
         v9 = sub_13A7290();
-        v11 = sub_13A7D30(v10, v9, v19, &off_1821BFC);
+        v11 = sub_13A7D30(v10, v9, v19, &aStDialogCommon);
         v20 = 0;
         if ( *(v11 + 5) >= 8u )
           v11 = *v11;
@@ -477591,7 +477547,7 @@ char __userpurge sub_6122C0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3)
     if ( result == 1 )
     {
       v7 = sub_13A7290();
-      v9 = sub_13A7D30(v8, v7, v16, &off_1821BFC);
+      v9 = sub_13A7D30(v8, v7, v16, &aStDialogCommon);
       v17 = 0;
       if ( *(v9 + 5) >= 8u )
         v9 = *v9;
@@ -477968,7 +477924,7 @@ LABEL_18:
     if ( (*(*v24 + 4424))(v24, 1, v32, &a3) == 1 )
     {
       v25 = sub_13A7290();
-      v27 = sub_13A7D30(v26, v25, v33, &off_1821BFC);
+      v27 = sub_13A7D30(v26, v25, v33, &aStDialogCommon);
       LOBYTE(v37) = 2;
       if ( *(v27 + 5) >= 8u )
         v27 = *v27;
@@ -479940,10 +479896,10 @@ void __stdcall sub_614940(int a1, _DWORD *a2, int a3)
     {
       sub_11207E0(a1, L"HQ_ICON_OVER.png");
       sub_11206E0(a1, &off_18432EC);
-      sub_1128190(a1, &off_1820FB8);
-      sub_1120330(a1, &off_1820FB8);
-      sub_1120460(a1, &off_1820FB8);
-      sub_11205A0(a1, &off_1820FB8);
+      sub_1128190(a1, &aIconEmptyPng);
+      sub_1120330(a1, &aIconEmptyPng);
+      sub_1120460(a1, &aIconEmptyPng);
+      sub_11205A0(a1, &aIconEmptyPng);
       sub_111F640(a1, &Read);
       sub_111F6F0(a1, &Read);
       sub_111F7A0(a1, &Read);
@@ -480942,7 +480898,7 @@ void __userpurge sub_615E60(
       if ( (*(*v17 + 4384))(v17, 1, v25, &a3) == 1 )
       {
         v18 = sub_13A7290();
-        v20 = sub_13A7D30(v19, v18, v26, &off_1821BFC);
+        v20 = sub_13A7D30(v19, v18, v26, &aStDialogCommon);
         LOBYTE(v30) = 2;
         if ( *(v20 + 5) >= 8u )
           v20 = *v20;
@@ -484276,7 +484232,7 @@ int __thiscall sub_619020(int this)
   if ( result != 0 && *(result + 204) != 0 )
   {
     v3 = sub_112FC50(*this, &off_1830640, nullptr);
-    result = sub_112FC50(*this, &off_1830610, nullptr);
+    result = sub_112FC50(*this, &aBtnRotateRight, nullptr);
     if ( v3 != 0 && *(v3 + 334) == 1 )
     {
       *(*(this + 40) + 172) = *(*(this + 40) + 172) + 1.5;
@@ -493374,7 +493330,7 @@ void __thiscall sub_6216B0(_DWORD *this)
       v1 = v52;
       ++v53;
     }
-    v10 = sub_112FC50(v52[1], &off_1821E04, nullptr);
+    v10 = sub_112FC50(v52[1], &aTextPage, nullptr);
     v11 = v10;
     if ( v10 != 0 )
     {
@@ -494814,7 +494770,7 @@ void __usercall sub_622E90(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
               v113 = 0;
               v157 = 29;
               v147 = v36 + 1;
-              v43 = sub_4076A0(v110, &off_1821D28);
+              v43 = sub_4076A0(v110, &aBtnItem);
               sub_408170(v43, v36 + 1);
               v44 = sub_40A5E0(v107, v149);
               v26 = v44[5] < 8;
@@ -494941,7 +494897,7 @@ LABEL_87:
               v133 = 0;
               v157 = 42;
               v147 = v36 + 1;
-              v60 = sub_4076A0(v122, &off_1821D28);
+              v60 = sub_4076A0(v122, &aBtnItem);
               sub_408170(v60, v36 + 1);
               v61 = sub_40A5E0(v119, v149);
               v26 = v61[5] < 8;
@@ -497083,7 +497039,7 @@ LABEL_20:
                 v98 = sub_4076A0(v415, v96);
                 v99 = sub_4076A0(v98, &OutputString);
                 v100 = sub_408170(v99, v391);
-                v101 = sub_4076A0(v100, asc_18236D4);
+                v101 = sub_4076A0(v100, L"/");
                 sub_408170(v101, v402);
                 LOBYTE(v459) = 25;
                 if ( v457 >= 8 )
@@ -497439,7 +497395,7 @@ LABEL_562:
                 sub_1122730(v350, v351);
               }
               v352 = sub_112FC50(*v338, &off_1830640, nullptr);
-              v353 = sub_112FC50(*v338, &off_1830610, nullptr);
+              v353 = sub_112FC50(*v338, &aBtnRotateRight, nullptr);
               v354 = v353;
               if ( v352 != 0 && v353 != 0 )
               {
@@ -504420,7 +504376,7 @@ void __thiscall sub_62DFB0(int this, __int16 a2)
       v7[2] = 898;
       v7[3] = 3;
       v4 = sub_1257C00();
-      v5 = sub_1259110(v4, v12, &off_1825778, v9);
+      v5 = sub_1259110(v4, v12, &aSkillId, v9);
       v12[10] = nullptr;
       if ( v5[5] >= 8u )
         v5 = *v5;
@@ -504899,7 +504855,7 @@ void __usercall sub_62E640(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           while ( v18 < ((v35 - v16) / 92) );
         }
       }
-      v36 = sub_112FC50(*v65, &off_18210D4, nullptr);
+      v36 = sub_112FC50(*v65, &aBtnOkay, nullptr);
       if ( v36 != 0 )
       {
         v37 = v5[54];
@@ -513185,7 +513141,7 @@ int __thiscall sub_637A50(int *this, int a2)
 
   if ( !sub_E41890(a2) )
     return 0;
-  v3 = sub_112FC50(*(this + 8), &off_1821DE8, nullptr);
+  v3 = sub_112FC50(*(this + 8), &aVisualSlot, nullptr);
   if ( v3 == 0 )
     return 0;
   v4 = 16;
@@ -514358,7 +514314,7 @@ int __thiscall sub_638A50(int *this, int a2)
 
   v2 = 0;
   v3 = sub_1257C00();
-  v4 = sub_1259110(v3, v13, &off_1821DC8, a2);
+  v4 = sub_1259110(v3, v13, &aEquipPosition, a2);
   v5 = *(v4 + 20) < 8u;
   v20 = 0;
   if ( v5 )
@@ -514551,7 +514507,7 @@ LABEL_30:
           v53 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1040144, &Read);
           v32 = sub_13A7290();
-          v34 = sub_13A7D30(v33, v32, v47, &off_1821BFC);
+          v34 = sub_13A7D30(v33, v32, v47, &aStDialogCommon);
           v14 = *(v34 + 5) < 8u;
           LOBYTE(v56) = 7;
           if ( !v14 )
@@ -516589,7 +516545,7 @@ int __thiscall sub_63B610(_DWORD *this, int a2)
   v15[16] = 0;
   v25 = 7;
   v4 = sub_1257C00();
-  v5 = sub_1259110(v4, v23, &off_1821DC8, a2);
+  v5 = sub_1259110(v4, v23, &aEquipPosition, a2);
   LOBYTE(v25) = 8;
   if ( *(v5 + 5) >= 8u )
     v5 = *v5;
@@ -516698,7 +516654,7 @@ int __thiscall sub_63B850(_DWORD *this, int a2)
   v15[16] = 0;
   v25 = 7;
   v4 = sub_1257C00();
-  v5 = sub_1259110(v4, v23, &off_1821DC8, a2);
+  v5 = sub_1259110(v4, v23, &aEquipPosition, a2);
   LOBYTE(v25) = 8;
   if ( *(v5 + 5) >= 8u )
     v5 = *v5;
@@ -517243,7 +517199,7 @@ void __thiscall sub_63BC10(int *this)
                   sub_40A4B0(v92, 3, 1);
                   LOBYTE(v137) = 24;
                   v49 = sub_1257C00();
-                  v50 = sub_1259110(v49, v130, &off_1825778, v1);
+                  v50 = sub_1259110(v49, v130, &aSkillId, v1);
                   LOBYTE(v137) = 25;
                   if ( *(v50 + 5) >= 8u )
                     v50 = *v50;
@@ -518113,7 +518069,7 @@ int __thiscall sub_63D4C0(_DWORD *this, int *a2)
       v35 = 0;
       v56 = 8;
       v10 = sub_1257C00();
-      v11 = sub_1259110(v10, v51, &off_1821DC8, v4);
+      v11 = sub_1259110(v10, v51, &aEquipPosition, v4);
       LOBYTE(v56) = 9;
       if ( *(v11 + 5) >= 8u )
         v11 = *v11;
@@ -520287,7 +520243,7 @@ LABEL_85:
       else
       {
         v27 = sub_13A7290();
-        v28 = sub_13A7D30(v106, v27, v106, &off_1821BD0);
+        v28 = sub_13A7D30(v106, v27, v106, &aStClientString_153);
         v29 = v28[5] < 8u;
         v107 = 0;
         if ( !v29 )
@@ -520760,7 +520716,7 @@ void __usercall sub_640650(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       else
         (*(*v32 + 52))(v32, 0);
     }
-    v34 = sub_112FC50(*(a1 + 36), &off_182109C, nullptr);
+    v34 = sub_112FC50(*(a1 + 36), &aBtnSkin, nullptr);
     if ( v34 != 0 )
       sub_1122730(v34, 1);
     v35 = sub_112FC50(*(a1 + 36), &off_1845814, nullptr);
@@ -521802,11 +521758,11 @@ char __usercall CCWCPVECharacterInfoUI::sub_6420D0@<al>(int a1@<ecx>, __m64 a2@<
   v57 = sub_126E670();
   if ( sub_126EB90(v57, 769, 1) == 0 )
   {
-    v58 = sub_112FC50(*(a1 + 32), &off_1821A9C, nullptr);
+    v58 = sub_112FC50(*(a1 + 32), &aEpAvatarOnePie, nullptr);
     if ( v58 != 0 )
     {
       (*(*v58 + 52))(v58, 0);
-      sub_112D380(*(a1 + 32), &off_1821A9C);
+      sub_112D380(*(a1 + 32), &aEpAvatarOnePie);
     }
     v59 = sub_112FC50(*(a1 + 32), &off_1845BC8, nullptr);
     if ( v59 != 0 )
@@ -521995,7 +521951,7 @@ void __fastcall sub_6427B0(int a1, int a2, int a3, char a4)
     LOWORD(v6) = 0;
     if ( a4 == 1 )
     {
-      sub_407500(&v6, a2, &off_1845E9C, 0x17u);
+      sub_407500(&v6, a2, &aDlgBossGaugeHp, 0x17u);
       sub_40EA10(a3, v6, v7, v8, v9, v10, v11, v12, v13);
       *(a3 + 204) = 1;
     }
@@ -522017,7 +521973,7 @@ void __fastcall sub_6427B0(int a1, int a2, int a3, char a4)
       {
         case 0:
           v13 = 1;
-          sub_408A00(&v6, &off_1845E74);
+          sub_408A00(&v6, &aDlgBossGaugeHp_0);
           goto LABEL_14;
         case 1:
           v13 = 1;
@@ -522042,7 +521998,7 @@ void __fastcall sub_6427B0(int a1, int a2, int a3, char a4)
     else
     {
       v13 = 1;
-      sub_408A00(&v6, &off_1845E9C);
+      sub_408A00(&v6, &aDlgBossGaugeHp);
 LABEL_14:
       sub_40EA10(a3, v6, v7, v8, v9, v10, v11, v12, v13);
     }
@@ -522119,7 +522075,7 @@ char __userpurge sub_6428F0@<al>(
     {
       v45 = 1;
       if ( v10 != nullptr )
-        v11 = sub_11347C0(v10, a2, a3, &off_1845F2C, 0);
+        v11 = sub_11347C0(v10, a2, a3, &aDlgSubBossGage, 0);
       else
         v11 = 0;
     }
@@ -522127,7 +522083,7 @@ char __userpurge sub_6428F0@<al>(
     {
       v45 = 0;
       if ( v10 != nullptr )
-        v11 = sub_11347C0(v10, a2, a3, &off_1845F58, 0);
+        v11 = sub_11347C0(v10, a2, a3, &aDlgBossGageLua, 0);
       else
         v11 = 0;
     }
@@ -522135,7 +522091,7 @@ char __userpurge sub_6428F0@<al>(
     v45 = -1;
     v12 = sub_11361F0();
     sub_1137860(v12, *(a1 + 4), 0);
-    v13 = sub_112FC50(*(a1 + 4), &off_1845F18, nullptr);
+    v13 = sub_112FC50(*(a1 + 4), &aBossName, nullptr);
     if ( v13 != 0 )
     {
       v14 = *(v13 + 604) - *(v13 + 600);
@@ -522184,7 +522140,7 @@ char __userpurge sub_6428F0@<al>(
       v25 = (*(*v23 + 20))(v23, 2, *(*(v24 + 4) + 28), 0);
       if ( v25 != 0 )
       {
-        v26 = sub_112FC50(*(a1 + 4), &off_1845EEC, nullptr);
+        v26 = sub_112FC50(*(a1 + 4), &aArmorType, nullptr);
         v27 = v26;
         if ( v26 != nullptr && sub_40D570(v26, 0) != 0 )
         {
@@ -522323,7 +522279,7 @@ void __userpurge sub_642C30(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, float 
   v6 = *(a1 + 16);
   v7 = *(a1 + 4);
   v57 = v6;
-  v60 = COERCE_FLOAT(sub_112FC50(v7, &off_1845FE8, nullptr));
+  v60 = COERCE_FLOAT(sub_112FC50(v7, &aBossGauge, nullptr));
   if ( v60 != 0.0 )
   {
     v58 = *((*(**(a1 + 8) + 68))(*(a1 + 8)) + 20);
@@ -522380,7 +522336,7 @@ LABEL_12:
           {
             v52 = 1;
             v60 = COERCE_FLOAT(&v45);
-            sub_408A00(&v45, &off_1845E9C);
+            sub_408A00(&v45, &aDlgBossGaugeHp);
 LABEL_25:
             sub_40EA10(v16, v45, v46, v47, v48, v49, v50, v51, v52);
           }
@@ -522391,7 +522347,7 @@ LABEL_25:
               case 0:
                 v52 = 1;
                 v60 = COERCE_FLOAT(&v45);
-                sub_408A00(&v45, &off_1845E74);
+                sub_408A00(&v45, &aDlgBossGaugeHp_0);
                 goto LABEL_25;
               case 1:
                 v52 = 1;
@@ -522443,7 +522399,7 @@ LABEL_25:
     goto LABEL_12;
   }
 LABEL_29:
-  v60 = COERCE_FLOAT(sub_112FC50(*(a1 + 4), &off_1845FC4, nullptr));
+  v60 = COERCE_FLOAT(sub_112FC50(*(a1 + 4), &aSuperArmorLeve, nullptr));
   if ( v60 != 0.0 )
   {
     v21 = *((*(**(a1 + 8) + 64))(*(a1 + 8)) + 28);
@@ -522488,7 +522444,7 @@ LABEL_29:
   }
   if ( v6 == *(a1 + 16) && v6 != -1 )
     goto LABEL_55;
-  v28 = sub_112FC50(*(a1 + 4), &off_1845F18, nullptr);
+  v28 = sub_112FC50(*(a1 + 4), &aBossName, nullptr);
   if ( v28 == nullptr )
     goto LABEL_55;
   v29 = sub_40D5A0(v28, 1);
@@ -522529,7 +522485,7 @@ LABEL_55:
     v34 = sub_10C1040();
     sub_112C1A0(*(a1 + 4), *(v34 + 956));
   }
-  v35 = sub_112FC50(*(a1 + 4), &off_1845F7C, nullptr);
+  v35 = sub_112FC50(*(a1 + 4), &aBossGaugeHidde, nullptr);
   v36 = v35;
   if ( v35 != nullptr )
   {
@@ -523533,7 +523489,7 @@ char __usercall sub_643DD0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v6 = sub_13D6EF6(0x278u);
   if ( v6 != nullptr )
-    v7 = sub_11347C0(v6, a2, a3, &off_1846000, 0);
+    v7 = sub_11347C0(v6, a2, a3, &aDlgChannelSele, 0);
   else
     v7 = 0;
   *(a1 + 44) = v7;
@@ -524658,7 +524614,7 @@ char __usercall sub_644D10@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     if ( (*(*v4 + 128))(v4, 1, v11, &v17) == 1 )
     {
       *ArgList = &CNKBLLogTraceNum::`vftable';
-      v13 = &off_1846060;
+      v13 = &aCcwcchannelman_7;
       v14 = 115;
       v15 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1000000, &Read);
@@ -524722,7 +524678,7 @@ char __userpurge sub_644E60@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
   if ( (*(*v22 + 960))(v22, 1, v18, v19) == 1 )
   {
     v20[0] = &CNKBLLogTraceNum::`vftable';
-    v20[1] = &off_1846138;
+    v20[1] = &aCcwcchannelman_6;
     v20[2] = 364;
     v20[3] = 3;
     v9 = sub_1257C00();
@@ -524735,7 +524691,7 @@ char __userpurge sub_644E60@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
       v10 = *v10;
     if ( v12[5] >= 8u )
       v12 = *v12;
-    (*v20[0])(v20, 1000002, &off_18460F0, v12, v10);
+    (*v20[0])(v20, 1000002, &aPrevtownSEnter, v12, v10);
     if ( v27 >= 8 )
       operator delete(v26[0]);
     v27 = 7;
@@ -524832,7 +524788,7 @@ LABEL_7:
   if ( (*(*v11 + 3976))(v11, 1, v19, &v20) == 1 )
   {
     *ArgList = &CNKBLLogTraceNum::`vftable';
-    v24 = &off_1846198;
+    v24 = &aCcwcchannelman_5;
     v25 = 541;
     v26 = 3;
     CNKBLLogTraceNum::sub_403B00(ArgList, 1001244, &Read);
@@ -524997,7 +524953,7 @@ char __usercall sub_6453B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
           if ( **(sub_7EA2D0(v6, 0) + 1160) == 1 )
           {
             v7 = sub_13A7290();
-            v9 = sub_13A7D30(v8, v7, v44, &off_1846350);
+            v9 = sub_13A7D30(v8, v7, v44, &aPrcChannelChan_2);
             v10 = *(v9 + 5) < 8u;
             v46 = 0;
             if ( !v10 )
@@ -525016,7 +524972,7 @@ LABEL_8:
   if ( *(sub_9BCCD0() + 152) == 1 )
   {
     v13 = sub_13A7290();
-    v14 = sub_13A7D30(v44, v13, v44, &off_1846308);
+    v14 = sub_13A7D30(v44, v13, v44, &aPrcChannelChan_1);
     v46 = 1;
     if ( *(v14 + 5) >= 8u )
       v14 = *v14;
@@ -525031,7 +524987,7 @@ LABEL_8:
   if ( sub_9BB640(v16) == 1 )
   {
     v17 = sub_13A7290();
-    v19 = sub_13A7D30(v18, v17, v44, &off_18462C8);
+    v19 = sub_13A7D30(v18, v17, v44, &aPrcChannelChan_0);
     v46 = 2;
     if ( *(v19 + 5) >= 8u )
       v19 = *v19;
@@ -525049,7 +525005,7 @@ LABEL_8:
     if ( sub_C78230(v22, 10) == 1 || (v23 = sub_C749D0(), sub_C78280(v23, 10) == 1) )
     {
       v24 = sub_13A7290();
-      v26 = sub_13A7D30(v25, v24, v44, &off_1846278);
+      v26 = sub_13A7D30(v25, v24, v44, &aPrcChannelChan);
       v46 = 3;
       if ( *(v26 + 5) >= 8u )
         v26 = *v26;
@@ -525070,7 +525026,7 @@ LABEL_19:
     if ( (*(**(v29 + 196) + 4))(*(v29 + 196), 0) == 1 )
     {
       v30 = sub_13A7290();
-      v9 = sub_13A7D30(v31, v30, v44, &off_18462C8);
+      v9 = sub_13A7D30(v31, v30, v44, &aPrcChannelChan_0);
       v10 = *(v9 + 5) < 8u;
       v46 = 4;
       if ( !v10 )
@@ -525086,7 +525042,7 @@ LABEL_19:
   if ( v34 == nullptr || sub_643DB0(v34) != 1 )
     return 1;
   v35 = sub_13A7290();
-  v36 = sub_13A7D30(v43, v35, v43, &off_18462C8);
+  v36 = sub_13A7D30(v43, v35, v43, &aPrcChannelChan_0);
   v10 = *(v36 + 5) < 8u;
   v46 = 5;
   if ( !v10 )
@@ -525425,10 +525381,10 @@ char __usercall sub_645B10@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   if ( (*(*v9 + 4624))(v9, 1, v18, &v21) == 1 )
   {
     v19[0] = &CNKBLLogTraceNum::`vftable';
-    v19[1] = &off_1846398;
+    v19[1] = &aCcwcchannelman_3;
     v19[2] = 143;
     v19[3] = 3;
-    CNKBLLogTraceNum::sub_403B00(v19, 1090029, aSe_36);
+    CNKBLLogTraceNum::sub_403B00(v19, 1090029, L"Sender_NPSD_CHANNEL_LIST_IN_TOWN_REQ");
     v10 = sub_7E91D0();
     sub_7ED420(v10, 2576, 1);
     v11 = sub_13A7290();
@@ -525638,7 +525594,7 @@ char __usercall sub_645F50@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   {
 LABEL_5:
     v6 = sub_13A7290();
-    v8 = sub_13A7D30(v7, v6, v23, &off_18464A0);
+    v8 = sub_13A7D30(v7, v6, v23, &aPrcInvalidChan);
     v9 = *(v8 + 5) < 8u;
     v25 = 1;
     if ( !v9 )
@@ -525664,7 +525620,7 @@ LABEL_5:
     v13 = sub_7E5950(v12, a2, a3);
     sub_7324C0(v13, v14, v15, 0);
     v18 = sub_13A7290();
-    v19 = sub_13A7D30(v24, v18, v24, &off_184647C);
+    v19 = sub_13A7D30(v24, v18, v24, &aPrcChannelFull);
     v9 = *(v19 + 5) < 8u;
     v25 = 0;
     if ( !v9 )
@@ -526031,7 +525987,7 @@ volatile signed __int32 *__usercall sub_646490@<eax>(int a1@<ecx>, __m64 a2@<mm0
       v10 = sub_112FC50(*(a1 + 44), v17, nullptr);
       if ( v10 != 0 )
         (*(*v10 + 52))(v10, 0);
-      v11 = sub_112FC50(*(a1 + 44), &off_1846544, nullptr);
+      v11 = sub_112FC50(*(a1 + 44), &aField1, nullptr);
       if ( v11 != 0 )
         (*(*v11 + 52))(v11, 0);
       sub_421630(&v17, L"CHANNEL_BUFF_ICON_%d", v8);
@@ -526548,7 +526504,7 @@ char __userpurge sub_646DC0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
           {
             v17 = *(v12 + 4);
             *ArgList = &CNKBLLogTraceNum::`vftable';
-            v79 = COERCE_FLOAT(&off_18466D8);
+            v79 = COERCE_FLOAT(&aCcwcchannelman_4);
             v80 = 396;
             v81 = 1;
             v18 = *(v17 + 28);
@@ -526558,7 +526514,7 @@ char __userpurge sub_646DC0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
             v88 = 0;
             if ( !v21 )
               v20 = *v20;
-            (**ArgList)(ArgList, 140007, &off_1846680, v20);
+            (**ArgList)(ArgList, 140007, &aSSToturialDung, v20);
             sub_405F90(v84);
             return 0;
           }
@@ -526569,7 +526525,7 @@ char __userpurge sub_646DC0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
           if ( (*(*v24 + 1528))(v24, 1, v74, &v82) == 1 )
           {
             *ArgList = &CNKBLLogTraceNum::`vftable';
-            v79 = COERCE_FLOAT(&off_18466D8);
+            v79 = COERCE_FLOAT(&aCcwcchannelman_4);
             v80 = 404;
             v81 = 3;
             CNKBLLogTraceNum::sub_403B00(ArgList, 1000539, &Read);
@@ -526609,7 +526565,7 @@ char __userpurge sub_646DC0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
         v88 = -1;
         sub_405F90(v84);
         *ArgList = &CNKBLLogTraceNum::`vftable';
-        v79 = COERCE_FLOAT(&off_18466D8);
+        v79 = COERCE_FLOAT(&aCcwcchannelman_4);
         v80 = 417;
         v81 = 3;
         CNKBLLogTraceNum::sub_403B00(ArgList, 1040083, &Read);
@@ -526986,7 +526942,7 @@ void __thiscall sub_6477D0(int this, __int16 a2)
       v4 = *(this + 48) + 40 * v2;
     }
 LABEL_8:
-    v7 = sub_112FC50(v38, &off_1846544, nullptr);
+    v7 = sub_112FC50(v38, &aField1, nullptr);
     v8 = v7;
     if ( v7 != 0 )
     {
@@ -528062,10 +528018,10 @@ LABEL_29:
         if ( v302 == *(v139 + 84) )
         {
           v221[0] = &CNKBLLogTraceNum::`vftable';
-          v221[1] = &off_1846838;
+          v221[1] = &aCcwcchannelman_2;
           v221[2] = 1191;
           v221[3] = 1;
-          CNKBLLogTraceNum::sub_403B00(v221, 50007, aCh_3);
+          CNKBLLogTraceNum::sub_403B00(v221, 50007, L"ChannelIconData Error ");
         }
         else
         {
@@ -528659,10 +528615,10 @@ void __userpurge sub_649D00(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char a
     if ( !sub_12620E0(v7) )
     {
       v8 = 0;
-      v9 = sub_112FC50(*(a1 + 44), &off_1846ABC, nullptr);
+      v9 = sub_112FC50(*(a1 + 44), &aJoystickKeyGui, nullptr);
       if ( v9 != 0 )
         (*(*v9 + 52))(v9, 1);
-      v10 = sub_112FC50(*(a1 + 44), &off_1846A88, nullptr);
+      v10 = sub_112FC50(*(a1 + 44), &aJoystickChanne, nullptr);
       v30 = v10;
       if ( v10 != nullptr )
       {
@@ -529174,10 +529130,10 @@ char __usercall sub_64A5F0@<al>(_WORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       if ( (*(*v16 + 4640))(v16, 1, v24, &v27) == 1 )
       {
         v25[0] = &CNKBLLogTraceNum::`vftable';
-        v25[1] = &off_1846AE8;
+        v25[1] = &aCcwcchannelman_1;
         v25[2] = 236;
         v25[3] = 3;
-        CNKBLLogTraceNum::sub_403B00(v25, 1090031, aSe_37);
+        CNKBLLogTraceNum::sub_403B00(v25, 1090031, L"Sender_NPSD_CHANGE_CHANNEL_CHECK_REQ");
         v17 = sub_7E91D0();
         sub_7ED420(v17, 2578, 1);
         v18 = sub_13A7290();
@@ -529248,7 +529204,7 @@ char __userpurge sub_64A820@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
   else
   {
     v13[0] = &CNKBLLogTraceNum::`vftable';
-    v13[1] = &off_1846BB0;
+    v13[1] = &aCcwcchannelman_0;
     v13[2] = 251;
     v13[3] = 3;
     CNKBLLogTraceNum::sub_403B00(v13, 1090032, L" Recver_NPSD_CHANGE_CHANNEL_CHECK_ACK is Failed");
@@ -530204,7 +530160,7 @@ LABEL_13:
       goto LABEL_12;
   }
   v12[0] = &CNKBLLogTraceNum::`vftable';
-  v12[1] = &off_1846DA8;
+  v12[1] = &aCcwcchannelman;
   v13 = 1502;
   v14 = 1;
   v10 = sub_1257C00();
@@ -530212,7 +530168,7 @@ LABEL_13:
   LOBYTE(v26) = 4;
   if ( v11[5] >= 8u )
     v11 = *v11;
-  (*v12[0])(v12, 50003, &off_1846D48, v11);
+  (*v12[0])(v12, 50003, &aInsertChannelI, v11);
   if ( v25 >= 8 )
     operator delete(v24[0]);
   v25 = 7;
@@ -536664,7 +536620,7 @@ LABEL_9:
           {
             v16 = *(this + 6);
             v25[0] = &CNKBLLogTraceNum::`vftable';
-            v25[1] = &off_1846FF0;
+            v25[1] = &aCcwcdamageeffe;
             v25[2] = 2980;
             v25[3] = 1;
             if ( v16[5] >= 8u )
@@ -536672,7 +536628,12 @@ LABEL_9:
             v17 = *ArgList;
             if ( *(*ArgList + 20) >= 8u )
               v17 = **ArgList;
-            CNKBLLogTraceNum::sub_403B00(v25, 10359, aCr, v17, v16);
+            CNKBLLogTraceNum::sub_403B00(
+              v25,
+              10359,
+              L"CreateDamageEffect is NULL DamageEffectName: %s, Master DamageEffectName: %s",
+              v17,
+              v16);
           }
         }
       }
@@ -536836,7 +536797,7 @@ int __thiscall sub_651F40(void *this, int a2, char a3)
         {
           v17 = *(this + 6);
           v26[0] = &CNKBLLogTraceNum::`vftable';
-          v26[1] = &off_1847048;
+          v26[1] = &aCcwcdamageeffe_0;
           v26[2] = 3707;
           v26[3] = 1;
           if ( v17[5] >= 8u )
@@ -536844,7 +536805,12 @@ int __thiscall sub_651F40(void *this, int a2, char a3)
           v18 = *ArgList;
           if ( *(*ArgList + 20) >= 8u )
             v18 = **ArgList;
-          CNKBLLogTraceNum::sub_403B00(v26, 10359, aCr, v18, v17);
+          CNKBLLogTraceNum::sub_403B00(
+            v26,
+            10359,
+            L"CreateDamageEffect is NULL DamageEffectName: %s, Master DamageEffectName: %s",
+            v18,
+            v17);
         }
       }
       v24 = *(this + 6);
@@ -537550,7 +537516,7 @@ void __thiscall sub_652A40(void *this, int a2, _DWORD *a3)
     {
       v16 = *(this + 6);
       v31 = &CNKBLLogTraceNum::`vftable';
-      v32 = COERCE_FLOAT(&off_18470C8);
+      v32 = COERCE_FLOAT(&aCcwcdamageeffe_1);
       v33 = 3646;
       v34 = 1;
       if ( v16[5] >= 8u )
@@ -537558,7 +537524,12 @@ void __thiscall sub_652A40(void *this, int a2, _DWORD *a3)
       v17 = *ArgList;
       if ( *(*ArgList + 20) >= 8u )
         v17 = **ArgList;
-      CNKBLLogTraceNum::sub_403B00(&v31, 10356, aCr, v17, v16);
+      CNKBLLogTraceNum::sub_403B00(
+        &v31,
+        10356,
+        L"CreateDamageEffect is NULL DamageEffectName: %s, Master DamageEffectName: %s",
+        v17,
+        v16);
     }
   }
   else
@@ -540111,7 +540082,12 @@ char __userpurge sub_654B50@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, f
           v37 = *ArgList;
           if ( *(*ArgList + 20) >= 8u )
             v37 = **ArgList;
-          CNKBLLogTraceNum::sub_403B00(&v188, 10358, aCr, v37, v36);
+          CNKBLLogTraceNum::sub_403B00(
+            &v188,
+            10358,
+            L"CreateDamageEffect is NULL DamageEffectName: %s, Master DamageEffectName: %s",
+            v37,
+            v36);
         }
       }
       v43 = *(a1 + 24);
@@ -540946,7 +540922,12 @@ int __thiscall sub_655DD0(int this)
           v17 = *ArgList;
           if ( *(*ArgList + 20) >= 8u )
             v17 = **ArgList;
-          CNKBLLogTraceNum::sub_403B00(&v183, 10359, aCr, v17, v16);
+          CNKBLLogTraceNum::sub_403B00(
+            &v183,
+            10359,
+            L"CreateDamageEffect is NULL DamageEffectName: %s, Master DamageEffectName: %s",
+            v17,
+            v16);
         }
       }
       v23 = *(this + 24);
@@ -544676,7 +544657,12 @@ LABEL_77:
               v91 = *ArgList;
               if ( *(*ArgList + 20) >= 8u )
                 v91 = **ArgList;
-              CNKBLLogTraceNum::sub_403B00(&v421, 10357, aCr, v91, v90);
+              CNKBLLogTraceNum::sub_403B00(
+                &v421,
+                10357,
+                L"CreateDamageEffect is NULL DamageEffectName: %s, Master DamageEffectName: %s",
+                v91,
+                v90);
             }
           }
         }
@@ -571312,7 +571298,7 @@ LABEL_42:
               {
                 v65 = 1;
                 v64 = 0;
-                v63 = &off_182EBB4;
+                v63 = &aBip01;
                 v62 = 1;
                 v38 = (v82 + 5);
                 v39 = v82[10] < 8u;
@@ -580155,7 +580141,7 @@ void __userpurge sub_67F490(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int *a
       else
       {
         v10 = sub_13A7290();
-        v12 = sub_13A7D30(v11, v10, v43, &off_1821BD0);
+        v12 = sub_13A7D30(v11, v10, v43, &aStClientString_153);
         v13 = *(v12 + 5) < 8u;
         v48 = 0;
         if ( !v13 )
@@ -600083,7 +600069,7 @@ LABEL_64:
               if ( *((*(*a4 + 64))(a4) + 4) != 1 || (*(*a4 + 128))(a4) == 0 || *((*(*a4 + 128))(a4) + 572) == 0 )
                 goto LABEL_77;
               v49 = (*(*a4 + 128))(a4);
-              v73 = sub_1170860(*(v49 + 572), v77, &off_182EBB4, 0)[1] - 10.0;
+              v73 = sub_1170860(*(v49 + 572), v77, &aBip01, 0)[1] - 10.0;
               v48 = v73;
             }
           }
@@ -603611,7 +603597,7 @@ void __thiscall sub_697BB0(int this)
     v11[2] = 1735;
     v11[3] = 1;
     v9 = sub_1257C00();
-    v10 = sub_1259110(v9, v16, &off_1825778, *(this + 244));
+    v10 = sub_1259110(v9, v16, &aSkillId, *(this + 244));
     v19 = 2;
     if ( v10[5] >= 8u )
       v10 = *v10;
@@ -635275,7 +635261,7 @@ LABEL_24:
                 v69[2] = v28;
               v63 = 1;
               v62 = 0;
-              v61 = &off_182EBB4;
+              v61 = &aBip01;
               v60 = 1;
               v59 = a6;
               v58 = 0;
@@ -635492,7 +635478,7 @@ void *__thiscall sub_6B9EB0(
   {
     v39 = 1;
     v38 = 0;
-    v37 = &off_182EBB4;
+    v37 = &aBip01;
     v36 = 1;
     v35 = v40;
     v34 = 0;
@@ -637310,7 +637296,7 @@ int __thiscall sub_6BBB60(LPOPENFILENAMEW this, const WCHAR *a2)
   this->lStructSize = 88;
   this->lpstrFile = &Src;
   this->nMaxFile = 256;
-  this->lpstrTitle = asc_184A2E0;
+  this->lpstrTitle = L"::: 파일열기 :::";
   this->lpstrFileTitle = &v6;
   this->nMaxFileTitle = 256;
   this->Flags = 4096;
@@ -637318,21 +637304,21 @@ int __thiscall sub_6BBB60(LPOPENFILENAMEW this, const WCHAR *a2)
   {
     sub_407500(this + 92, v9, &Src, wcslen(&Src));
     sub_407500(this + 120, v7, &v6, wcslen(&v6));
-    if ( sub_42D890(this + 30, &off_184A2D8, 0x200000000uLL) != -1 || sub_42D890(this + 30, L".X", 0x200000000uLL) != -1 )
+    if ( sub_42D890(this + 30, L".x", 0x200000000uLL) != -1 || sub_42D890(this + 30, L".X", 0x200000000uLL) != -1 )
       return 1;
     if ( sub_42D890(this + 30, &off_184A2C4, 0x400000000uLL) != -1
-      || sub_42D890(this + 30, &off_182F5F0, 0x400000000uLL) != -1 )
+      || sub_42D890(this + 30, L".lua", 0x400000000uLL) != -1 )
     {
       return 2;
     }
   }
   return 0;
 }
-// 182F5F0: using guessed type _UNKNOWN *off_182F5F0;
+// 182F5F0: using guessed type wchar_t aLua_0[5];
 // 184A2C4: using guessed type _UNKNOWN *off_184A2C4;
 // 184A2D0: using guessed type wchar_t asc_184A2D0[3];
-// 184A2D8: using guessed type _UNKNOWN *off_184A2D8;
-// 184A2E0: using guessed type wchar_t asc_184A2E0[4];
+// 184A2D8: using guessed type wchar_t asc_184A2D8[3];
+// 184A2E0: using guessed type wchar_t asc_184A2E0[13];
 
 //----- (006BBD40) --------------------------------------------------------
 int __thiscall sub_6BBD40(_DWORD *this, int a2)
@@ -637711,7 +637697,7 @@ void __thiscall sub_6BC370(int *this)
       (*(*v3 + 52))(v3, 0);
       sub_1122A20(v3);
     }
-    v4 = sub_112FC50(*(this + 69), &off_184A318, nullptr);
+    v4 = sub_112FC50(*(this + 69), &aJoystickNext, nullptr);
     if ( v4 != nullptr )
     {
       (*(*v4 + 52))(v4, 0);
@@ -643882,7 +643868,7 @@ char __usercall CCWCGame::sub_6C0F10@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3
     v10 = sub_13D6EF6(0x278u);
     if ( v10 != nullptr )
     {
-      v8 = sub_11347C0(v10, a2, a3, &off_184A34C, 1);
+      v8 = sub_11347C0(v10, a2, a3, &aDlgUnioncampHu, 1);
       goto LABEL_15;
     }
     goto LABEL_14;
@@ -643892,7 +643878,7 @@ char __usercall CCWCGame::sub_6C0F10@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3
     v9 = sub_13D6EF6(0x278u);
     if ( v9 != nullptr )
     {
-      v8 = sub_11347C0(v9, a2, a3, &off_184A378, 0);
+      v8 = sub_11347C0(v9, a2, a3, &aDlgGameHudJoys, 0);
       goto LABEL_15;
     }
 LABEL_14:
@@ -643902,7 +643888,7 @@ LABEL_14:
   v7 = sub_13D6EF6(0x278u);
   if ( v7 == nullptr )
     goto LABEL_14;
-  v8 = sub_11347C0(v7, a2, a3, &off_184A3AC, 0);
+  v8 = sub_11347C0(v7, a2, a3, &aDlgGameHudLua, 0);
 LABEL_15:
   *(a1 + 272) = v8;
   return 1;
@@ -644188,7 +644174,7 @@ char __usercall CCWCGame::sub_6C1550@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3
   else
   {
     v14[0] = &CNKBLLogTraceNum::`vftable';
-    v14[1] = &off_184A3D0;
+    v14[1] = &aCcwcgameShowui;
     v14[2] = 5235;
     v14[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v14, 10456, L"m_pDLG_GAME_HUD is null");
@@ -644283,17 +644269,17 @@ char __userpurge sub_6C16F0@<al>(int a1@<ecx>, int a2@<ebx>, int a3@<edi>, int a
   if ( (*(*v7 + 1880))(v7, 1, v10, a5, a3, a4, a2) != 1 )
     return 0;
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_184A4C8;
+  v11[1] = &aCcwcgameSender;
   v13 = 3;
   if ( *a5 == 1 )
   {
     v12 = 6776;
-    CNKBLLogTraceNum::sub_403B00(v11, 1000018, aRp_1);
+    CNKBLLogTraceNum::sub_403B00(v11, 1000018, L"rPSD_QUICK_SLOT_SET_CHANGE_REQ: TRUE");
   }
   else
   {
     v12 = 6778;
-    CNKBLLogTraceNum::sub_403B00(v11, 1000019, aRp_0);
+    CNKBLLogTraceNum::sub_403B00(v11, 1000019, L"rPSD_QUICK_SLOT_SET_CHANGE_REQ: FALSE");
   }
   return 1;
 }
@@ -644933,7 +644919,7 @@ void __thiscall sub_6C24F0(int *this)
     v2 = *(this + 80);
     if ( v2 != nullptr && sub_1129180(v2) == 1 )
     {
-      v3 = sub_112FC50(*(this + 80), &off_184A694, nullptr);
+      v3 = sub_112FC50(*(this + 80), &aSubstageClear, nullptr);
       if ( v3 != 0 )
       {
         (*(*v3 + 52))(v3, 0);
@@ -645013,7 +644999,7 @@ int __usercall sub_6C2630@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v6 = sub_13D6EF6(0x278u);
   if ( v6 != nullptr )
-    result = sub_11347C0(v6, a2, a3, &off_184A6FC, 1);
+    result = sub_11347C0(v6, a2, a3, &aDlgNpcTalkLua, 1);
   else
     result = 0;
   *(a1 + 276) = result;
@@ -645079,10 +645065,10 @@ void __thiscall sub_6C2740(int *this)
       *(v9 + 100) = -1;
       *(v9 + 104) = -1;
     }
-    v6 = sub_112FC50(*(this + 69), &off_184A780, nullptr);
-    v7 = sub_112FC50(*(this + 69), &off_184A750, nullptr);
-    v10 = sub_112FC50(*(this + 69), &off_184A720, nullptr);
-    v8 = sub_112FC50(*(this + 69), &off_184A318, nullptr);
+    v6 = sub_112FC50(*(this + 69), &aJoystickTalkSe_1, nullptr);
+    v7 = sub_112FC50(*(this + 69), &aJoystickTalkSe_0, nullptr);
+    v10 = sub_112FC50(*(this + 69), &aJoystickTalkSe, nullptr);
+    v8 = sub_112FC50(*(this + 69), &aJoystickNext, nullptr);
     if ( v6 != 0 )
       (*(*v6 + 52))(v6, 0);
     if ( v7 != 0 )
@@ -645420,7 +645406,7 @@ void __thiscall sub_6C2D50(int *this, char a2, int a3)
         sub_1122A20(v5);
         (*(*v6 + 52))(v6, 0);
       }
-      v9 = sub_112FC50(*(this + 68), &off_184A7CC, nullptr);
+      v9 = sub_112FC50(*(this + 68), &aHudMenuQuest, nullptr);
       if ( v9 != nullptr )
       {
         if ( v6[73] == 1 )
@@ -645632,7 +645618,7 @@ char __thiscall sub_6C32D0(int *this)
   int v2; // eax
 
   v1 = *(this + 68);
-  if ( v1 != 0 && (v2 = sub_112FC50(v1, &off_184A8B0, nullptr)) != 0 )
+  if ( v1 != 0 && (v2 = sub_112FC50(v1, &aHudMenuBg, nullptr)) != 0 )
     return *(v2 + 73);
   else
     return 0;
@@ -645751,8 +645737,8 @@ void __thiscall sub_6C34A0(LPVOID *this, LPCWSTR lpFile, int a3, int a4, int a5,
     {
       v8 = _lcreat("dummy.htm", 0);
       _lclose(v8);
-      FindExecutableW(&off_184A8C8, nullptr, Result);
-      DeleteFileW(&off_184A8C8);
+      FindExecutableW(&aDummyHtm, nullptr, Result);
+      DeleteFileW(&aDummyHtm);
       ShellExecuteW(nullptr, &Operation, Result, lpFile, nullptr, 5);
     }
     if ( *v7 != nullptr )
@@ -645796,10 +645782,10 @@ char __stdcall sub_6C36B0(int a1)
   if ( (*(*v2 + 392))(v2, 1, v4, a1) != 1 )
     return 0;
   v5[0] = &CNKBLLogTraceNum::`vftable';
-  v5[1] = &off_184A8E8;
+  v5[1] = &aCcwcgameSender_0;
   v5[2] = 19375;
   v5[3] = 3;
-  CNKBLLogTraceNum::sub_403B00(v5, 1000023, aPs_13);
+  CNKBLLogTraceNum::sub_403B00(v5, 1000023, L"PSD_DEV_CHINA_LOGON_TIME_REQ");
   return 1;
 }
 // 181D02C: using guessed type void *CNKBLLogTraceNum::`vftable';
@@ -645848,7 +645834,7 @@ void __thiscall sub_6C3740(int *this)
         sub_1122A20(v7);
         (*(*v8 + 52))(v8, 0);
       }
-      v9 = sub_112FC50(*(this + 68), &off_184A984, nullptr);
+      v9 = sub_112FC50(*(this + 68), &aBtnEventThumbn, nullptr);
       if ( v9 != nullptr )
       {
         if ( *(v8 + 73) == 1 )
@@ -655074,7 +655060,7 @@ char __userpurge sub_6CC3F0@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1
   void *v25[7]; // [esp+14h] [ebp-20h] BYREF
 
   v5 = sub_1257C00();
-  sub_1259110(v5, v25, &off_1824084, *a4);
+  sub_1259110(v5, v25, &aPnetReturnCode, *a4);
   if ( v25[5] >= 8 )
     operator delete(v25[0]);
   v6 = sub_7E91D0();
@@ -655115,7 +655101,7 @@ char __userpurge sub_6CC3F0@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1
   else
   {
     v23 = sub_118B020();
-    sub_118CC00(v23, &off_183A838, 0, COERCE_INT(0.0), COERCE_INT(0.0), COERCE_INT(0.0), 10, 0);
+    sub_118CC00(v23, &aItemFailOgg, 0, COERCE_INT(0.0), COERCE_INT(0.0), COERCE_INT(0.0), 10, 0);
     return 0;
   }
 }
@@ -655158,7 +655144,7 @@ char __userpurge sub_6CC5B0@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1
   void *v29[7]; // [esp+18h] [ebp-20h] BYREF
 
   v5 = sub_1257C00();
-  sub_1259110(v5, v29, &off_1824084, *a4);
+  sub_1259110(v5, v29, &aPnetReturnCode, *a4);
   if ( v29[5] >= 8 )
     operator delete(v29[0]);
   v6 = sub_7E91D0();
@@ -655204,7 +655190,7 @@ char __userpurge sub_6CC5B0@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1
   else
   {
     v26 = sub_118B020();
-    sub_118CC00(v26, &off_183A838, 0, COERCE_INT(0.0), COERCE_INT(0.0), COERCE_INT(0.0), 10, 0);
+    sub_118CC00(v26, &aItemFailOgg, 0, COERCE_INT(0.0), COERCE_INT(0.0), COERCE_INT(0.0), 10, 0);
   }
   return 1;
 }
@@ -655243,7 +655229,7 @@ char __userpurge sub_6CC770@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
   void *v23[7]; // [esp+14h] [ebp-20h] BYREF
 
   v5 = sub_1257C00();
-  sub_1259110(v5, v23, &off_1824084, *a4);
+  sub_1259110(v5, v23, &aPnetReturnCode, *a4);
   if ( v23[5] >= 8 )
     operator delete(v23[0]);
   v6 = sub_7E91D0();
@@ -655280,7 +655266,7 @@ char __userpurge sub_6CC770@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
   else
   {
     v22 = sub_118B020();
-    sub_118CC00(v22, &off_183A838, 0, COERCE_INT(0.0), COERCE_INT(0.0), COERCE_INT(0.0), 10, 0);
+    sub_118CC00(v22, &aItemFailOgg, 0, COERCE_INT(0.0), COERCE_INT(0.0), COERCE_INT(0.0), 10, 0);
     return 0;
   }
 }
@@ -670694,9 +670680,9 @@ int __thiscall sub_6DAB40(int *this, int a2, char a3, int a4, _DWORD *a5)
   switch ( v93 )
   {
     case 0:
-      sub_1128190(v10, &off_1820FB8);
-      sub_1120330(v10, &off_1820FB8);
-      sub_1120460(v10, &off_1820FB8);
+      sub_1128190(v10, &aIconEmptyPng);
+      sub_1120330(v10, &aIconEmptyPng);
+      sub_1120460(v10, &aIconEmptyPng);
       *(v10 + 460) = 0;
       sub_111F640(v10, &Read);
       sub_111F6F0(v10, &Read);
@@ -670709,7 +670695,7 @@ int __thiscall sub_6DAB40(int *this, int a2, char a3, int a4, _DWORD *a5)
       sub_6D7770(v10, &Read);
       sub_11207E0(v10, L"HQ_ICON_OVER.PNG");
       sub_11206E0(v10, &off_18432EC);
-      sub_11205A0(v10, &off_1820FB8);
+      sub_11205A0(v10, &aIconEmptyPng);
       sub_111F7A0(v10, &Read);
       sub_111F900(v10, nullptr);
       sub_111F9D0(v10, nullptr);
@@ -671077,7 +671063,7 @@ LABEL_46:
         sub_6D7770(v10, &Read);
         sub_11207E0(v10, L"HQ_ICON_OVER.PNG");
         sub_11206E0(v10, &off_18432EC);
-        sub_11205A0(v10, &off_1820FB8);
+        sub_11205A0(v10, &aIconEmptyPng);
         v72 = sub_40A5E0(v86, v110);
         v46 = v72[5] < 8;
         LOBYTE(v118) = 27;
@@ -674718,7 +674704,7 @@ _BYTE *__usercall Proud::CCryptoAes::sub_6DFF40@<eax>(int a1@<ecx>, __m64 a2@<mm
         if ( v70[5] >= 8 )
           v70 = *v70;
         v79 = v70;
-        v71 = sub_4076A0(v81, asc_1821D04);
+        v71 = sub_4076A0(v81, L"(");
         v72 = sub_4076A0(v71, v79);
         sub_4076A0(v72, asc_18203F8);
         if ( v109 >= 8 )
@@ -674818,7 +674804,7 @@ _BYTE *__usercall Proud::CCryptoAes::sub_6DFF40@<eax>(int a1@<ecx>, __m64 a2@<mm
         if ( v54[5] >= 8 )
           v54 = *v54;
         v78 = v54;
-        v55 = sub_4076A0(v97, asc_1821D04);
+        v55 = sub_4076A0(v97, L"(");
         v56 = sub_4076A0(v55, v78);
         sub_4076A0(v56, asc_18203F8);
         LOBYTE(v110) = 15;
@@ -674846,7 +674832,7 @@ _BYTE *__usercall Proud::CCryptoAes::sub_6DFF40@<eax>(int a1@<ecx>, __m64 a2@<mm
         if ( v48[5] >= 8 )
           v48 = *v48;
         v77 = v48;
-        v49 = sub_4076A0(v97, asc_1821D04);
+        v49 = sub_4076A0(v97, L"(");
         v50 = sub_4076A0(v49, v77);
         sub_4076A0(v50, asc_18203F8);
         LOBYTE(v110) = 15;
@@ -674976,7 +674962,7 @@ LABEL_97:
           v74 = sub_1263730();
           if ( !sub_12620E0(v74) )
           {
-            v75 = sub_112FC50(*(v106 + 276), &off_184A318, nullptr);
+            v75 = sub_112FC50(*(v106 + 276), &aJoystickNext, nullptr);
             if ( v75 != 0 )
             {
               (*(*v75 + 52))(v75, 1);
@@ -675000,7 +674986,7 @@ LABEL_97:
         if ( *(v40 + 20) >= 8u )
           v40 = *v40;
         v41 = sub_4076A0(v97, v40);
-        v42 = sub_4076A0(v41, asc_1821D04);
+        v42 = sub_4076A0(v41, L"(");
         v43 = sub_4076A0(v42, v37);
         sub_4076A0(v43, asc_18203F8);
         sub_405F90(v108);
@@ -675012,7 +674998,7 @@ LABEL_97:
       v20 = *v20;
 LABEL_51:
     v76 = v20;
-    v35 = sub_4076A0(v97, asc_1821D04);
+    v35 = sub_4076A0(v97, L"(");
     v36 = sub_4076A0(v35, v76);
     sub_4076A0(v36, asc_18203F8);
     LOBYTE(v110) = 15;
@@ -675594,7 +675580,7 @@ char __userpurge sub_6E1260@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3, char a4
     v125 = &off_184C7F0;
     v126 = 17204;
     v127 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v124, 10497, aSi_0);
+    CNKBLLogTraceNum::sub_403B00(&v124, 10497, L"SICCWCMain()->GetMyUnitData() is NULL");
     v129 = -1;
     sub_406070(v108);
     v102 = COERCE_FLOAT(v108);
@@ -676189,7 +676175,7 @@ void __thiscall sub_6E2100(_DWORD *this, int a2)
       v6 = sub_DAF5E0(*(*(v5 + 4) + 28));
       v7 = v2[68];
       v47 = v6;
-      v8 = sub_112FC50(v7, &off_184A8B0, nullptr);
+      v8 = sub_112FC50(v7, &aHudMenuBg, nullptr);
       if ( v8 != 0 )
       {
         (*(*v8 + 52))(v8, a2);
@@ -677929,7 +677915,7 @@ void __thiscall sub_6E4DA0(int *this)
       v20 = sub_4076A0(v70, v19);
       v21 = sub_4076A0(v20, &OutputString);
       v22 = sub_408170(v21, v10);
-      v23 = sub_4076A0(v22, asc_18236D4);
+      v23 = sub_4076A0(v22, L"/");
       v24 = sub_408170(v23, v65);
       sub_4076A0(v24, &asc_181D540);
       LOBYTE(v80) = 0;
@@ -677947,7 +677933,7 @@ void __thiscall sub_6E4DA0(int *this)
       v29 = sub_4076A0(v70, v28);
       v30 = sub_4076A0(v29, &OutputString);
       v31 = sub_408170(v30, v62);
-      v32 = sub_4076A0(v31, asc_18236D4);
+      v32 = sub_4076A0(v31, L"/");
       v33 = sub_408170(v32, v66);
       sub_4076A0(v33, &asc_181D540);
       LOBYTE(v80) = 0;
@@ -677993,7 +677979,7 @@ void __thiscall sub_6E4DA0(int *this)
                 v47 = sub_4076A0(v46, v63);
                 v48 = sub_4076A0(v47, L"  +");
                 v49 = sub_408170(v48, v67);
-                sub_4076A0(v49, &off_18235A8);
+                sub_4076A0(v49, &aCx_11);
                 LOBYTE(v80) = 0;
                 sub_405F90(v78);
               }
@@ -678010,7 +677996,7 @@ void __thiscall sub_6E4DA0(int *this)
                 v54 = sub_4076A0(v53, v64);
                 v55 = sub_4076A0(v54, L"  +");
                 v56 = sub_408170(v55, v68);
-                sub_4076A0(v56, &off_18235A8);
+                sub_4076A0(v56, &aCx_11);
                 LOBYTE(v80) = 0;
                 sub_405F90(v78);
               }
@@ -680736,9 +680722,9 @@ int __thiscall sub_6E8860(int *this, int a2, char a3, int a4, int a5)
   }
   if ( a3 == 1 )
     *(v11 + 184) = 0;
-  sub_1128190(v11, &off_1820FB8);
-  sub_1120330(v11, &off_1820FB8);
-  sub_1120460(v11, &off_1820FB8);
+  sub_1128190(v11, &aIconEmptyPng);
+  sub_1120330(v11, &aIconEmptyPng);
+  sub_1120460(v11, &aIconEmptyPng);
   *(v11 + 460) = 0;
   sub_111F640(v11, &Read);
   sub_111F6F0(v11, &Read);
@@ -680751,7 +680737,7 @@ int __thiscall sub_6E8860(int *this, int a2, char a3, int a4, int a5)
   sub_6D7770(v11, &Read);
   sub_11207E0(v11, L"HQ_ICON_OVER.PNG");
   sub_11206E0(v11, &off_18432EC);
-  sub_11205A0(v11, &off_1820FB8);
+  sub_11205A0(v11, &aIconEmptyPng);
   sub_111F7A0(v11, &Read);
   sub_111F850(v11, &Read);
   sub_1125870(v11, &Read, nullptr);
@@ -680819,7 +680805,7 @@ void __thiscall sub_6E8A80(int *this)
       }
       v4 = *(this + 259);
       v31 = 0;
-      v5 = sub_112FC50(v4, &off_182114C, nullptr);
+      v5 = sub_112FC50(v4, &aScroll, nullptr);
       v6 = v5;
       if ( v5 != nullptr )
       {
@@ -683905,7 +683891,7 @@ char __thiscall sub_6EC960(_DWORD *this, _DWORD *a2)
         v37[2] = 12313;
         v37[3] = 4;
         v15 = sub_1257C00();
-        v16 = sub_1259110(v15, v45, &off_1825778, *v4);
+        v16 = sub_1259110(v15, v45, &aSkillId, *v4);
         v17 = v16[5] < 8u;
         v46 = 0;
         if ( !v17 )
@@ -685239,16 +685225,16 @@ void __thiscall sub_6EE0D0(int *this, char *a2)
         (*(*v14 + 52))(v14, 0);
       }
     }
-    v30 = sub_112FC50(v61[69], &off_184A780, nullptr);
+    v30 = sub_112FC50(v61[69], &aJoystickTalkSe_1, nullptr);
     v31 = v61;
     v32 = v30;
-    v33 = sub_112FC50(v61[69], &off_184A750, nullptr);
+    v33 = sub_112FC50(v61[69], &aJoystickTalkSe_0, nullptr);
     v34 = v31[69];
     v66 = *&v33;
-    v35 = sub_112FC50(v34, &off_184A720, nullptr);
+    v35 = sub_112FC50(v34, &aJoystickTalkSe, nullptr);
     v36 = v31[69];
     v64 = *&v35;
-    v37 = sub_112FC50(v36, &off_184A318, nullptr);
+    v37 = sub_112FC50(v36, &aJoystickNext, nullptr);
     v60 = v37;
     if ( v32 != 0 )
       (*(*v32 + 52))(v32, 0);
@@ -685657,7 +685643,7 @@ LABEL_69:
         v44 = sub_1263730();
         if ( !sub_12620E0(v44) )
         {
-          v45 = sub_112FC50(*(a2 + 276), &off_184A318, nullptr);
+          v45 = sub_112FC50(*(a2 + 276), &aJoystickNext, nullptr);
           if ( v45 != 0 )
             (*(*v45 + 52))(v45, 0);
         }
@@ -686486,7 +686472,7 @@ LABEL_244:
         v139 = sub_1263730();
         if ( !sub_12620E0(v139) )
         {
-          v140 = sub_112FC50(*(a1 + 276), &off_184A318, nullptr);
+          v140 = sub_112FC50(*(a1 + 276), &aJoystickNext, nullptr);
           if ( v140 != 0 )
           {
             (*(*v140 + 52))(v140, 1);
@@ -686549,7 +686535,7 @@ LABEL_244:
           v132 = *v132;
         v145 = COERCE_FLOAT(L")");
         v144 = v132;
-        v133 = sub_4076A0(v150, asc_1821D04);
+        v133 = sub_4076A0(v150, L"(");
         v134 = sub_4076A0(v133, v144);
         sub_4309A0(v134, LODWORD(v145));
         LOBYTE(v171) = 27;
@@ -686671,7 +686657,7 @@ LABEL_201:
             v110 = *v110;
           v145 = COERCE_FLOAT(asc_18203F8);
           v144 = v110;
-          v143 = asc_1821D04;
+          v143 = L"(";
           v142 = v150;
           goto LABEL_221;
         default:
@@ -686699,7 +686685,7 @@ LABEL_201:
       v106 = *v106;
     v145 = COERCE_FLOAT(asc_18203F8);
     v144 = v106;
-    v143 = asc_1821D04;
+    v143 = L"(";
     v142 = v150;
 LABEL_221:
     v122 = sub_4076A0(v142, v143);
@@ -688825,7 +688811,7 @@ char __usercall CCWCGame::sub_6F29C0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a
       (*(*v17 + 52))(v17, 0);
       sub_1122730(v18, 0);
     }
-    v19 = sub_112FC50(a1[68], &off_184A984, nullptr);
+    v19 = sub_112FC50(a1[68], &aBtnEventThumbn, nullptr);
     if ( v19 != 0 )
     {
       v20 = sub_126E670();
@@ -689172,7 +689158,7 @@ char __userpurge CCWCGame::sub_6F3150@<al>(
             if ( v46[5] >= 8 )
               v46 = *v46;
             v55 = v46;
-            v47 = sub_4076A0(v61, asc_1821D04);
+            v47 = sub_4076A0(v61, L"(");
             v48 = sub_4076A0(v47, v55);
             sub_4076A0(v48, asc_18203F8);
             sub_405F90(v71);
@@ -689181,7 +689167,7 @@ char __userpurge CCWCGame::sub_6F3150@<al>(
           }
           else
           {
-            v49 = sub_112FC50(a1[69], &off_184A318, nullptr);
+            v49 = sub_112FC50(a1[69], &aJoystickNext, nullptr);
             v50 = v49;
             if ( v49 != 0 )
             {
@@ -689266,7 +689252,7 @@ LABEL_33:
                 if ( v25[5] >= 8 )
                   v25 = *v25;
                 v54 = v25;
-                v26 = sub_4076A0(v61, asc_1821D04);
+                v26 = sub_4076A0(v61, L"(");
                 v27 = sub_4076A0(v26, v54);
                 sub_4076A0(v27, asc_18203F8);
                 LOBYTE(v72) = 2;
@@ -689274,7 +689260,7 @@ LABEL_33:
               }
               else
               {
-                v28 = sub_112FC50(a1[69], &off_184A318, nullptr);
+                v28 = sub_112FC50(a1[69], &aJoystickNext, nullptr);
                 v29 = v28;
                 if ( v28 != 0 )
                 {
@@ -692199,7 +692185,7 @@ char __usercall CCWCGame::sub_6F6B60@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m6
     v111 = &off_184E27C;
     v112 = 1083;
     v113 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v110, 10447, aSi_0);
+    CNKBLLogTraceNum::sub_403B00(&v110, 10447, L"SICCWCMain()->GetMyUnitData() is NULL");
     return 0;
   }
   if ( a1[79] == 0 )
@@ -694205,7 +694191,7 @@ bool __userpurge CCWCGame::sub_6F8950@<al>(
               v166 = v301[68];
               if ( v166 == 0 )
                 return false;
-              v167 = sub_112FC50(v166, &off_184A7CC, nullptr);
+              v167 = sub_112FC50(v166, &aHudMenuQuest, nullptr);
               if ( v167 == 0 )
                 return false;
               sub_11229A0(v167, 1.0, 2, 3);
@@ -694284,7 +694270,7 @@ bool __userpurge CCWCGame::sub_6F8950@<al>(
                       if ( v189[5] >= 8 )
                         v189 = *v189;
                       v278 = v189;
-                      v190 = sub_4076A0(v290, asc_1821D04);
+                      v190 = sub_4076A0(v290, L"(");
                       v191 = sub_4076A0(v190, v278);
                       sub_4076A0(v191, asc_18203F8);
                       sub_405F90(v312);
@@ -694293,7 +694279,7 @@ bool __userpurge CCWCGame::sub_6F8950@<al>(
                     }
                     else
                     {
-                      v192 = sub_112FC50(v180[69], &off_184A318, nullptr);
+                      v192 = sub_112FC50(v180[69], &aJoystickNext, nullptr);
                       v193 = v192;
                       if ( v192 != 0 )
                       {
@@ -696738,7 +696724,7 @@ void __userpurge sub_6FC5D0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
     *&v23 = 0.0;
     *&v24 = 0.0;
     v12 = sub_118B020();
-    sub_118CC00(v12, &off_184F290, 0, v22, v23, v24, 10, 0);
+    sub_118CC00(v12, &aButtonMouseDow, 0, v22, v23, v24, 10, 0);
   }
   v27 = -1;
   sub_406070(v16);
@@ -697659,7 +697645,7 @@ LABEL_86:
         *&v100 = 0.0;
         *&v101 = 0.0;
         v83 = sub_118B020();
-        sub_118CC00(v83, &off_184F2EC, 0, v99, v100, v101, 10, 0);
+        sub_118CC00(v83, &aNpcZoomOgg, 0, v99, v100, v101, 10, 0);
         v84 = a1[55];
         if ( v84 != a1[7] )
         {
@@ -698173,10 +698159,10 @@ char __userpurge sub_6FE030@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3)
     else
     {
       v28[0] = &CNKBLLogTraceNum::`vftable';
-      v28[1] = &off_184F3A0;
+      v28[1] = &aCcwcgameRecver;
       v28[2] = 16162;
       v28[3] = 1;
-      CNKBLLogTraceNum::sub_403B00(v28, 10493, aUn_1);
+      CNKBLLogTraceNum::sub_403B00(v28, 10493, L"UnitData is NULL");
     }
   }
   else
@@ -698610,10 +698596,10 @@ void __thiscall sub_6FEA70(_DWORD *this)
         if ( *(sub_697330() + 256) == 1 )
         {
           v17[0] = &CNKBLLogTraceNum::`vftable';
-          v17[1] = &off_184F418;
+          v17[1] = &aCcwcgamePacket;
           v17[2] = 5652;
           v17[3] = 3;
-          CNKBLLogTraceNum::sub_403B00(v17, 30188, aNp_12, (v19 - v18) / 24);
+          CNKBLLogTraceNum::sub_403B00(v17, 30188, L"NPSD_NPC_SYNC_DATA_PACK_SERVER [%u]", (v19 - v18) / 24);
         }
       }
       v1 = v21;
@@ -699339,7 +699325,7 @@ LABEL_10:
       return v65;
     default:
       *v147 = &CNKBLLogTraceNum::`vftable';
-      v148 = &off_184F4D8;
+      v148 = &aCcwcgameCreate;
       v149 = 9905;
       v150 = 1;
       v141 = sub_1257C00();
@@ -699475,12 +699461,12 @@ char *__userpurge CCWCGame::sub_6FFB60@<eax>(
     operator delete(v66);
     p_ArgList = ArgList;
     LODWORD(v91) = &CNKBLLogTraceNum::`vftable';
-    HIDWORD(v91) = &off_184F5C4;
+    HIDWORD(v91) = &aCcwcgameCreate_0;
     v92 = 9927;
     v93 = 1;
     if ( a15 < 8 )
       p_ArgList = &ArgList;
-    CNKBLLogTraceNum::sub_403B00(&v91, 10461, aCr_7, p_ArgList);
+    CNKBLLogTraceNum::sub_403B00(&v91, 10461, L"CreateUnitNPC GetUnitNPCTemplet NULL : %s", p_ArgList);
 LABEL_7:
     v95 = -1;
     sub_574B90(&a2);
@@ -699533,12 +699519,12 @@ LABEL_18:
   {
     v78 = ArgList;
     LODWORD(v91) = &CNKBLLogTraceNum::`vftable';
-    HIDWORD(v91) = &off_184F5C4;
+    HIDWORD(v91) = &aCcwcgameCreate_0;
     v92 = 9944;
     v93 = 1;
     if ( a15 < 8 )
       v78 = &ArgList;
-    CNKBLLogTraceNum::sub_403B00(&v91, 10462, aUn_6, v78);
+    CNKBLLogTraceNum::sub_403B00(&v91, 10462, L"UnitNPC load fail : %s", v78);
     (**v76)(v76, 1);
     goto LABEL_7;
   }
@@ -699547,12 +699533,12 @@ LABEL_18:
   {
     v79 = ArgList;
     LODWORD(v91) = &CNKBLLogTraceNum::`vftable';
-    HIDWORD(v91) = &off_184F5C4;
+    HIDWORD(v91) = &aCcwcgameCreate_0;
     v92 = 9954;
     v93 = 1;
     if ( a15 < 8 )
       v79 = &ArgList;
-    CNKBLLogTraceNum::sub_403B00(&v91, 10463, &word_184F50C, a2, v79);
+    CNKBLLogTraceNum::sub_403B00(&v91, 10463, &aMUnituidI64dS, a2, v79);
     ((*a1)[72])(a1, a2, HIDWORD(a2));
     goto LABEL_7;
   }
@@ -700343,12 +700329,12 @@ LABEL_21:
   }
   v84 = a10;
   LODWORD(v92) = &CNKBLLogTraceNum::`vftable';
-  HIDWORD(v92) = &off_184F5F4;
+  HIDWORD(v92) = &aCcwcgameCreate_1;
   v93 = 9608;
   v94 = 1;
   if ( a15 < 8 )
     v84 = &a10;
-  CNKBLLogTraceNum::sub_403B00(&v92, 10459, &word_184F50C, ArgList, v84);
+  CNKBLLogTraceNum::sub_403B00(&v92, 10459, &aMUnituidI64dS, ArgList, v84);
   (*(*a1 + 288))(a1, ArgList, HIDWORD(ArgList));
   v97 = -1;
   sub_574B90(&ArgList);
@@ -700441,7 +700427,7 @@ void __thiscall CCWCGame::sub_700E30(int this, int a2, int a3)
       else
       {
         v15 = &CNKBLLogTraceNum::`vftable';
-        v16 = COERCE_FLOAT(&off_184F668);
+        v16 = COERCE_FLOAT(&aCcwcgameCreate_2);
         v17 = 10006;
         v18 = 1;
         v10 = sub_1257C00();
@@ -700450,7 +700436,7 @@ void __thiscall CCWCGame::sub_700E30(int this, int a2, int a3)
         LOBYTE(v27) = 3;
         if ( !v12 )
           v11 = *v11;
-        (*v15)(&v15, 10464, &off_184F628, v11);
+        (*v15)(&v15, 10464, &aCreatedummyuni, v11);
         LOBYTE(v27) = 0;
         sub_405F90(v24);
         (**v8)(v8, 1);
@@ -700809,7 +700795,7 @@ int __thiscall sub_701370(_DWORD *this, _DWORD *a2)
       else
       {
         v32[0] = &CNKBLLogTraceNum::`vftable';
-        v32[1] = &off_184F6A0;
+        v32[1] = &aCcwcgameCreate_3;
         v32[2] = 12649;
         v32[3] = 1;
         v10 = sub_1257C00();
@@ -700817,7 +700803,7 @@ int __thiscall sub_701370(_DWORD *this, _DWORD *a2)
         LOBYTE(v56) = 1;
         if ( v11[5] >= 8u )
           v11 = *v11;
-        (*v32[0])(v32, 10469, &word_184F50C, v44, HIDWORD(v44), v11);
+        (*v32[0])(v32, 10469, &aMUnituidI64dS, v44, HIDWORD(v44), v11);
         if ( v55 >= 8 )
           operator delete(v53[0]);
       }
@@ -701252,7 +701238,7 @@ char __usercall CCWCGame::sub_7019A0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3
   v145 = v67;
   v146 = 10;
   if ( v67 != nullptr )
-    v68 = sub_11347C0(v67, v61, v62, &off_184F75C, 1);
+    v68 = sub_11347C0(v67, v61, v62, &aDlgLevelUpLua, 1);
   else
     v68 = 0;
   v146 = -1;
@@ -701533,7 +701519,7 @@ char __usercall CCWCGame::sub_7019A0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3
     v145 = v130;
     v146 = 23;
     if ( v130 != nullptr )
-      v131 = sub_11347C0(v130, v116, v117, &off_184F728, 1);
+      v131 = sub_11347C0(v130, v116, v117, &aDlgGlobalBuffI, 1);
     else
       v131 = 0;
     v146 = -1;
@@ -701560,7 +701546,7 @@ char __usercall CCWCGame::sub_7019A0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3
     v145 = v137;
     v146 = 24;
     if ( v137 != nullptr )
-      v138 = sub_11347C0(v137, v116, v117, &off_184F6EC, 1);
+      v138 = sub_11347C0(v137, v116, v117, &aDlgStatRankBuf, 1);
     else
       v138 = 0;
     *(a1 + 1036) = v138;
@@ -708043,7 +708029,7 @@ LABEL_155:
           *&v297 = 0.0;
           *(&v297 + 1) = 0.0;
           v133 = sub_118B020();
-          sub_118CC00(v133, &off_184F290, 0, COERCE_INT(0.0), SLODWORD(v297), SHIDWORD(v297), 10, 0);
+          sub_118CC00(v133, &aButtonMouseDow, 0, COERCE_INT(0.0), SLODWORD(v297), SHIDWORD(v297), 10, 0);
           goto LABEL_178;
         }
       }
@@ -721943,7 +721929,7 @@ char __userpurge CCWCGameDungeon::sub_7193E0@<al>(unsigned __int8 *a1@<ecx>, __m
           v58 = *(v4 + 311);
           if ( v58 != 0 && v154 != 0 )
           {
-            v59 = sub_112FC50(v58, &off_1821D10, nullptr);
+            v59 = sub_112FC50(v58, &aTextCount, nullptr);
             v60 = *(v4 + 311);
             v61 = v59;
             v168 = v59;
@@ -727459,7 +727445,7 @@ LABEL_88:
           LOWORD(v76) = v89[392][2 * v15 + 1];
           v65 = sub_4076A0(v78, &OutputString);
           v66 = sub_408170(v65, v44);
-          v67 = sub_4076A0(v66, asc_18236D4);
+          v67 = sub_4076A0(v66, L"/");
           sub_49E010(v67, v76);
 LABEL_89:
           v11 = 1;
@@ -728376,7 +728362,7 @@ LABEL_27:
         v30 = *(a1 + 1244);
         if ( v30 != 0 )
         {
-          v31 = sub_112FC50(v30, &off_1821D10, nullptr);
+          v31 = sub_112FC50(v30, &aTextCount, nullptr);
           if ( v31 != 0 )
             (*(*v31 + 52))(v31, 0);
         }
@@ -736790,7 +736776,7 @@ int __usercall sub_72CB60@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   sub_1137860(v13, *(a1 + 292), 0);
   sub_112C1A0(*(a1 + 292), 0);
   sub_112E260(*(a1 + 292), v14, nullptr);
-  v15 = sub_112FC50(*(a1 + 292), &off_183A658, nullptr);
+  v15 = sub_112FC50(*(a1 + 292), &aHudGamePlayTim, nullptr);
   if ( v15 != 0 )
     (*(*v15 + 52))(v15, 0);
   if ( *(a1 + 296) != 0 && sub_11361F0() != nullptr )
@@ -740927,7 +740913,7 @@ void __thiscall sub_730F90(_DWORD *this)
       sub_408A00(&v53, &off_18531E8);
       v77 = &v46;
       LOBYTE(v94) = 36;
-      sub_408A00(&v46, &off_18211E4);
+      sub_408A00(&v46, &aAchievement);
       v79 = &v39;
       LOBYTE(v94) = 37;
       sub_408A00(&v39, &off_18531E8);
@@ -793126,7 +793112,7 @@ LABEL_81:
               if ( *(v147 + 6) != 0 )
               {
                 v561 = 0x100000000LL;
-                *&v560 = COERCE_FLOAT(&off_182EBB4);
+                *&v560 = COERCE_FLOAT(&aBip01);
                 v559 = 1;
                 v558 = v657;
                 *&v557 = 0.0;
@@ -794617,7 +794603,7 @@ LABEL_702:
                 {
                   v10 = *(v429 + 24) < 8u;
                   v561 = 0x100000000LL;
-                  *&v560 = COERCE_FLOAT(&off_182EBB4);
+                  *&v560 = COERCE_FLOAT(&aBip01);
                   v559 = 1;
                   v558 = v657;
                   *&v557 = 0.0;
@@ -794752,7 +794738,7 @@ LABEL_702:
                 {
                   v10 = *(v457 + 24) < 8u;
                   v561 = 0x100000000LL;
-                  *&v560 = COERCE_FLOAT(&off_182EBB4);
+                  *&v560 = COERCE_FLOAT(&aBip01);
                   v559 = 1;
                   v558 = v657;
                   *&v557 = 0.0;
@@ -794887,7 +794873,7 @@ LABEL_702:
                 {
                   v10 = *(v485 + 24) < 8u;
                   v561 = 0x100000000LL;
-                  *&v560 = COERCE_FLOAT(&off_182EBB4);
+                  *&v560 = COERCE_FLOAT(&aBip01);
                   v559 = 1;
                   v558 = v657;
                   *&v557 = 0.0;
@@ -800055,7 +800041,7 @@ LABEL_105:
           v160 = 13607;
           v161 = 1;
           v103 = sub_1257C00();
-          v104 = sub_1259110(v103, v173, &off_1821DC8, v169);
+          v104 = sub_1259110(v103, v173, &aEquipPosition, v169);
           LOBYTE(v174) = 5;
           if ( v104[5] >= 8u )
             v104 = *v104;
@@ -803205,7 +803191,7 @@ LABEL_215:
               v441 = 13607;
               v442 = 1;
               v127 = sub_1257C00();
-              v128 = sub_1259110(v127, v471, &off_1821DC8, v462);
+              v128 = sub_1259110(v127, v471, &aEquipPosition, v462);
               LOBYTE(v487) = 6;
               if ( v128[5] >= 8u )
                 v128 = *v128;
@@ -803597,7 +803583,7 @@ LABEL_324:
               v401 = 13607;
               v402 = 1;
               v197 = sub_1257C00();
-              v198 = sub_1259110(v197, v471, &off_1821DC8, v468);
+              v198 = sub_1259110(v197, v471, &aEquipPosition, v468);
               LOBYTE(v487) = 13;
               if ( v198[5] >= 8u )
                 v198 = *v198;
@@ -803993,7 +803979,7 @@ LABEL_374:
                     v401 = 13607;
                     v402 = 1;
                     v255 = sub_1257C00();
-                    v256 = sub_1259110(v255, &v482, &off_1821DC8, v468);
+                    v256 = sub_1259110(v255, &v482, &aEquipPosition, v468);
                     LOBYTE(v487) = 20;
                     if ( v256[5] >= 8u )
                       v256 = *v256;
@@ -804309,7 +804295,7 @@ LABEL_325:
                     v473 = 13607;
                     v474 = 1;
                     v309 = sub_1257C00();
-                    v310 = sub_1259110(v309, &v482, &off_1821DC8, v468);
+                    v310 = sub_1259110(v309, &v482, &aEquipPosition, v468);
                     LOBYTE(v487) = 27;
                     if ( v310[5] >= 8u )
                       v310 = *v310;
@@ -806140,7 +806126,7 @@ LABEL_266:
                     v185[2] = 13607;
                     v185[3] = 1;
                     v140 = sub_1257C00();
-                    v141 = sub_1259110(v140, v231, &off_1821DC8, v223);
+                    v141 = sub_1259110(v140, v231, &aEquipPosition, v223);
                     LOBYTE(v232) = 6;
                     if ( v141[5] >= 8u )
                       v141 = *v141;
@@ -811295,7 +811281,7 @@ void __stdcall sub_77F3A0(unsigned __int16 *a1)
       v8[2] = 556;
       v8[3] = 3;
       v4 = sub_1257C00();
-      v5 = sub_1259110(v4, v10, &off_1825778, *(a1 + 1));
+      v5 = sub_1259110(v4, v10, &aSkillId, *(a1 + 1));
       v10[10] = nullptr;
       if ( v5[5] >= 8u )
         v5 = *v5;
@@ -812688,10 +812674,10 @@ void __userpurge sub_780C10(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
   if ( a1[8] == 0 )
   {
     v92[0] = &CNKBLLogTraceNum::`vftable';
-    v92[1] = &off_1854FB0;
+    v92[1] = &aCcwcguideuiUpd;
     v93 = 572;
     LODWORD(v94) = 1;
-    CNKBLLogTraceNum::sub_403B00(v92, 80004, aM_8);
+    CNKBLLogTraceNum::sub_403B00(v92, 80004, L" m_pDLG_GUIDE_BOOK is NULL");
     return;
   }
   v102 = 0;
@@ -813034,7 +813020,7 @@ LABEL_37:
                 else
                 {
                   v90[0] = &CNKBLLogTraceNum::`vftable';
-                  v90[1] = &off_1854FB0;
+                  v90[1] = &aCcwcguideuiUpd;
                   v90[2] = 742;
                   v90[3] = 1;
                   CNKBLLogTraceNum::sub_403B00(v90, 10551, L"PicData Create Fail!! %d", *ArgList);
@@ -813073,7 +813059,7 @@ LABEL_37:
                 else
                 {
                   v111 = &CNKBLLogTraceNum::`vftable';
-                  v112 = &off_1854FB0;
+                  v112 = &aCcwcguideuiUpd;
                   v113 = 756;
                   v114 = 1;
                   CNKBLLogTraceNum::sub_403B00(&v111, 10552, aTe_2, *ArgList);
@@ -813175,7 +813161,7 @@ void __userpurge sub_7817F0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a
   else
   {
     v6[0] = &CNKBLLogTraceNum::`vftable';
-    v6[1] = &off_1855024;
+    v6[1] = &aCcwcguideuiOpe;
     v6[2] = 781;
     v6[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v6, 10553, L"m_pDLG_GUIDE_BOOK is NULL!!");
@@ -813260,7 +813246,7 @@ void __usercall sub_781970(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   else
   {
     v5[0] = &CNKBLLogTraceNum::`vftable';
-    v5[1] = &off_1855024;
+    v5[1] = &aCcwcguideuiOpe;
     v5[2] = 781;
     v5[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v5, 10553, L"m_pDLG_GUIDE_BOOK is NULL!!");
@@ -814290,7 +814276,7 @@ LABEL_32:
   if ( v16 == *(a1 + 72) )
     goto LABEL_32;
   v18[0] = &CNKBLLogTraceNum::`vftable';
-  v18[1] = &off_1855104;
+  v18[1] = &aCcwcguideuiClo;
   v18[2] = 1677;
   v18[3] = 1;
   CNKBLLogTraceNum::sub_403B00(v18, 10554, L"m_mapDLG_GUIDE_NOTICE, m_mapGuideNoticeTemplet Not same Count");
@@ -814527,7 +814513,7 @@ char __userpurge sub_782DA0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, f
     if ( v16 == 1 )
     {
       v18 = sub_112FC50(v17, L"KEYBOARD", nullptr);
-      v19 = sub_112FC50(*(a1 + 36), &off_18551BC, nullptr);
+      v19 = sub_112FC50(*(a1 + 36), &aJoypad, nullptr);
       v20 = v19;
       if ( v18 != 0 && v19 != 0 )
       {
@@ -815044,7 +815030,7 @@ void __userpurge sub_783690(
   v39 = sub_13D6EF6(0x278u);
   v56 = v39;
   if ( v39 != nullptr )
-    v35 = sub_11347C0(v39, a2, a3, &off_18551F0, 0);
+    v35 = sub_11347C0(v39, a2, a3, &aDlgGuideNotice, 0);
   LOBYTE(v61) = 0;
   v40 = sub_11361F0();
   sub_1137860(v40, v35, 0);
@@ -815633,7 +815619,7 @@ LABEL_61:
       v57[16] = 0;
       LOBYTE(v97) = 12;
       v38 = sub_1257C00();
-      v39 = sub_1259110(v38, v95, &off_1825778, *v87);
+      v39 = sub_1259110(v38, v95, &aSkillId, *v87);
       LOBYTE(v97) = 13;
       if ( *(v39 + 5) >= 8u )
         v39 = *v39;
@@ -819563,7 +819549,7 @@ int sub_7877E0()
   v3[1] = &off_1855418;
   v3[2] = 11386;
   v3[3] = 1;
-  CNKBLLogTraceNum::sub_403B00(v3, 10602, aUn_1);
+  CNKBLLogTraceNum::sub_403B00(v3, 10602, L"UnitData is NULL");
   return 0;
 }
 // 181D02C: using guessed type void *CNKBLLogTraceNum::`vftable';
@@ -823625,7 +823611,7 @@ char __userpurge sub_78B2B0@<al>(
       v23 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1040031, &Read);
       v14 = sub_13A7290();
-      v15 = sub_13A7D30(v24, v14, v24, &off_1821BFC);
+      v15 = sub_13A7D30(v24, v14, v24, &aStDialogCommon);
       v26 = 0;
       if ( *(v15 + 5) >= 8u )
         v15 = *v15;
@@ -823696,7 +823682,7 @@ char __userpurge sub_78B400@<al>(
       v23 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1040033, &Read);
       v14 = sub_13A7290();
-      v15 = sub_13A7D30(v24, v14, v24, &off_1821BFC);
+      v15 = sub_13A7D30(v24, v14, v24, &aStDialogCommon);
       v26 = 0;
       if ( *(v15 + 5) >= 8u )
         v15 = *v15;
@@ -823870,7 +823856,7 @@ int __stdcall sub_78B710(int a1)
     v6[1] = &off_18558F0;
     v6[2] = 11344;
     v6[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v6, 10602, aUn_1);
+    CNKBLLogTraceNum::sub_403B00(v6, 10602, L"UnitData is NULL");
     return 0;
   }
   return result;
@@ -824138,7 +824124,7 @@ void __userpurge sub_78BC30(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3, int a4, int 
         if ( (*(*v14 + 6760))(v14, 1, v23, v24) == 1 )
         {
           v15 = sub_13A7290();
-          v17 = sub_13A7D30(v16, v15, v27, &off_1821BFC);
+          v17 = sub_13A7D30(v16, v15, v27, &aStDialogCommon);
           v18 = *(v17 + 5) < 8u;
           v28 = 1;
           if ( !v18 )
@@ -824202,7 +824188,7 @@ char __userpurge sub_78BE00@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3, int a4,
     if ( result == 1 )
     {
       v10 = sub_13A7290();
-      v12 = sub_13A7D30(v11, v10, v19, &off_1821BFC);
+      v12 = sub_13A7D30(v11, v10, v19, &aStDialogCommon);
       v20 = 0;
       if ( *(v12 + 5) >= 8u )
         v12 = *v12;
@@ -825591,7 +825577,7 @@ char __thiscall sub_78D1D0(_DWORD *this, HWND a2, int a3, DWORD fdwConversion, i
       v10 = *(this + 12);
       if ( *(v10 + 348) == 1 && *(v10 + 349) == 1 )
       {
-        v11 = sub_112FC50(v10, &off_1824040, nullptr);
+        v11 = sub_112FC50(v10, &aInputBg, nullptr);
         v12 = v11;
         if ( v11 != 0 && *(v11 + 73) == 1 )
         {
@@ -825865,10 +825851,10 @@ void __userpurge sub_78D5B0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, _DWORD
         if ( (*(*v35 + 2024))(v35, 1, v43, v44) == 1 )
         {
           v36 = sub_1257C00();
-          sub_1259110(v36, v50, &off_1821DC8, v45);
+          sub_1259110(v36, v50, &aEquipPosition, v45);
           v57 = 3;
           v37 = sub_1257C00();
-          sub_1259110(v37, v51, &off_1821DC8, v48);
+          sub_1259110(v37, v51, &aEquipPosition, v48);
           sub_405F90(v51);
           v57 = -1;
           sub_405F90(v50);
@@ -827204,7 +827190,7 @@ _DWORD *__stdcall sub_78EED0(int a1)
     v9[1] = &off_1855DF8;
     v9[2] = 11323;
     v9[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v9, 10601, aUn_1);
+    CNKBLLogTraceNum::sub_403B00(v9, 10601, L"UnitData is NULL");
     return nullptr;
   }
 }
@@ -827481,7 +827467,7 @@ __int16 __stdcall sub_78F000(int a1)
     v41[1] = &off_1855EC8;
     v41[2] = 20740;
     v41[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v41, 10625, aUn_1);
+    CNKBLLogTraceNum::sub_403B00(v41, 10625, L"UnitData is NULL");
     return 0;
   }
 }
@@ -827627,7 +827613,7 @@ char __stdcall sub_78F3C0(int a1, int a2)
     v10[1] = &off_1855F20;
     v10[2] = 22032;
     v10[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v10, 50026, aUn_1);
+    CNKBLLogTraceNum::sub_403B00(v10, 50026, L"UnitData is NULL");
     return 0;
   }
 }
@@ -827775,7 +827761,7 @@ void __userpurge sub_78F660(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3, int a4, int 
           v30 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1110004, &Read);
           v13 = sub_13A7290();
-          v14 = sub_13A7D30(v24, v13, v24, &off_1821BFC);
+          v14 = sub_13A7D30(v24, v13, v24, &aStDialogCommon);
           v31 = 1;
           if ( *(v14 + 5) >= 8u )
             v14 = *v14;
@@ -830278,7 +830264,7 @@ char __thiscall sub_792360(
     v46 = &off_18568E0;
     v47 = 17332;
     v48 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v45, 10616, aSi_0);
+    CNKBLLogTraceNum::sub_403B00(&v45, 10616, L"SICCWCMain()->GetMyUnitData() is NULL");
     return 0;
   }
   v13 = *(v11 + 104);
@@ -830354,7 +830340,7 @@ LABEL_38:
         else
         {
           v22 = sub_13A7290();
-          v23 = sub_13A7D30(v43, v22, v43, &off_1821BD0);
+          v23 = sub_13A7D30(v43, v22, v43, &aStClientString_153);
           v24 = *(v23 + 20) < 8u;
           v49 = 1;
           if ( !v24 )
@@ -830460,7 +830446,7 @@ int __stdcall sub_792750(unsigned int a1)
     v8[1] = &off_1856988;
     v8[2] = 17433;
     v8[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v8, 10620, aSi_0);
+    CNKBLLogTraceNum::sub_403B00(v8, 10620, L"SICCWCMain()->GetMyUnitData() is NULL");
     return -1;
   }
   return result;
@@ -831625,7 +831611,7 @@ LABEL_13:
   if ( sub_792360(a1, v26, &v43, &v44, 0, 1, 0.0) == 0 )
   {
     v27 = sub_13A7290();
-    v18 = sub_13A7D30(v28, v27, v45, &off_1821BD0);
+    v18 = sub_13A7D30(v28, v27, v45, &aStClientString_153);
     v49 = 2;
     goto LABEL_13;
   }
@@ -835946,7 +835932,7 @@ void __userpurge sub_798FA0(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3, int a4, int 
         if ( v10 == &loc_98BF53 || v10 == 155113 )
         {
           v32 = sub_1257C00();
-          v33 = sub_1259110(v32, v49, &off_1824084, 76);
+          v33 = sub_1259110(v32, v49, &aPnetReturnCode, 76);
           v52 = 0;
           if ( *(v33 + 20) < 8u )
             v34 = v33;
@@ -835979,7 +835965,7 @@ void __userpurge sub_798FA0(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3, int a4, int 
             if ( (*(*v25 + 2608))(v25, 1, v45, v46) == 1 )
             {
               v26 = sub_13A7290();
-              v28 = sub_13A7D30(v27, v26, v47, &off_1821BFC);
+              v28 = sub_13A7D30(v27, v26, v47, &aStDialogCommon);
               v29 = *(v28 + 5) < 8u;
               v52 = 7;
               if ( !v29 )
@@ -837994,7 +837980,7 @@ LABEL_93:
             }
             else
             {
-              sub_1128190(v21, &off_1820FB8);
+              sub_1128190(v21, &aIconEmptyPng);
             }
             v79 = -1;
             sub_406070(v54);
@@ -838080,7 +838066,7 @@ LABEL_93:
             }
             else
             {
-              sub_1128190(v27, &off_1820FB8);
+              sub_1128190(v27, &aIconEmptyPng);
             }
           }
           else
@@ -838126,7 +838112,7 @@ LABEL_93:
     }
     else
     {
-      sub_1128190(v13, &off_1820FB8);
+      sub_1128190(v13, &aIconEmptyPng);
     }
     v63 = v13;
 LABEL_90:
@@ -840688,10 +840674,10 @@ void __stdcall sub_79F830(int a1, int a2, int a3, int a4, int a5, int a6)
       sub_11206E0(a1, &off_18432EC);
       *(a1 + 184) = 0;
       *(a1 + 136) = 0;
-      sub_1128190(a1, &off_1820FB8);
-      sub_1120330(a1, &off_1820FB8);
-      sub_1120460(a1, &off_1820FB8);
-      sub_11205A0(a1, &off_1820FB8);
+      sub_1128190(a1, &aIconEmptyPng);
+      sub_1120330(a1, &aIconEmptyPng);
+      sub_1120460(a1, &aIconEmptyPng);
+      sub_11205A0(a1, &aIconEmptyPng);
       sub_111F640(a1, &Read);
       sub_111F6F0(a1, &Read);
       sub_111F7A0(a1, &Read);
@@ -841901,7 +841887,7 @@ LABEL_7:
           v61 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1110004, &Read);
           v11 = sub_13A7290();
-          v13 = sub_13A7D30(v12, v11, v70, &off_1821BFC);
+          v13 = sub_13A7D30(v12, v11, v70, &aStDialogCommon);
           v73 = 13;
           if ( *(v13 + 20) >= 8u )
             v13 = *v13;
@@ -843256,7 +843242,7 @@ void __thiscall sub_7A2F30(int *this)
   }
 LABEL_22:
   v15 = v53;
-  v16 = sub_112FC50(v53[17], &off_1821E04, nullptr);
+  v16 = sub_112FC50(v53[17], &aTextPage, nullptr);
   v17 = v16;
   if ( v16 != 0 )
   {
@@ -843266,7 +843252,7 @@ LABEL_22:
       sub_40A4B0(v38, 3, 1);
       v19 = v15[96];
       v37 = v4;
-      v36 = asc_18236D4;
+      v36 = L"/";
       v57 = 0;
       v20 = sub_408170(v39, v19 + 1);
       v21 = sub_4076A0(v20, v36);
@@ -847449,7 +847435,7 @@ void __thiscall sub_7A8450(void *this, _BYTE *a2, int *a3, int a4, float a5, cha
               v70 = v29;
               v30 = sub_4076A0(v73, &aCff0000_1);
               v31 = sub_4076A0(v30, v70);
-              v32 = sub_4076A0(v31, asc_18236D4);
+              v32 = sub_4076A0(v31, L"/");
               sub_4076A0(v32, v27);
               sub_405F90(v89);
               LOBYTE(v93) = 4;
@@ -848513,10 +848499,10 @@ void __thiscall sub_7A9B80(void *this, int a2, int a3, int a4, int a5, int a6, c
     {
       sub_11207E0(a2, L"HQ_ICON_OVER.PNG");
       sub_11206E0(a2, &off_18432EC);
-      sub_1128190(a2, &off_1820FB8);
-      sub_1120330(a2, &off_1820FB8);
-      sub_1120460(a2, &off_1820FB8);
-      sub_11205A0(a2, &off_1820FB8);
+      sub_1128190(a2, &aIconEmptyPng);
+      sub_1120330(a2, &aIconEmptyPng);
+      sub_1120460(a2, &aIconEmptyPng);
+      sub_11205A0(a2, &aIconEmptyPng);
       sub_111F640(a2, &Read);
       sub_111F6F0(a2, &Read);
       sub_111F7A0(a2, &Read);
@@ -849033,7 +849019,7 @@ char __userpurge sub_7AA530@<al>(void *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>,
       if ( sub_792360(v42, *i, &v38, &v47, *(i + 2), 1, 0.0) == 0 )
       {
         v21 = sub_13A7290();
-        v23 = sub_13A7D30(v22, v21, v48, &off_1821BD0);
+        v23 = sub_13A7D30(v22, v21, v48, &aStClientString_153);
         LOBYTE(v50) = 1;
         if ( v23[5] >= 8u )
           v23 = *v23;
@@ -849079,7 +849065,7 @@ char __userpurge sub_7AA530@<al>(void *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>,
         goto LABEL_39;
     }
     v27 = sub_13A7290();
-    v29 = sub_13A7D30(v28, v27, v48, &off_1821BD0);
+    v29 = sub_13A7D30(v28, v27, v48, &aStClientString_153);
     LOBYTE(v50) = 3;
     if ( v29[5] >= 8u )
       v29 = *v29;
@@ -851335,10 +851321,10 @@ void __thiscall sub_7AD620(_DWORD *this, int a2, int *a3, int a4, int a5, char a
     {
       sub_11207E0(a2, L"HQ_ICON_OVER.PNG");
       sub_11206E0(a2, &off_18432EC);
-      sub_1128190(a2, &off_1820FB8);
-      sub_1120330(a2, &off_1820FB8);
-      sub_1120460(a2, &off_1820FB8);
-      sub_11205A0(a2, &off_1820FB8);
+      sub_1128190(a2, &aIconEmptyPng);
+      sub_1120330(a2, &aIconEmptyPng);
+      sub_1120460(a2, &aIconEmptyPng);
+      sub_11205A0(a2, &aIconEmptyPng);
       sub_111F640(a2, &Read);
       sub_111F6F0(a2, &Read);
       sub_111F7A0(a2, &Read);
@@ -859415,7 +859401,7 @@ char __userpurge sub_7B72A0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
     v15[1] = &off_185A590;
     v15[2] = 7825;
     v15[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v15, 10584, aUn_1);
+    CNKBLLogTraceNum::sub_403B00(v15, 10584, L"UnitData is NULL");
     return 1;
   }
   if ( sub_7920C0(*(a4 + 80), *(a4 + 84)) != 0 )
@@ -859581,7 +859567,7 @@ LABEL_44:
     v101 = COERCE_FLOAT(&off_185A668);
     v102 = 8078;
     v103 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v100, 10588, aUn_1);
+    CNKBLLogTraceNum::sub_403B00(&v100, 10588, L"UnitData is NULL");
     return 1;
   }
   v14 = sub_B5B1C0(v12);
@@ -865129,7 +865115,7 @@ char __userpurge sub_7BEDE0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
       v15[1] = &off_185AEF8;
       v15[2] = 7697;
       v15[3] = 1;
-      CNKBLLogTraceNum::sub_403B00(v15, 10582, aUn_1);
+      CNKBLLogTraceNum::sub_403B00(v15, 10582, L"UnitData is NULL");
       return 1;
     }
     if ( *(a4 + 22) != 0 )
@@ -866968,7 +866954,7 @@ LABEL_97:
             {
 LABEL_186:
               v137 = sub_13A7290();
-              *&v139 = COERCE_FLOAT(sub_13A7D30(v138, v137, v295, &off_18211FC));
+              *&v139 = COERCE_FLOAT(sub_13A7D30(v138, v137, v295, &aStClientString_154));
               v22 = *(v139 + 20) < 8u;
               LOBYTE(v305) = 25;
               if ( !v22 )
@@ -869392,7 +869378,7 @@ char __userpurge sub_7C45D0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, v
       v20[1] = &off_185B8C8;
       v20[2] = 7912;
       v20[3] = 1;
-      CNKBLLogTraceNum::sub_403B00(v20, 10586, aUn_1);
+      CNKBLLogTraceNum::sub_403B00(v20, 10586, L"UnitData is NULL");
       return 1;
     }
     v13 = sub_78B710(*(v6 + 1));
@@ -872025,7 +872011,7 @@ LABEL_56:
   v90 = &off_185BA30;
   v91 = 7060;
   v92 = 1;
-  CNKBLLogTraceNum::sub_403B00(&v89, 10574, aUn_1);
+  CNKBLLogTraceNum::sub_403B00(&v89, 10574, L"UnitData is NULL");
   return 1;
 }
 // 7C6998: variable 'v5' is possibly undefined
@@ -872230,7 +872216,7 @@ char __userpurge sub_7C70A0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
     v52 = COERCE_FLOAT(&off_185BAC0);
     v53 = 7462;
     v54 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v51, 10577, aUn_1);
+    CNKBLLogTraceNum::sub_403B00(&v51, 10577, L"UnitData is NULL");
   }
   return 1;
 }
@@ -872900,7 +872886,7 @@ LABEL_65:
         LODWORD(v58) = 0;
         HIDWORD(v58) = wcslen(v22);
         v23 = sub_42D890(&a6, v22, v58);
-        sub_4303F0(&a6, v24, v23, v21, &off_1824064, 2u);
+        sub_4303F0(&a6, v24, v23, v21, &asc_1824064, 2u);
         memset(&v70[12], 0, 12);
         memset(&v70[16], 0, 12);
         LOBYTE(v71) = 4;
@@ -874877,7 +874863,7 @@ void __thiscall sub_7C98F0(void *this, int a2, int a3, _DWORD *a4, int a5, int a
                     sub_407290(v229, v78 + 63, 0, 0xFFFFFFFF);
                   }
                   v79 = sub_1257C00();
-                  v80 = sub_1259400(v79, v232, &off_1821DC8, v212[3]);
+                  v80 = sub_1259400(v79, v232, &aEquipPosition, v212[3]);
                   v51 = i;
                   v35 = *(i + 84) < 8u;
                   LOBYTE(v234) = 59;
@@ -875136,7 +875122,7 @@ void __thiscall sub_7C98F0(void *this, int a2, int a3, _DWORD *a4, int a5, int a
               }
               while ( Format != *(i + 12) );
             }
-            sub_4076A0(v183, &off_18235A8);
+            sub_4076A0(v183, &aCx_11);
             LOBYTE(v234) = 53;
             sub_406070(v161);
             v161[0] = &std::ios_base::`vftable';
@@ -875307,7 +875293,7 @@ void __userpurge sub_7CB120(
     v38[1] = &off_185C1D0;
     v38[2] = 17025;
     LODWORD(v39) = 1;
-    CNKBLLogTraceNum::sub_403B00(v38, 10606, aSi_0);
+    CNKBLLogTraceNum::sub_403B00(v38, 10606, L"SICCWCMain()->GetMyUnitData() is NULL");
     return;
   }
   sub_78F8E0(a1 + 63);
@@ -880465,7 +880451,7 @@ LABEL_478:
               else
               {
                 v361 = sub_13A7290();
-                v363 = sub_13A7D30(v362, v361, v457, &off_1823650);
+                v363 = sub_13A7D30(v362, v361, v457, &aStMegaphoneStr);
                 v85 = v363[5] < 8u;
                 v507 = 40;
                 if ( !v85 )
@@ -880489,7 +880475,7 @@ LABEL_478:
             else
             {
               v357 = sub_13A7290();
-              v359 = sub_13A7D30(v358, v357, v459, &off_1823650);
+              v359 = sub_13A7D30(v358, v357, v459, &aStMegaphoneStr);
               v85 = v359[5] < 8u;
               v507 = 39;
               if ( !v85 )
@@ -890332,7 +890318,7 @@ LABEL_17:
         if ( sub_792360(v26, *(LODWORD(v68) + 64), &v66, &v67, v28, 0, v27) == 0 )
         {
           v30 = sub_13A7290();
-          v32 = sub_13A7D30(v31, v30, v70, &off_1821BD0);
+          v32 = sub_13A7D30(v31, v30, v70, &aStClientString_153);
           v33 = *(v32 + 20) < 8u;
           v71 = 1;
           if ( !v33 )
@@ -890424,7 +890410,7 @@ LABEL_44:
         if ( sub_792360(v39, *(LODWORD(v68) + 64), &v66, &v67, *(v12 + 14), 0, *(v12 + 24)) == 0 )
         {
           v40 = sub_13A7290();
-          v32 = sub_13A7D30(v70, v40, v70, &off_1821BD0);
+          v32 = sub_13A7D30(v70, v40, v70, &aStClientString_153);
           v33 = *(v32 + 20) < 8u;
           v71 = 3;
           if ( !v33 )
@@ -891335,7 +891321,7 @@ LABEL_4:
     if ( (*(*v31 + 6040))(v31, 1, v43, &v44) == 1 )
     {
       v32 = sub_13A7290();
-      *&v34 = COERCE_FLOAT(sub_13A7D30(v33, v32, v50, &off_1821BFC));
+      *&v34 = COERCE_FLOAT(sub_13A7D30(v33, v32, v50, &aStDialogCommon));
       LOBYTE(v54) = 4;
       if ( *(v34 + 20) >= 8u )
         v34 = *v34;
@@ -892218,7 +892204,7 @@ void __usercall sub_7DD290(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       ++v169;
     }
     v18 = v171;
-    v19 = sub_112FC50(v171[1], &off_1821E04, nullptr);
+    v19 = sub_112FC50(v171[1], &aTextPage, nullptr);
     v20 = v19;
     if ( v19 != 0 )
     {
@@ -892251,7 +892237,7 @@ void __usercall sub_7DD290(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         v86 = v18[18];
         v185 = 37;
         v24 = sub_408170(v149, v23);
-        v25 = sub_4076A0(v24, asc_18236D4);
+        v25 = sub_4076A0(v24, L"/");
         sub_408170(v25, v86);
         v26 = sub_40A5E0(v146, v175);
         v27 = v26[5] < 8;
@@ -893944,7 +893930,7 @@ char __thiscall sub_7DFF30(int *this)
         v35 = 0;
         v12 = sub_4309A0(v27, "(");
         v13 = sub_408170(v12, v24);
-        v14 = sub_4076A0(v13, asc_18236D4);
+        v14 = sub_4076A0(v13, L"/");
         v15 = sub_408170(v14, 80);
         sub_4076A0(v15, &asc_18203F8);
         v16 = sub_40A5E0(v26, v34);
@@ -894899,7 +894885,7 @@ LABEL_13:
                 goto LABEL_24;
             }
             v27 = sub_13A7290();
-            v29 = sub_13A7D30(v28, v27, v57, &off_1821BD0);
+            v29 = sub_13A7D30(v28, v27, v57, &aStClientString_153);
             v30 = v29[5] < 8u;
             LOBYTE(v60) = 3;
             if ( !v30 )
@@ -896677,7 +896663,7 @@ LABEL_48:
                     v88 = lstrlenW(v91);
                     v16 = sub_4309A0(v94, "(");
                     v17 = sub_408170(v16, v88);
-                    v18 = sub_4076A0(v17, asc_18236D4);
+                    v18 = sub_4076A0(v17, L"/");
                     v19 = sub_408170(v18, 80);
                     sub_4076A0(v19, &asc_18203F8);
                     v20 = sub_40A5E0(v93, v104);
@@ -901224,7 +901210,7 @@ char __thiscall sub_7E7C60(_DWORD *this, int a2, int ArgList, int a4, void *a5, 
   int v18; // [esp+38h] [ebp-4h]
 
   v14 = &CNKBLLogTraceNum::`vftable';
-  v15 = &off_185E6B4;
+  v15 = &aCcwcmainCreate;
   v16 = 3358;
   v17 = 4;
   CNKBLLogTraceNum::sub_403B00(
@@ -901256,7 +901242,7 @@ char __thiscall sub_7E7C60(_DWORD *this, int a2, int ArgList, int a4, void *a5, 
     else
     {
       v13[0] = &CNKBLLogTraceNum::`vftable';
-      v13[1] = &off_185E6B4;
+      v13[1] = &aCcwcmainCreate;
       v13[2] = 3371;
       v13[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v13, 130016, L"CreateRoomUnionCamp SetRoomData Failed");
@@ -901267,7 +901253,7 @@ char __thiscall sub_7E7C60(_DWORD *this, int a2, int ArgList, int a4, void *a5, 
   else
   {
     v14 = &CNKBLLogTraceNum::`vftable';
-    v15 = &off_185E6B4;
+    v15 = &aCcwcmainCreate;
     v16 = 3365;
     v17 = 1;
     CNKBLLogTraceNum::sub_403B00(&v14, 130016, L"CreateRoomUnionCamp Create Failed");
@@ -901311,7 +901297,7 @@ int __thiscall sub_7E7DF0(_DWORD *this, char a2)
     v6 = 3387;
 LABEL_7:
     v5[0] = &CNKBLLogTraceNum::`vftable';
-    v5[1] = &off_185E760;
+    v5[1] = &aCcwcmainGetroo;
     CNKBLLogTraceNum::sub_403B00(v5, v3, v4);
   }
   return 0;
@@ -901366,7 +901352,7 @@ int __fastcall sub_7E7EB0(int a1, int a2, int a3, int a4, char *Src)
   int v29; // [esp+2Ch] [ebp-20h]
 
   v6 = *(a1 + 136);
-  v7 = sub_10E08A0(v6, a2, &off_185E864);
+  v7 = sub_10E08A0(v6, a2, &aUiCommonNotice_3);
   v9 = sub_10DFF30(v6, v7, a3, *&a4, 0.0, -1.0, -1.0, -1, -1, -1.0, -1.0, 0, 0, 1, 0, 0);
   if ( v9 != nullptr )
   {
@@ -901374,7 +901360,7 @@ int __fastcall sub_7E7EB0(int a1, int a2, int a3, int a4, char *Src)
     sub_10C6020(v9, a3, a4, COERCE_INT(0.0), 1);
   }
   v10 = *(a1 + 136);
-  v11 = sub_10E08A0(v10, v8, &off_185E838);
+  v11 = sub_10E08A0(v10, v8, &aUiCommonNotice_2);
   v13 = sub_10DFF30(v10, v11, a3, *&a4, 0.0, -1.0, -1.0, -1, -1, -1.0, -1.0, 0, 0, 1, 0, 0);
   if ( v13 != nullptr )
   {
@@ -901382,7 +901368,7 @@ int __fastcall sub_7E7EB0(int a1, int a2, int a3, int a4, char *Src)
     sub_10C6020(v13, a3, a4, COERCE_INT(0.0), 1);
   }
   v14 = *(a1 + 136);
-  v15 = sub_10E08A0(v14, v12, &off_185E80C);
+  v15 = sub_10E08A0(v14, v12, &aUiCommonNotice_1);
   v17 = sub_10DFF30(v14, v15, a3, *&a4, 0.0, -1.0, -1.0, -1, -1, -1.0, -1.0, 0, 0, 1, 0, 0);
   if ( v17 != nullptr )
   {
@@ -901390,7 +901376,7 @@ int __fastcall sub_7E7EB0(int a1, int a2, int a3, int a4, char *Src)
     sub_10C6020(v17, a3, a4, COERCE_INT(0.0), 1);
   }
   v18 = *(a1 + 136);
-  v19 = sub_10E08A0(v18, v16, &off_185E7E0);
+  v19 = sub_10E08A0(v18, v16, &aUiCommonNotice_0);
   v21 = sub_10DFF30(v18, v19, a3, *&a4, 0.0, -1.0, -1.0, -1, -1, -1.0, -1.0, 0, 0, 1, 0, 0);
   if ( v21 != nullptr )
   {
@@ -901398,7 +901384,7 @@ int __fastcall sub_7E7EB0(int a1, int a2, int a3, int a4, char *Src)
     sub_10C6020(v21, a3, a4, COERCE_INT(0.0), 1);
   }
   v22 = *(a1 + 136);
-  v23 = sub_10E08A0(v22, v20, &off_185E7B4);
+  v23 = sub_10E08A0(v22, v20, &aUiCommonNotice);
   v24 = sub_10DFF30(v22, v23, a3, *&a4, 0.0, -1.0, -1.0, -1, -1, -1.0, -1.0, 0, 0, 1, 0, 0);
   if ( v24 != nullptr )
   {
@@ -901412,7 +901398,7 @@ int __fastcall sub_7E7EB0(int a1, int a2, int a3, int a4, char *Src)
   if ( Src != nullptr )
     return sub_118CC00(v25, Src, 0, v27, v28, v29, 10, 0);
   else
-    return sub_118CC00(v25, &off_185E798, 0, v27, v28, v29, 10, 0);
+    return sub_118CC00(v25, &aUiQuestOgg, 0, v27, v28, v29, 10, 0);
 }
 // 7E7FBF: variable 'v8' is possibly undefined
 // 7E807B: variable 'v12' is possibly undefined
@@ -901473,7 +901459,7 @@ void __usercall sub_7E83C0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   if ( *(a1 + 360) > 0 )
   {
     v10 = &CNKBLLogTraceNum::`vftable';
-    v11 = &off_185E8A0;
+    v11 = &aCcwcmainStopfu;
     v12 = 4464;
     v13 = 1;
     CNKBLLogTraceNum::sub_403B00(&v10, 30152, &Read);
@@ -901483,7 +901469,7 @@ void __usercall sub_7E83C0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       sub_123FD10(*(a1 + 360));
     }
     v10 = &CNKBLLogTraceNum::`vftable';
-    v11 = &off_185E8A0;
+    v11 = &aCcwcmainStopfu;
     v12 = 4470;
     v13 = 1;
     CNKBLLogTraceNum::sub_403B00(&v10, 30153, &Read);
@@ -901491,7 +901477,7 @@ void __usercall sub_7E83C0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     if ( sub_1189060(v4) )
     {
       v10 = &CNKBLLogTraceNum::`vftable';
-      v11 = &off_185E8A0;
+      v11 = &aCcwcmainStopfu;
       v12 = 4474;
       v13 = 1;
       CNKBLLogTraceNum::sub_403B00(&v10, 30154, &Read);
@@ -901499,7 +901485,7 @@ void __usercall sub_7E83C0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       sub_1189030(v5, false);
     }
     v10 = &CNKBLLogTraceNum::`vftable';
-    v11 = &off_185E8A0;
+    v11 = &aCcwcmainStopfu;
     v12 = 4478;
     v13 = 1;
     CNKBLLogTraceNum::sub_403B00(&v10, 30155, &Read);
@@ -901539,10 +901525,10 @@ char __thiscall sub_7E8550(_BYTE *this, int a2, int a3, int a4)
   int v6[4]; // [esp+4h] [ebp-10h] BYREF
 
   v6[0] = &CNKBLLogTraceNum::`vftable';
-  v6[1] = &off_185E8D8;
+  v6[1] = &aCcwcmainNgmlog;
   v6[2] = 4567;
   v6[3] = 2;
-  result = CNKBLLogTraceNum::sub_403B00(v6, 30162, aNg);
+  result = CNKBLLogTraceNum::sub_403B00(v6, 30162, L"NGMLogInitialize");
   *(this + 396) = 1;
   return result;
 }
@@ -902588,10 +902574,10 @@ char __thiscall CCWCMain::sub_7E9270(int this)
   int v10[4]; // [esp+Ch] [ebp-10h] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = aCc_1;
+  v10[1] = L"CCWCMain::OnCreateDevice";
   v10[2] = 1937;
   v10[3] = 2;
-  CNKBLLogTraceNum::sub_403B00(v10, 130011, aCc_1);
+  CNKBLLogTraceNum::sub_403B00(v10, 130011, L"CCWCMain::OnCreateDevice");
   v2 = 0;
   for ( i = 33; i != 0; --i )
   {
@@ -902697,10 +902683,10 @@ char __thiscall CCWCMain::sub_7E9450(int this)
   int v7[4]; // [esp+Ch] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = aCc_2;
+  v7[1] = L"CCWCMain::OnResetDevice";
   v7[2] = 1967;
   v7[3] = 2;
-  CNKBLLogTraceNum::sub_403B00(v7, 130011, aCc_2);
+  CNKBLLogTraceNum::sub_403B00(v7, 130011, L"CCWCMain::OnResetDevice");
   v2 = 0;
   for ( i = 33; i != 0; --i )
   {
@@ -902797,10 +902783,10 @@ char __thiscall CCWCMain::sub_7E9600(int **this)
   int v7[4]; // [esp+Ch] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = aCc_3;
+  v7[1] = L"CCWCMain::OnLostDevice";
   v7[2] = 1989;
   v7[3] = 2;
-  LOBYTE(v2) = CNKBLLogTraceNum::sub_403B00(v7, 130011, aCc_3);
+  LOBYTE(v2) = CNKBLLogTraceNum::sub_403B00(v7, 130011, L"CCWCMain::OnLostDevice");
   v3 = 0;
   for ( i = 33; i != 0; --i )
   {
@@ -902900,10 +902886,10 @@ char __thiscall CCWCMain::sub_7E97B0(int this)
   int v10[4]; // [esp+Ch] [ebp-10h] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = aCc_4;
+  v10[1] = L"CCWCMain::OnDestroyDevice";
   v10[2] = 2009;
   v10[3] = 2;
-  LOBYTE(v2) = CNKBLLogTraceNum::sub_403B00(v10, 130011, aCc_4);
+  LOBYTE(v2) = CNKBLLogTraceNum::sub_403B00(v10, 130011, L"CCWCMain::OnDestroyDevice");
   v3 = 0;
   for ( i = 33; i != 0; --i )
   {
@@ -903662,7 +903648,7 @@ int __thiscall sub_7EA2D0(_DWORD *this, char a2)
     if ( a2 == 1 )
     {
       v8[0] = &CNKBLLogTraceNum::`vftable';
-      v8[1] = &off_185EA44;
+      v8[1] = &aCcwcmainGetgam_13;
       v8[2] = 3044;
       v8[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v8, 10639, L"GAME NULL");
@@ -903675,7 +903661,7 @@ int __thiscall sub_7EA2D0(_DWORD *this, char a2)
     if ( a2 == 1 )
     {
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_185EA44;
+      v9[1] = &aCcwcmainGetgam_13;
       v9[2] = 3053;
       v9[3] = 1;
       v4 = *(result + 8);
@@ -903717,7 +903703,7 @@ int __thiscall sub_7EA3E0(_DWORD *this, char a2)
     if ( a2 == 1 )
     {
       v7[0] = &CNKBLLogTraceNum::`vftable';
-      v7[1] = &off_185EA84;
+      v7[1] = &aCcwcmainGetgam_12;
       v7[2] = 3077;
       v7[3] = 1;
       v3 = *(result + 8);
@@ -903734,7 +903720,7 @@ int __thiscall sub_7EA3E0(_DWORD *this, char a2)
   else if ( a2 == 1 )
   {
     v6[0] = &CNKBLLogTraceNum::`vftable';
-    v6[1] = &off_185EA84;
+    v6[1] = &aCcwcmainGetgam_12;
     v6[2] = 3068;
     v6[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v6, 50083, L"GAME NULL");
@@ -903772,7 +903758,7 @@ int __thiscall sub_7EA4F0(int **this, char a2)
       {
         v5 = *(this + 49);
         v10[0] = &CNKBLLogTraceNum::`vftable';
-        v10[1] = &off_185EABC;
+        v10[1] = &aCcwcmainGetgam_11;
         v10[2] = 3100;
         v10[3] = 1;
         v6 = *(v5 + 8);
@@ -903794,7 +903780,7 @@ int __thiscall sub_7EA4F0(int **this, char a2)
     {
       v9[3] = 1;
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_185EABC;
+      v9[1] = &aCcwcmainGetgam_11;
       v9[2] = 3091;
       CNKBLLogTraceNum::sub_403B00(v9, 10641, L"GAME NULL");
     }
@@ -903832,7 +903818,7 @@ int __thiscall sub_7EA620(_DWORD *this, char a2)
       {
         v5 = *(this + 49);
         v10[0] = &CNKBLLogTraceNum::`vftable';
-        v10[1] = &off_185EAF0;
+        v10[1] = &aCcwcmainGetgam_10;
         v10[2] = 3124;
         v10[3] = 1;
         v6 = *(v5 + 8);
@@ -903854,7 +903840,7 @@ int __thiscall sub_7EA620(_DWORD *this, char a2)
     {
       v9[3] = 1;
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_185EAF0;
+      v9[1] = &aCcwcmainGetgam_10;
       v9[2] = 3114;
       CNKBLLogTraceNum::sub_403B00(v9, 10643, L"GAME NULL");
     }
@@ -903886,7 +903872,7 @@ int __thiscall sub_7EA750(_DWORD *this, char a2)
     if ( a2 == 1 )
     {
       v7[0] = &CNKBLLogTraceNum::`vftable';
-      v7[1] = &off_185EB1C;
+      v7[1] = &aCcwcmainGetgam_9;
       v7[2] = 3148;
       v7[3] = 1;
       v3 = *(result + 8);
@@ -903903,7 +903889,7 @@ int __thiscall sub_7EA750(_DWORD *this, char a2)
   else if ( a2 == 1 )
   {
     v6[0] = &CNKBLLogTraceNum::`vftable';
-    v6[1] = &off_185EB1C;
+    v6[1] = &aCcwcmainGetgam_9;
     v6[2] = 3138;
     v6[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v6, 10643, L"GAME NULL");
@@ -903935,7 +903921,7 @@ int __thiscall sub_7EA860(_DWORD *this, char a2)
     if ( a2 == 1 )
     {
       v7[0] = &CNKBLLogTraceNum::`vftable';
-      v7[1] = &off_185EB4C;
+      v7[1] = &aCcwcmainGetgam_8;
       v7[2] = 3172;
       v7[3] = 1;
       v3 = *(result + 8);
@@ -903952,7 +903938,7 @@ int __thiscall sub_7EA860(_DWORD *this, char a2)
   else if ( a2 == 1 )
   {
     v6[0] = &CNKBLLogTraceNum::`vftable';
-    v6[1] = &off_185EB4C;
+    v6[1] = &aCcwcmainGetgam_8;
     v6[2] = 3162;
     v6[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v6, 10643, L"GAME NULL");
@@ -903989,7 +903975,7 @@ int __thiscall sub_7EA970(_DWORD *this, char a2)
     if ( a2 == 1 )
     {
       v10[0] = &CNKBLLogTraceNum::`vftable';
-      v10[1] = &off_185EB78;
+      v10[1] = &aCcwcmainGetgam_7;
       v10[2] = 3204;
       v10[3] = 1;
       v5 = v3;
@@ -904006,7 +903992,7 @@ int __thiscall sub_7EA970(_DWORD *this, char a2)
   else if ( a2 == 1 )
   {
     v9[0] = &CNKBLLogTraceNum::`vftable';
-    v9[1] = &off_185EB78;
+    v9[1] = &aCcwcmainGetgam_7;
     v9[2] = 3186;
     v9[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v9, 10643, L"GAME NULL");
@@ -904070,7 +904056,7 @@ void __usercall sub_7EAA90(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       if ( v23 >= 8 )
         operator delete(v21);
       v22[0] = &CNKBLLogTraceNum::`vftable';
-      v22[1] = &off_185EBE0;
+      v22[1] = &aCcwcmainSender_1;
       v23 = 3954;
       v24 = 3;
       CNKBLLogTraceNum::sub_403B00(v22, 1000070, &Read);
@@ -905234,7 +905220,7 @@ DOUBLE __thiscall sub_7EBC80(int this)
   if ( 0.0 != *(this + 408) )
     return 0.0 / 24.0 + 0.0 + 0.0 / 1440.0 + ((timeGetTime() - *(this + 416)) / 0x3E8) / 86400.0 + *(this + 408);
   v2 = &CNKBLLogTraceNum::`vftable';
-  LODWORD(pvtime) = &off_185EC7C;
+  LODWORD(pvtime) = &aCcwcmainGettim;
   HIDWORD(pvtime) = 4675;
   v4 = 1;
   CNKBLLogTraceNum::sub_403B00(&v2, 40146, L"Not Set Current Server Time!!");
@@ -905524,10 +905510,10 @@ int __thiscall sub_7EC160(void *this)
     if ( SystemTime.wDayOfWeek == -1 )
     {
       v3 = &CNKBLLogTraceNum::`vftable';
-      LODWORD(vtime) = &off_185ECDC;
+      LODWORD(vtime) = &aCcwcmainGettod;
       HIDWORD(vtime) = 4545;
       v5 = 1;
-      CNKBLLogTraceNum::sub_403B00(&v3, 1100059, aCc_0);
+      CNKBLLogTraceNum::sub_403B00(&v3, 1100059, L"CCWCMain eWeek Error!");
       return 0;
     }
   }
@@ -905755,7 +905741,7 @@ void __fastcall sub_7EC570(int a1, int a2, float a3, char a4)
     v15 = 7;
     v14 = nullptr;
     LOWORD(v12) = 0;
-    sub_407500(&v12, a2, &off_185EDF4, 0x17u);
+    sub_407500(&v12, a2, &aClosersSystemS, 0x17u);
     if ( *(a1 + 396) != 0 )
     {
       v6 = v15 < 8;
@@ -905779,18 +905765,18 @@ LABEL_7:
       if ( FindFirstFileW(Buffer, &FindFileData) != -1 )
       {
         v13 = &CNKBLLogTraceNum::`vftable';
-        v14 = &off_185EDC0;
+        v14 = &aCcwcmainSystem_2;
         v15 = 819;
         v16 = 2;
-        CNKBLLogTraceNum::sub_403B00(&v13, 130009, aSt_2);
+        CNKBLLogTraceNum::sub_403B00(&v13, 130009, L"Start ClosersEndingBanner");
         ShellExecuteW(nullptr, &Operation, Buffer, nullptr, nullptr, 5);
       }
     }
     v13 = &CNKBLLogTraceNum::`vftable';
-    v14 = &off_185EDC0;
+    v14 = &aCcwcmainSystem_2;
     v15 = 824;
     v16 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v13, 30076, aSy_0);
+    CNKBLLogTraceNum::sub_403B00(&v13, 30076, L"SystemShutDown");
     v9 = sub_11F1190();
     PostMessageW(v9, 2u, 0, 0);
     goto LABEL_17;
@@ -905852,11 +905838,11 @@ char __userpurge sub_7EC7A0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3, char a4
   if ( a3 == 0 )
     return 1;
   v28 = &CNKBLLogTraceNum::`vftable';
-  v29 = &off_185EE78;
+  v29 = &aCcwcmainPrcche;
   v30 = 3411;
   v31 = 1;
   v5 = sub_1257C00();
-  v6 = sub_1259110(v5, v24, &off_1824084, a3);
+  v6 = sub_1259110(v5, v24, &aPnetReturnCode, a3);
   v34 = 0;
   if ( v6[5] >= 8u )
     v6 = *v6;
@@ -905867,7 +905853,7 @@ char __userpurge sub_7EC7A0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3, char a4
   if ( a4 == 1 )
   {
     v7 = sub_1257C00();
-    v8 = sub_1259110(v7, &v27, &off_1824084, a3);
+    v8 = sub_1259110(v7, &v27, &aPnetReturnCode, a3);
     v34 = 1;
     if ( *(v8 + 20) < 8u )
       v9 = v8;
@@ -905896,7 +905882,7 @@ char __userpurge sub_7EC7A0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3, char a4
       v25[4] = nullptr;
       LOWORD(v25[0]) = 0;
       if ( sub_404B40(Src, 0, Src[4], &Read, 0) == 0 )
-        sub_407500(Src, v14, &off_185EE28, 0x27u);
+        sub_407500(Src, v14, &aUndefinedPrcCo, 0x27u);
       if ( sub_11361F0() != nullptr )
       {
         v15 = sub_11361F0();
@@ -906031,10 +906017,10 @@ char __userpurge sub_7EC9C0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
       if ( v47 >= 8 )
         operator delete(v45[0]);
       v46[0] = &CNKBLLogTraceNum::`vftable';
-      v46[1] = &off_185EECC;
+      v46[1] = &aCcwcmainConnec;
       v47 = 4127;
       v48 = 3;
-      LOBYTE(v18) = CNKBLLogTraceNum::sub_403B00(v46, 1000071, aNp_32);
+      LOBYTE(v18) = CNKBLLogTraceNum::sub_403B00(v46, 1000071, L"NPSD_LOGIN_GAME_SERVER_REQ");
       return v18;
     }
     v19 = sub_82FA70();
@@ -906120,10 +906106,10 @@ char __thiscall sub_7ECCA0(int **this, int ArgList, char a3)
   if ( *(v7 + 16) == 1 && a3 == 1 )
   {
     v6[0] = &CNKBLLogTraceNum::`vftable';
-    v6[1] = &off_185EF7C;
+    v6[1] = &aCcwcmainGetpac;
     v6[2] = 4286;
     v6[3] = 2;
-    CNKBLLogTraceNum::sub_403B00(v6, 40009, aPa_4, ArgList);
+    CNKBLLogTraceNum::sub_403B00(v6, 40009, L"Packet ID : %d - duplicate Packet Request!!", ArgList);
   }
   return *(v4 + 16);
 }
@@ -906768,7 +906754,7 @@ char __userpurge CCWCMain::sub_7ED880@<al>(
         {
           sub_40A4B0(v31, 3, 1);
           LOBYTE(v36) = 1;
-          v8 = sub_4076A0(v32, &off_185F008);
+          v8 = sub_4076A0(v32, &aC00c800);
           sub_407960(v8, v35);
           if ( sub_467DF0() != nullptr )
           {
@@ -906966,10 +906952,10 @@ char __userpurge sub_7EDC90@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1
     if ( sub_C773A0(v5) == 0 )
     {
       v30 = &CNKBLLogTraceNum::`vftable';
-      v31 = &off_185F054;
+      v31 = &aCcwcmainStatel;
       v32 = 2732;
       v33 = 1;
-      CNKBLLogTraceNum::sub_403B00(&v30, 40252, aUi_0);
+      CNKBLLogTraceNum::sub_403B00(&v30, 40252, L"UIManager Loading Fail!!!");
       return 0;
     }
   }
@@ -907053,7 +907039,7 @@ char __userpurge sub_7EDC90@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1
       if ( (*(*v15 + 5520))(v15, 1, v29, &v34) == 1 )
       {
         v30 = &CNKBLLogTraceNum::`vftable';
-        v31 = &off_185F054;
+        v31 = &aCcwcmainStatel;
         v32 = 2790;
         v33 = 3;
         v16 = sub_126E670();
@@ -907109,7 +907095,7 @@ void __userpurge sub_7EDFB0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
 
   Src = a6;
   v29 = &CNKBLLogTraceNum::`vftable';
-  v30 = &off_185F194;
+  v30 = &aCcwcmainStatec;
   v31 = 2815;
   v32 = 2;
   v8 = sub_1257C00();
@@ -907122,7 +907108,7 @@ void __userpurge sub_7EDFB0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
     v9 = *v9;
   if ( v11[5] >= 8u )
     v11 = *v11;
-  (*v29)(&v29, 130011, &off_185F148, v11, v9);
+  (*v29)(&v29, 130011, &aStatechangeSS, v11, v9);
   if ( v35 >= 8 )
     operator delete(v34[0]);
   v35 = 7;
@@ -907140,7 +907126,7 @@ void __userpurge sub_7EDFB0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
   if ( a4 == *(a1 + 80) && a5 == 1 )
   {
     v29 = &CNKBLLogTraceNum::`vftable';
-    v30 = &off_185F194;
+    v30 = &aCcwcmainStatec;
     v31 = 2845;
     v32 = 4;
     v13 = sub_1257C00();
@@ -907205,7 +907191,7 @@ void __userpurge sub_7EDFB0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
   else
   {
     v27[0] = &CNKBLLogTraceNum::`vftable';
-    v27[1] = &off_185F194;
+    v27[1] = &aCcwcmainStatec;
     v27[2] = 2863;
     v27[3] = 1;
     v17 = sub_1257C00();
@@ -907213,7 +907199,7 @@ void __userpurge sub_7EDFB0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
     v38 = 3;
     if ( v18[5] >= 8u )
       v18 = *v18;
-    (*v27[0])(v27, 10638, &off_185F0C4, v18);
+    (*v27[0])(v27, 10638, &aStatechangeNul, v18);
     if ( v33[5] >= 8 )
       operator delete(v33[0]);
   }
@@ -907294,10 +907280,10 @@ void __userpurge sub_7EE2D0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
   if ( v33 == *(v6 + 316)
     || *(v33 + 16) != 1
     || (v41 = &CNKBLLogTraceNum::`vftable',
-        v42 = &off_185EF7C,
+        v42 = &aCcwcmainGetpac,
         v43 = 4286,
         v44 = 2,
-        CNKBLLogTraceNum::sub_403B00(&v41, 40009, aPa_4, 9016),
+        CNKBLLogTraceNum::sub_403B00(&v41, 40009, L"Packet ID : %d - duplicate Packet Request!!", 9016),
         v4 = dword_1D1EF7C,
         *(v7 + 16) != 1) )
   {
@@ -907320,10 +907306,10 @@ void __userpurge sub_7EE2D0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
     if ( v34 == *(v11 + 236) || v34 == -16 )
     {
       v41 = &CNKBLLogTraceNum::`vftable';
-      v42 = &off_185F258;
+      v42 = &aCcwcmainSender_0;
       v43 = 4051;
       v44 = 1;
-      CNKBLLogTraceNum::sub_403B00(&v41, 10653, &word_185F2B0);
+      CNKBLLogTraceNum::sub_403B00(&v41, 10653, &aUide);
       if ( a4 == 1 )
       {
         v13 = *(v8 + 249);
@@ -907387,10 +907373,15 @@ LABEL_43:
     if ( v43 >= 8 )
       operator delete(v40);
     v41 = &CNKBLLogTraceNum::`vftable';
-    v42 = &off_185F258;
+    v42 = &aCcwcmainSender_0;
     v43 = 4073;
     v44 = 3;
-    CNKBLLogTraceNum::sub_403B00(&v41, 1000070, aNp_31, v35[0], v36);
+    CNKBLLogTraceNum::sub_403B00(
+      &v41,
+      1000070,
+      L"NPSD_ENTER_GAME_SERVER_REQ m_SelectedServerGroupUID[%u] , m_ChannelUID[%u]",
+      v35[0],
+      v36);
     v22 = dword_1D1EF7C;
     if ( dword_1D1EF7C != nullptr )
       EnterCriticalSection(dword_1D1EF7C);
@@ -907574,10 +907565,10 @@ char __userpurge sub_7EE810@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
     if ( v12 == 0 )
     {
       v53[0] = &CNKBLLogTraceNum::`vftable';
-      v53[1] = &off_185F340;
+      v53[1] = &aCcwcmainRecver;
       v54 = 4167;
       v55 = 1;
-      CNKBLLogTraceNum::sub_403B00(v53, 10655, aMy_4);
+      CNKBLLogTraceNum::sub_403B00(v53, 10655, L"MyUserData is NULL!!");
       *(a1 + 256) = 0;
       *(a1 + 260) = 0;
       *(a1 + 249) = 0;
@@ -908353,7 +908344,7 @@ char __userpurge CCWCMain::sub_7EF070@<al>(int a1@<edx>, int a2@<ecx>, __m64 a3@
       {
         sub_40A4B0(v132, 3, 1);
         v144 = 2;
-        sub_4076A0(v133, &off_185F008);
+        sub_4076A0(v133, &aC00c800);
         v143 = 7;
         v142 = 0;
         LOWORD(v141[0]) = 0;
@@ -910315,7 +910306,7 @@ char __usercall sub_7F0FC0@<al>(int a1@<edx>, _DWORD *a2@<ecx>, __m64 a3@<mm0>, 
   v452 = -1;
   sub_12BDC30(v5, v374, v375, v376, v377, v378, v379, v380, v381);
   v381 = 0;
-  v380 = &off_186258C;
+  v380 = &aSoundVoiceTemp_0;
   v6 = sub_118B020();
   sub_1192220(v6, a3, a4, v380, v381);
   v381 = 1;
@@ -910323,7 +910314,7 @@ char __usercall sub_7F0FC0@<al>(int a1@<edx>, _DWORD *a2@<ecx>, __m64 a3@<mm0>, 
   v379 = 7;
   v378 = 0;
   LOWORD(v374) = 0;
-  sub_407500(&v374, 0, &off_1862564, 0x13u);
+  sub_407500(&v374, 0, &aSoundVoiceTemp, 0x13u);
   v452 = 1;
   v7 = sub_126E670();
   v452 = -1;
@@ -910352,12 +910343,12 @@ char __usercall sub_7F0FC0@<al>(int a1@<edx>, _DWORD *a2@<ecx>, __m64 a3@<mm0>, 
   v452 = -1;
   a2[35] = v17;
   v438 = &CNKBLLogTraceNum::`vftable';
-  v439 = &off_1862518;
+  v439 = &aCcwcmainSystem_1;
   v441 = 1;
   if ( v17 != 0 )
   {
     v440 = 1041;
-    CNKBLLogTraceNum::sub_403B00(&v438, 30011, aPa_10);
+    CNKBLLogTraceNum::sub_403B00(&v438, 30011, L"Particle System Game Load Start");
     v443 = 0;
     v444 = 0;
     v445 = 0;
@@ -910593,7 +910584,7 @@ char __usercall sub_7F0FC0@<al>(int a1@<edx>, _DWORD *a2@<ecx>, __m64 a3@<mm0>, 
       operator delete(v447[0]);
     sub_10E3A60(a2[35], v11, v12, &v443, 0);
     v438 = &CNKBLLogTraceNum::`vftable';
-    v439 = &off_1862518;
+    v439 = &aCcwcmainSystem_1;
     v440 = 1082;
     v441 = 1;
     CNKBLLogTraceNum::sub_403B00(&v438, 30011, aPa_11);
@@ -910631,7 +910622,7 @@ char __usercall sub_7F0FC0@<al>(int a1@<edx>, _DWORD *a2@<ecx>, __m64 a3@<mm0>, 
   a2[36] = v19;
   v452 = -1;
   v438 = &CNKBLLogTraceNum::`vftable';
-  v439 = &off_1862518;
+  v439 = &aCcwcmainSystem_1;
   v441 = 1;
   if ( v19 != nullptr )
   {
@@ -910788,7 +910779,7 @@ char __usercall sub_7F0FC0@<al>(int a1@<edx>, _DWORD *a2@<ecx>, __m64 a3@<mm0>, 
       operator delete(v447[0]);
     sub_117B060(a2[36], v11, v12, &v443);
     v438 = &CNKBLLogTraceNum::`vftable';
-    v439 = &off_1862518;
+    v439 = &aCcwcmainSystem_1;
     v440 = 1125;
     v441 = 1;
     CNKBLLogTraceNum::sub_403B00(&v438, 30011, L"XMeshPlayer Load Complete");
@@ -912474,7 +912465,7 @@ LABEL_173:
   sub_12BDC30(v366, v374, v375, v376, v377, v378, v379, v380, v381);
   sub_4113C0(0);
   v448 = &CNKBLLogTraceNum::`vftable';
-  v449 = &off_1862518;
+  v449 = &aCcwcmainSystem_1;
   v450 = 1905;
   v451 = 2;
   CNKBLLogTraceNum::sub_403B00(&v448, 130014, aDo_11);
@@ -913085,20 +913076,20 @@ void __usercall sub_7F5080(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v88 = 2;
   if ( v101 < 8 )
     v13 = v99;
-  CNKBLLogTraceNum::sub_403B00(&v85, 130014, aDo, v13);
+  CNKBLLogTraceNum::sub_403B00(&v85, 130014, L"DownloadImgBanner Start [ Addres : %s ]", v13);
   (*(*v11 + 4))(v11);
   CreateDirectoryW(L"./DAT_WEB/", nullptr);
   v14 = v99[0];
   if ( v101 < 8 )
     v14 = v99;
-  v15 = (*(*v11 + 20))(v11, v14, L"DAT_WEB/DOWN_FILE_LIST.lua", L"./DAT_WEB/", &off_1862B58, 0);
+  v15 = (*(*v11 + 20))(v11, v14, L"DAT_WEB/DOWN_FILE_LIST.lua", L"./DAT_WEB/", &aDownFileListLu, 0);
   if ( v15 != 1 )
   {
     v85 = &CNKBLLogTraceNum::`vftable';
     v86 = &off_1862BE8;
     v87 = 4735;
     v88 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v85, 130014, aDo_0, v15);
+    CNKBLLogTraceNum::sub_403B00(&v85, 130014, L"DownloadImgBanner DOWN_FILE_LIST.lua Fail [ Err : %d ]", v15);
     (*(*v11 + 8))(v11);
     (**v11)(v11, 1);
     v16 = *(v80 + 432);
@@ -913120,7 +913111,11 @@ void __usercall sub_7F5080(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   {
     v87 = 4751;
     v88 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v85, 130014, aDo_1, v17);
+    CNKBLLogTraceNum::sub_403B00(
+      &v85,
+      130014,
+      L"DownloadImgBanner DOWN_FILE_LIST.lua PROCESSING Fail [ Err : %d ]",
+      v17);
     (*(*v11 + 8))(v11);
     (**v11)(v11, 1);
     v18 = *(v80 + 432);
@@ -913131,7 +913126,7 @@ void __usercall sub_7F5080(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v87 = 4761;
   v88 = 2;
-  CNKBLLogTraceNum::sub_403B00(&v85, 130014, aDo_2);
+  CNKBLLogTraceNum::sub_403B00(&v85, 130014, L"DownloadImgBanner DOWNLOAD_SUCCEEDED DOWN_FILE_LIST.lua");
   v68 = 0;
   v69 = 0;
   v70 = 0;
@@ -913150,7 +913145,7 @@ void __usercall sub_7F5080(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v82 = &off_1862BE8;
     v83 = 4912;
     v84 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v81, 130014, aDo_3);
+    CNKBLLogTraceNum::sub_403B00(&v81, 130014, L"DownloadImgBanner DOWN_FILE_LIST.lua LuaFileDecryption Fail");
     goto LABEL_134;
   }
   v85 = 0;
@@ -913164,7 +913159,7 @@ void __usercall sub_7F5080(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v82 = &off_1862BE8;
     v83 = 4907;
     v84 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v81, 130014, aDo_4);
+    CNKBLLogTraceNum::sub_403B00(&v81, 130014, L"DownloadImgBanner m_mapDownList Fail");
     goto LABEL_132;
   }
   v79 = 1;
@@ -913200,7 +913195,7 @@ LABEL_134:
       v82 = &off_1862BE8;
       v83 = 4923;
       v84 = 2;
-      CNKBLLogTraceNum::sub_403B00(&v81, 130014, aDo_5);
+      CNKBLLogTraceNum::sub_403B00(&v81, 130014, L"DownloadThread End");
       LOBYTE(v105) = 5;
       sub_12399B0(v78);
       if ( v73 != nullptr )
@@ -913329,7 +913324,7 @@ LABEL_52:
     v66[3] = 2;
     if ( v104 < 8 )
       v28 = Src;
-    CNKBLLogTraceNum::sub_403B00(v66, 130014, aDo_6, v28);
+    CNKBLLogTraceNum::sub_403B00(v66, 130014, L"DownloadImgBanner File Download Start [ FileName : % s ]", v28);
     v29 = Src[0];
     if ( v104 < 8 )
       v29 = Src;
@@ -913394,7 +913389,7 @@ LABEL_52:
       v64[3] = 2;
       if ( v104 < 8 )
         v43 = Src;
-      CNKBLLogTraceNum::sub_403B00(v64, 30170, aWe_0, v43);
+      CNKBLLogTraceNum::sub_403B00(v64, 30170, L"Web String Download[%s]", v43);
     }
     v44 = Src[0];
     v65[0] = &CNKBLLogTraceNum::`vftable';
@@ -913403,7 +913398,7 @@ LABEL_52:
     v65[3] = 2;
     if ( v104 < 8 )
       v44 = Src;
-    CNKBLLogTraceNum::sub_403B00(v65, 130014, aDo_8, v44);
+    CNKBLLogTraceNum::sub_403B00(v65, 130014, L"DownloadImgBanner DOWNLOAD_SUCCEEDED [ FileName : %s ]", v44);
 LABEL_102:
     sub_1239CF0(v78);
     ++v79;
@@ -913439,7 +913434,12 @@ LABEL_106:
   v84 = 1;
   if ( v104 < 8 )
     v58 = Src;
-  CNKBLLogTraceNum::sub_403B00(&v81, 130014, aDo_9, v58, v34);
+  CNKBLLogTraceNum::sub_403B00(
+    &v81,
+    130014,
+    L"DownloadImgBanner File DOWNLOAD_PROCESSING [ FileName : %s, Err : %d ]",
+    v58,
+    v34);
   (*(*v32 + 8))(v32);
   (**v32)(v32, 1);
   v59 = *(v80 + 432);
@@ -913673,12 +913673,12 @@ void __userpurge __noreturn sub_7F6120(__m64 a1@<mm0>, __m64 a2@<mm1>, _DWORD *a
   char v4; // bl
   int v5; // esi
   int v6; // [esp+Ch] [ebp-14h] BYREF
-  _UNKNOWN **v7; // [esp+10h] [ebp-10h]
+  const wchar_t *v7; // [esp+10h] [ebp-10h]
   int v8; // [esp+14h] [ebp-Ch]
   int v9; // [esp+18h] [ebp-8h]
 
   v6 = &CNKBLLogTraceNum::`vftable';
-  v7 = &off_1862CEC;
+  v7 = L"CCWCMain::SystemLoadThreadProc";
   v8 = 942;
   v9 = 2;
   CNKBLLogTraceNum::sub_403B00(&v6, 130007, L"ThreadLoad Start - SystemInit");
@@ -913697,7 +913697,7 @@ void __userpurge __noreturn sub_7F6120(__m64 a1@<mm0>, __m64 a2@<mm1>, _DWORD *a
     *(v5 + 204) = 0;
   }
   v6 = &CNKBLLogTraceNum::`vftable';
-  v7 = &off_1862CEC;
+  v7 = L"CCWCMain::SystemLoadThreadProc";
   v8 = 946;
   v9 = 2;
   CNKBLLogTraceNum::sub_403B00(&v6, 130007, L"ThreadLoad Complete - SystemInit");
@@ -913706,7 +913706,7 @@ void __userpurge __noreturn sub_7F6120(__m64 a1@<mm0>, __m64 a2@<mm1>, _DWORD *a
 }
 // 7F616B: variable 'v3' is possibly undefined
 // 181D02C: using guessed type void *CNKBLLogTraceNum::`vftable';
-// 1862CEC: using guessed type _UNKNOWN *off_1862CEC;
+// 1862CEC: using guessed type wchar_t aCcwcmainSystem_0[31];
 // 1D33820: using guessed type int TlsIndex;
 
 //----- (007F6230) --------------------------------------------------------
@@ -913725,17 +913725,17 @@ char __thiscall sub_7F6230(unsigned int *ArgList)
   if ( v2 == 0 )
   {
     v4[0] = &CNKBLLogTraceNum::`vftable';
-    v4[1] = &off_1862D68;
+    v4[1] = L"CCWCMain::SystemLoadThreadStart";
     v4[2] = 968;
     v4[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v4, 130006, aSy_2);
+    CNKBLLogTraceNum::sub_403B00(v4, 130006, L"SystemLoadThreadStart BeginThreadex Fail");
     *(ArgList + 2) = 4;
     return 0;
   }
   return 1;
 }
 // 181D02C: using guessed type void *CNKBLLogTraceNum::`vftable';
-// 1862D68: using guessed type _UNKNOWN *off_1862D68;
+// 1862D68: using guessed type wchar_t aCcwcmainSystem[32];
 
 //----- (007F62C0) --------------------------------------------------------
 int **__thiscall sub_7F62C0(int **this, int **a2)
@@ -914163,17 +914163,17 @@ int __usercall sub_7F68C0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   dword_1D1EF80 = a1;
   sub_125E7D0();
   *ArgList = &CNKBLLogTraceNum::`vftable';
-  pExceptionObject = &off_1863214;
+  pExceptionObject = &aCcwcmainCcwcma;
   v43 = 185;
   v44 = 1;
   CNKBLLogTraceNum::sub_403B00(ArgList, 10637, L"this is errors. [%s]", L"abcdefg");
   *ArgList = &CNKBLLogTraceNum::`vftable';
-  pExceptionObject = &off_1863214;
+  pExceptionObject = &aCcwcmainCcwcma;
   v43 = 187;
   v44 = 3;
   CNKBLLogTraceNum::sub_403B00(ArgList, 1000069, L"this is net logs. [%s]", L"abcdefg");
   *ArgList = &CNKBLLogTraceNum::`vftable';
-  pExceptionObject = &off_1863214;
+  pExceptionObject = &aCcwcmainCcwcma;
   v43 = 189;
   v44 = 1;
   CNKBLLogTraceNum::sub_403B00(ArgList, 30001, &Read);
@@ -914181,11 +914181,11 @@ int __usercall sub_7F68C0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   if ( sub_4402F0() == nullptr )
   {
     *ArgList = &CNKBLLogTraceNum::`vftable';
-    pExceptionObject = &off_1863214;
+    pExceptionObject = &aCcwcmainCcwcma;
     v43 = 198;
     v44 = 1;
     CNKBLLogTraceNum::sub_403B00(ArgList, 30179, L"AuthManager Create Instance Failed!!");
-    MessageBoxW(nullptr, &off_1863158, &off_1863178, 0);
+    MessageBoxW(nullptr, &aInitializeFail, &aClosersError, 0);
 LABEL_5:
     sub_7EC570(a1, v6, 0.0, 0);
     return a1;
@@ -914193,15 +914193,15 @@ LABEL_5:
   v7 = sub_4402F0();
   if ( sub_43F050(v7) == 0 )
   {
-    MessageBoxW(nullptr, &off_1863158, &off_1863124, 0);
+    MessageBoxW(nullptr, &aInitializeFail, &aClosersInitial, 0);
     goto LABEL_5;
   }
   sub_FFF600(0);
   v8 = sub_FFF580();
   sub_FFF750(v8);
-  PrivateProfileIntW = GetPrivateProfileIntW(&off_18630FC, L"MVer", 0, L"./VER.DLL");
+  PrivateProfileIntW = GetPrivateProfileIntW(&aVer, L"MVer", 0, L"./VER.DLL");
   *ArgList = &CNKBLLogTraceNum::`vftable';
-  pExceptionObject = &off_1863214;
+  pExceptionObject = &aCcwcmainCcwcma;
   v43 = 218;
   v44 = 2;
   CNKBLLogTraceNum::sub_403B00(ArgList, 130000, L"PATCH VERSION [ %d ]", PrivateProfileIntW);
@@ -914218,10 +914218,10 @@ LABEL_5:
     if ( FindFirstFileW(Buffer, &FindFileData) != -1 )
     {
       *ArgList = &CNKBLLogTraceNum::`vftable';
-      pExceptionObject = &off_1863214;
+      pExceptionObject = &aCcwcmainCcwcma;
       v43 = 242;
       v44 = 1;
-      CNKBLLogTraceNum::sub_403B00(ArgList, 130000, aFi_0);
+      CNKBLLogTraceNum::sub_403B00(ArgList, 130000, L"FIND LOGIN_ADDRESS FILE");
     }
     ReturnedString = 0;
     memset(v52, 0, sizeof(v52));
@@ -914251,7 +914251,7 @@ LABEL_5:
     *(sub_FFF580() + 14) = v21;
     v22 = dword_1D0FD0C;
     *ArgList = &CNKBLLogTraceNum::`vftable';
-    pExceptionObject = &off_1863214;
+    pExceptionObject = &aCcwcmainCcwcma;
     v43 = 255;
     v44 = 3;
     if ( dword_1D0FD20 < 8 )
@@ -914318,7 +914318,7 @@ LABEL_5:
   v31 = sub_10C1040();
   sub_10BFA10(v31, *(a1 + 124));
   *ArgList = &CNKBLLogTraceNum::`vftable';
-  pExceptionObject = &off_1863214;
+  pExceptionObject = &aCcwcmainCcwcma;
   v43 = 282;
   v44 = 1;
   CNKBLLogTraceNum::sub_403B00(ArgList, 30003, &Read);
@@ -914362,13 +914362,13 @@ LABEL_5:
   *(a1 + 420) = 0;
   sub_125E010(sub_7EB190);
   *ArgList = &CNKBLLogTraceNum::`vftable';
-  pExceptionObject = &off_1863214;
+  pExceptionObject = &aCcwcmainCcwcma;
   v43 = 354;
   v44 = 1;
   CNKBLLogTraceNum::sub_403B00(ArgList, 30004, &Read);
   sub_A7D870(0);
   *ArgList = &CNKBLLogTraceNum::`vftable';
-  pExceptionObject = &off_1863214;
+  pExceptionObject = &aCcwcmainCcwcma;
   v43 = 364;
   v44 = 1;
   CNKBLLogTraceNum::sub_403B00(ArgList, 30005, &Read);
@@ -914379,14 +914379,14 @@ LABEL_5:
   v32 = sub_B589C0();
   (*(*v32 + 4))(v32, 0);
   *ArgList = &CNKBLLogTraceNum::`vftable';
-  pExceptionObject = &off_1863214;
+  pExceptionObject = &aCcwcmainCcwcma;
   v43 = 371;
   v44 = 1;
   CNKBLLogTraceNum::sub_403B00(ArgList, 30006, &Read);
   v33 = sub_118B020();
-  sub_1192220(v33, a2, a3, &off_1862F6C, 1);
+  sub_1192220(v33, a2, a3, &aSoundTempletLu, 1);
   *ArgList = &CNKBLLogTraceNum::`vftable';
-  pExceptionObject = &off_1863214;
+  pExceptionObject = &aCcwcmainCcwcma;
   v43 = 376;
   v44 = 1;
   CNKBLLogTraceNum::sub_403B00(ArgList, 30007, &Read);
@@ -914400,12 +914400,12 @@ LABEL_5:
   *(a1 + 136) = v37;
   LOBYTE(v56) = 7;
   *v47 = &CNKBLLogTraceNum::`vftable';
-  v48 = &off_1863214;
+  v48 = &aCcwcmainCcwcma;
   v50 = 1;
   if ( v37 != 0 )
   {
     v49 = 384;
-    CNKBLLogTraceNum::sub_403B00(v47, 30008, aPa_2);
+    CNKBLLogTraceNum::sub_403B00(v47, 30008, L"Particle System UI Load Start");
     *ArgList = 0;
     pExceptionObject = nullptr;
     v43 = 0;
@@ -914432,17 +914432,17 @@ LABEL_5:
     sub_10E3A60(*(a1 + 136), v34, v35, ArgList, 1);
     *(sub_11361F0() + 41) = *(a1 + 136);
     *v47 = &CNKBLLogTraceNum::`vftable';
-    v48 = &off_1863214;
+    v48 = &aCcwcmainCcwcma;
     v49 = 394;
     v50 = 1;
-    CNKBLLogTraceNum::sub_403B00(v47, 30008, aPa_3);
+    CNKBLLogTraceNum::sub_403B00(v47, 30008, L"Particle System UI Load Complete");
     LOBYTE(v56) = 7;
     sub_4362C0(ArgList);
   }
   else
   {
     v49 = 398;
-    CNKBLLogTraceNum::sub_403B00(v47, 30008, aPa_1);
+    CNKBLLogTraceNum::sub_403B00(v47, 30008, L"Particle System UI Create Failed");
   }
   *(a1 + 152) = 0;
   *(a1 + 156) = 0;
@@ -914451,13 +914451,13 @@ LABEL_5:
   *(a1 + 204) = 0;
   *(a1 + 208) = 0;
   *v47 = &CNKBLLogTraceNum::`vftable';
-  v48 = &off_1863214;
+  v48 = &aCcwcmainCcwcma;
   v49 = 408;
   v50 = 1;
   CNKBLLogTraceNum::sub_403B00(v47, 30010, &Read);
   *(sub_11E3DE0() + 28) = 1;
   *v47 = &CNKBLLogTraceNum::`vftable';
-  v48 = &off_1863214;
+  v48 = &aCcwcmainCcwcma;
   v49 = 415;
   v50 = 1;
   CNKBLLogTraceNum::sub_403B00(v47, 30013, &Read);
@@ -914540,10 +914540,10 @@ void __usercall sub_7F75E0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   *a1 = &CCWCMain::`vftable';
   v38 = 7;
   v35[0] = &CNKBLLogTraceNum::`vftable';
-  v35[1] = aCc_5;
+  v35[1] = L"CCWCMain::~CCWCMain";
   v35[2] = 436;
   v35[3] = 2;
-  CNKBLLogTraceNum::sub_403B00(v35, 130011, aCc_5);
+  CNKBLLogTraceNum::sub_403B00(v35, 130011, L"CCWCMain::~CCWCMain");
   sub_7E7280(a1);
   v4 = *(a1 + 196);
   if ( v4 != 0 )
@@ -916832,10 +916832,10 @@ void sub_7F9B80()
   if ( v46 == *(v2 + 316)
     || *(v46 + 16) != 1
     || (v48 = &CNKBLLogTraceNum::`vftable',
-        v49 = &off_185EF7C,
+        v49 = &aCcwcmainGetpac,
         v50 = 4286,
         v51 = 2,
-        CNKBLLogTraceNum::sub_403B00(&v48, 40009, aPa_4, 2756),
+        CNKBLLogTraceNum::sub_403B00(&v48, 40009, L"Packet ID : %d - duplicate Packet Request!!", 2756),
         *(v3 + 16) != 1) )
   {
     v39 = 0;
@@ -916974,7 +916974,7 @@ void sub_7F9B80()
     if ( (*(*v22 + 6064))(v22, 1, v32, &v42) == 1 )
     {
       v48 = &CNKBLLogTraceNum::`vftable';
-      v49 = &off_1863300;
+      v49 = &aCcwcmainSender;
       v50 = 4985;
       v51 = 3;
       CNKBLLogTraceNum::sub_403B00(&v48, 1001268, &Read);
@@ -921320,7 +921320,7 @@ char __stdcall sub_7FD140(_BYTE *a1)
   if ( result == 1 )
   {
     v5[0] = &CNKBLLogTraceNum::`vftable';
-    v5[1] = &off_1863358;
+    v5[1] = &aCcwcmessengerm_0;
     v5[2] = 500;
     v5[3] = 3;
     return CNKBLLogTraceNum::sub_403B00(v5, 1000079, &Read);
@@ -921356,7 +921356,7 @@ char __stdcall sub_7FD1D0(int *a1, char *a2)
   if ( result == 1 )
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_18633C0;
+    v10[1] = &aCcwcmessengerm_1;
     v10[2] = 522;
     v10[3] = 3;
     return CNKBLLogTraceNum::sub_403B00(v10, 1000081, &Read);
@@ -921388,7 +921388,7 @@ char __stdcall sub_7FD270(_DWORD *a1)
   if ( result == 1 )
   {
     v6[0] = &CNKBLLogTraceNum::`vftable';
-    v6[1] = &off_1863430;
+    v6[1] = &aCcwcmessengerm_2;
     v6[2] = 792;
     v6[3] = 3;
     return CNKBLLogTraceNum::sub_403B00(v6, 1000089, &Read);
@@ -921418,7 +921418,7 @@ char __stdcall sub_7FD300(int a1, int a2)
   if ( result == 1 )
   {
     v6[0] = &CNKBLLogTraceNum::`vftable';
-    v6[1] = &off_18634A0;
+    v6[1] = &aCcwcmessengerm_3;
     v6[2] = 1160;
     v6[3] = 3;
     return CNKBLLogTraceNum::sub_403B00(v6, 1000101, &Read);
@@ -925003,7 +925003,7 @@ char __thiscall sub_8006A0(int **this, int *a2)
     if ( v7 == 1 )
     {
       v13[0] = &CNKBLLogTraceNum::`vftable';
-      v13[1] = &off_1863590;
+      v13[1] = &aCcwcmessengerm_4;
       v13[2] = 853;
       v13[3] = 3;
       LOBYTE(v7) = CNKBLLogTraceNum::sub_403B00(v13, 1000093, &Read);
@@ -925828,10 +925828,10 @@ void __thiscall sub_801410(int this)
     if ( (*(*v7 + 24))(v7, 1, v8, &v10) == 1 )
     {
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_1863608;
+      v9[1] = &aCcwcmessengerm_5;
       v9[2] = 321;
       v9[3] = 3;
-      CNKBLLogTraceNum::sub_403B00(v9, 1000075, aNe_10);
+      CNKBLLogTraceNum::sub_403B00(v9, 1000075, L"NetGame");
     }
     if ( v13 >= 8 )
       operator delete(v12[0]);
@@ -925970,7 +925970,7 @@ LABEL_25:
     if ( v34 >= 8 )
       operator delete(v33[0]);
     v30[0] = &CNKBLLogTraceNum::`vftable';
-    v30[1] = &off_18636A0;
+    v30[1] = &aCcwcmessengerm_6;
     v30[2] = 565;
     v30[3] = 3;
     CNKBLLogTraceNum::sub_403B00(v30, 1000083, &Read);
@@ -926211,7 +926211,7 @@ LABEL_35:
   if ( (*(*v27 + 112))(v27, 1, v34, v39) == 1 )
   {
     v35[0] = &CNKBLLogTraceNum::`vftable';
-    v35[1] = &off_1863748;
+    v35[1] = &aCcwcmessengerm_7;
     v35[2] = 659;
     v35[3] = 3;
     CNKBLLogTraceNum::sub_403B00(v35, 1000085, &Read);
@@ -926265,7 +926265,7 @@ void __stdcall sub_801C70(int *a1, char *Src)
   if ( (*(*v4 + 168))(v4, 1, v5, v7) == 1 )
   {
     v6[0] = &CNKBLLogTraceNum::`vftable';
-    v6[1] = &off_1863838;
+    v6[1] = &aCcwcmessengerm_8;
     v6[2] = 811;
     v6[3] = 3;
     CNKBLLogTraceNum::sub_403B00(v6, 1000091, &Read);
@@ -926350,7 +926350,7 @@ void __thiscall sub_801D90(_BYTE *this)
       if ( (*(*v9 + 200))(v9, 1, v10, &v12) == 1 )
       {
         v11[0] = &CNKBLLogTraceNum::`vftable';
-        v11[1] = &off_18638A8;
+        v11[1] = &aCcwcmessengerm_9;
         v11[2] = 928;
         v11[3] = 3;
         CNKBLLogTraceNum::sub_403B00(v11, 1000095, &Read);
@@ -926546,7 +926546,7 @@ void __stdcall sub_802170(char *Src, int a2, int a3)
   if ( (*(*v4 + 216))(v4, 1, v5, &v7) == 1 )
   {
     v6[0] = &CNKBLLogTraceNum::`vftable';
-    v6[1] = &off_1863928;
+    v6[1] = &aCcwcmessengerm_10;
     v6[2] = 1001;
     v6[3] = 3;
     CNKBLLogTraceNum::sub_403B00(v6, 1000097, &Read);
@@ -926586,7 +926586,7 @@ void __stdcall sub_802290(char *Src, int a2, int a3)
   if ( (*(*v4 + 264))(v4, 1, v5, &v7) == 1 )
   {
     v6[0] = &CNKBLLogTraceNum::`vftable';
-    v6[1] = &off_1863988;
+    v6[1] = &aCcwcmessengerm_11;
     v6[2] = 1264;
     v6[3] = 3;
     CNKBLLogTraceNum::sub_403B00(v6, 1000103, &Read);
@@ -927166,7 +927166,7 @@ LABEL_40:
     if ( (*(*v30 + 232))(v30, 1, v31, v38) == 1 )
     {
       v32[0] = &CNKBLLogTraceNum::`vftable';
-      v32[1] = &off_18639F0;
+      v32[1] = &aCcwcmessengerm_12;
       v33 = 1086;
       v34 = 3;
       CNKBLLogTraceNum::sub_403B00(v32, 1000099, &Read);
@@ -927883,7 +927883,7 @@ LABEL_19:
     if ( (*(*v11 + 48))(v11, 1, v24, v27) == 1 )
     {
       v31[0] = &CNKBLLogTraceNum::`vftable';
-      v31[1] = &off_1863A60;
+      v31[1] = &aCcwcmessengerm_13;
       v32 = 474;
       v33 = 3;
       CNKBLLogTraceNum::sub_403B00(v31, 1000077, &Read);
@@ -928700,7 +928700,7 @@ void __thiscall sub_804A30(int *this, char a2, __int64 a3)
     if ( (*(*v9 + 136))(v9, 1, v10, v14) == 1 )
     {
       v11[0] = &CNKBLLogTraceNum::`vftable';
-      v11[1] = &off_1863AC8;
+      v11[1] = &aCcwcmessengerm_14;
       v11[2] = 743;
       v11[3] = 3;
       CNKBLLogTraceNum::sub_403B00(v11, 1000087, &Read);
@@ -931645,10 +931645,10 @@ char __userpurge sub_807D20@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1
     v21 = a4[1];
     v20 = *a4;
     v22[0] = &CNKBLLogTraceNum::`vftable';
-    v22[1] = &off_1863C88;
+    v22[1] = &aCcwcmessengerm_15;
     v22[2] = 1297;
     v22[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v22, 10657, &word_1863CF0, v20, v21);
+    CNKBLLogTraceNum::sub_403B00(v22, 10657, &aEIC, v20, v21);
   }
   else
   {
@@ -932937,12 +932937,12 @@ char __userpurge sub_8093D0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, u
     v9 = *(a4 + 6) < 8u;
     v10 = a4 + 4;
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_1863D58;
+    v11[1] = &aCcwcmessengerm_16;
     v11[2] = 1318;
     v11[3] = 1;
     if ( !v9 )
       v10 = *v10;
-    CNKBLLogTraceNum::sub_403B00(v11, 10658, &word_1863D28, *a4, v10);
+    CNKBLLogTraceNum::sub_403B00(v11, 10658, &aCS, *a4, v10);
     return 0;
   }
 }
@@ -966593,7 +966593,7 @@ char __userpurge CCWCNetGame::sub_8284D0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186B628;
+  v7[1] = &aCcwcnetgameNps_0;
   v7[2] = 5065;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1000298, &Read);
@@ -966615,7 +966615,7 @@ char __userpurge CCWCNetGame::sub_828530@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186B680;
+  v7[1] = &aCcwcnetgameNps;
   v7[2] = 5078;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1050033, &Read);
@@ -966637,7 +966637,7 @@ char __stdcall CCWCNetGame::sub_828590(int a1, int a2, int *a3)
   int v5[4]; // [esp+0h] [ebp-10h] BYREF
 
   v5[0] = &CNKBLLogTraceNum::`vftable';
-  v5[1] = &off_186B6D8;
+  v5[1] = &aCcwcnetgameNps_1;
   v5[2] = 5091;
   v5[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v5, 1050035, &Read);
@@ -966658,7 +966658,7 @@ char __userpurge CCWCNetGame::sub_8285F0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v6[4]; // [esp+0h] [ebp-10h] BYREF
 
   v6[0] = &CNKBLLogTraceNum::`vftable';
-  v6[1] = &off_186B730;
+  v6[1] = &aCcwcnetgameNps_2;
   v6[2] = 5104;
   v6[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v6, 1000300, &Read);
@@ -966680,7 +966680,7 @@ char __userpurge CCWCNetGame::sub_828650@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186B798;
+  v7[1] = &aCcwcnetgameNps_3;
   v7[2] = 5117;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1050047, &Read);
@@ -966702,7 +966702,7 @@ char __userpurge CCWCNetGame::sub_8286B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186B800;
+  v7[1] = &aCcwcnetgameNps_4;
   v7[2] = 5130;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1050047, &Read);
@@ -966724,7 +966724,7 @@ char __userpurge CCWCNetGame::sub_828710@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186B858;
+  v7[1] = &aCcwcnetgameNps_5;
   v7[2] = 5143;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1050048, &Read);
@@ -966746,7 +966746,7 @@ char __stdcall CCWCNetGame::sub_828770(int a1, int a2, _DWORD *a3)
   int v5[4]; // [esp+0h] [ebp-10h] BYREF
 
   v5[0] = &CNKBLLogTraceNum::`vftable';
-  v5[1] = &off_186B8B0;
+  v5[1] = &aCcwcnetgameNps_6;
   v5[2] = 5156;
   v5[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v5, 1000301, &Read);
@@ -966768,7 +966768,7 @@ char __userpurge CCWCNetGame::sub_8287D0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186B908;
+  v7[1] = &aCcwcnetgameNps_7;
   v7[2] = 5169;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1050031, &Read);
@@ -966790,7 +966790,7 @@ char __userpurge CCWCNetGame::sub_828830@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186B958;
+  v7[1] = &aCcwcnetgameNps_8;
   v7[2] = 5182;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1050030, &Read);
@@ -966812,7 +966812,7 @@ char __stdcall CCWCNetGame::sub_828890(int a1, int a2, _DWORD *a3)
   int v5[4]; // [esp+0h] [ebp-10h] BYREF
 
   v5[0] = &CNKBLLogTraceNum::`vftable';
-  v5[1] = &off_186B9A8;
+  v5[1] = &aCcwcnetgameNps_9;
   v5[2] = 5195;
   v5[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v5, 1050039, &Read);
@@ -966833,7 +966833,7 @@ char __stdcall CCWCNetGame::sub_8288F0(int a1, int a2, int a3)
   int v4[4]; // [esp+0h] [ebp-10h] BYREF
 
   v4[0] = &CNKBLLogTraceNum::`vftable';
-  v4[1] = &off_186B9F8;
+  v4[1] = &aCcwcnetgameNps_10;
   v4[2] = 5208;
   v4[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v4, 1050040, &Read);
@@ -966856,7 +966856,7 @@ char __userpurge CCWCNetGame::sub_828950@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186BA50;
+  v7[1] = &aCcwcnetgameNps_11;
   v7[2] = 5221;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1050040, &Read);
@@ -966878,7 +966878,7 @@ char __userpurge CCWCNetGame::sub_8289B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186BAA8;
+  v7[1] = &aCcwcnetgameNps_12;
   v7[2] = 5234;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1050029, &Read);
@@ -966900,7 +966900,7 @@ char __userpurge CCWCNetGame::sub_828A10@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186BAF8;
+  v7[1] = &aCcwcnetgameNps_13;
   v7[2] = 5247;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1050025, &Read);
@@ -966922,7 +966922,7 @@ char __userpurge CCWCNetGame::sub_828A70@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186BB48;
+  v7[1] = &aCcwcnetgameNps_14;
   v7[2] = 5260;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1090021, &Read);
@@ -966944,7 +966944,7 @@ char __userpurge CCWCNetGame::sub_828AD0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186BBA0;
+  v7[1] = &aCcwcnetgameNps_15;
   v7[2] = 5273;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1090022, &Read);
@@ -966966,7 +966966,7 @@ char __userpurge CCWCNetGame::sub_828B30@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186BBF8;
+  v7[1] = &aCcwcnetgameNps_16;
   v7[2] = 5286;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1050022, &Read);
@@ -966988,7 +966988,7 @@ char __stdcall CCWCNetGame::sub_828B90(int a1, int a2, int a3)
   int v5[4]; // [esp+0h] [ebp-10h] BYREF
 
   v5[0] = &CNKBLLogTraceNum::`vftable';
-  v5[1] = &off_186BC50;
+  v5[1] = &aCcwcnetgameNps_17;
   v5[2] = 5299;
   v5[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v5, 1050023, &Read);
@@ -967010,7 +967010,7 @@ char __userpurge CCWCNetGame::sub_828BF0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_186BCA8;
+  v7[1] = &aCcwcnetgameNps_18;
   v7[2] = 5312;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1050024, &Read);
@@ -974909,7 +974909,7 @@ char __userpurge CCWCNetGame::sub_831850@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_1872ED8;
+  v10[1] = &aCcwcnetgameNps_37;
   v10[2] = 609;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1030007, &Read);
@@ -974928,7 +974928,7 @@ char __userpurge CCWCNetGame::sub_831850@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_1872ED8;
+    v11[1] = &aCcwcnetgameNps_37;
     v11[2] = 615;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -974961,7 +974961,7 @@ char __userpurge CCWCNetGame::sub_831990@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1872F38;
+  v11[1] = &aCcwcnetgameNps_36;
   v11[2] = 628;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000124, &Read);
@@ -974977,7 +974977,7 @@ char __userpurge CCWCNetGame::sub_831990@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1872F38;
+    v12[1] = &aCcwcnetgameNps_36;
     v12[2] = 634;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -975010,7 +975010,7 @@ char __userpurge CCWCNetGame::sub_831AC0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1872F80;
+  v11[1] = &aCcwcnetgameNps_35;
   v11[2] = 643;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1090020, &Read);
@@ -975026,7 +975026,7 @@ char __userpurge CCWCNetGame::sub_831AC0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1872F80;
+    v12[1] = &aCcwcnetgameNps_35;
     v12[2] = 649;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -975058,7 +975058,7 @@ char __userpurge CCWCNetGame::sub_831BF0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_1872FC8;
+  v10[1] = &aCcwcnetgameNps_34;
   v10[2] = 689;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1080022, &Read);
@@ -975074,7 +975074,7 @@ char __userpurge CCWCNetGame::sub_831BF0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_1872FC8;
+    v11[1] = &aCcwcnetgameNps_34;
     v11[2] = 695;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -975107,7 +975107,7 @@ char __userpurge CCWCNetGame::sub_831D20@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1873028;
+  v11[1] = &aCcwcnetgameNps_33;
   v11[2] = 704;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 30176, &Read);
@@ -975125,7 +975125,7 @@ char __userpurge CCWCNetGame::sub_831D20@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1873028;
+    v12[1] = &aCcwcnetgameNps_33;
     v12[2] = 712;
     v12[3] = 1;
     v6 = *(sub_7E91D0() + 80);
@@ -975161,10 +975161,10 @@ char __userpurge CCWCNetGame::sub_831E60@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v16[4]; // [esp+Ch] [ebp-10h] BYREF
 
   v16[0] = &CNKBLLogTraceNum::`vftable';
-  v16[1] = &off_1873080;
+  v16[1] = &aCcwcnetgameNps_32;
   v16[2] = 761;
   v16[3] = 3;
-  CNKBLLogTraceNum::sub_403B00(v16, 1000127, aNp_29);
+  CNKBLLogTraceNum::sub_403B00(v16, 1000127, L"NPSD_GM_NOTICE_NOT");
   for ( i = *a5; i != *(a5 + 4); ++i )
   {
     if ( *i != 0 )
@@ -975255,14 +975255,14 @@ char __userpurge CCWCNetGame::sub_831F90@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v20; // [esp+64h] [ebp-4h]
 
   v15[0] = &CNKBLLogTraceNum::`vftable';
-  v15[1] = &off_18730E8;
+  v15[1] = &aCcwcnetgameNps_31;
   v15[2] = 803;
   v15[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v15, 1040006, &Read);
   if ( sub_467DF0() != nullptr )
   {
     v5 = sub_1257C00();
-    v6 = sub_1259110(v5, v16, &off_1824084, *a5);
+    v6 = sub_1259110(v5, v16, &aPnetReturnCode, *a5);
     v20 = 0;
     if ( *(v6 + 20) < 8u )
       v7 = v6;
@@ -975316,7 +975316,7 @@ char __stdcall CCWCNetGame::sub_8320E0(int a1, int a2, int a3)
   void *v11[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v9[0] = &CNKBLLogTraceNum::`vftable';
-  v9[1] = &off_1873130;
+  v9[1] = &aCcwcnetgameNps_30;
   v9[2] = 823;
   v9[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v9, 1000127, &Read);
@@ -975334,7 +975334,7 @@ char __stdcall CCWCNetGame::sub_8320E0(int a1, int a2, int a3)
   else
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_1873130;
+    v10[1] = &aCcwcnetgameNps_30;
     v10[2] = 831;
     v10[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -975367,7 +975367,7 @@ char __userpurge CCWCNetGame::sub_832230@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1873188;
+  v11[1] = &aCcwcnetgameNps_19;
   v11[2] = 844;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000128, &Read);
@@ -975384,7 +975384,7 @@ char __userpurge CCWCNetGame::sub_832230@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1873188;
+    v12[1] = &aCcwcnetgameNps_19;
     v12[2] = 850;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -975418,7 +975418,7 @@ char __userpurge CCWCNetGame::sub_832370@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v12[0] = &CNKBLLogTraceNum::`vftable';
-  v12[1] = &off_18731D8;
+  v12[1] = &aCcwcnetgameNps_20;
   v12[2] = 863;
   v12[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v12, 1000129, &Read);
@@ -975441,7 +975441,7 @@ char __userpurge CCWCNetGame::sub_832370@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v13[0] = &CNKBLLogTraceNum::`vftable';
-    v13[1] = &off_18731D8;
+    v13[1] = &aCcwcnetgameNps_20;
     v13[2] = 866;
     v13[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -975473,7 +975473,7 @@ char __userpurge CCWCNetGame::sub_8324D0@<al>(int a1@<ebx>, __m64 a2@<mm0>, __m6
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1873220;
+  v11[1] = &aCcwcnetgameNps_21;
   v11[2] = 973;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000131, &Read);
@@ -975486,7 +975486,7 @@ char __userpurge CCWCNetGame::sub_8324D0@<al>(int a1@<ebx>, __m64 a2@<mm0>, __m6
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1873220;
+    v12[1] = &aCcwcnetgameNps_21;
     v12[2] = 975;
     v12[3] = 1;
     v6 = *(sub_7E91D0() + 80);
@@ -975518,7 +975518,7 @@ char __userpurge CCWCNetGame::sub_8325E0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_1873278;
+  v10[1] = &aCcwcnetgameNps_22;
   v10[2] = 984;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1000131, &Read);
@@ -975531,7 +975531,7 @@ char __userpurge CCWCNetGame::sub_8325E0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_1873278;
+    v11[1] = &aCcwcnetgameNps_22;
     v11[2] = 986;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -975563,7 +975563,7 @@ char __userpurge CCWCNetGame::sub_8326F0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_18732C0;
+  v10[1] = &aCcwcnetgameNps_23;
   v10[2] = 997;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1040067, &Read);
@@ -975576,7 +975576,7 @@ char __userpurge CCWCNetGame::sub_8326F0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_18732C0;
+    v11[1] = &aCcwcnetgameNps_23;
     v11[2] = 999;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -975612,7 +975612,7 @@ char __userpurge CCWCNetGame::sub_832800@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   int v17; // [esp+38h] [ebp+10h]
 
   v15[0] = &CNKBLLogTraceNum::`vftable';
-  v15[1] = &off_1873318;
+  v15[1] = &aCcwcnetgameNps_24;
   v15[2] = 1103;
   v15[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v15, 1001260, &Read);
@@ -975678,7 +975678,7 @@ char __userpurge CCWCNetGame::sub_832970@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v11[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v9[0] = &CNKBLLogTraceNum::`vftable';
-  v9[1] = &off_1873368;
+  v9[1] = &aCcwcnetgameNps_25;
   v9[2] = 1210;
   v9[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v9, 1000140, &Read);
@@ -975694,7 +975694,7 @@ char __userpurge CCWCNetGame::sub_832970@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_1873368;
+    v10[1] = &aCcwcnetgameNps_25;
     v10[2] = 1212;
     v10[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -975725,7 +975725,7 @@ char __userpurge CCWCNetGame::sub_832A90@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v11[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v9[0] = &CNKBLLogTraceNum::`vftable';
-  v9[1] = &off_18733B0;
+  v9[1] = &aCcwcnetgameNps_26;
   v9[2] = 1225;
   v9[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v9, 1000141, &Read);
@@ -975741,7 +975741,7 @@ char __userpurge CCWCNetGame::sub_832A90@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_18733B0;
+    v10[1] = &aCcwcnetgameNps_26;
     v10[2] = 1227;
     v10[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -975777,7 +975777,7 @@ char __userpurge CCWCNetGame::sub_832BB0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v16[11]; // [esp+2Ch] [ebp-2Ch] BYREF
 
   v14[0] = &CNKBLLogTraceNum::`vftable';
-  v14[1] = &off_1873408;
+  v14[1] = &aCcwcnetgameNps_27;
   v14[2] = 1240;
   v14[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v14, 1040086, &Read);
@@ -975801,7 +975801,7 @@ char __userpurge CCWCNetGame::sub_832BB0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v15[0] = &CNKBLLogTraceNum::`vftable';
-    v15[1] = &off_1873408;
+    v15[1] = &aCcwcnetgameNps_27;
     v15[2] = 1242;
     v15[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -975837,7 +975837,7 @@ char __userpurge CCWCNetGame::sub_832D00@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v16[11]; // [esp+2Ch] [ebp-2Ch] BYREF
 
   v12 = &CNKBLLogTraceNum::`vftable';
-  v13 = &off_1873490;
+  v13 = &aCcwcnetgameNps_28;
   v14 = 1267;
   v15 = 3;
   CNKBLLogTraceNum::sub_403B00(&v12, 1000142, &Read);
@@ -975865,17 +975865,17 @@ char __userpurge CCWCNetGame::sub_832D00@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
     else
     {
       v11[0] = &CNKBLLogTraceNum::`vftable';
-      v11[1] = &off_1873490;
+      v11[1] = &aCcwcnetgameNps_28;
       v11[2] = 1287;
       v11[3] = 1;
-      CNKBLLogTraceNum::sub_403B00(v11, 10666, aSi_10);
+      CNKBLLogTraceNum::sub_403B00(v11, 10666, L"SICCWCChannelManager() is NULL");
     }
     return 1;
   }
   else
   {
     v12 = &CNKBLLogTraceNum::`vftable';
-    v13 = &off_1873490;
+    v13 = &aCcwcnetgameNps_28;
     v14 = 1283;
     v15 = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -975913,7 +975913,7 @@ char __userpurge CCWCNetGame::sub_832F10@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v18[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v14 = &CNKBLLogTraceNum::`vftable';
-  v15 = &off_1873520;
+  v15 = &aCcwcnetgameNps_29;
   v16 = 1299;
   v17 = 3;
   CNKBLLogTraceNum::sub_403B00(&v14, 1000143, &Read);
@@ -975934,17 +975934,17 @@ char __userpurge CCWCNetGame::sub_832F10@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
     else
     {
       v13[0] = &CNKBLLogTraceNum::`vftable';
-      v13[1] = &off_1873520;
+      v13[1] = &aCcwcnetgameNps_29;
       v13[2] = 1310;
       v13[3] = 1;
-      CNKBLLogTraceNum::sub_403B00(v13, 10667, aSi_11);
+      CNKBLLogTraceNum::sub_403B00(v13, 10667, L"SICCWCMain()->GetGameTown() is NULL");
     }
     return 1;
   }
   else
   {
     v14 = &CNKBLLogTraceNum::`vftable';
-    v15 = &off_1873520;
+    v15 = &aCcwcnetgameNps_29;
     v16 = 1306;
     v17 = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -975980,7 +975980,7 @@ char __stdcall CCWCNetGame::sub_8330B0(int a1, int a2, int a3)
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10 = &CNKBLLogTraceNum::`vftable';
-  v11 = &off_1873574;
+  v11 = &aCcwcnetgameNps_66;
   v12 = 1323;
   v13 = 3;
   CNKBLLogTraceNum::sub_403B00(&v10, 1000460, &Read);
@@ -976000,7 +976000,7 @@ char __stdcall CCWCNetGame::sub_8330B0(int a1, int a2, int a3)
     else
     {
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_1873574;
+      v9[1] = &aCcwcnetgameNps_66;
       v9[2] = 1339;
       v9[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v9, 10712, aSi_5);
@@ -976010,7 +976010,7 @@ char __stdcall CCWCNetGame::sub_8330B0(int a1, int a2, int a3)
   else
   {
     v10 = &CNKBLLogTraceNum::`vftable';
-    v11 = &off_1873574;
+    v11 = &aCcwcnetgameNps_66;
     v12 = 1331;
     v13 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -976044,7 +976044,7 @@ char __stdcall CCWCNetGame::sub_833260(int a1, int a2, __int64 *a3)
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_18735B0;
+  v10[1] = &aCcwcnetgameNps_65;
   v10[2] = 1424;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1000144, &Read);
@@ -976062,7 +976062,7 @@ char __stdcall CCWCNetGame::sub_833260(int a1, int a2, __int64 *a3)
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_18735B0;
+    v11[1] = &aCcwcnetgameNps_65;
     v11[2] = 1426;
     v11[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -976094,7 +976094,7 @@ char __userpurge CCWCNetGame::sub_833390@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_18735F8;
+  v10[1] = &aCcwcnetgameNps_64;
   v10[2] = 1439;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1000145, &Read);
@@ -976115,7 +976115,7 @@ char __userpurge CCWCNetGame::sub_833390@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_18735F8;
+    v11[1] = &aCcwcnetgameNps_64;
     v11[2] = 1446;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -976148,10 +976148,10 @@ char __userpurge CCWCNetGame::sub_8334F0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1873648;
+  v11[1] = &aCcwcnetgameNps_63;
   v11[2] = 1457;
   v11[3] = 3;
-  CNKBLLogTraceNum::sub_403B00(v11, 1090030, aC_9);
+  CNKBLLogTraceNum::sub_403B00(v11, 1090030, L" CHANGE_CHANNEL_LIST_ACK ");
   if ( *(sub_7E91D0() + 80) == 7
     || *(sub_7E91D0() + 80) == 9
     || *(sub_7E91D0() + 80) == 30
@@ -976167,7 +976167,7 @@ char __userpurge CCWCNetGame::sub_8334F0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1873648;
+    v12[1] = &aCcwcnetgameNps_63;
     v12[2] = 1462;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -976200,10 +976200,10 @@ char __userpurge CCWCNetGame::sub_833630@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_18736D0;
+  v11[1] = &aCcwcnetgameNps_52;
   v11[2] = 1474;
   v11[3] = 3;
-  CNKBLLogTraceNum::sub_403B00(v11, 1090032, aC_9);
+  CNKBLLogTraceNum::sub_403B00(v11, 1090032, L" CHANGE_CHANNEL_LIST_ACK ");
   if ( *(sub_7E91D0() + 80) == 7
     || *(sub_7E91D0() + 80) == 9
     || *(sub_7E91D0() + 80) == 30
@@ -976219,7 +976219,7 @@ char __userpurge CCWCNetGame::sub_833630@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_18736D0;
+    v12[1] = &aCcwcnetgameNps_52;
     v12[2] = 1479;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -976252,7 +976252,7 @@ char __userpurge CCWCNetGame::sub_833770@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1873728;
+  v11[1] = &aCcwcnetgameNps_53;
   v11[2] = 1774;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000167, &Read);
@@ -976272,7 +976272,7 @@ char __userpurge CCWCNetGame::sub_833770@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1873728;
+    v12[1] = &aCcwcnetgameNps_53;
     v12[2] = 1781;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -976305,7 +976305,7 @@ char __userpurge CCWCNetGame::sub_8338C0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1873780;
+  v11[1] = &aCcwcnetgameNps_54;
   v11[2] = 1809;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000169, &Read);
@@ -976325,7 +976325,7 @@ char __userpurge CCWCNetGame::sub_8338C0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1873780;
+    v12[1] = &aCcwcnetgameNps_54;
     v12[2] = 1816;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -976359,7 +976359,7 @@ char __stdcall CCWCNetGame::sub_833A10(int a1, int a2, _DWORD *a3)
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_18737D8;
+  v10[1] = &aCcwcnetgameNps_55;
   v10[2] = 1829;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1000171, &Read);
@@ -976379,7 +976379,7 @@ char __stdcall CCWCNetGame::sub_833A10(int a1, int a2, _DWORD *a3)
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_18737D8;
+    v11[1] = &aCcwcnetgameNps_55;
     v11[2] = 1836;
     v11[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -976413,7 +976413,7 @@ char __userpurge CCWCNetGame::sub_833B60@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1873838;
+  v11[1] = &aCcwcnetgameNps_56;
   v11[2] = 1849;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000172, &Read);
@@ -976433,7 +976433,7 @@ char __userpurge CCWCNetGame::sub_833B60@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1873838;
+    v12[1] = &aCcwcnetgameNps_56;
     v12[2] = 1856;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -976466,7 +976466,7 @@ char __stdcall CCWCNetGame::sub_833CB0(int a1, int a2, int *a3)
   void *v11[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v9[0] = &CNKBLLogTraceNum::`vftable';
-  v9[1] = &off_1873898;
+  v9[1] = &aCcwcnetgameNps_57;
   v9[2] = 1869;
   v9[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v9, 1000173, &Read);
@@ -976486,7 +976486,7 @@ char __stdcall CCWCNetGame::sub_833CB0(int a1, int a2, int *a3)
   else
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_1873898;
+    v10[1] = &aCcwcnetgameNps_57;
     v10[2] = 1876;
     v10[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -976519,7 +976519,7 @@ char __userpurge CCWCNetGame::sub_833E00@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_18738F8;
+  v11[1] = &aCcwcnetgameNps_58;
   v11[2] = 1889;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000174, &Read);
@@ -976539,7 +976539,7 @@ char __userpurge CCWCNetGame::sub_833E00@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_18738F8;
+    v12[1] = &aCcwcnetgameNps_58;
     v12[2] = 1896;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -976572,7 +976572,7 @@ char __stdcall CCWCNetGame::sub_833F50(int a1, int a2, int a3)
   void *v11[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v9[0] = &CNKBLLogTraceNum::`vftable';
-  v9[1] = &off_1873950;
+  v9[1] = &aCcwcnetgameNps_59;
   v9[2] = 1909;
   v9[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v9, 1000175, &Read);
@@ -976592,7 +976592,7 @@ char __stdcall CCWCNetGame::sub_833F50(int a1, int a2, int a3)
   else
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_1873950;
+    v10[1] = &aCcwcnetgameNps_59;
     v10[2] = 1916;
     v10[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -976627,7 +976627,7 @@ char __userpurge CCWCNetGame::sub_8340A0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v15[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v13[0] = &CNKBLLogTraceNum::`vftable';
-  v13[1] = &off_18739A8;
+  v13[1] = &aCcwcnetgameNps_60;
   v13[2] = 1933;
   v13[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v13, 1000176, &Read);
@@ -976659,7 +976659,7 @@ char __userpurge CCWCNetGame::sub_8340A0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v14[0] = &CNKBLLogTraceNum::`vftable';
-    v14[1] = &off_18739A8;
+    v14[1] = &aCcwcnetgameNps_60;
     v14[2] = 1941;
     v14[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -976693,7 +976693,7 @@ char __userpurge CCWCNetGame::sub_834250@<al>(int a1@<edi>, __m64 a2@<mm0>, __m6
   void *v15[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v13[0] = &CNKBLLogTraceNum::`vftable';
-  v13[1] = &off_18739F0;
+  v13[1] = &aCcwcnetgameNps_61;
   v13[2] = 1964;
   v13[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v13, 1000177, &Read);
@@ -976723,7 +976723,7 @@ char __userpurge CCWCNetGame::sub_834250@<al>(int a1@<edi>, __m64 a2@<mm0>, __m6
   else
   {
     v14[0] = &CNKBLLogTraceNum::`vftable';
-    v14[1] = &off_18739F0;
+    v14[1] = &aCcwcnetgameNps_61;
     v14[2] = 1970;
     v14[3] = 1;
     v6 = *(sub_7E91D0() + 80);
@@ -976757,7 +976757,7 @@ char __userpurge CCWCNetGame::sub_8343E0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v12[0] = &CNKBLLogTraceNum::`vftable';
-  v12[1] = &off_1873A38;
+  v12[1] = &aCcwcnetgameNps_62;
   v12[2] = 1989;
   v12[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v12, 1000178, &Read);
@@ -976775,7 +976775,7 @@ char __userpurge CCWCNetGame::sub_8343E0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v13[0] = &CNKBLLogTraceNum::`vftable';
-    v13[1] = &off_1873A38;
+    v13[1] = &aCcwcnetgameNps_62;
     v13[2] = 1991;
     v13[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -976821,10 +976821,19 @@ char __stdcall CCWCNetGame::sub_834510(int a1, int a2, int *a3)
   v11 = a3[1];
   v10 = *a3;
   v16[0] = &CNKBLLogTraceNum::`vftable';
-  v16[1] = &off_1873A80;
+  v16[1] = &aCcwcnetgameNps_67;
   v16[2] = 2004;
   v16[3] = 3;
-  CNKBLLogTraceNum::sub_403B00(v16, 1000179, aUn_10, v10, v11, v12, v13, v14, v15);
+  CNKBLLogTraceNum::sub_403B00(
+    v16,
+    1000179,
+    L"UnitUID[%I64d] MasterUnitUID[%I64d] HostUnitUID[%I64d]",
+    v10,
+    v11,
+    v12,
+    v13,
+    v14,
+    v15);
   if ( *(sub_7E91D0() + 80) == 12 || *(sub_7E91D0() + 80) == 13 )
   {
     v7 = sub_7E91D0();
@@ -976839,7 +976848,7 @@ char __stdcall CCWCNetGame::sub_834510(int a1, int a2, int *a3)
   else
   {
     v17[0] = &CNKBLLogTraceNum::`vftable';
-    v17[1] = &off_1873A80;
+    v17[1] = &aCcwcnetgameNps_67;
     v17[2] = 2007;
     v17[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -976871,7 +976880,7 @@ char __stdcall CCWCNetGame::sub_834670(int a1, int a2, _WORD *a3)
   void *v10[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v8[0] = &CNKBLLogTraceNum::`vftable';
-  v8[1] = &off_1873B38;
+  v8[1] = &aCcwcnetgameNps_68;
   v8[2] = 2041;
   v8[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v8, 1030012, &Read);
@@ -976887,7 +976896,7 @@ char __stdcall CCWCNetGame::sub_834670(int a1, int a2, _WORD *a3)
   else
   {
     v9[0] = &CNKBLLogTraceNum::`vftable';
-    v9[1] = &off_1873B38;
+    v9[1] = &aCcwcnetgameNps_68;
     v9[2] = 2045;
     v9[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -976921,7 +976930,7 @@ char __userpurge CCWCNetGame::sub_8347B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v12[0] = &CNKBLLogTraceNum::`vftable';
-  v12[1] = &off_1873B88;
+  v12[1] = &aCcwcnetgameNps_69;
   v12[2] = 2061;
   v12[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v12, 1030020, L"DEFRMI_PCG_NPSD_PVP_START_MATCH_ACK");
@@ -976940,7 +976949,7 @@ char __userpurge CCWCNetGame::sub_8347B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v13[0] = &CNKBLLogTraceNum::`vftable';
-    v13[1] = &off_1873B88;
+    v13[1] = &aCcwcnetgameNps_69;
     v13[2] = 2067;
     v13[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -976974,7 +976983,7 @@ char __userpurge CCWCNetGame::sub_834900@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v12[0] = &CNKBLLogTraceNum::`vftable';
-  v12[1] = &off_1873C20;
+  v12[1] = &aCcwcnetgameNps_70;
   v12[2] = 2081;
   v12[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v12, 1030021, L"DEFRMI_PCG_NPSD_PVP_START_MATCH_NOT");
@@ -976993,7 +977002,7 @@ char __userpurge CCWCNetGame::sub_834900@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v13[0] = &CNKBLLogTraceNum::`vftable';
-    v13[1] = &off_1873C20;
+    v13[1] = &aCcwcnetgameNps_70;
     v13[2] = 2087;
     v13[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -977031,7 +977040,7 @@ char __userpurge CCWCNetGame::sub_834A50@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v18[11]; // [esp+2Ch] [ebp-2Ch] BYREF
 
   v16[0] = &CNKBLLogTraceNum::`vftable';
-  v16[1] = &off_1873CB8;
+  v16[1] = &aCcwcnetgameNps_71;
   v16[2] = 2101;
   v16[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v16, 1030022, L"DEFRMI_PCG_NPSD_PVP_STOP_MATCH_NOT");
@@ -977054,7 +977063,7 @@ char __userpurge CCWCNetGame::sub_834A50@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v17[0] = &CNKBLLogTraceNum::`vftable';
-    v17[1] = &off_1873CB8;
+    v17[1] = &aCcwcnetgameNps_71;
     v17[2] = 2111;
     v17[3] = 1;
     v9 = *(sub_7E91D0() + 80);
@@ -977092,7 +977101,7 @@ char __userpurge CCWCNetGame::sub_834BC0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v16[11]; // [esp+2Ch] [ebp-2Ch] BYREF
 
   v14[0] = &CNKBLLogTraceNum::`vftable';
-  v14[1] = &off_1873D50;
+  v14[1] = &aCcwcnetgameNps_72;
   v14[2] = 2190;
   v14[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v14, 1030023, L"DEFRMI_PCG_NPSD_PVP_ROOM_CREATE_NOT");
@@ -977109,7 +977118,7 @@ char __userpurge CCWCNetGame::sub_834BC0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v15[0] = &CNKBLLogTraceNum::`vftable';
-    v15[1] = &off_1873D50;
+    v15[1] = &aCcwcnetgameNps_72;
     v15[2] = 2194;
     v15[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -977150,7 +977159,7 @@ char __userpurge CCWCNetGame::sub_834D10@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v19[11]; // [esp+2Ch] [ebp-2Ch] BYREF
 
   v17[0] = &CNKBLLogTraceNum::`vftable';
-  v17[1] = &off_1873DE8;
+  v17[1] = &aCcwcnetgameNps_74;
   v17[2] = 2310;
   v17[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v17, 1000181, &Read);
@@ -977191,7 +977200,7 @@ char __userpurge CCWCNetGame::sub_834D10@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v18[0] = &CNKBLLogTraceNum::`vftable';
-    v18[1] = &off_1873DE8;
+    v18[1] = &aCcwcnetgameNps_74;
     v18[2] = 2316;
     v18[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -977227,7 +977236,7 @@ char __stdcall CCWCNetGame::sub_834EF0(int a1, int a2, int a3)
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_1873E30;
+  v10[1] = &aCcwcnetgameNps_73;
   v10[2] = 2349;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1000182, &Read);
@@ -977247,7 +977256,7 @@ char __stdcall CCWCNetGame::sub_834EF0(int a1, int a2, int a3)
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_1873E30;
+    v11[1] = &aCcwcnetgameNps_73;
     v11[2] = 2351;
     v11[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -977285,7 +977294,7 @@ char __userpurge CCWCNetGame::sub_835040@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v18[11]; // [esp+2Ch] [ebp-2Ch] BYREF
 
   v16[0] = &CNKBLLogTraceNum::`vftable';
-  v16[1] = &off_1873E78;
+  v16[1] = &aCcwcnetgameNps_75;
   v16[2] = 2370;
   v16[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v16, 1000183, &Read);
@@ -977315,7 +977324,7 @@ char __userpurge CCWCNetGame::sub_835040@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v17[0] = &CNKBLLogTraceNum::`vftable';
-    v17[1] = &off_1873E78;
+    v17[1] = &aCcwcnetgameNps_75;
     v17[2] = 2376;
     v17[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -977348,7 +977357,7 @@ char __stdcall CCWCNetGame::sub_8351D0(int a1, int a2, _DWORD *a3)
   void *v9[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_1873EC0;
+  v7[1] = &aCcwcnetgameNps_76;
   v7[2] = 2400;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1000184, &Read);
@@ -977364,7 +977373,7 @@ char __stdcall CCWCNetGame::sub_8351D0(int a1, int a2, _DWORD *a3)
   else
   {
     v8[0] = &CNKBLLogTraceNum::`vftable';
-    v8[1] = &off_1873EC0;
+    v8[1] = &aCcwcnetgameNps_76;
     v8[2] = 2402;
     v8[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -977397,7 +977406,7 @@ char __userpurge CCWCNetGame::sub_835300@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1873F08;
+  v11[1] = &aCcwcnetgameNps_77;
   v11[2] = 2415;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1040035, &Read);
@@ -977419,7 +977428,7 @@ char __userpurge CCWCNetGame::sub_835300@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1873F08;
+    v12[1] = &aCcwcnetgameNps_77;
     v12[2] = 2423;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -977452,7 +977461,7 @@ char __stdcall CCWCNetGame::sub_835470(int a1, int a2, int a3)
   void *v11[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v9[0] = &CNKBLLogTraceNum::`vftable';
-  v9[1] = &off_1873F50;
+  v9[1] = &aCcwcnetgameNps_78;
   v9[2] = 2448;
   v9[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v9, 1000189, &Read);
@@ -977473,7 +977482,7 @@ char __stdcall CCWCNetGame::sub_835470(int a1, int a2, int a3)
   else
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_1873F50;
+    v10[1] = &aCcwcnetgameNps_78;
     v10[2] = 2455;
     v10[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -977506,7 +977515,7 @@ char __userpurge CCWCNetGame::sub_8355D0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1873FA0;
+  v11[1] = &aCcwcnetgameNps_79;
   v11[2] = 2468;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000190, &Read);
@@ -977528,7 +977537,7 @@ char __userpurge CCWCNetGame::sub_8355D0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1873FA0;
+    v12[1] = &aCcwcnetgameNps_79;
     v12[2] = 2476;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -977562,7 +977571,7 @@ char __userpurge CCWCNetGame::sub_835740@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v12[0] = &CNKBLLogTraceNum::`vftable';
-  v12[1] = &off_1873FF8;
+  v12[1] = &aCcwcnetgameNps_80;
   v12[2] = 2489;
   v12[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v12, 1040148, &Read);
@@ -977580,7 +977589,7 @@ char __userpurge CCWCNetGame::sub_835740@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v13[0] = &CNKBLLogTraceNum::`vftable';
-    v13[1] = &off_1873FF8;
+    v13[1] = &aCcwcnetgameNps_80;
     v13[2] = 2492;
     v13[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -977616,7 +977625,7 @@ char __stdcall CCWCNetGame::sub_835880(int a1, int a2, int a3)
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10 = &CNKBLLogTraceNum::`vftable';
-  v11 = &off_1874050;
+  v11 = &aCcwcnetgameNps_81;
   v12 = 2507;
   v13 = 3;
   CNKBLLogTraceNum::sub_403B00(&v10, 1000191, &Read);
@@ -977633,7 +977642,7 @@ char __stdcall CCWCNetGame::sub_835880(int a1, int a2, int a3)
     else
     {
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_1874050;
+      v9[1] = &aCcwcnetgameNps_81;
       v9[2] = 2520;
       v9[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v9, 10669, aSi_3);
@@ -977643,7 +977652,7 @@ char __stdcall CCWCNetGame::sub_835880(int a1, int a2, int a3)
   else
   {
     v10 = &CNKBLLogTraceNum::`vftable';
-    v11 = &off_1874050;
+    v11 = &aCcwcnetgameNps_81;
     v12 = 2512;
     v13 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -977679,7 +977688,7 @@ char __stdcall CCWCNetGame::sub_835A00(int a1, int a2, int a3)
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10 = &CNKBLLogTraceNum::`vftable';
-  v11 = &off_18740A0;
+  v11 = &aCcwcnetgameNps_82;
   v12 = 2528;
   v13 = 3;
   CNKBLLogTraceNum::sub_403B00(&v10, 1000192, &Read);
@@ -977698,7 +977707,7 @@ char __stdcall CCWCNetGame::sub_835A00(int a1, int a2, int a3)
     else
     {
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_18740A0;
+      v9[1] = &aCcwcnetgameNps_82;
       v9[2] = 2543;
       v9[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v9, 10670, aSi_3);
@@ -977708,7 +977717,7 @@ char __stdcall CCWCNetGame::sub_835A00(int a1, int a2, int a3)
   else
   {
     v10 = &CNKBLLogTraceNum::`vftable';
-    v11 = &off_18740A0;
+    v11 = &aCcwcnetgameNps_82;
     v12 = 2530;
     v13 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -977741,7 +977750,7 @@ char __stdcall CCWCNetGame::sub_835B80(int a1, int a2, int a3)
   void *v11[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v9[0] = &CNKBLLogTraceNum::`vftable';
-  v9[1] = &off_18740F0;
+  v9[1] = &aCcwcnetgameNps_83;
   v9[2] = 2551;
   v9[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v9, 1000195, &Read);
@@ -977762,7 +977771,7 @@ char __stdcall CCWCNetGame::sub_835B80(int a1, int a2, int a3)
   else
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_18740F0;
+    v10[1] = &aCcwcnetgameNps_83;
     v10[2] = 2558;
     v10[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -977795,7 +977804,7 @@ char __stdcall CCWCNetGame::sub_835CF0(int a1, int a2, int a3)
   void *v11[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v9[0] = &CNKBLLogTraceNum::`vftable';
-  v9[1] = &off_1874138;
+  v9[1] = &aCcwcnetgameNps_84;
   v9[2] = 2571;
   v9[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v9, 1000196, &Read);
@@ -977816,7 +977825,7 @@ char __stdcall CCWCNetGame::sub_835CF0(int a1, int a2, int a3)
   else
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_1874138;
+    v10[1] = &aCcwcnetgameNps_84;
     v10[2] = 2578;
     v10[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -979984,7 +979993,7 @@ char __userpurge CCWCNetGame::sub_839390@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v16[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v14[0] = &CNKBLLogTraceNum::`vftable';
-  v14[1] = &off_1874E88;
+  v14[1] = &aCcwcnetgameNps_51;
   v14[2] = 4300;
   v14[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v14, 1000269, &Read);
@@ -980009,7 +980018,7 @@ char __userpurge CCWCNetGame::sub_839390@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v15[0] = &CNKBLLogTraceNum::`vftable';
-    v15[1] = &off_1874E88;
+    v15[1] = &aCcwcnetgameNps_51;
     v15[2] = 4306;
     v15[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980045,7 +980054,7 @@ char __userpurge CCWCNetGame::sub_839500@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v16[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v14[0] = &CNKBLLogTraceNum::`vftable';
-  v14[1] = &off_1874ED0;
+  v14[1] = &aCcwcnetgameNps_50;
   v14[2] = 4319;
   v14[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v14, 1000270, &Read);
@@ -980070,7 +980079,7 @@ char __userpurge CCWCNetGame::sub_839500@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v15[0] = &CNKBLLogTraceNum::`vftable';
-    v15[1] = &off_1874ED0;
+    v15[1] = &aCcwcnetgameNps_50;
     v15[2] = 4325;
     v15[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980105,7 +980114,7 @@ char __userpurge CCWCNetGame::sub_839670@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v15[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v13[0] = &CNKBLLogTraceNum::`vftable';
-  v13[1] = &off_1874F18;
+  v13[1] = &aCcwcnetgameNps_49;
   v13[2] = 4338;
   v13[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v13, 1000271, &Read);
@@ -980130,7 +980139,7 @@ char __userpurge CCWCNetGame::sub_839670@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v14[0] = &CNKBLLogTraceNum::`vftable';
-    v14[1] = &off_1874F18;
+    v14[1] = &aCcwcnetgameNps_49;
     v14[2] = 4344;
     v14[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980163,7 +980172,7 @@ char __userpurge CCWCNetGame::sub_8397E0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1874F68;
+  v11[1] = &aCcwcnetgameNps_38;
   v11[2] = 4383;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000273, &Read);
@@ -980192,7 +980201,7 @@ char __userpurge CCWCNetGame::sub_8397E0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1874F68;
+    v12[1] = &aCcwcnetgameNps_38;
     v12[2] = 4398;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980225,7 +980234,7 @@ char __userpurge CCWCNetGame::sub_8399B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1874FB8;
+  v11[1] = &aCcwcnetgameNps_39;
   v11[2] = 4411;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000274, &Read);
@@ -980254,7 +980263,7 @@ char __userpurge CCWCNetGame::sub_8399B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1874FB8;
+    v12[1] = &aCcwcnetgameNps_39;
     v12[2] = 4426;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980287,7 +980296,7 @@ char __userpurge CCWCNetGame::sub_839B80@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1875000;
+  v11[1] = &aCcwcnetgameNps_40;
   v11[2] = 4439;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000275, &Read);
@@ -980316,7 +980325,7 @@ char __userpurge CCWCNetGame::sub_839B80@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1875000;
+    v12[1] = &aCcwcnetgameNps_40;
     v12[2] = 4454;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980349,7 +980358,7 @@ char __userpurge CCWCNetGame::sub_839D50@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1875050;
+  v11[1] = &aCcwcnetgameNps_41;
   v11[2] = 4467;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000276, &Read);
@@ -980378,7 +980387,7 @@ char __userpurge CCWCNetGame::sub_839D50@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1875050;
+    v12[1] = &aCcwcnetgameNps_41;
     v12[2] = 4482;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980411,7 +980420,7 @@ char __userpurge CCWCNetGame::sub_839F20@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1875098;
+  v11[1] = &aCcwcnetgameNps_42;
   v11[2] = 4495;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000277, &Read);
@@ -980440,7 +980449,7 @@ char __userpurge CCWCNetGame::sub_839F20@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1875098;
+    v12[1] = &aCcwcnetgameNps_42;
     v12[2] = 4510;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980473,7 +980482,7 @@ char __userpurge CCWCNetGame::sub_83A0F0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_18750E8;
+  v11[1] = &aCcwcnetgameNps_43;
   v11[2] = 4523;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000278, &Read);
@@ -980502,7 +980511,7 @@ char __userpurge CCWCNetGame::sub_83A0F0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_18750E8;
+    v12[1] = &aCcwcnetgameNps_43;
     v12[2] = 4538;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980535,7 +980544,7 @@ char __userpurge CCWCNetGame::sub_83A2C0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1875138;
+  v11[1] = &aCcwcnetgameNps_44;
   v11[2] = 4551;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000279, &Read);
@@ -980564,7 +980573,7 @@ char __userpurge CCWCNetGame::sub_83A2C0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1875138;
+    v12[1] = &aCcwcnetgameNps_44;
     v12[2] = 4566;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980597,7 +980606,7 @@ char __userpurge CCWCNetGame::sub_83A490@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1875188;
+  v11[1] = &aCcwcnetgameNps_45;
   v11[2] = 4579;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000280, &Read);
@@ -980626,7 +980635,7 @@ char __userpurge CCWCNetGame::sub_83A490@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1875188;
+    v12[1] = &aCcwcnetgameNps_45;
     v12[2] = 4594;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980659,7 +980668,7 @@ char __userpurge CCWCNetGame::sub_83A660@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_18751D8;
+  v11[1] = &aCcwcnetgameNps_46;
   v11[2] = 4607;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000281, &Read);
@@ -980688,7 +980697,7 @@ char __userpurge CCWCNetGame::sub_83A660@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_18751D8;
+    v12[1] = &aCcwcnetgameNps_46;
     v12[2] = 4622;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980721,7 +980730,7 @@ char __userpurge CCWCNetGame::sub_83A830@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1875238;
+  v11[1] = &aCcwcnetgameNps_47;
   v11[2] = 4635;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000282, &Read);
@@ -980750,7 +980759,7 @@ char __userpurge CCWCNetGame::sub_83A830@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1875238;
+    v12[1] = &aCcwcnetgameNps_47;
     v12[2] = 4650;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -980783,7 +980792,7 @@ char __userpurge CCWCNetGame::sub_83AA00@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1875288;
+  v11[1] = &aCcwcnetgameNps_48;
   v11[2] = 4663;
   v11[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v11, 1000283, &Read);
@@ -980812,7 +980821,7 @@ char __userpurge CCWCNetGame::sub_83AA00@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, in
   else
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1875288;
+    v12[1] = &aCcwcnetgameNps_48;
     v12[2] = 4678;
     v12[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1146648,7 +1146657,7 @@ int __thiscall sub_9A7BB0(int this)
   int v4[4]; // [esp+4h] [ebp-10h] BYREF
 
   v4[0] = &CNKBLLogTraceNum::`vftable';
-  v4[1] = &off_18766AC;
+  v4[1] = &aCcwcnetloginDi;
   v4[2] = 100;
   v4[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v4, 1000304, &Read);
@@ -1146667,7 +1146676,7 @@ char __userpurge CCWCNetLogin::sub_9A7C00@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   int v7[4]; // [esp+0h] [ebp-10h] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_18766E0;
+  v7[1] = &aCcwcnetloginNp_9;
   v7[2] = 288;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1000132, &Read);
@@ -1146818,7 +1146827,7 @@ int *__stdcall CCWCNetLogin::sub_9A7EB0(int *a1)
   int v5; // [esp+20h] [ebp-4h]
 
   v4[0] = &CNKBLLogTraceNum::`vftable';
-  v4[1] = &off_1876728;
+  v4[1] = &aCcwcnetloginOn_4;
   v4[2] = 196;
   v4[3] = 1;
   v1 = *sub_15ABF70(a1, &a1);
@@ -1146854,7 +1146863,7 @@ int *__stdcall CCWCNetLogin::sub_9A7F70(int *a1)
   int v5; // [esp+20h] [ebp-4h]
 
   v4[0] = &CNKBLLogTraceNum::`vftable';
-  v4[1] = &off_1876754;
+  v4[1] = &aCcwcnetloginOn_3;
   v4[2] = 200;
   v4[3] = 1;
   v1 = *sub_15ABF70(a1, &a1);
@@ -1146890,7 +1146899,7 @@ int *__stdcall CCWCNetLogin::sub_9A8030(int *a1)
   int v5; // [esp+20h] [ebp-4h]
 
   v4[0] = &CNKBLLogTraceNum::`vftable';
-  v4[1] = &off_1876784;
+  v4[1] = &aCcwcnetloginOn_2;
   v4[2] = 204;
   v4[3] = 1;
   v1 = *sub_15ABF70(a1, &a1);
@@ -1146928,7 +1146937,7 @@ void __stdcall CCWCNetLogin::sub_9A80F0(int a1)
 
   v1 = *(*a1 + 4);
   v3[0] = &CNKBLLogTraceNum::`vftable';
-  v3[1] = &off_18767BC;
+  v3[1] = &aCcwcnetloginOn_1;
   v3[2] = 208;
   v3[3] = 1;
   v2 = v1(a1);
@@ -1146955,7 +1146964,7 @@ char __userpurge CCWCNetLogin::sub_9A81D0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_18767F0;
+  v10[1] = &aCcwcnetloginNp_8;
   v10[2] = 219;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1000308, &Read);
@@ -1146968,7 +1146977,7 @@ char __userpurge CCWCNetLogin::sub_9A81D0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_18767F0;
+    v11[1] = &aCcwcnetloginNp_8;
     v11[2] = 221;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1147000,7 +1147009,7 @@ char __userpurge CCWCNetLogin::sub_9A82E0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_1876840;
+  v10[1] = &aCcwcnetloginNp_7;
   v10[2] = 263;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1000310, &Read);
@@ -1147013,7 +1147022,7 @@ char __userpurge CCWCNetLogin::sub_9A82E0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_1876840;
+    v11[1] = &aCcwcnetloginNp_7;
     v11[2] = 265;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1147045,7 +1147054,7 @@ char __userpurge CCWCNetLogin::sub_9A83F0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_18768A0;
+  v10[1] = &aCcwcnetloginNp_6;
   v10[2] = 275;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1000311, &Read);
@@ -1147058,7 +1147067,7 @@ char __userpurge CCWCNetLogin::sub_9A83F0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_18768A0;
+    v11[1] = &aCcwcnetloginNp_6;
     v11[2] = 279;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1147090,7 +1147099,7 @@ char __userpurge CCWCNetLogin::sub_9A8520@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_18768F8;
+  v10[1] = &aCcwcnetloginNp_10;
   v10[2] = 298;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1000312, &Read);
@@ -1147103,7 +1147112,7 @@ char __userpurge CCWCNetLogin::sub_9A8520@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_18768F8;
+    v11[1] = &aCcwcnetloginNp_10;
     v11[2] = 301;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1147143,14 +1147152,14 @@ char __userpurge CCWCNetLogin::sub_9A8640@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   int v20; // [esp+64h] [ebp-4h]
 
   v15[0] = &CNKBLLogTraceNum::`vftable';
-  v15[1] = &off_1876950;
+  v15[1] = &aCcwcnetloginNp_5;
   v15[2] = 325;
   v15[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v15, 1040006, &Read);
   if ( sub_467DF0() != nullptr )
   {
     v5 = sub_1257C00();
-    v6 = sub_1259110(v5, v16, &off_1824084, *a5);
+    v6 = sub_1259110(v5, v16, &aPnetReturnCode, *a5);
     v20 = 0;
     if ( *(v6 + 20) < 8u )
       v7 = v6;
@@ -1147202,7 +1147211,7 @@ char __userpurge CCWCNetLogin::sub_9A8790@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   void *v11[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v9[0] = &CNKBLLogTraceNum::`vftable';
-  v9[1] = &off_18769A0;
+  v9[1] = &aCcwcnetloginNp_4;
   v9[2] = 342;
   v9[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v9, 1100037, &Read);
@@ -1147215,7 +1147224,7 @@ char __userpurge CCWCNetLogin::sub_9A8790@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   else
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_18769A0;
+    v10[1] = &aCcwcnetloginNp_4;
     v10[2] = 344;
     v10[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1147247,7 +1147256,7 @@ char __userpurge CCWCNetLogin::sub_9A88A0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_18769E8;
+  v10[1] = &aCcwcnetloginNp_3;
   v10[2] = 353;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1040151, &Read);
@@ -1147263,7 +1147272,7 @@ char __userpurge CCWCNetLogin::sub_9A88A0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_18769E8;
+    v11[1] = &aCcwcnetloginNp_3;
     v11[2] = 356;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1147295,7 +1147304,7 @@ char __userpurge CCWCNetLogin::sub_9A89C0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_1876A48;
+  v10[1] = &aCcwcnetloginNp_2;
   v10[2] = 368;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1040153, &Read);
@@ -1147311,7 +1147320,7 @@ char __userpurge CCWCNetLogin::sub_9A89C0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_1876A48;
+    v11[1] = &aCcwcnetloginNp_2;
     v11[2] = 371;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1147343,7 +1147352,7 @@ char __userpurge CCWCNetLogin::sub_9A8AE0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_1876AA8;
+  v10[1] = &aCcwcnetloginNp_1;
   v10[2] = 383;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1040155, &Read);
@@ -1147359,7 +1147368,7 @@ char __userpurge CCWCNetLogin::sub_9A8AE0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_1876AA8;
+    v11[1] = &aCcwcnetloginNp_1;
     v11[2] = 386;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1147391,7 +1147400,7 @@ char __userpurge CCWCNetLogin::sub_9A8C00@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_1876B00;
+  v10[1] = &aCcwcnetloginNp_0;
   v10[2] = 398;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1040157, &Read);
@@ -1147407,7 +1147416,7 @@ char __userpurge CCWCNetLogin::sub_9A8C00@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, i
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_1876B00;
+    v11[1] = &aCcwcnetloginNp_0;
     v11[2] = 401;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1147462,7 +1147471,7 @@ char __thiscall CCWCNetLogin::sub_9A8D20(_BYTE *this, int *a2, int a3)
     v7 = a2;
     v8 = lpOutputString;
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1876B58;
+    v12[1] = &aCcwcnetloginOn_0;
     v12[2] = 163;
     v12[3] = 3;
     if ( a2 != nullptr )
@@ -1147484,7 +1147493,7 @@ char __thiscall CCWCNetLogin::sub_9A8D20(_BYTE *this, int *a2, int a3)
   {
     *(this + 49) = 1;
     v13[0] = &CNKBLLogTraceNum::`vftable';
-    v13[1] = &off_1876B58;
+    v13[1] = &aCcwcnetloginOn_0;
     v13[2] = 156;
     v13[3] = 3;
     LOBYTE(v5) = CNKBLLogTraceNum::sub_403B00(v13, 1000305, aSu_0);
@@ -1147519,7 +1147528,7 @@ char __thiscall sub_9A8E90(int this, void **Src, int a3, int a4, int a5, int a6,
 
   v28 = 0;
   v24[0] = &CNKBLLogTraceNum::`vftable';
-  v24[1] = &off_1876BA0;
+  v24[1] = &aCcwcnetloginCo;
   v24[2] = 69;
   v24[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v24, 1000303, &Read);
@@ -1147663,12 +1147672,12 @@ void __userpurge CCWCNetLogin::sub_9A9230(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3
 
   *(a1 + 48) = 0;
   v16[0] = &CNKBLLogTraceNum::`vftable';
-  v16[1] = &off_1876C98;
+  v16[1] = &aCcwcnetloginOn;
   v16[2] = 172;
   v16[3] = 3;
   v15 = *sub_15ABF70(a4, &v17);
   v20 = 0;
-  CNKBLLogTraceNum::sub_403B00(v16, 1000307, &off_1876C40, v15);
+  CNKBLLogTraceNum::sub_403B00(v16, 1000307, &aNetloginConnec, v15);
   v20 = -1;
   if ( v17 != 0.0 && LODWORD(v17) != lpOutputString )
   {
@@ -1147700,7 +1147709,7 @@ void __userpurge CCWCNetLogin::sub_9A9230(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3
       LOWORD(v18[0]) = 0;
       sub_7E91D0();
       v17 = COERCE_FLOAT(v12);
-      sub_408A00(v12, &off_1876BCC);
+      sub_408A00(v12, &aDisconLoginser);
       sub_7EB190(4, v12[0], v12[1], v12[2], v12[3], v13, v14);
     }
   }
@@ -1147917,7 +1147926,7 @@ char __stdcall CCWCNetLogin::sub_9A9780(int a1, int a2, _DWORD *a3)
   int v32; // [esp+50h] [ebp-4h]
 
   v27 = &CNKBLLogTraceNum::`vftable';
-  v28 = &off_1876CD0;
+  v28 = &aCcwcnetloginNp;
   v29 = 230;
   v30 = 3;
   CNKBLLogTraceNum::sub_403B00(&v27, 1000309, &Read);
@@ -1147978,7 +1147987,7 @@ char __stdcall CCWCNetLogin::sub_9A9780(int a1, int a2, _DWORD *a3)
   else
   {
     v27 = &CNKBLLogTraceNum::`vftable';
-    v28 = &off_1876CD0;
+    v28 = &aCcwcnetloginNp;
     v29 = 236;
     v30 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1150788,23 +1150797,23 @@ char __userpurge CCWCNetRelayRoom::sub_9AC7A0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1
   v5 = sub_11361F0();
   sub_1137F20(v5, a1, a2);
   v11[0] = &CNKBLLogTraceNum::`vftable';
-  v11[1] = &off_1878F48;
+  v11[1] = &aCcwcnetrelayro;
   v11[2] = 245;
   v11[3] = 3;
-  CNKBLLogTraceNum::sub_403B00(v11, 1000427, aNp_35);
+  CNKBLLogTraceNum::sub_403B00(v11, 1000427, L"NPSD_RELAY_LOGIN_ACK");
   sub_7E91D0();
   if ( sub_7EC7A0(v6, v7, *a5, 1) == 0 )
   {
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1878F48;
+    v12[1] = &aCcwcnetrelayro;
     v12[2] = 249;
     v12[3] = 1;
     v8 = sub_1257C00();
-    v9 = sub_1259110(v8, v13, &off_1824084, *a5);
+    v9 = sub_1259110(v8, v13, &aPnetReturnCode, *a5);
     v13[10] = nullptr;
     if ( v9[5] >= 8u )
       v9 = *v9;
-    (*v12[0])(v12, 30176, &off_1878EF0, v9);
+    (*v12[0])(v12, 30176, &aRecverNpsdRela, v9);
     if ( v13[5] >= 8 )
       operator delete(v13[0]);
   }
@@ -1150843,7 +1150852,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AC8B0(int a1, int a2, _DWORD *a3)
   else
   {
     v9[0] = &CNKBLLogTraceNum::`vftable';
-    v9[1] = &off_1878FC8;
+    v9[1] = &aCcwcnetrelayro_0;
     v9[2] = 260;
     v9[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1150885,7 +1150894,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AC9E0(int a1, int a2, int *a3)
   else
   {
     v8[0] = &CNKBLLogTraceNum::`vftable';
-    v8[1] = &off_1879020;
+    v8[1] = &aCcwcnetrelayro_1;
     v8[2] = 277;
     v8[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1150927,7 +1150936,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ACAF0(int a1, int a2, _DWORD *a3)
   else
   {
     v8[0] = &CNKBLLogTraceNum::`vftable';
-    v8[1] = &off_1879078;
+    v8[1] = &aCcwcnetrelayro_2;
     v8[2] = 290;
     v8[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1150963,7 +1150972,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ACBE0(int a1, int a2, int a3)
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10 = &CNKBLLogTraceNum::`vftable';
-  v11 = &off_18790C0;
+  v11 = &aCcwcnetrelayro_3;
   v12 = 325;
   v13 = 3;
   CNKBLLogTraceNum::sub_403B00(&v10, 1000428, &Read);
@@ -1150985,7 +1150994,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ACBE0(int a1, int a2, int a3)
     else
     {
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_18790C0;
+      v9[1] = &aCcwcnetrelayro_3;
       v9[2] = 343;
       v9[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v9, 10695, aSi_5);
@@ -1150995,7 +1151004,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ACBE0(int a1, int a2, int a3)
   else
   {
     v10 = &CNKBLLogTraceNum::`vftable';
-    v11 = &off_18790C0;
+    v11 = &aCcwcnetrelayro_3;
     v12 = 335;
     v13 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151028,7 +1151037,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ACDB0(int a1, int a2, int *a3)
   void *v11[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v9[0] = &CNKBLLogTraceNum::`vftable';
-  v9[1] = &off_1879108;
+  v9[1] = &aCcwcnetrelayro_4;
   v9[2] = 352;
   v9[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v9, 1000429, &Read);
@@ -1151049,7 +1151058,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ACDB0(int a1, int a2, int *a3)
   else
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_1879108;
+    v10[1] = &aCcwcnetrelayro_4;
     v10[2] = 355;
     v10[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151081,7 +1151090,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ACF00(int a1, int a2, _DWORD *a3)
   void *v10[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v8[0] = &CNKBLLogTraceNum::`vftable';
-  v8[1] = &off_1879168;
+  v8[1] = &aCcwcnetrelayro_5;
   v8[2] = 385;
   v8[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v8, 1040105, &Read);
@@ -1151097,7 +1151106,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ACF00(int a1, int a2, _DWORD *a3)
   else
   {
     v9[0] = &CNKBLLogTraceNum::`vftable';
-    v9[1] = &off_1879168;
+    v9[1] = &aCcwcnetrelayro_5;
     v9[2] = 387;
     v9[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151129,7 +1151138,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD030(int a1, int a2, int a3)
   void *v10[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v8[0] = &CNKBLLogTraceNum::`vftable';
-  v8[1] = &off_18791C0;
+  v8[1] = &aCcwcnetrelayro_6;
   v8[2] = 399;
   v8[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v8, 1000430, &Read);
@@ -1151145,7 +1151154,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD030(int a1, int a2, int a3)
   else
   {
     v9[0] = &CNKBLLogTraceNum::`vftable';
-    v9[1] = &off_18791C0;
+    v9[1] = &aCcwcnetrelayro_6;
     v9[2] = 401;
     v9[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151191,7 +1151200,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD160(int a1, int a2, int a3)
     else
     {
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_1879218;
+      v9[1] = &aCcwcnetrelayro_7;
       v9[2] = 429;
       v9[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v9, 10696, aSi_3);
@@ -1151201,7 +1151210,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD160(int a1, int a2, int a3)
   else
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_1879218;
+    v10[1] = &aCcwcnetrelayro_7;
     v10[2] = 421;
     v10[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151235,7 +1151244,7 @@ char __userpurge CCWCNetRelayRoom::sub_9AD2B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1
   void *v14[11]; // [esp+2Ch] [ebp-2Ch] BYREF
 
   v10 = &CNKBLLogTraceNum::`vftable';
-  v11 = &off_1879280;
+  v11 = &aCcwcnetrelayro_8;
   v12 = 437;
   v13 = 3;
   CNKBLLogTraceNum::sub_403B00(&v10, 1000432, &Read);
@@ -1151249,7 +1151258,7 @@ char __userpurge CCWCNetRelayRoom::sub_9AD2B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1
     else
     {
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_1879280;
+      v9[1] = &aCcwcnetrelayro_8;
       v9[2] = 449;
       v9[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v9, 10697, aSi_3);
@@ -1151259,7 +1151268,7 @@ char __userpurge CCWCNetRelayRoom::sub_9AD2B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1
   else
   {
     v10 = &CNKBLLogTraceNum::`vftable';
-    v11 = &off_1879280;
+    v11 = &aCcwcnetrelayro_8;
     v12 = 441;
     v13 = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1151301,7 +1151310,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD420(int a1, int a2, float *a3)
   v10 = *(a3 + 1);
   v9 = *a3;
   v13 = &CNKBLLogTraceNum::`vftable';
-  v14 = &off_18792E8;
+  v14 = &aCcwcnetrelayro_9;
   v15 = 457;
   v16 = 3;
   CNKBLLogTraceNum::sub_403B00(&v13, 1000433, L"DeadUnitUID[%I64d], RebirthTime[%f]", v9, v10, v11);
@@ -1151318,7 +1151327,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD420(int a1, int a2, float *a3)
     else
     {
       v12[0] = &CNKBLLogTraceNum::`vftable';
-      v12[1] = &off_18792E8;
+      v12[1] = &aCcwcnetrelayro_9;
       v12[2] = 470;
       v12[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v12, 10698, aSi_3);
@@ -1151328,7 +1151337,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD420(int a1, int a2, float *a3)
   else
   {
     v13 = &CNKBLLogTraceNum::`vftable';
-    v14 = &off_18792E8;
+    v14 = &aCcwcnetrelayro_9;
     v15 = 462;
     v16 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151364,7 +1151373,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD5B0(int a1, int a2, int a3)
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10 = &CNKBLLogTraceNum::`vftable';
-  v11 = &off_1879398;
+  v11 = &aCcwcnetrelayro_10;
   v12 = 478;
   v13 = 3;
   CNKBLLogTraceNum::sub_403B00(&v10, 1000193, &Read);
@@ -1151381,7 +1151390,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD5B0(int a1, int a2, int a3)
     else
     {
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_1879398;
+      v9[1] = &aCcwcnetrelayro_10;
       v9[2] = 491;
       v9[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v9, 10671, aSi_3);
@@ -1151391,7 +1151400,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD5B0(int a1, int a2, int a3)
   else
   {
     v10 = &CNKBLLogTraceNum::`vftable';
-    v11 = &off_1879398;
+    v11 = &aCcwcnetrelayro_10;
     v12 = 483;
     v13 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151426,7 +1151435,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD730(int a1, int a2, int a3)
   void *v13[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v9 = &CNKBLLogTraceNum::`vftable';
-  v10 = &off_18793F8;
+  v10 = &aCcwcnetrelayro_11;
   v11 = 499;
   v12 = 3;
   CNKBLLogTraceNum::sub_403B00(&v9, 1000434, &Read);
@@ -1151440,7 +1151449,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD730(int a1, int a2, int a3)
     else
     {
       v8[0] = &CNKBLLogTraceNum::`vftable';
-      v8[1] = &off_18793F8;
+      v8[1] = &aCcwcnetrelayro_11;
       v8[2] = 511;
       v8[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v8, 10699, aSi_3);
@@ -1151450,7 +1151459,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AD730(int a1, int a2, int a3)
   else
   {
     v9 = &CNKBLLogTraceNum::`vftable';
-    v10 = &off_18793F8;
+    v10 = &aCcwcnetrelayro_11;
     v11 = 503;
     v12 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151491,7 +1151500,7 @@ char __userpurge CCWCNetRelayRoom::sub_9AD8B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1
 
   v5 = a5 + 7;
   v16 = &CNKBLLogTraceNum::`vftable';
-  v17 = &off_1879488;
+  v17 = &aCcwcnetrelayro_12;
   v18 = 519;
   v19 = 3;
   if ( a5[12] >= 8u )
@@ -1151518,7 +1151527,7 @@ char __userpurge CCWCNetRelayRoom::sub_9AD8B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1
     else
     {
       v15[0] = &CNKBLLogTraceNum::`vftable';
-      v15[1] = &off_1879488;
+      v15[1] = &aCcwcnetrelayro_12;
       v15[2] = 527;
       v15[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v15, 10700, L"GetGameDungeon is NULL");
@@ -1151528,7 +1151537,7 @@ char __userpurge CCWCNetRelayRoom::sub_9AD8B0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1
   else
   {
     v16 = &CNKBLLogTraceNum::`vftable';
-    v17 = &off_1879488;
+    v17 = &aCcwcnetrelayro_12;
     v18 = 523;
     v19 = 1;
     v7 = *(sub_7E91D0() + 80);
@@ -1151565,7 +1151574,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ADA80(int a1, int a2, int a3)
   void *v15[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11 = &CNKBLLogTraceNum::`vftable';
-  v12 = &off_18794F8;
+  v12 = &aCcwcnetrelayro_13;
   v13 = 549;
   v14 = 3;
   CNKBLLogTraceNum::sub_403B00(&v11, 1000436, &Read);
@@ -1151581,7 +1151590,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ADA80(int a1, int a2, int a3)
     else
     {
       v10[0] = &CNKBLLogTraceNum::`vftable';
-      v10[1] = &off_18794F8;
+      v10[1] = &aCcwcnetrelayro_13;
       v10[2] = 556;
       v10[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v10, 10701, L"GetGameDungeon is NULL");
@@ -1151591,7 +1151600,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ADA80(int a1, int a2, int a3)
   else
   {
     v11 = &CNKBLLogTraceNum::`vftable';
-    v12 = &off_18794F8;
+    v12 = &aCcwcnetrelayro_13;
     v13 = 552;
     v14 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151628,7 +1151637,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ADC00(int a1, int a2, int a3)
   void *v15[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11 = &CNKBLLogTraceNum::`vftable';
-  v12 = &off_1879570;
+  v12 = &aCcwcnetrelayro_14;
   v13 = 568;
   v14 = 3;
   CNKBLLogTraceNum::sub_403B00(&v11, 1001265, &Read);
@@ -1151644,7 +1151653,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ADC00(int a1, int a2, int a3)
     else
     {
       v10[0] = &CNKBLLogTraceNum::`vftable';
-      v10[1] = &off_1879570;
+      v10[1] = &aCcwcnetrelayro_14;
       v10[2] = 576;
       v10[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v10, 10701, L"GetGameDungeon is NULL");
@@ -1151654,7 +1151663,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ADC00(int a1, int a2, int a3)
   else
   {
     v11 = &CNKBLLogTraceNum::`vftable';
-    v12 = &off_1879570;
+    v12 = &aCcwcnetrelayro_14;
     v13 = 572;
     v14 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151691,7 +1151700,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ADD90(int a1, int a2, int a3)
   void *v15[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11 = &CNKBLLogTraceNum::`vftable';
-  v12 = &off_18795E8;
+  v12 = &aCcwcnetrelayro_15;
   v13 = 588;
   v14 = 3;
   CNKBLLogTraceNum::sub_403B00(&v11, 1000437, &Read);
@@ -1151707,7 +1151716,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ADD90(int a1, int a2, int a3)
     else
     {
       v10[0] = &CNKBLLogTraceNum::`vftable';
-      v10[1] = &off_18795E8;
+      v10[1] = &aCcwcnetrelayro_15;
       v10[2] = 594;
       v10[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v10, 10702, L"GetGameDungeon is NULL");
@@ -1151717,7 +1151726,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ADD90(int a1, int a2, int a3)
   else
   {
     v11 = &CNKBLLogTraceNum::`vftable';
-    v12 = &off_18795E8;
+    v12 = &aCcwcnetrelayro_15;
     v13 = 590;
     v14 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151754,7 +1151763,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ADF00(int a1, int a2, int a3)
   void *v15[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11 = &CNKBLLogTraceNum::`vftable';
-  v12 = &off_1879658;
+  v12 = &aCcwcnetrelayro_16;
   v13 = 606;
   v14 = 3;
   CNKBLLogTraceNum::sub_403B00(&v11, 1000438, &Read);
@@ -1151770,7 +1151779,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ADF00(int a1, int a2, int a3)
     else
     {
       v10[0] = &CNKBLLogTraceNum::`vftable';
-      v10[1] = &off_1879658;
+      v10[1] = &aCcwcnetrelayro_16;
       v10[2] = 612;
       v10[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v10, 10703, L"GetGameDungeon is NULL");
@@ -1151780,7 +1151789,7 @@ char __stdcall CCWCNetRelayRoom::sub_9ADF00(int a1, int a2, int a3)
   else
   {
     v11 = &CNKBLLogTraceNum::`vftable';
-    v12 = &off_1879658;
+    v12 = &aCcwcnetrelayro_16;
     v13 = 608;
     v14 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151817,7 +1151826,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE070(int a1, int a2, int a3)
   void *v15[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11 = &CNKBLLogTraceNum::`vftable';
-  v12 = &off_18796D8;
+  v12 = &aCcwcnetrelayro_17;
   v13 = 624;
   v14 = 3;
   CNKBLLogTraceNum::sub_403B00(&v11, 1000439, &Read);
@@ -1151833,7 +1151842,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE070(int a1, int a2, int a3)
     else
     {
       v10[0] = &CNKBLLogTraceNum::`vftable';
-      v10[1] = &off_18796D8;
+      v10[1] = &aCcwcnetrelayro_17;
       v10[2] = 630;
       v10[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v10, 10704, L"GetGameDungeon is NULL");
@@ -1151843,7 +1151852,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE070(int a1, int a2, int a3)
   else
   {
     v11 = &CNKBLLogTraceNum::`vftable';
-    v12 = &off_18796D8;
+    v12 = &aCcwcnetrelayro_17;
     v13 = 626;
     v14 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151880,7 +1151889,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE1E0(int a1, int a2, int a3)
   void *v15[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v11 = &CNKBLLogTraceNum::`vftable';
-  v12 = &off_1879758;
+  v12 = &aCcwcnetrelayro_18;
   v13 = 642;
   v14 = 3;
   CNKBLLogTraceNum::sub_403B00(&v11, 1000440, &Read);
@@ -1151896,7 +1151905,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE1E0(int a1, int a2, int a3)
     else
     {
       v10[0] = &CNKBLLogTraceNum::`vftable';
-      v10[1] = &off_1879758;
+      v10[1] = &aCcwcnetrelayro_18;
       v10[2] = 649;
       v10[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v10, 10705, L"GetGameDungeon is NULL");
@@ -1151906,7 +1151915,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE1E0(int a1, int a2, int a3)
   else
   {
     v11 = &CNKBLLogTraceNum::`vftable';
-    v12 = &off_1879758;
+    v12 = &aCcwcnetrelayro_18;
     v13 = 645;
     v14 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1151951,7 +1151960,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE360(int a1, int a2, int a3)
     sub_7ED420(v4, 5019, 0);
   }
   v13 = &CNKBLLogTraceNum::`vftable';
-  v14 = &off_18797C8;
+  v14 = &aCcwcnetrelayro_19;
   v15 = 666;
   v16 = 3;
   CNKBLLogTraceNum::sub_403B00(&v13, 1000441, &Read);
@@ -1151967,7 +1151976,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE360(int a1, int a2, int a3)
     else
     {
       v12[0] = &CNKBLLogTraceNum::`vftable';
-      v12[1] = &off_18797C8;
+      v12[1] = &aCcwcnetrelayro_19;
       v12[2] = 672;
       v12[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v12, 10706, L"GetGameDungeon is NULL");
@@ -1151977,7 +1151986,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE360(int a1, int a2, int a3)
   else
   {
     v13 = &CNKBLLogTraceNum::`vftable';
-    v14 = &off_18797C8;
+    v14 = &aCcwcnetrelayro_19;
     v15 = 668;
     v16 = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1152013,7 +1152022,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE4F0(int a1, int a2, int a3)
   void *v14[11]; // [esp+2Ch] [ebp-2Ch] BYREF
 
   v10 = &CNKBLLogTraceNum::`vftable';
-  v11 = &off_1879840;
+  v11 = &aCcwcnetrelayro_20;
   v12 = 684;
   v13 = 3;
   CNKBLLogTraceNum::sub_403B00(&v10, 1000442, &Read);
@@ -1152028,7 +1152037,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE4F0(int a1, int a2, int a3)
     else
     {
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_1879840;
+      v9[1] = &aCcwcnetrelayro_20;
       v9[2] = 690;
       v9[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v9, 10707, L"GetGameDungeon is NULL");
@@ -1152038,7 +1152047,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE4F0(int a1, int a2, int a3)
   else
   {
     v10 = &CNKBLLogTraceNum::`vftable';
-    v11 = &off_1879840;
+    v11 = &aCcwcnetrelayro_20;
     v12 = 686;
     v13 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1152075,10 +1152084,10 @@ char __stdcall CCWCNetRelayRoom::sub_9AE650(int a1, int a2, int a3)
   void *v15[11]; // [esp+2Ch] [ebp-2Ch] BYREF
 
   v11 = &CNKBLLogTraceNum::`vftable';
-  v12 = &off_18798E0;
+  v12 = &aCcwcnetrelayro_21;
   v13 = 702;
   v14 = 3;
-  CNKBLLogTraceNum::sub_403B00(&v11, 1001261, aNp_36);
+  CNKBLLogTraceNum::sub_403B00(&v11, 1001261, L"NPSD_GAME_DUNGEON_LEAVE_ALL_NOT");
   if ( *(sub_7E91D0() + 80) == 13 )
   {
     v7 = sub_7E91D0();
@@ -1152094,7 +1152103,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE650(int a1, int a2, int a3)
       else
       {
         v10[0] = &CNKBLLogTraceNum::`vftable';
-        v10[1] = &off_18798E0;
+        v10[1] = &aCcwcnetrelayro_21;
         v10[2] = 714;
         v10[3] = 1;
         CNKBLLogTraceNum::sub_403B00(v10, 1001263, L"GetRoom is NULL");
@@ -1152103,7 +1152112,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE650(int a1, int a2, int a3)
     else
     {
       v11 = &CNKBLLogTraceNum::`vftable';
-      v12 = &off_18798E0;
+      v12 = &aCcwcnetrelayro_21;
       v13 = 708;
       v14 = 1;
       CNKBLLogTraceNum::sub_403B00(&v11, 1001262, L"GetGameDungeon is NULL");
@@ -1152113,7 +1152122,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE650(int a1, int a2, int a3)
   else
   {
     v11 = &CNKBLLogTraceNum::`vftable';
-    v12 = &off_18798E0;
+    v12 = &aCcwcnetrelayro_21;
     v13 = 704;
     v14 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1152147,7 +1152156,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE7F0(int a1, int a2, int a3)
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_1879988;
+  v10[1] = &aCcwcnetrelayro_22;
   v10[2] = 748;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1000443, &Read);
@@ -1152165,7 +1152174,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AE7F0(int a1, int a2, int a3)
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_1879988;
+    v11[1] = &aCcwcnetrelayro_22;
     v11[2] = 752;
     v11[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1152197,7 +1152206,7 @@ char __userpurge CCWCNetRelayRoom::sub_9AE930@<al>(__m64 a1@<mm0>, __m64 a2@<mm1
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_18799E8;
+  v10[1] = &aCcwcnetrelayro_23;
   v10[2] = 782;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1000445, &Read);
@@ -1152213,7 +1152222,7 @@ char __userpurge CCWCNetRelayRoom::sub_9AE930@<al>(__m64 a1@<mm0>, __m64 a2@<mm1
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_18799E8;
+    v11[1] = &aCcwcnetrelayro_23;
     v11[2] = 785;
     v11[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1152244,7 +1152253,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AEA50(int a1, int a2, int *a3)
   void *v9[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v7[0] = &CNKBLLogTraceNum::`vftable';
-  v7[1] = &off_1879A40;
+  v7[1] = &aCcwcnetrelayro_24;
   v7[2] = 798;
   v7[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v7, 1000446, &Read);
@@ -1152260,7 +1152269,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AEA50(int a1, int a2, int *a3)
   else
   {
     v8[0] = &CNKBLLogTraceNum::`vftable';
-    v8[1] = &off_1879A40;
+    v8[1] = &aCcwcnetrelayro_24;
     v8[2] = 801;
     v8[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1152296,7 +1152305,7 @@ char __userpurge CCWCNetRelayRoom::sub_9AEB70@<al>(__m64 a1@<mm0>, __m64 a2@<mm1
   void *v16[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v14[0] = &CNKBLLogTraceNum::`vftable';
-  v14[1] = &off_1879AB0;
+  v14[1] = &aCcwcnetrelayro_25;
   v14[2] = 817;
   v14[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v14, 1000447, &Read);
@@ -1152319,7 +1152328,7 @@ char __userpurge CCWCNetRelayRoom::sub_9AEB70@<al>(__m64 a1@<mm0>, __m64 a2@<mm1
   else
   {
     v15[0] = &CNKBLLogTraceNum::`vftable';
-    v15[1] = &off_1879AB0;
+    v15[1] = &aCcwcnetrelayro_25;
     v15[2] = 820;
     v15[3] = 1;
     v5 = *(sub_7E91D0() + 80);
@@ -1152355,7 +1152364,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AECC0(int a1, int a2, int a3)
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v12[0] = &CNKBLLogTraceNum::`vftable';
-  v12[1] = &off_1879B10;
+  v12[1] = &aCcwcnetrelayro_26;
   v12[2] = 834;
   v12[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v12, 1000448, &Read);
@@ -1152378,7 +1152387,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AECC0(int a1, int a2, int a3)
   else
   {
     v13[0] = &CNKBLLogTraceNum::`vftable';
-    v13[1] = &off_1879B10;
+    v13[1] = &aCcwcnetrelayro_26;
     v13[2] = 837;
     v13[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1152414,7 +1152423,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AEE10(int a1, int a2, int a3)
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v12[0] = &CNKBLLogTraceNum::`vftable';
-  v12[1] = &off_1879B70;
+  v12[1] = &aCcwcnetrelayro_27;
   v12[2] = 852;
   v12[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v12, 1000449, &Read);
@@ -1152437,7 +1152446,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AEE10(int a1, int a2, int a3)
   else
   {
     v13[0] = &CNKBLLogTraceNum::`vftable';
-    v13[1] = &off_1879B70;
+    v13[1] = &aCcwcnetrelayro_27;
     v13[2] = 855;
     v13[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1152471,7 +1152480,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AEF60(int a1, int a2, int a3)
   void *v12[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10[0] = &CNKBLLogTraceNum::`vftable';
-  v10[1] = &off_1879BD0;
+  v10[1] = &aCcwcnetrelayro_28;
   v10[2] = 875;
   v10[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v10, 1000450, &Read);
@@ -1152489,7 +1152498,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AEF60(int a1, int a2, int a3)
   else
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_1879BD0;
+    v11[1] = &aCcwcnetrelayro_28;
     v11[2] = 878;
     v11[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1152522,7 +1152531,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AF090(int a1, int a2, _DWORD *a3)
   void *v11[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v9[0] = &CNKBLLogTraceNum::`vftable';
-  v9[1] = &off_1879C30;
+  v9[1] = &aCcwcnetrelayro_29;
   v9[2] = 895;
   v9[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v9, 1000451, &Read);
@@ -1152539,7 +1152548,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AF090(int a1, int a2, _DWORD *a3)
   else
   {
     v10[0] = &CNKBLLogTraceNum::`vftable';
-    v10[1] = &off_1879C30;
+    v10[1] = &aCcwcnetrelayro_29;
     v10[2] = 902;
     v10[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1152571,7 +1152580,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AF1D0(int a1, int a2, int *a3)
   void *v10[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v8[0] = &CNKBLLogTraceNum::`vftable';
-  v8[1] = &off_1879C80;
+  v8[1] = &aCcwcnetrelayro_30;
   v8[2] = 912;
   v8[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v8, 1020006, &Read);
@@ -1152584,7 +1152593,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AF1D0(int a1, int a2, int *a3)
   else
   {
     v9[0] = &CNKBLLogTraceNum::`vftable';
-    v9[1] = &off_1879C80;
+    v9[1] = &aCcwcnetrelayro_30;
     v9[2] = 916;
     v9[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1152616,7 +1152625,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AF300(int a1, int a2, int *a3)
   void *v10[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v8[0] = &CNKBLLogTraceNum::`vftable';
-  v8[1] = &off_1879CD8;
+  v8[1] = &aCcwcnetrelayro_31;
   v8[2] = 926;
   v8[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v8, 1020007, &Read);
@@ -1152629,7 +1152638,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AF300(int a1, int a2, int *a3)
   else
   {
     v9[0] = &CNKBLLogTraceNum::`vftable';
-    v9[1] = &off_1879CD8;
+    v9[1] = &aCcwcnetrelayro_31;
     v9[2] = 930;
     v9[3] = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1152665,7 +1152674,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AF430(int a1, int a2, int a3)
   void *v14[11]; // [esp+28h] [ebp-2Ch] BYREF
 
   v10 = &CNKBLLogTraceNum::`vftable';
-  v11 = &off_1879D30;
+  v11 = &aCcwcnetrelayro_32;
   v12 = 1418;
   v13 = 3;
   CNKBLLogTraceNum::sub_403B00(&v10, 1130004, &Read);
@@ -1152682,7 +1152691,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AF430(int a1, int a2, int a3)
     else
     {
       v9[0] = &CNKBLLogTraceNum::`vftable';
-      v9[1] = &off_1879D30;
+      v9[1] = &aCcwcnetrelayro_32;
       v9[2] = 1431;
       v9[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v9, 1130004, aSi_3);
@@ -1152692,7 +1152701,7 @@ char __stdcall CCWCNetRelayRoom::sub_9AF430(int a1, int a2, int a3)
   else
   {
     v10 = &CNKBLLogTraceNum::`vftable';
-    v11 = &off_1879D30;
+    v11 = &aCcwcnetrelayro_32;
     v12 = 1423;
     v13 = 1;
     v3 = *(sub_7E91D0() + 80);
@@ -1152827,7 +1152836,7 @@ char __thiscall CCWCNetRelayRoom::sub_9AF730(_BYTE *this, int *a2, int a3)
     v7 = a2;
     v8 = lpOutputString;
     v12[0] = &CNKBLLogTraceNum::`vftable';
-    v12[1] = &off_1879D88;
+    v12[1] = &aCcwcnetrelayro_33;
     v12[2] = 163;
     v12[3] = 3;
     if ( a2 != nullptr )
@@ -1152849,10 +1152858,10 @@ char __thiscall CCWCNetRelayRoom::sub_9AF730(_BYTE *this, int *a2, int a3)
   {
     *(this + 49) = 1;
     v13[0] = &CNKBLLogTraceNum::`vftable';
-    v13[1] = &off_1879D88;
+    v13[1] = &aCcwcnetrelayro_33;
     v13[2] = 156;
     v13[3] = 3;
-    LOBYTE(v5) = CNKBLLogTraceNum::sub_403B00(v13, 1000422, aSu_1);
+    LOBYTE(v5) = CNKBLLogTraceNum::sub_403B00(v13, 1000422, L"Success to make relay connection!\n");
   }
   return v5;
 }
@@ -1153268,7 +1153277,7 @@ char __userpurge sub_9AFEA0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, c
     v7[1] = &off_1879EDC;
     v7[2] = 181;
     v7[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v7, 80003, aS_30, ArgList);
+    CNKBLLogTraceNum::sub_403B00(v7, 80003, L"%s load fail", ArgList);
   }
   sub_123B940(v8, "m_fSubNoticeDisplayTime", (a1 + 240));
   sub_123B940(v8, "m_fMagaphoneNoticeDisplayTime", (a1 + 248));
@@ -1158713,7 +1158722,7 @@ char __userpurge sub_9B63C0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
       v32 = sub_7E91D0();
       sub_7EC570(v32, v33, 300.0, 0);
       v34 = sub_1257C00();
-      v35 = sub_1259110(v34, v75, &off_1824084, a4);
+      v35 = sub_1259110(v34, v75, &aPnetReturnCode, a4);
       v85 = 6;
       if ( *(v35 + 20) < 8u )
         v36 = v35;
@@ -1158738,7 +1158747,7 @@ char __userpurge sub_9B63C0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
       v4 = sub_7E91D0();
       sub_7EC570(v4, v5, 300.0, 0);
       v6 = sub_1257C00();
-      v7 = sub_1259110(v6, v72, &off_1824084, a4);
+      v7 = sub_1259110(v6, v72, &aPnetReturnCode, a4);
       v85 = 0;
       if ( *(v7 + 20) < 8u )
         v8 = v7;
@@ -1158761,7 +1158770,7 @@ char __userpurge sub_9B63C0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
       v16 = sub_7E91D0();
       sub_7EC570(v16, v17, 300.0, 0);
       v18 = sub_1257C00();
-      v19 = sub_1259110(v18, v81, &off_1824084, a4);
+      v19 = sub_1259110(v18, v81, &aPnetReturnCode, a4);
       v85 = 2;
       if ( *(v19 + 20) < 8u )
         v20 = v19;
@@ -1158785,7 +1158794,7 @@ LABEL_9:
       v24 = sub_7E91D0();
       sub_7EC570(v24, v25, 300.0, 0);
       v26 = sub_1257C00();
-      v27 = sub_1259110(v26, v80, &off_1824084, a4);
+      v27 = sub_1259110(v26, v80, &aPnetReturnCode, a4);
       v85 = 4;
       if ( *(v27 + 20) < 8u )
         v28 = v27;
@@ -1158806,7 +1158815,7 @@ LABEL_9:
       v40 = sub_7E91D0();
       sub_7EC570(v40, v41, 300.0, 0);
       v42 = sub_1257C00();
-      v43 = sub_1259110(v42, v70, &off_1824084, a4);
+      v43 = sub_1259110(v42, v70, &aPnetReturnCode, a4);
       v85 = 8;
       if ( *(v43 + 20) < 8u )
         v44 = v43;
@@ -1158827,7 +1158836,7 @@ LABEL_9:
       v48 = sub_7E91D0();
       sub_7EC570(v48, v49, 100.0, 0);
       v50 = sub_1257C00();
-      v51 = sub_1259110(v50, v78, &off_1824084, a4);
+      v51 = sub_1259110(v50, v78, &aPnetReturnCode, a4);
       v85 = 10;
       if ( *(v51 + 20) < 8u )
         v52 = v51;
@@ -1158847,7 +1158856,7 @@ LABEL_9:
     default:
 LABEL_10:
       v13 = sub_1257C00();
-      v14 = sub_1259110(v13, v82, &off_1824084, a4);
+      v14 = sub_1259110(v13, v82, &aPnetReturnCode, a4);
       v85 = 12;
       if ( *(v14 + 20) < 8u )
         v15 = v14;
@@ -1168574,7 +1168583,7 @@ char __userpurge sub_9BF440@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
     v16[2] = 10256;
     v16[3] = 1;
     v8 = sub_1257C00();
-    v9 = sub_1259110(v8, v17, &off_1824084, *a4);
+    v9 = sub_1259110(v8, v17, &aPnetReturnCode, *a4);
     v17[10] = nullptr;
     if ( v9[5] >= 8u )
       v9 = *v9;
@@ -1168775,7 +1168784,7 @@ void __usercall sub_9BF780(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         v16 = 3;
         CNKBLLogTraceNum::sub_403B00(ArgList, 1040111, &Read);
         v8 = sub_13A7290();
-        v9 = sub_13A7D30(v18, v8, v18, &off_1821BFC);
+        v9 = sub_13A7D30(v18, v8, v18, &aStDialogCommon);
         v18[10] = nullptr;
         if ( *(v9 + 5) >= 8u )
           v9 = *v9;
@@ -1168859,7 +1168868,7 @@ char __usercall sub_9BF930@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
       v15 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1110042, aPs_14);
       v6 = sub_13A7290();
-      v7 = sub_13A7D30(v17, v6, v17, &off_1821BFC);
+      v7 = sub_13A7D30(v17, v6, v17, &aStDialogCommon);
       v19 = 0;
       if ( *(v7 + 5) >= 8u )
         v7 = *v7;
@@ -1172427,7 +1172436,7 @@ void __userpurge sub_9C27F0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int *a
           v34 = 3;
           CNKBLLogTraceNum::sub_403B00(v31, 1040125, &Read);
           v16 = sub_13A7290();
-          v17 = sub_13A7D30(v29, v16, v29, &off_1821BFC);
+          v17 = sub_13A7D30(v29, v16, v29, &aStDialogCommon);
           v12 = *(v17 + 5) < 8u;
           v35 = 1;
           if ( !v12 )
@@ -1175318,7 +1175327,7 @@ char __thiscall sub_9C5F20(int *this, int a2, int a3, int a4, int a5, void *a6, 
       v47[16] = 0;
       LOBYTE(v59) = 25;
       v25 = sub_430050(v46, v54);
-      v26 = sub_4076A0(v25, asc_18236D4);
+      v26 = sub_4076A0(v25, L"/");
       sub_408170(v26, 4);
       v27 = sub_40A5E0(v45, v57);
       LOBYTE(v59) = 26;
@@ -1175508,7 +1175517,7 @@ char __userpurge sub_9C6490@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
       v33[16] = 0;
       v45 = 8;
       v27 = sub_430050(v32, v40);
-      v28 = sub_4076A0(v27, asc_18236D4);
+      v28 = sub_4076A0(v27, L"/");
       sub_408170(v28, 4);
       v29 = sub_40A5E0(v31, v43);
       LOBYTE(v45) = 9;
@@ -1177517,7 +1177526,7 @@ void __usercall sub_9C8F90(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           v30 = v3[62];
           v45 = 0;
           v9 = sub_408170(v32, v8);
-          v10 = sub_4076A0(v9, asc_18236D4);
+          v10 = sub_4076A0(v9, L"/");
           sub_408170(v10, v30);
           v11 = sub_40A5E0(v31, v42);
           LOBYTE(v45) = 1;
@@ -1178915,7 +1178924,7 @@ void __thiscall sub_9CA890(int this)
       v1 = v51;
       ++v52;
     }
-    v9 = sub_112FC50(*(v51 + 68), &off_1821E04, nullptr);
+    v9 = sub_112FC50(*(v51 + 68), &aTextPage, nullptr);
     v10 = v9;
     if ( v9 != 0 )
     {
@@ -1179443,7 +1179452,7 @@ char __userpurge sub_9CB580@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1
   if ( sub_7EC7A0(a2, a3, *a4, 1) == 0 )
   {
     v7 = sub_1257C00();
-    v8 = sub_1259110(v7, v57, &off_1824084, *a4);
+    v8 = sub_1259110(v7, v57, &aPnetReturnCode, *a4);
     v9 = *(v8 + 20) < 8u;
     v60 = 0;
     if ( v9 )
@@ -1185923,7 +1185932,7 @@ LABEL_202:
                     LOBYTE(v301) = 1;
                     v257 = sub_7899D0();
                     sub_7AD620(v257, v269, v270, v271, v272, v273, v274, v275, v276);
-                    sub_11207E0(*ArgList, &off_1820FB8);
+                    sub_11207E0(*ArgList, &aIconEmptyPng);
                     if ( (v256[24] & 0x20) != 0 )
                       sub_436120(*ArgList, *(v254 + 4));
                   }
@@ -1186445,7 +1186454,7 @@ void __usercall sub_9D3FA0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v4 = sub_9C25A0(a1);
   v5 = *(a1 + 76);
   v149 = v4;
-  v6 = sub_112FC50(v5, &off_182D8BC, nullptr);
+  v6 = sub_112FC50(v5, &aQuestClearEffe, nullptr);
   v7 = *(a1 + 76);
   v136 = v6;
   v139 = sub_112FC50(v7, L"QUEST_CLEAR_ICON", nullptr);
@@ -1186546,9 +1186555,9 @@ void __usercall sub_9D3FA0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v135 = v146 + 1;
     v11 = sub_4076A0(v60, &off_181FFD4);
     sub_408170(v11, v57);
-    v12 = sub_4076A0(v68, &off_182D930);
+    v12 = sub_4076A0(v68, &aQuestDesc);
     sub_408170(v12, v10);
-    v13 = sub_4076A0(v76, &off_182D8EC);
+    v13 = sub_4076A0(v76, &aQuestClear_0);
     sub_408170(v13, v10);
     v14 = sub_4076A0(v85, L"QUEST_ENABLE_");
     sub_408170(v14, v10);
@@ -1186971,7 +1186980,7 @@ void __userpurge sub_9D4FD0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
         v18 = 3;
         CNKBLLogTraceNum::sub_403B00(ArgList, 1040123, &Read);
         v9 = sub_13A7290();
-        v10 = sub_13A7D30(v20, v9, v20, &off_1821BFC);
+        v10 = sub_13A7D30(v20, v9, v20, &aStDialogCommon);
         v22 = 0;
         if ( *(v10 + 5) >= 8u )
           v10 = *v10;
@@ -1187853,7 +1187862,7 @@ void __userpurge sub_9D5EA0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int A
     v194 = &off_187D668;
     v195 = 3649;
     v196 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v193, 10740, aSi_0);
+    CNKBLLogTraceNum::sub_403B00(&v193, 10740, L"SICCWCMain()->GetMyUnitData() is NULL");
     return;
   }
   v13 = sub_D2E450();
@@ -1190758,7 +1190767,7 @@ void __thiscall sub_9D99D0(int *this)
             v5 = &v22;
           v18 = *v5;
           v6 = sub_408170(v20, *(this + 73));
-          v7 = sub_4076A0(v6, asc_18236D4);
+          v7 = sub_4076A0(v6, L"/");
           sub_408170(v7, v18);
           v8 = sub_40A5E0(v19, &v40);
           LOBYTE(v44) = 1;
@@ -1191945,7 +1191954,7 @@ LABEL_28:
       if ( *v30 <= 0 )
       {
         v20 = sub_13A7290();
-        v22 = sub_13A7D30(v21, v20, v31, &off_1825948);
+        v22 = sub_13A7D30(v21, v20, v31, &aStClientNoPart);
         LOBYTE(v33) = 3;
         if ( *(v22 + 20) >= 8u )
           v22 = *v22;
@@ -1193336,7 +1193345,7 @@ char __userpurge sub_9DC7E0@<al>(float a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>,
   else
   {
     v14 = sub_1257C00();
-    v15 = sub_1259110(v14, v43, &off_1824084, *a4);
+    v15 = sub_1259110(v14, v43, &aPnetReturnCode, *a4);
     v50 = 0;
     if ( *(v15 + 20) < 8u )
       v16 = v15;
@@ -1209224,7 +1209233,7 @@ char __userpurge sub_9ED440@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int *a3)
   v9[2] = 3244;
   v9[3] = 1;
   v6 = sub_1257C00();
-  v7 = sub_1259110(v6, v10, &off_1824084, *a3);
+  v7 = sub_1259110(v6, v10, &aPnetReturnCode, *a3);
   v10[10] = nullptr;
   if ( v7[5] >= 8u )
     v7 = *v7;
@@ -1209321,7 +1209330,7 @@ char __userpurge sub_9ED650@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int *a3)
     v11[2] = 4728;
     v11[3] = 1;
     v7 = sub_1257C00();
-    v8 = sub_1259110(v7, v12, &off_1824084, *a3);
+    v8 = sub_1259110(v7, v12, &aPnetReturnCode, *a3);
     v14 = 0;
     if ( v8[5] >= 8u )
       v8 = *v8;
@@ -1217912,7 +1217921,7 @@ int *__userpurge sub_9F60E0@<eax>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm
     v46[16] = 0;
     v60 = 7;
     v10 = sub_13A7290();
-    v12 = sub_13A7D30(v11, v10, v54, &off_1820EC0);
+    v12 = sub_13A7D30(v11, v10, v54, &aStClientString_155);
     LOBYTE(v60) = 8;
     v13 = sub_FD4570(v8, v57);
     LOBYTE(v60) = 9;
@@ -1219079,7 +1219088,7 @@ LABEL_154:
         sub_405F90(v387);
       }
       v132 = sub_13A7290();
-      v134 = sub_13A7D30(v133, v132, v347, &off_182C44C);
+      v134 = sub_13A7D30(v133, v132, v347, &aStClientString_158);
       LOBYTE(v397) = 43;
       if ( *(v134 + 20) >= 8u )
         v134 = *v134;
@@ -1227682,7 +1227691,7 @@ char __userpurge sub_A01820@<al>(int **a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>,
         v27 = sub_4076A0(v26, v21);
         v28 = sub_4076A0(v27, &OutputString);
         v29 = sub_49E010(v28, v46);
-        v30 = sub_4076A0(v29, asc_18236D4);
+        v30 = sub_4076A0(v29, L"/");
         sub_49E010(v30, v48);
         sub_405F90(v63);
         LOBYTE(v70) = 8;
@@ -1233880,7 +1233889,7 @@ char __usercall sub_A07B50@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         LOBYTE(v155) = 15;
         v9 = sub_4076A0(v106, L"QUEST_BTN_");
         sub_408170(v9, v61);
-        v10 = sub_4076A0(v90, &off_182D930);
+        v10 = sub_4076A0(v90, &aQuestDesc);
         sub_408170(v10, v8);
         v11 = sub_40A5E0(v105, Src);
         LOBYTE(v155) = 16;
@@ -1234041,7 +1234050,7 @@ char __usercall sub_A07B50@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           LOBYTE(v155) = 35;
           v22 = sub_4076A0(v66, L"QUEST_BTN_");
           sub_408170(v22, v63);
-          v23 = sub_4076A0(v74, &off_182D930);
+          v23 = sub_4076A0(v74, &aQuestDesc);
           sub_408170(v23, v21);
           v24 = sub_40A5E0(v65, v146);
           v25 = v24[5] < 8;
@@ -1234735,7 +1234744,7 @@ void __userpurge sub_A08A40(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char a
     *&v25 = 0.0;
     v296 = 0.0;
   }
-  v26 = sub_112FC50(*(v309 + 4), &off_182114C, nullptr);
+  v26 = sub_112FC50(*(v309 + 4), &aScroll, nullptr);
   v27 = v26;
   if ( v26 != 0 )
   {
@@ -1241374,7 +1241383,7 @@ char __usercall sub_A102F0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       LOBYTE(v84) = 15;
       v15 = sub_4076A0(v55, L"QUEST_SLOT_");
       sub_430050(v15, v35);
-      v16 = sub_4076A0(v37, &off_182D930);
+      v16 = sub_4076A0(v37, &aQuestDesc);
       sub_430050(v16, v14);
       v17 = sub_40A5E0(v54, v79);
       v18 = v17[5] < 8;
@@ -1244172,7 +1244181,7 @@ LABEL_11:
         v31 = sub_4076A0(v66, L"QUEST_SLOT_");
         sub_408170(v31, v56);
         v56 = (v30 - 11 * v92[5] + 1);
-        v32 = sub_4076A0(v74, &off_182D930);
+        v32 = sub_4076A0(v74, &aQuestDesc);
         sub_408170(v32, v56);
         v33 = sub_40A5E0(v65, v95);
         v34 = v33[5] < 8;
@@ -1247326,7 +1247335,7 @@ LABEL_31:
       default:
         break;
     }
-    v13 = sub_112FC50(*(this + 4), &off_1821E04, nullptr);
+    v13 = sub_112FC50(*(this + 4), &aTextPage, nullptr);
     v14 = v13;
     if ( v13 != 0 )
     {
@@ -1248523,7 +1248532,7 @@ void __usercall sub_A192A0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v155 = (v5[3] - 8);
   if ( v155 < 0 )
     v155 = nullptr;
-  v6 = sub_112FC50(*a1, &off_182114C, nullptr);
+  v6 = sub_112FC50(*a1, &aScroll, nullptr);
   v7 = v6;
   v150 = 0;
   if ( v6 != nullptr )
@@ -1248669,7 +1248678,7 @@ void __usercall sub_A192A0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           v94 = v159 + 1;
           v163 = 10;
           v149 = (v30 + 1);
-          v36 = sub_4076A0(v122, &off_1821D28);
+          v36 = sub_4076A0(v122, &aBtnItem);
           v37 = sub_408170(v36, v94);
           v38 = sub_4076A0(v37, L"_");
           sub_408170(v38, v30 + 1);
@@ -1248843,7 +1248852,7 @@ void __usercall sub_A192A0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v133 = 0;
       v95 = v150;
       v163 = 22;
-      v61 = sub_4076A0(v122, &off_1821D28);
+      v61 = sub_4076A0(v122, &aBtnItem);
       v62 = sub_408170(v61, v95);
       v63 = sub_4076A0(v62, L"_");
       sub_408170(v63, v60 + 1);
@@ -1248956,7 +1248965,7 @@ LABEL_111:
           ++v70;
           v96 = v159 + 1;
           v163 = 33;
-          v76 = sub_4076A0(v101, &off_1821D28);
+          v76 = sub_4076A0(v101, &aBtnItem);
           v77 = sub_408170(v76, v96);
           v78 = sub_4076A0(v77, L"_");
           sub_408170(v78, v70);
@@ -1251824,7 +1251833,7 @@ LABEL_108:
     if ( ((v81[151] - v81[150]) & 0xFFFFFFFC) > 24 && *(v81[150] + 24) != 0 )
     {
       v88 = sub_13A7290();
-      v89 = sub_13A7D30(v233, v88, v233, &off_181F650);
+      v89 = sub_13A7D30(v233, v88, v233, &aStDialogCircle_6);
       LOBYTE(v240) = 41;
       if ( *(v89 + 20) >= 8u )
         v89 = *v89;
@@ -1252688,7 +1252697,7 @@ char __userpurge sub_A1ED40@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
           v35 = sub_112FC50(*a1, &off_1881934, nullptr);
           if ( v35 != nullptr )
             sub_1145EC0(v35, 0.0);
-          v36 = sub_112FC50(*a1, &off_182114C, nullptr);
+          v36 = sub_112FC50(*a1, &aScroll, nullptr);
           if ( v36 != nullptr )
             sub_1145EC0(v36, 0.0);
           if ( *(a1 + 12) == 8 )
@@ -1252828,7 +1252837,7 @@ char __userpurge sub_A1ED40@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
         v48 = *a1;
         if ( *(a7 + 8) != *a1 )
           return 0;
-        v49 = sub_112FC50(v48, &off_182114C, nullptr);
+        v49 = sub_112FC50(v48, &aScroll, nullptr);
         if ( v49 == nullptr )
           return 0;
         v69 = v49[213] - 1.0;
@@ -1252841,7 +1252850,7 @@ char __userpurge sub_A1ED40@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
         v50 = *a1;
         if ( *(a7 + 8) != *a1 )
           return 0;
-        v51 = sub_112FC50(v50, &off_182114C, nullptr);
+        v51 = sub_112FC50(v50, &aScroll, nullptr);
         if ( v51 == nullptr )
           return 0;
         v69 = v51[213] + 1.0;
@@ -1252978,7 +1252987,7 @@ LABEL_127:
       if ( *a1 != 0 )
       {
         v9 = sub_112FC50(v8, &off_1881934, nullptr);
-        v10 = sub_112FC50(*a1, &off_182114C, nullptr);
+        v10 = sub_112FC50(*a1, &aScroll, nullptr);
         v11 = *a1;
         v68 = v10;
         v12 = sub_112FC50(v11, &off_1881B5C, nullptr);
@@ -1257030,7 +1257039,12 @@ char __stdcall sub_A23CA0(int *a1)
       v17[1] = &off_1882600;
       v17[2] = 788;
       v18 = 1;
-      CNKBLLogTraceNum::sub_403B00(v17, 160001, aRe_141, v15, v16);
+      CNKBLLogTraceNum::sub_403B00(
+        v17,
+        160001,
+        L"Recver_NPSD_PVP_PLAYER_OBSERVER_SYNC_SKILL_USE_NOT no unit : [%I64d]",
+        v15,
+        v16);
     }
   }
   return 1;
@@ -1257177,10 +1257191,10 @@ char sub_A23F90()
   if ( result == 1 )
   {
     v5[0] = &CNKBLLogTraceNum::`vftable';
-    v5[1] = &off_1882710;
+    v5[1] = &aCcwcroompvpSen_3;
     v5[2] = 375;
     v5[3] = 3;
-    return CNKBLLogTraceNum::sub_403B00(v5, 30182, aNp_11);
+    return CNKBLLogTraceNum::sub_403B00(v5, 30182, L"NPSD_PVP_OBSERVER_SYNC_QUICKSLOTDATA_REQ send OK");
   }
   return result;
 }
@@ -1257208,10 +1257222,10 @@ char __stdcall sub_A24020(unsigned __int8 a1)
   if ( result == 1 )
   {
     v6[0] = &CNKBLLogTraceNum::`vftable';
-    v6[1] = &off_18827F8;
+    v6[1] = &aCcwcroompvpSen_2;
     v6[2] = 492;
     v6[3] = 3;
-    return CNKBLLogTraceNum::sub_403B00(v6, 30182, aNp_10, a1);
+    return CNKBLLogTraceNum::sub_403B00(v6, 30182, L"NPSD_PVP_OBSERVER_MACRO_CHATTING_NOT send OK : Macro[%d]", a1);
   }
   return result;
 }
@@ -1257278,7 +1257292,7 @@ char __userpurge sub_A240F0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, c
     if ( result == 1 )
     {
       *ArgList = &CNKBLLogTraceNum::`vftable';
-      v19 = &off_18828E8;
+      v19 = &aCcwcroompvpSen_1;
       v20 = 543;
       v21 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1000496, &Read);
@@ -1257634,10 +1257648,15 @@ char __thiscall sub_A24890(_DWORD *this, int a2, int a3)
     if ( (*(*v7 + 528))(v7, a3, v9, &ArgList) == 1 )
     {
       v12[0] = &CNKBLLogTraceNum::`vftable';
-      v12[1] = &off_1882970;
+      v12[1] = &aCcwcroompvpRec;
       v12[2] = 394;
       v12[3] = 3;
-      CNKBLLogTraceNum::sub_403B00(v12, 30182, aNp_33, ArgList, a3);
+      CNKBLLogTraceNum::sub_403B00(
+        v12,
+        30182,
+        L"NPSD_PVP_OBSERVER_SYNC_QUICKSLOTDATA_ACK send OK : From[%I64d], To[%d]",
+        ArgList,
+        a3);
     }
   }
   v13 = -1;
@@ -1257680,10 +1257699,16 @@ void __thiscall sub_A249C0(_DWORD *this, int a2, int a3, int a4)
     {
       v7 = v6[35];
       v13[0] = &CNKBLLogTraceNum::`vftable';
-      v13[1] = &off_1882A80;
+      v13[1] = &aCcwcroompvpSen;
       v13[2] = 435;
       v13[3] = 3;
-      CNKBLLogTraceNum::sub_403B00(v13, 30182, aNp_33, *ArgList, v10, v7);
+      CNKBLLogTraceNum::sub_403B00(
+        v13,
+        30182,
+        L"NPSD_PVP_OBSERVER_SYNC_QUICKSLOTDATA_ACK send OK : From[%I64d], To[%d]",
+        *ArgList,
+        v10,
+        v7);
     }
     if ( v12 != nullptr )
       operator delete(v12);
@@ -1257738,11 +1257763,11 @@ void __thiscall sub_A24AD0(_DWORD *this, int a2, int a3, int a4)
             if ( (*(*v10 + 768))(v10, *(v11 + 216), v13, &v14) == 1 )
             {
               v17[0] = &CNKBLLogTraceNum::`vftable';
-              v17[1] = &off_1882BA0;
+              v17[1] = &aCcwcroompvpSen_0;
               v17[2] = 750;
               v17[3] = 3;
               v12 = sub_9AC040();
-              (*v17[0])(v17, 1130007, &off_1882AF8, v14, v15, *(v12 + 216));
+              (*v17[0])(v17, 1130007, &aSenderNpsdPvpP, v14, v15, *(v12 + 216));
             }
             sub_8EA480(&v14);
           }
@@ -1258216,10 +1258241,10 @@ char __thiscall sub_A25410(int this, int a2, char *Src, __int16 a4, int a5)
     if ( v11 == 0 )
     {
       v21[0] = &CNKBLLogTraceNum::`vftable';
-      v21[1] = &off_1882C3C;
+      v21[1] = &aCcwcroompvpSet;
       v21[2] = 126;
       v21[3] = 1;
-      CNKBLLogTraceNum::sub_403B00(v21, 30176, aSe_73);
+      CNKBLLogTraceNum::sub_403B00(v21, 30176, L"SetRoomData for PVP fail");
       return 0;
     }
     sub_B705C0(v9, v11);
@@ -1259126,7 +1259151,7 @@ int *__thiscall sub_A25E70(_DWORD *this)
   {
     v5 = *(this + 22);
     v9[0] = &CNKBLLogTraceNum::`vftable';
-    v9[1] = &off_1882D18;
+    v9[1] = &aCcwcroomunionc;
     v9[2] = 1102;
     v9[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v9, 1100058, L"GetUnionCampAITemplet pMyRoomLevelData NULL [ ID : %d ]", *(v5 + 3));
@@ -1262507,7 +1262532,7 @@ int *__thiscall sub_A286E0(int **this, int ArgList)
       v8 = 391;
     }
     v7[0] = &CNKBLLogTraceNum::`vftable';
-    v7[1] = &off_1882D70;
+    v7[1] = &aCcwcroomunionc_0;
     v9 = 1;
     CNKBLLogTraceNum::sub_403B00(v7, 1100058, v5, v6);
 LABEL_7:
@@ -1262549,7 +1262574,7 @@ void __thiscall sub_A28780(_DWORD *this, unsigned __int8 a2, char a3)
       v7[2] = 444;
       v7[3] = 1;
       v5 = sub_1257C00();
-      v6 = sub_1259110(v5, v10, &off_182F99C, a2);
+      v6 = sub_1259110(v5, v10, &aMyRoomPosition, a2);
       v10[10] = nullptr;
       if ( v6[5] >= 8u )
         v6 = *v6;
@@ -1262594,7 +1262619,7 @@ void __thiscall sub_A28870(_DWORD *this, unsigned __int8 a2, double a3)
       v7[2] = 484;
       v7[3] = 1;
       v5 = sub_1257C00();
-      v6 = sub_1259110(v5, v10, &off_182F99C, a2);
+      v6 = sub_1259110(v5, v10, &aMyRoomPosition, a2);
       v10[10] = nullptr;
       if ( v6[5] >= 8u )
         v6 = *v6;
@@ -1263328,7 +1263353,7 @@ void __thiscall sub_A29410(_DWORD *this, unsigned __int8 a2, char a3, int a4, in
       v15 = 460;
       v16 = 1;
       v8 = sub_1257C00();
-      v9 = sub_1259110(v8, v18, &off_182F99C, a2);
+      v9 = sub_1259110(v8, v18, &aMyRoomPosition, a2);
       v18[10] = nullptr;
       if ( v9[5] >= 8u )
         v9 = *v9;
@@ -1268141,7 +1268166,7 @@ char __thiscall sub_A2E100(int this)
       v8 = sub_A2E090(this);
       if ( *(this + 41) == 1 )
       {
-        v9 = sub_112FC50(*(this + 68), &off_1821E04, nullptr);
+        v9 = sub_112FC50(*(this + 68), &aTextPage, nullptr);
         if ( v9 != 0 )
           v8 = *(v9 + 100);
       }
@@ -1268191,7 +1268216,7 @@ int sub_A2E2B0()
   _BYTE *v0; // eax
 
   v0 = sub_118B020();
-  return sub_118CC00(v0, &off_183A838, 0, COERCE_INT(0.0), COERCE_INT(0.0), COERCE_INT(0.0), 10, 0);
+  return sub_118CC00(v0, &aItemFailOgg, 0, COERCE_INT(0.0), COERCE_INT(0.0), COERCE_INT(0.0), 10, 0);
 }
 // 183A838: using guessed type _UNKNOWN *off_183A838;
 
@@ -1269353,7 +1269378,7 @@ void __userpurge sub_A2F100(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, unsign
                 else
                 {
                   v21 = sub_13A7290();
-                  v16 = sub_13A7D30(v22, v21, v42, &off_1821BD0);
+                  v16 = sub_13A7D30(v22, v21, v42, &aStClientString_153);
                   v43 = 1;
                 }
                 if ( *(v16 + 5) >= 8u )
@@ -1269362,7 +1269387,7 @@ void __userpurge sub_A2F100(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, unsign
               else
               {
                 v15 = sub_13A7290();
-                v16 = sub_13A7D30(v42, v15, v42, &off_1821BD0);
+                v16 = sub_13A7D30(v42, v15, v42, &aStClientString_153);
                 v17 = *(v16 + 5) < 8u;
                 v43 = 0;
                 if ( !v17 )
@@ -1270300,7 +1270325,7 @@ void __userpurge sub_A2FE80(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, unsign
                 if ( sub_792360(v25, *(a1 + 24), &v48, v49, 0, 1, 0.0) == 0 )
                 {
                   v26 = sub_13A7290();
-                  v19 = sub_13A7D30(v50, v26, v50, &off_1821BD0);
+                  v19 = sub_13A7D30(v50, v26, v50, &aStClientString_153);
                   v27 = *(v19 + 5) < 8u;
                   v52 = 1;
                   if ( !v27 )
@@ -1270349,7 +1270374,7 @@ void __userpurge sub_A2FE80(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, unsign
                 else
                 {
                   v30 = sub_13A7290();
-                  v19 = sub_13A7D30(v31, v30, v50, &off_1821BD0);
+                  v19 = sub_13A7D30(v31, v30, v50, &aStClientString_153);
                   v52 = 2;
                 }
               }
@@ -1270481,7 +1270506,7 @@ LABEL_11:
             return v5;
           }
           v20 = sub_13A7290();
-          v15 = sub_13A7D30(v21, v20, v33, &off_1821BD0);
+          v15 = sub_13A7D30(v21, v20, v33, &aStClientString_153);
           v35 = 1;
         }
         else
@@ -1271831,7 +1271856,7 @@ char __thiscall sub_A31330(int *this, int a2, int a3, int ArgList, int *a5, int 
             v70 = sub_101FA90(a3);
             v71 = *(this + 5);
             v91 = 0;
-            v90 = &off_183AC0C;
+            v90 = &aDlgCoinPng;
             if ( v70 )
             {
               sub_40EBD0(v71, v90, v91);
@@ -1271917,7 +1271942,7 @@ char __thiscall sub_A31330(int *this, int a2, int a3, int ArgList, int *a5, int 
         v87 = *(*v86 + 48);
         v86[24] = *&v115;
         v87();
-        sub_1128190(*this, &off_1820FB8);
+        sub_1128190(*this, &aIconEmptyPng);
         sub_1120330(*this, &off_1883C6C);
         sub_445CB0(*this, L"SHOP_ITEM_SLOT_OVER");
         sub_1120460(*this, &off_1883C6C);
@@ -1272269,7 +1272294,7 @@ LABEL_57:
     {
       (*(**this + 52))(*this, 1);
       sub_1122730(*this, 1);
-      sub_1128190(*this, &off_1820FB8);
+      sub_1128190(*this, &aIconEmptyPng);
       sub_111F640(*this, &Read);
       sub_111F6F0(*this, &Read);
       sub_111F7A0(*this, &Read);
@@ -1272598,7 +1272623,7 @@ char __thiscall sub_A328F0(int *this, int a2, int a3, char a4, int a5, char a6)
     {
       (*(**this + 52))(*this, 1);
       sub_1122730(*this, 1);
-      sub_1128190(*this, &off_1820FB8);
+      sub_1128190(*this, &aIconEmptyPng);
       sub_111F640(*this, &Read);
       sub_111F6F0(*this, &Read);
       sub_111F7A0(*this, &Read);
@@ -1273070,7 +1273095,7 @@ LABEL_50:
             }
             if ( *(a1 + 16) + 1 >= v59 )
               *(a1 + 16) = v59 - 1;
-            v61 = sub_112FC50(*(a1 + 68), &off_1821E04, nullptr);
+            v61 = sub_112FC50(*(a1 + 68), &aTextPage, nullptr);
             if ( v61 != nullptr )
             {
               v61[25] = v59;
@@ -1273172,7 +1273197,7 @@ LABEL_50:
               else
                 sub_1122730(v80, 1);
             }
-            if ( sub_112FC50(*(a1 + 68), &off_1821E04, nullptr) != 0 )
+            if ( sub_112FC50(*(a1 + 68), &aTextPage, nullptr) != 0 )
             {
               v81 = sub_A2E090(a1);
               v82[25] = v81;
@@ -1273390,7 +1273415,7 @@ LABEL_8:
 LABEL_11:
   if ( *(a1 + 41) == 1 )
   {
-    v11 = sub_112FC50(*(a1 + 68), &off_1821E04, nullptr);
+    v11 = sub_112FC50(*(a1 + 68), &aTextPage, nullptr);
     v5 = v17;
     if ( v11 != 0 )
       v9 = *(v11 + 100);
@@ -1274568,7 +1274593,7 @@ char __userpurge sub_A346A0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
           break;
       }
     }
-    if ( sub_112FC50(*(a1 + 68), &off_1821E04, nullptr) != 0 )
+    if ( sub_112FC50(*(a1 + 68), &aTextPage, nullptr) != 0 )
     {
       v60 = sub_A2E090(a1);
       v61[25] = v60;
@@ -1277073,15 +1277098,15 @@ void __thiscall sub_A36F50(int this)
   {
     if ( *(this + 400) == 1 )
     {
-      sub_11257F0(v15, &off_183A7F0, 0);
-      sub_111F500(v16, &off_183A7D0);
-      sub_111F550(v16, &off_183A7F0);
+      sub_11257F0(v15, &aBtnZoomin, 0);
+      sub_111F500(v16, &aBtnZoominOver);
+      sub_111F550(v16, &aBtnZoomin);
     }
     else
     {
-      sub_11257F0(v15, &off_183A7B8, 0);
-      sub_111F500(v16, &off_183A794);
-      sub_111F550(v16, &off_183A7B8);
+      sub_11257F0(v15, &aBtnZoomout, 0);
+      sub_111F500(v16, &aBtnZoomoutOver);
+      sub_111F550(v16, &aBtnZoomout);
     }
   }
 }
@@ -1278489,7 +1278514,7 @@ LABEL_17:
   }
 LABEL_18:
   v9 = sub_112FC50(*(this + 112), &off_1830640, nullptr);
-  v10 = sub_112FC50(*(this + 112), &off_1830610, nullptr);
+  v10 = sub_112FC50(*(this + 112), &aBtnRotateRight, nullptr);
   if ( v9 != 0 && *(v9 + 334) == 1 )
   {
     v11 = *(this + 236);
@@ -1279407,7 +1279432,7 @@ char __userpurge sub_A39330@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, char a3)
       v16 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1040036, &Read);
       v7 = sub_13A7290();
-      v8 = sub_13A7D30(v17, v7, v17, &off_1821BFC);
+      v8 = sub_13A7D30(v17, v7, v17, &aStDialogCommon);
       v19 = 0;
       if ( *(v8 + 5) >= 8u )
         v8 = *v8;
@@ -1282520,7 +1282545,7 @@ LABEL_14:
     v39 = 3;
     CNKBLLogTraceNum::sub_403B00(ArgList, 1040046, &Read);
     v24 = sub_13A7290();
-    v26 = sub_13A7D30(v25, v24, v40, &off_1821BFC);
+    v26 = sub_13A7D30(v25, v24, v40, &aStDialogCommon);
     v27 = *(v26 + 5) < 8u;
     v42 = 4;
     if ( !v27 )
@@ -1283670,7 +1283695,7 @@ char __usercall sub_A3CE00@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         v92 = 0;
         v131 = 42;
         v53 = sub_1257C00();
-        v54 = sub_1259110(v53, v129, &off_1821DC8, v47);
+        v54 = sub_1259110(v53, v129, &aEquipPosition, v47);
         v14 = *(v54 + 20) < 8u;
         LOBYTE(v131) = 43;
         if ( !v14 )
@@ -1284049,7 +1284074,7 @@ void __fastcall sub_A3E220(int a1, int a2)
       sub_407500(Src, a2, &off_1834F3C, 6u);
       if ( v4 != 100021 )
         break;
-      sub_408A70(Src, &off_183A964);
+      sub_408A70(Src, &aAstandTown);
       goto LABEL_33;
     case 1:
       sub_407500(Src, a2, &off_183AB00, 4u);
@@ -1284475,7 +1284500,7 @@ LABEL_20:
     if ( v166[14] == 272 )
     {
       v23 = sub_1257C00();
-      v24 = sub_1259110(v23, v201, &off_1824084, v22[14]);
+      v24 = sub_1259110(v23, v201, &aPnetReturnCode, v22[14]);
       LOBYTE(v212) = 13;
       if ( *(v24 + 20) < 8u )
         v25 = v24;
@@ -1285424,7 +1285449,7 @@ void __userpurge CCWCCashShopManager::sub_A40040(
       if ( (*(*v21 + 6424))(v21, 1, v28, v29) == 1 )
       {
         v22 = sub_13A7290();
-        v24 = sub_13A7D30(v23, v22, &v31, &off_1821BFC);
+        v24 = sub_13A7D30(v23, v22, &v31, &aStDialogCommon);
         LOBYTE(v35) = 3;
         if ( *(v24 + 5) >= 8u )
           v24 = *v24;
@@ -1285438,7 +1285463,7 @@ void __userpurge CCWCCashShopManager::sub_A40040(
         v32[1] = &off_1884D08;
         v33 = 6696;
         v34 = 3;
-        CNKBLLogTraceNum::sub_403B00(v32, 30189, aNp_8);
+        CNKBLLogTraceNum::sub_403B00(v32, 30189, L"NPSD_CHN_WEB_ARGUMENT_REQ");
         v26 = sub_7E91D0();
         sub_7ED420(v26, 2801, 1);
       }
@@ -1288245,7 +1288270,7 @@ LABEL_111:
         else if ( v101 != nullptr )
         {
           v52 = sub_1257C00();
-          v51 = sub_1259110(v52, v152, &off_1824084, v48);
+          v51 = sub_1259110(v52, v152, &aPnetReturnCode, v48);
           LOBYTE(v155) = 53;
         }
         else
@@ -1288937,7 +1288962,7 @@ void __thiscall sub_A449C0(int this, int a2)
     v35 = sub_408170(v58, v34);
     v36 = sub_4076A0(v35, L" / ");
     sub_408170(v36, v28);
-    v37 = sub_112FC50(*(this + 112), &off_1821E04, nullptr);
+    v37 = sub_112FC50(*(this + 112), &aTextPage, nullptr);
     v38 = v37;
     if ( v37 != 0 )
     {
@@ -1293362,7 +1293387,7 @@ void __thiscall sub_A4A040(_DWORD *this)
           goto LABEL_34;
         v32 = v4;
         v5 = sub_1257C00();
-        v6 = sub_1259110(v5, v44, &off_1821DC8, v4);
+        v6 = sub_1259110(v5, v44, &aEquipPosition, v4);
         v7 = *(v6 + 20) < 8u;
         v46 = 0;
         if ( !v7 )
@@ -1294117,7 +1294142,7 @@ LABEL_60:
         *&v66 = 0.0;
         *&v67 = 0.0;
         v52 = sub_118B020();
-        sub_118CC00(v52, &off_183A838, 0, v65, v66, v67, 10, 0);
+        sub_118CC00(v52, &aItemFailOgg, 0, v65, v66, v67, 10, 0);
         v73 = -1;
         sub_406070(v60);
         v60[0] = &std::ios_base::`vftable';
@@ -1294159,13 +1294184,13 @@ LABEL_60:
       *&v67 = 0.0;
     }
     v38 = sub_118B020();
-    sub_118CC00(v38, &off_183A838, 0, v65, v66, v67, 10, 0);
+    sub_118CC00(v38, &aItemFailOgg, 0, v65, v66, v67, 10, 0);
     goto LABEL_60;
   }
   v9 = sub_7E91D0();
   sub_7ED420(v9, 2328, 0);
   v10 = sub_1257C00();
-  v11 = sub_1259110(v10, v71, &off_1824084, *a4);
+  v11 = sub_1259110(v10, v71, &aPnetReturnCode, *a4);
   v73 = 2;
   if ( *(v11 + 20) < 8u )
     v12 = v11;
@@ -1294648,7 +1294673,7 @@ void __thiscall sub_A4B390(int *this)
         v42 = sub_408170(v65, v41);
         v43 = sub_4076A0(v42, L" / ");
         sub_408170(v43, v63);
-        v44 = sub_112FC50(v40[30], &off_1821E04, nullptr);
+        v44 = sub_112FC50(v40[30], &aTextPage, nullptr);
         v45 = v44;
         if ( v44 != 0 )
         {
@@ -1294839,11 +1294864,11 @@ LABEL_14:
     v10 = *(*(a1 + 236) + 384);
     if ( v10 != 0 )
     {
-      v11 = sub_11691B0(v10, &off_183A964);
+      v11 = sub_11691B0(v10, &aAstandTown);
       v15 = 0.0;
       v12 = *(*(a1 + 236) + 384);
       if ( v11 == 1 )
-        sub_116C330(v12, &off_183A964, 1, v15);
+        sub_116C330(v12, &aAstandTown, 1, v15);
       else
         sub_116C330(v12, &off_1834F3C, 1, v15);
       sub_1164670(*(*(a1 + 236) + 384), 0);
@@ -1297908,7 +1297933,7 @@ int *__userpurge sub_A4F6E0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
   v4 = a1;
   v62 = a1;
   v60[0] = &CNKBLLogTraceNum::`vftable';
-  v60[1] = &off_1885ED8;
+  v60[1] = &aCcwccashshopma;
   v61[0] = 5415;
   v61[1] = 3;
   CNKBLLogTraceNum::sub_403B00(v60, 1040043, L" Recver_NPSD_CASH_SHOP_PRODUCT_LIST_ACK ");
@@ -1297932,7 +1297957,7 @@ int *__userpurge sub_A4F6E0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
             {
               v50 = *(v6 + 40);
               v57[0] = &CNKBLLogTraceNum::`vftable';
-              v57[1] = &off_1885ED8;
+              v57[1] = &aCcwccashshopma;
               v57[2] = 5482;
               v57[3] = 3;
               CNKBLLogTraceNum::sub_403B00(v57, 1040043, aCs_2, v50);
@@ -1297953,7 +1297978,7 @@ int *__userpurge sub_A4F6E0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
               sub_608C20((v4 + 240));
               v51 = *(v6 + 40);
               v55[0] = &CNKBLLogTraceNum::`vftable';
-              v55[1] = &off_1885ED8;
+              v55[1] = &aCcwccashshopma;
               v55[2] = 5508;
               v55[3] = 3;
               CNKBLLogTraceNum::sub_403B00(v55, 1040043, aCs_1, v51);
@@ -1298013,7 +1298038,7 @@ int *__userpurge sub_A4F6E0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
             {
               v52 = *(v6 + 40);
               v58[0] = &CNKBLLogTraceNum::`vftable';
-              v58[1] = &off_1885ED8;
+              v58[1] = &aCcwccashshopma;
               v58[2] = 5534;
               v58[3] = 3;
               CNKBLLogTraceNum::sub_403B00(v58, 1040043, aCs_0, v52);
@@ -1298032,7 +1298057,7 @@ int *__userpurge sub_A4F6E0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
               *(v4 + 440) = v42;
               v53 = *(v6 + 40);
               v56[0] = &CNKBLLogTraceNum::`vftable';
-              v56[1] = &off_1885ED8;
+              v56[1] = &aCcwccashshopma;
               v56[2] = 5578;
               v56[3] = 3;
               CNKBLLogTraceNum::sub_403B00(v56, 1040043, aCs, v53);
@@ -1298057,7 +1298082,7 @@ int *__userpurge sub_A4F6E0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, 
         {
           v49 = *(v6 + 40);
           v59[0] = &CNKBLLogTraceNum::`vftable';
-          v59[1] = &off_1885ED8;
+          v59[1] = &aCcwccashshopma;
           v59[2] = 5436;
           v59[3] = 3;
           CNKBLLogTraceNum::sub_403B00(v59, 1040043, aCs_3, v49);
@@ -1299319,7 +1299344,7 @@ void __usercall sub_A50DC0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     sub_1137860(v7, a1[1], 0);
     sub_112C1A0(a1[1], 0);
     sub_112F8D0(a1[1], *a1);
-    v8 = sub_112FC50(a1[1], &off_1885FE0, nullptr);
+    v8 = sub_112FC50(a1[1], &aBtnPlay, nullptr);
     if ( v8 != 0 )
       *(v8 + 864) = sub_112FC50(a1[1], L"TEXT_SKILL_INFO", nullptr);
   }
@@ -1299371,7 +1299396,7 @@ char __usercall sub_A50EA0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v6 = sub_13D6EF6(0x278u);
   if ( v6 != nullptr )
-    v7 = sub_11347C0(v6, a2, a3, &off_1886068, 1);
+    v7 = sub_11347C0(v6, a2, a3, &aDlgSkillTreeLu, 1);
   else
     v7 = 0;
   v8 = a1[1] == 0;
@@ -1299389,7 +1299414,7 @@ char __usercall sub_A50EA0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v11 = sub_13D6EF6(0x278u);
   if ( v11 != nullptr )
-    v12 = sub_11347C0(v11, a2, a3, &off_1886028, 1);
+    v12 = sub_11347C0(v11, a2, a3, &aDlgSkillTreeSi, 1);
   else
     v12 = 0;
   v8 = a1[2] == 0;
@@ -1299407,7 +1299432,7 @@ char __usercall sub_A50EA0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   }
   v15 = sub_13D6EF6(0x278u);
   if ( v15 != nullptr )
-    v16 = sub_11347C0(v15, a2, a3, &off_1885FF4, 1);
+    v16 = sub_11347C0(v15, a2, a3, &aDlgSkillTreePo, 1);
   else
     v16 = 0;
   a1[2] = v16;
@@ -1302219,14 +1302244,14 @@ void __userpurge sub_A53080(
       sub_4076A0(v86, &off_182A6D8);
       v82 = 1;
       v93 = v79;
-      sub_408A00(v79, &off_1886110);
+      sub_408A00(v79, &aIconLv);
     }
     else
     {
       sub_4076A0(v86, &off_182931C);
       v82 = 1;
       v93 = v79;
-      sub_408A00(v79, &off_1886120);
+      sub_408A00(v79, &aIconLvRed);
     }
     sub_40EA10(v104, v79[0], v79[1], v79[2], v79[3], v79[4], v80, v81, v82);
     sub_408170(v86, v46);
@@ -1302247,14 +1302272,14 @@ void __userpurge sub_A53080(
       sub_4076A0(v88, &off_182A6D8);
       v82 = 1;
       v93 = v79;
-      sub_408A00(v79, &off_18860E8);
+      sub_408A00(v79, &aIconSp);
     }
     else
     {
       sub_4076A0(v88, &off_182931C);
       v82 = 1;
       v93 = v79;
-      sub_408A00(v79, &off_18860F8);
+      sub_408A00(v79, &aIconSpRed);
     }
     sub_40EA10(v91, v79[0], v79[1], v79[2], v79[3], v79[4], v80, v81, v82);
     sub_49E010(v88, *(v49 + 52));
@@ -1304995,7 +1305020,7 @@ void __usercall sub_A57160(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   if ( v7 == 0 )
   {
     v139 = &CNKBLLogTraceNum::`vftable';
-    v140 = &off_1886754;
+    v140 = &aCcwcskilluiUpd_1;
     v141 = 899;
     v142 = 1;
     CNKBLLogTraceNum::sub_403B00(&v139, 10453, L"m_pSkillTextSP is NULL");
@@ -1305029,7 +1305054,7 @@ LABEL_10:
     if ( v14 == 0 )
     {
       v139 = &CNKBLLogTraceNum::`vftable';
-      v140 = &off_1886754;
+      v140 = &aCcwcskilluiUpd_1;
       v141 = 984;
       v142 = 1;
       CNKBLLogTraceNum::sub_403B00(&v139, 10454, L"m_pSkillListSlide is NULL");
@@ -1305072,7 +1305097,7 @@ LABEL_10:
       LOBYTE(v151) = 8;
       v16 = sub_4076A0(v125, &off_1842EAC);
       sub_408170(v16, v109);
-      v17 = sub_4076A0(v115, &off_18866DC);
+      v17 = sub_4076A0(v115, &aBtnSlotIcon);
       sub_408170(v17, v15);
       v18 = sub_4076A0(v119, L"SLOT_BG_");
       sub_408170(v18, v15);
@@ -1305080,15 +1305105,15 @@ LABEL_10:
       sub_408170(v19, v15);
       v20 = sub_4076A0(v123, &off_1842EAC);
       v21 = sub_408170(v20, v15);
-      sub_4076A0(v21, &off_18866CC);
+      sub_4076A0(v21, &aSpUp);
       v22 = sub_4076A0(v113, &off_1842EAC);
       v23 = sub_408170(v22, v15);
-      sub_4076A0(v23, &off_18866B8);
+      sub_4076A0(v23, &aSpDown);
       v24 = sub_4076A0(v111, L"COVER_SLOT_");
       sub_408170(v24, v15);
       v25 = sub_4076A0(v117, &off_1842EAC);
       v26 = sub_408170(v25, v15);
-      sub_4076A0(v26, &off_188668C);
+      sub_4076A0(v26, &aSpExUp);
       v27 = sub_40A5E0(v124, v150);
       LOBYTE(v151) = 9;
       if ( v27[5] >= 8 )
@@ -1305149,7 +1305174,7 @@ LABEL_10:
       if ( v128 == 0 || v131 == 0 || v133 == 0 || v33 == 0 || v130 == 0 || v129 == 0 )
       {
         v126[0] = &CNKBLLogTraceNum::`vftable';
-        v126[1] = &off_1886754;
+        v126[1] = &aCcwcskilluiUpd_1;
         v126[2] = 1033;
         v126[3] = 1;
         CNKBLLogTraceNum::sub_403B00(v126, 10455, L"No Control Error");
@@ -1305578,15 +1305603,15 @@ LABEL_90:
   v99 = *(v3 + 52);
   if ( v99 == 2 )
   {
-    v100 = sub_112FC50(*v3, &off_18865B0, nullptr);
+    v100 = sub_112FC50(*v3, &aBtnTabActive, nullptr);
   }
   else if ( v99 == 1 )
   {
-    v100 = sub_112FC50(*v3, &off_1886590, nullptr);
+    v100 = sub_112FC50(*v3, &aBtnTabPassive, nullptr);
   }
   else
   {
-    v100 = sub_112FC50(*v3, &off_1886570, nullptr);
+    v100 = sub_112FC50(*v3, &aBtnTabEmotion, nullptr);
   }
   if ( v100 != 0 )
     sub_112EE30(*v3, a2, a3, v100, *(v100 + 1132), 1);
@@ -1305912,7 +1305937,7 @@ void __userpurge sub_A58130(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
           || v12 == 0 )
         {
           v226[0] = &CNKBLLogTraceNum::`vftable';
-          v226[1] = &off_18867D8;
+          v226[1] = &aCcwcskilluiUpd_0;
           v226[2] = 1711;
           v226[3] = 1;
           CNKBLLogTraceNum::sub_403B00(v226, 100002, L"SKILL TREE Not CNKDGUIControl...");
@@ -1305984,14 +1306009,14 @@ LABEL_33:
                 sub_40A4B0(v202, v190, v191);
                 v228 = 2;
                 v25 = sub_1257C00();
-                v26 = sub_1259110(v25, v225, &off_1825778, *v219);
+                v26 = sub_1259110(v25, v225, &aSkillId, *v219);
                 v16 = *(v26 + 5) < 8u;
                 LOBYTE(v228) = 3;
                 if ( !v16 )
                   v26 = *v26;
                 v191 = L".avx";
                 v190 = v26;
-                v27 = sub_4076A0(v203, &off_188694C);
+                v27 = sub_4076A0(v203, &aVid);
                 v28 = sub_4076A0(v27, v190);
                 sub_4076A0(v28, v191);
                 LOBYTE(v228) = 2;
@@ -1306014,7 +1306039,7 @@ LABEL_33:
                   sub_7803B0(v221, v30, 1, 1);
                   LOBYTE(v228) = 2;
                   sub_405F90(v225);
-                  v31 = sub_112FC50(v6, &off_1885FE0, nullptr);
+                  v31 = sub_112FC50(v6, &aBtnPlay, nullptr);
                   if ( v31 != 0 )
                     sub_112EE30(v6, a2, a3, v31, *(v31 + 1132), 1);
                 }
@@ -1306120,7 +1306145,7 @@ LABEL_99:
                           v101 = sub_4076A0(v199, v100);
                           sub_4076A0(v101, v191);
                           v102 = sub_1257C00();
-                          v103 = sub_1259110(v102, v227, &off_1825778, *v37);
+                          v103 = sub_1259110(v102, v227, &aSkillId, *v37);
                           LOBYTE(v228) = 28;
                           if ( *(v103 + 5) >= 8u )
                             v103 = *v103;
@@ -1306138,9 +1306163,9 @@ LABEL_99:
                           LOBYTE(v228) = 30;
                           if ( *(v108 + 5) >= 8u )
                             v108 = *v108;
-                          v191 = &off_18235A8;
+                          v191 = &aCx_11;
                           v190 = v108;
-                          v109 = sub_4076A0(v203, &off_1886900);
+                          v109 = sub_4076A0(v203, &aC00ffff);
                           v110 = sub_4076A0(v109, v190);
                           sub_4076A0(v110, v191);
                           LOBYTE(v228) = 29;
@@ -1306237,7 +1306262,7 @@ LABEL_99:
                           v133 = sub_4076A0(v193, v132);
                           sub_4076A0(v133, v191);
                           v134 = sub_1257C00();
-                          v135 = sub_1259110(v134, v227, &off_1825778, *v131);
+                          v135 = sub_1259110(v134, v227, &aSkillId, *v131);
                           LOBYTE(v228) = 38;
                           if ( *(v135 + 5) >= 8u )
                             v135 = *v135;
@@ -1306255,9 +1306280,9 @@ LABEL_99:
                           LOBYTE(v228) = 40;
                           if ( *(v140 + 5) >= 8u )
                             v140 = *v140;
-                          v191 = &off_18235A8;
+                          v191 = &aCx_11;
                           v190 = v140;
-                          v141 = sub_4076A0(v197, &off_1886900);
+                          v141 = sub_4076A0(v197, &aC00ffff);
                           v142 = sub_4076A0(v141, v190);
                           sub_4076A0(v142, v191);
                           LOBYTE(v228) = 39;
@@ -1306398,7 +1306423,7 @@ LABEL_99:
                     v69 = sub_4076A0(v199, v68);
                     sub_4076A0(v69, v191);
                     v70 = sub_1257C00();
-                    v71 = sub_1259110(v70, v227, &off_1825778, *v37);
+                    v71 = sub_1259110(v70, v227, &aSkillId, *v37);
                     LOBYTE(v228) = 18;
                     if ( *(v71 + 5) >= 8u )
                       v71 = *v71;
@@ -1306416,9 +1306441,9 @@ LABEL_99:
                     LOBYTE(v228) = 20;
                     if ( *(v76 + 5) >= 8u )
                       v76 = *v76;
-                    v191 = &off_18235A8;
+                    v191 = &aCx_11;
                     v190 = v76;
-                    v77 = sub_4076A0(v203, &off_1886900);
+                    v77 = sub_4076A0(v203, &aC00ffff);
                     v78 = sub_4076A0(v77, v190);
                     sub_4076A0(v78, v191);
                     LOBYTE(v228) = 19;
@@ -1306512,7 +1306537,7 @@ LABEL_99:
                 v39 = sub_4076A0(v201, v38);
                 sub_4076A0(v39, v191);
                 v40 = sub_1257C00();
-                v41 = sub_1259110(v40, v225, &off_1825778, *v37);
+                v41 = sub_1259110(v40, v225, &aSkillId, *v37);
                 v16 = *(v41 + 5) < 8u;
                 LOBYTE(v228) = 8;
                 if ( !v16 )
@@ -1306532,9 +1306557,9 @@ LABEL_99:
                 LOBYTE(v228) = 10;
                 if ( !v16 )
                   v46 = *v46;
-                v191 = &off_18235A8;
+                v191 = &aCx_11;
                 v190 = v46;
-                v47 = sub_4076A0(v203, &off_1886900);
+                v47 = sub_4076A0(v203, &aC00ffff);
                 v48 = sub_4076A0(v47, v190);
                 sub_4076A0(v48, v191);
                 LOBYTE(v228) = 9;
@@ -1306790,10 +1306815,10 @@ LABEL_6:
     return;
   }
   v24[0] = &CNKBLLogTraceNum::`vftable';
-  v24[1] = &off_1886A90;
+  v24[1] = &aCcwcskilluiUpd;
   v25 = 0x1000007EBLL;
   v15 = sub_1257C00();
-  v16 = sub_1259110(v15, v29, &off_1825778, a2);
+  v16 = sub_1259110(v15, v29, &aSkillId, a2);
   v17 = v16[5] < 8u;
   v30 = 0;
   if ( !v17 )
@@ -1306887,7 +1306912,7 @@ void __userpurge sub_A59AB0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a
       v33 = COERCE_FLOAT(v29);
       sub_1131260(a1[1], 2, COERCE_INT(1.0), COERCE_INT(1.0), COERCE_INT(1.0), COERCE_INT(1.0), 0.3f, 3);
       sub_A58130(a1, v17, v18, 0, 0);
-      v19 = sub_112FC50(*a1, &off_1886B10, nullptr);
+      v19 = sub_112FC50(*a1, &aBtnBuyCashSp, nullptr);
       v20 = v19;
       if ( v19 != 0 )
       {
@@ -1307422,7 +1307447,7 @@ LABEL_35:
           else
           {
             v81[0] = &CNKBLLogTraceNum::`vftable';
-            v81[1] = &off_1886B58;
+            v81[1] = &aCcwcskilluiUie;
             v81[2] = 698;
             v81[3] = 1;
             CNKBLLogTraceNum::sub_403B00(v81, 40082, &word_187E738, *ArgList);
@@ -1307513,7 +1307538,7 @@ int *__thiscall sub_A5A830(int *this, int a2, float a3, float a4, int a5, int a6
   v24 = -1.0;
   if ( a8 == 1 )
   {
-    v11 = sub_10E08A0(v10, v9, &off_1886C24);
+    v11 = sub_10E08A0(v10, v9, &aSubStageWallRi);
     *this = sub_10DFF30(v10, v11, a2, a3, a4, v24, v26, -1, -1, v28, v30, 0, 0, 1, 0, 0);
     v12 = sub_7E91D0();
     v31 = -1.0;
@@ -1307523,11 +1307548,11 @@ int *__thiscall sub_A5A830(int *this, int a2, float a3, float a4, int a5, int a6
     v23 = a4;
     v22 = a3;
     v21 = *&a2;
-    v20 = &off_1886C24;
+    v20 = &aSubStageWallRi;
   }
   else
   {
-    v14 = sub_10E08A0(v10, v9, &off_1886BFC);
+    v14 = sub_10E08A0(v10, v9, &aSubStageWallLe);
     *this = sub_10DFF30(v10, v14, a2, a3, a4, v24, v26, -1, -1, v28, v30, 0, 0, 1, 0, 0);
     v12 = sub_7E91D0();
     v31 = -1.0;
@@ -1307537,7 +1307562,7 @@ int *__thiscall sub_A5A830(int *this, int a2, float a3, float a4, int a5, int a6
     v23 = a4;
     v22 = a3;
     v21 = *&a2;
-    v20 = &off_1886BFC;
+    v20 = &aSubStageWallLe;
   }
   v15 = *(v12 + 140);
   v16 = sub_10E08A0(v15, v13, v20);
@@ -1307804,7 +1307829,7 @@ char __thiscall CCWCState::sub_A5ACE0(int *this, char a2)
   {
     v3 = *(this + 1);
     v4[0] = &CNKBLLogTraceNum::`vftable';
-    v4[1] = &off_1886CD4;
+    v4[1] = &aCcwcstateShowo;
     v4[2] = 854;
     v4[3] = 1;
     return CNKBLLogTraceNum::sub_403B00(v4, 30098, L"ShowOTPBox - StateID [ %d ]", v3);
@@ -1307920,7 +1307945,7 @@ char __userpurge CCWCState::sub_A5AD30@<al>(
         v44 = sub_11361F0();
         sub_1137A40(v44);
         v45 = sub_13A7290();
-        v46 = sub_13A7D30(v59, v45, v59, &off_1886D38);
+        v46 = sub_13A7D30(v59, v45, v59, &aPrcNotEnoughMe);
         v21 = *(v46 + 5) < 8u;
         v61 = 1;
         if ( !v21 )
@@ -1307935,7 +1307960,7 @@ char __userpurge CCWCState::sub_A5AD30@<al>(
         v48 = sub_11361F0();
         sub_1137A40(v48);
         v49 = sub_13A7290();
-        v51 = sub_13A7D30(v50, v49, v58, &off_1827C68);
+        v51 = sub_13A7D30(v50, v49, v58, &aPrcCashNotEnou);
         v21 = *(v51 + 5) < 8u;
         v61 = 2;
         if ( !v21 )
@@ -1308162,7 +1308187,7 @@ char __usercall CCWCState::sub_A5B0F0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a
         sub_40C260(0x80004005);
       v85 = ((*v13)[3])(v13) + 16;
       v86 = 0;
-      sub_421630(&v85, aRe_143, L"01_MainRenderChain");
+      sub_421630(&v85, L"RenderingStep_%s.png", L"01_MainRenderChain");
       v14 = v85;
       D3DXSaveSurfaceToFileW(v85, 0, LODWORD(v84), 0, 0);
       v86 = -1;
@@ -1308202,7 +1308227,7 @@ LABEL_22:
         sub_40C260(0x80004005);
       v85 = ((*v19)[3])(v19) + 16;
       v86 = 1;
-      sub_421630(&v85, aRe_143, L"02_ScreenEffect");
+      sub_421630(&v85, L"RenderingStep_%s.png", L"02_ScreenEffect");
       v20 = v85;
       D3DXSaveSurfaceToFileW(v85, 0, LODWORD(v84), 0, 0);
       v86 = -1;
@@ -1308249,7 +1308274,7 @@ LABEL_37:
     {
       sub_421430(&v85);
       v86 = 2;
-      sub_421630(&v85, aRe_143, L"03_DOF_05_COMPLETE");
+      sub_421630(&v85, L"RenderingStep_%s.png", L"03_DOF_05_COMPLETE");
       v28 = v85;
       D3DXSaveSurfaceToFileW(v85, 0, LODWORD(v84), 0, 0);
       v86 = -1;
@@ -1308272,7 +1308297,7 @@ LABEL_42:
       {
         sub_421430(&v85);
         v86 = 3;
-        sub_421630(&v85, aRe_143, L"04_Grey");
+        sub_421630(&v85, L"RenderingStep_%s.png", L"04_Grey");
         v31 = v85;
         D3DXSaveSurfaceToFileW(v85, 0, LODWORD(v84), 0, 0);
         v86 = -1;
@@ -1308296,7 +1308321,7 @@ LABEL_47:
           sub_40C260(0x80004005);
         v85 = ((*v34)[3])(v34) + 16;
         v86 = 4;
-        sub_421630(&v85, aRe_143, L"05_ParticleDownUI");
+        sub_421630(&v85, L"RenderingStep_%s.png", L"05_ParticleDownUI");
         v35 = v85;
         D3DXSaveSurfaceToFileW(v85, 0, LODWORD(v84), 0, 0);
         v86 = -1;
@@ -1308316,7 +1308341,7 @@ LABEL_47:
           sub_40C260(0x80004005);
         v85 = ((*v38)[3])(v38) + 16;
         v86 = 5;
-        sub_421630(&v85, aRe_143, L"06_UI");
+        sub_421630(&v85, L"RenderingStep_%s.png", L"06_UI");
         v39 = v85;
         D3DXSaveSurfaceToFileW(v85, 0, LODWORD(v84), 0, 0);
         v86 = -1;
@@ -1308335,7 +1308360,7 @@ LABEL_47:
         {
           sub_421430(&v85);
           v86 = 6;
-          sub_421630(&v85, aRe_143, L"07_Minimap");
+          sub_421630(&v85, L"RenderingStep_%s.png", L"07_Minimap");
           v42 = v85;
           D3DXSaveSurfaceToFileW(v85, 0, LODWORD(v84), 0, 0);
           v86 = -1;
@@ -1308355,7 +1308380,7 @@ LABEL_47:
         {
           sub_421430(&v85);
           v86 = 7;
-          sub_421630(&v85, aRe_143, L"08_Planmap");
+          sub_421630(&v85, L"RenderingStep_%s.png", L"08_Planmap");
           D3DXSaveSurfaceToFileW(v85, 0, LODWORD(v84), 0, 0);
           v86 = -1;
           sub_421460(&v85);
@@ -1308402,7 +1308427,7 @@ LABEL_47:
           sub_40C260(0x80004005);
         v85 = ((*v60)[3])(v60) + 16;
         v86 = 8;
-        sub_421630(&v85, aRe_143, L"09_OverUIRenderChain");
+        sub_421630(&v85, L"RenderingStep_%s.png", L"09_OverUIRenderChain");
         v61 = v85;
         D3DXSaveSurfaceToFileW(v85, 0, LODWORD(v84), 0, 0);
         v86 = -1;
@@ -1308427,7 +1308452,7 @@ LABEL_47:
         {
           sub_421430(&v85);
           v86 = 9;
-          sub_421630(&v85, aRe_143, L"10_DOF_OverUIRenderChain");
+          sub_421630(&v85, L"RenderingStep_%s.png", L"10_DOF_OverUIRenderChain");
           D3DXSaveSurfaceToFileW(v85, 0, LODWORD(v84), 0, 0);
           v86 = -1;
           sub_421460(&v85);
@@ -1308465,7 +1308490,7 @@ LABEL_47:
           sub_40C260(0x80004005);
         v85 = ((*v75)[3])(v75) + 16;
         v86 = 10;
-        sub_421630(&v85, aRe_143, L"11_UITopLayer");
+        sub_421630(&v85, L"RenderingStep_%s.png", L"11_UITopLayer");
         v76 = v85;
         D3DXSaveSurfaceToFileW(v85, 0, v83, 0, 0);
         v86 = -1;
@@ -1308560,20 +1308585,20 @@ char __userpurge CCWCState::sub_A5BB60@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 
     v8 = sub_82FA70();
     sub_824940(v8);
     v36 = &CNKBLLogTraceNum::`vftable';
-    v37 = &off_1886FE0;
+    v37 = &aCcwcstateRecve;
     v38 = 649;
     v39 = 1;
     v9 = sub_1257C00();
-    v10 = sub_1259110(v9, v33, &off_1824084, *a4);
+    v10 = sub_1259110(v9, v33, &aPnetReturnCode, *a4);
     v40 = 0;
     if ( v10[5] >= 8u )
       v10 = *v10;
-    (*v36)(&v36, 30098, &off_1886FA4, v10);
+    (*v36)(&v36, 30098, &aNpsdLoginAckFa, v10);
     v40 = -1;
     if ( v34 >= 8 )
       operator delete(v33[0]);
     v11 = sub_1257C00();
-    v12 = sub_1259110(v11, v33, &off_1824084, *a4);
+    v12 = sub_1259110(v11, v33, &aPnetReturnCode, *a4);
     v40 = 1;
     if ( *(v12 + 20) < 8u )
       v13 = v12;
@@ -1308614,10 +1308639,10 @@ char __userpurge CCWCState::sub_A5BB60@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 
       *(v19 + 213) = *(a4 + 68);
       v29 = *(a4 + 68);
       v30[0] = &CNKBLLogTraceNum::`vftable';
-      v30[1] = &off_1886FE0;
+      v30[1] = &aCcwcstateRecve;
       v30[2] = 675;
       v30[3] = 3;
-      CNKBLLogTraceNum::sub_403B00(v30, 120016, aPs_24, v29);
+      CNKBLLogTraceNum::sub_403B00(v30, 120016, L"PSD_LOGIN_ACK rPSD_LOGIN_ACK.m_ucChannelCode [%d]", v29);
       *(v19 + 244) = *(a4 + 76);
       *(v19 + 245) = *(a4 + 77);
       *(v19 + 246) = *(a4 + 78);
@@ -1308647,10 +1308672,10 @@ char __userpurge CCWCState::sub_A5BB60@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 
     else
     {
       v36 = &CNKBLLogTraceNum::`vftable';
-      v37 = &off_1886FE0;
+      v37 = &aCcwcstateRecve;
       v38 = 664;
       v39 = 1;
-      CNKBLLogTraceNum::sub_403B00(&v36, 10893, aMy_5);
+      CNKBLLogTraceNum::sub_403B00(&v36, 10893, L"My User Data is NULL!!");
       return 0;
     }
   }
@@ -1308805,14 +1308830,14 @@ char __userpurge CCWCState::sub_A5C0F0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, void
 
   Src = a3;
   v44 = &CNKBLLogTraceNum::`vftable';
-  v45 = &off_18870E0;
+  v45 = &aCcwcstateSende_1;
   v46 = 605;
   v47 = 3;
   v5 = *(sub_FFF580() + 14);
   v6 = sub_FFF580();
   if ( v6[5] >= 8u )
     v6 = *v6;
-  (*v44)(&v44, 120016, &off_1887078, v6, v5);
+  (*v44)(&v44, 120016, &aSenderNpsdLogi_4, v6, v5);
   v38 = 7;
   v37[4] = nullptr;
   LOWORD(v37[0]) = 0;
@@ -1308878,10 +1308903,10 @@ char __userpurge CCWCState::sub_A5C0F0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, void
       v17 = sub_7E91D0();
       sub_7ED420(v17, v29, v30);
       v44 = &CNKBLLogTraceNum::`vftable';
-      v45 = &off_18870E0;
+      v45 = &aCcwcstateSende_1;
       v46 = 623;
       v47 = 3;
-      CNKBLLogTraceNum::sub_403B00(&v44, 1030018, aSe_76);
+      CNKBLLogTraceNum::sub_403B00(&v44, 1030018, L"Sender_NPSD_LOGIN_REQ_CHN");
     }
   }
   else
@@ -1308971,14 +1308996,14 @@ char __userpurge CCWCState::sub_A5C420@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, void
 
   Src = a3;
   v45 = &CNKBLLogTraceNum::`vftable';
-  v46 = &off_18871C0;
+  v46 = &aCcwcstateSende_0;
   v47 = 716;
   v48 = 3;
   v5 = *(sub_FFF580() + 14);
   v6 = sub_FFF580();
   if ( v6[5] >= 8u )
     v6 = *v6;
-  (*v45)(&v45, 30190, &off_1887158, v6, v5);
+  (*v45)(&v45, 30190, &aSenderNpsdLogi_2, v6, v5);
   v37 = 7;
   v36[4] = nullptr;
   LOWORD(v36[0]) = 0;
@@ -1309046,10 +1309071,10 @@ char __userpurge CCWCState::sub_A5C420@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, void
       v17 = sub_7E91D0();
       sub_7ED420(v17, v29, v30);
       v45 = &CNKBLLogTraceNum::`vftable';
-      v46 = &off_18871C0;
+      v46 = &aCcwcstateSende_0;
       v47 = 734;
       v48 = 3;
-      CNKBLLogTraceNum::sub_403B00(&v45, 30190, aNp_37);
+      CNKBLLogTraceNum::sub_403B00(&v45, 30190, L"NPSD_LOGIN_REQ_USA");
     }
   }
   else
@@ -1309147,29 +1309172,29 @@ char __userpurge CCWCState::sub_A5C760@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, void
 
   Src = a3;
   v53 = &CNKBLLogTraceNum::`vftable';
-  v54 = &off_18873A0;
+  v54 = &aCcwcstateSende;
   v55 = 784;
   v56 = 3;
   v5 = *(sub_FFF580() + 14);
   v6 = sub_FFF580();
   if ( v6[5] >= 8u )
     v6 = *v6;
-  (*v53)(&v53, 120016, &off_1887330, v6, v5);
+  (*v53)(&v53, 120016, &aSenderNpsdLogi, v6, v5);
   if ( qword_1D2E038 == 0 )
   {
     v53 = &CNKBLLogTraceNum::`vftable';
-    v54 = &off_18873A0;
+    v54 = &aCcwcstateSende;
     v55 = 788;
     v56 = 3;
-    CNKBLLogTraceNum::sub_403B00(&v53, 30188, aG_1);
+    CNKBLLogTraceNum::sub_403B00(&v53, 30188, L"g_HappytukUserNo is 0");
   }
   if ( dword_1D0FD70 == 0 )
   {
     v53 = &CNKBLLogTraceNum::`vftable';
-    v54 = &off_18873A0;
+    v54 = &aCcwcstateSende;
     v55 = 793;
     v56 = 3;
-    CNKBLLogTraceNum::sub_403B00(&v53, 30188, aG_2);
+    CNKBLLogTraceNum::sub_403B00(&v53, 30188, L"g_HappytukAuthKey is empty");
   }
   sub_8E1840(&v44);
   v57 = 0;
@@ -1309236,7 +1309261,7 @@ char __userpurge CCWCState::sub_A5C760@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, void
         v19 = sub_7E91D0();
         sub_7ED420(v19, v39, v40);
         v53 = &CNKBLLogTraceNum::`vftable';
-        v54 = &off_18873A0;
+        v54 = &aCcwcstateSende;
         v55 = 820;
         v56 = 3;
         v20 = *(sub_FFF580() + 14);
@@ -1309245,7 +1309270,7 @@ char __userpurge CCWCState::sub_A5C760@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, void
           v21 = *v21;
         v40 = v20;
         v39 = v21;
-        v38 = &off_1887270;
+        v38 = &aSenderNpsdLogi_0;
 LABEL_31:
         (*v53)(&v53, 1030018, v38, v39, v40);
       }
@@ -1309273,7 +1309298,7 @@ LABEL_31:
           v26 = sub_7E91D0();
           sub_7ED420(v26, v39, v40);
           v53 = &CNKBLLogTraceNum::`vftable';
-          v54 = &off_18873A0;
+          v54 = &aCcwcstateSende;
           v55 = 833;
           v56 = 3;
           v27 = *(sub_FFF580() + 14);
@@ -1309282,7 +1309307,7 @@ LABEL_31:
             v28 = *v28;
           v40 = v27;
           v39 = v28;
-          v38 = &off_1887210;
+          v38 = &aSenderNpsdLogi_1;
           goto LABEL_31;
         }
       }
@@ -1309673,7 +1309698,7 @@ char __usercall CCWCStateCircleAgit::sub_A5D060@<al>(__m64 a1@<mm0>, __m64 a2@<m
     if ( result == 1 )
     {
       *ArgList = &CNKBLLogTraceNum::`vftable';
-      v13 = &off_1887430;
+      v13 = &aCcwcstatecircl;
       v14 = 263;
       v15 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1000523, &Read);
@@ -1310201,12 +1310226,12 @@ char __usercall CCWCStateCircleAgit::sub_A5D9D0@<al>(__m64 a1@<mm0>, __m64 a2@<m
   LOBYTE(v41) = 0;
   v13 = sub_9A8E90(v12, v23[0], v23[1], v23[2], v23[3], v24, v25, v26, v27);
   v37 = &CNKBLLogTraceNum::`vftable';
-  v38 = &off_18875A8;
+  v38 = &aCcwcstatecircl_0;
   if ( v13 == 1 )
   {
     v39 = 297;
     v40 = 3;
-    CNKBLLogTraceNum::sub_403B00(&v37, 1000524, &word_188758C);
+    CNKBLLogTraceNum::sub_403B00(&v37, 1000524, &asc_188758C);
     v14 = sub_9A7C90();
     v15 = sub_9A77B0(v14);
     qmemcpy(v28, (sub_9A7C90() + 56), sizeof(v28));
@@ -1310236,7 +1310261,7 @@ char __usercall CCWCStateCircleAgit::sub_A5D9D0@<al>(__m64 a1@<mm0>, __m64 a2@<m
   {
     v39 = 308;
     v40 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v37, 10986, &word_1887570);
+    CNKBLLogTraceNum::sub_403B00(&v37, 10986, &asc_1887570);
     v27 = 0;
     v26 = 0;
     v25 = 1;
@@ -1317647,7 +1317672,7 @@ void __usercall sub_A65F40(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         if ( sub_9ECA40(v55, v185[1]) == 1 )
         {
           v56 = sub_13A7290();
-          v58 = sub_13A7D30(v57, v56, v200, &off_182D88C);
+          v58 = sub_13A7D30(v57, v56, v200, &aStDialogUinonW);
           LOBYTE(v203) = 12;
           if ( *(v58 + 20) >= 8u )
             v58 = *v58;
@@ -1328491,7 +1328516,7 @@ char __usercall sub_A736F0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
     if ( result == 1 )
     {
       v6 = sub_13A7290();
-      v8 = sub_13A7D30(v7, v6, v15, &off_1821BFC);
+      v8 = sub_13A7D30(v7, v6, v15, &aStDialogCommon);
       v16 = 0;
       if ( *(v8 + 5) >= 8u )
         v8 = *v8;
@@ -1328704,7 +1328729,7 @@ char __usercall sub_A73B80@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
       if ( v3 == 1 )
       {
         v6 = sub_13A7290();
-        v8 = sub_13A7D30(v7, v6, v16, &off_1821BFC);
+        v8 = sub_13A7D30(v7, v6, v16, &aStDialogCommon);
         v17 = 0;
         if ( *(v8 + 5) >= 8u )
           v8 = *v8;
@@ -1329366,7 +1329391,7 @@ void __usercall sub_A74810(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       if ( (*(*v7 + 200))(v7, 1, v14, v17) == 1 )
       {
         v8 = sub_13A7290();
-        v10 = sub_13A7D30(v9, v8, v15, &off_1821BFC);
+        v10 = sub_13A7D30(v9, v8, v15, &aStDialogCommon);
         LOBYTE(v19) = 1;
         if ( *(v10 + 5) >= 8u )
           v10 = *v10;
@@ -1329431,7 +1329456,7 @@ void __usercall sub_A749A0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       if ( (*(*v7 + 216))(v7, 1, v14, v17) == 1 )
       {
         v8 = sub_13A7290();
-        v10 = sub_13A7D30(v9, v8, v15, &off_1821BFC);
+        v10 = sub_13A7D30(v9, v8, v15, &aStDialogCommon);
         LOBYTE(v19) = 1;
         if ( *(v10 + 5) >= 8u )
           v10 = *v10;
@@ -1329441,7 +1329466,7 @@ void __usercall sub_A749A0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         LOBYTE(v19) = 0;
         sub_405F90(v15);
         v16[0] = &CNKBLLogTraceNum::`vftable';
-        v16[1] = &off_1889398;
+        v16[1] = &aCcwcstateserve;
         v16[2] = 1933;
         v16[3] = 3;
         CNKBLLogTraceNum::sub_403B00(v16, 1040154, &Read);
@@ -1329644,7 +1329669,7 @@ LABEL_12:
     LOBYTE(v58) = 0;
     sub_405F90(v54);
     v55[0] = &CNKBLLogTraceNum::`vftable';
-    v55[1] = &off_1889410;
+    v55[1] = &aCcwcstateserve_0;
     v56 = 2105;
     v57 = 3;
     CNKBLLogTraceNum::sub_403B00(v55, 1000509, &Read);
@@ -1329786,10 +1329811,10 @@ void __userpurge sub_A75000(__m64 a1@<mm0>, __m64 a2@<mm1>, _DWORD *a3)
       if ( v17 >= 8 )
         operator delete(v15);
       v16[0] = &CNKBLLogTraceNum::`vftable';
-      v16[1] = &off_1889488;
+      v16[1] = &aCcwcstateserve_1;
       v17 = 2502;
       v18 = 3;
-      CNKBLLogTraceNum::sub_403B00(v16, 1100036, aSe_77);
+      CNKBLLogTraceNum::sub_403B00(v16, 1100036, L"Sender_NPSD_LOGIN_OTP_REQ");
       v10 = sub_7E91D0();
       sub_7ED420(v10, 9019, 1);
     }
@@ -1330259,7 +1330284,7 @@ void __usercall sub_A75860(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       LOBYTE(v98) = 15;
       v5 = sub_4076A0(v45, &off_18809CC);
       sub_408170(v5, v42);
-      v6 = sub_4076A0(v63, &off_18895B8);
+      v6 = sub_4076A0(v63, &aListDesc);
       sub_408170(v6, v4);
       v7 = sub_40A5E0(v44, v91);
       LOBYTE(v98) = 16;
@@ -1330299,7 +1330324,7 @@ void __usercall sub_A75860(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       else
       {
         v43[0] = &CNKBLLogTraceNum::`vftable';
-        v43[1] = &off_1889568;
+        v43[1] = &aCcwcstateserve_2;
         v43[2] = 1162;
         v43[3] = 1;
         CNKBLLogTraceNum::sub_403B00(v43, 10967, aNo_10, *ArgList);
@@ -1330403,7 +1330428,7 @@ void __usercall sub_A75860(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     sub_407500(Src, v20, &Read, 0);
     v21 = *(v86 + 28);
     LOBYTE(v98) = 23;
-    v22 = sub_112FC50(v21, &off_1889548, nullptr);
+    v22 = sub_112FC50(v21, &aJoystickStart, nullptr);
     i = v22;
     if ( v22 != nullptr )
     {
@@ -1330742,7 +1330767,7 @@ void __usercall sub_A76220(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         LOBYTE(v111) = 23;
         v9 = sub_4076A0(v70, &off_18809CC);
         sub_408170(v9, v50);
-        v10 = sub_4076A0(v62, &off_18895B8);
+        v10 = sub_4076A0(v62, &aListDesc);
         sub_408170(v10, v8);
         v11 = sub_40A5E0(v69, v104);
         LOBYTE(v111) = 24;
@@ -1330922,7 +1330947,7 @@ void __usercall sub_A76220(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         {
           v34 = *ArgList;
           v77[0] = &CNKBLLogTraceNum::`vftable';
-          v77[1] = &off_18895D0;
+          v77[1] = &aCcwcstateserve_3;
           v77[2] = 1269;
           v77[3] = 1;
           CNKBLLogTraceNum::sub_403B00(v77, 10968, aNo_10, *ArgList);
@@ -1330978,7 +1331003,7 @@ void __usercall sub_A76220(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     while ( v5 != *(sub_7E91D0() + 236) );
   }
   v38 = v98;
-  v39 = sub_112FC50(*(v98 + 28), &off_1821E04, nullptr);
+  v39 = sub_112FC50(*(v98 + 28), &aTextPage, nullptr);
   v40 = v39;
   if ( v39 != 0 )
   {
@@ -1331011,7 +1331036,7 @@ void __usercall sub_A76220(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v52 = v96;
       v111 = 53;
       v44 = sub_408170(v81, v43 + 1);
-      v45 = sub_4076A0(v44, asc_18236D4);
+      v45 = sub_4076A0(v44, L"/");
       sub_408170(v45, v52);
       v46 = sub_40A5E0(v78, v108);
       LOBYTE(v111) = 54;
@@ -1331312,7 +1331337,7 @@ void __thiscall sub_A77390(int *this)
         v29 = 0;
         v30 = 0;
         v46 = 7;
-        v10 = sub_4076A0(v21, &off_1889750);
+        v10 = sub_4076A0(v21, &aBtnHistory);
         sub_408170(v10, v7 + v8);
         v11 = sub_40A5E0(v20, v42);
         v12 = v11[5] < 8;
@@ -1331589,7 +1331614,7 @@ char __thiscall CCWCStateServerSelect::sub_A779F0(char *this)
   else
   {
     v19 = &CNKBLLogTraceNum::`vftable';
-    v20 = &off_1889770;
+    v20 = &aCcwcstateserve_4;
     v21 = 87;
     v22 = 1;
     CNKBLLogTraceNum::sub_403B00(&v19, 10966, L"Login World is NULL");
@@ -1331978,7 +1332003,7 @@ void __usercall sub_A78080(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v94 = 1;
     if ( v6 != nullptr )
     {
-      v8 = sub_11347C0(v6, a2, a3, &off_18899A4, 0);
+      v8 = sub_11347C0(v6, a2, a3, &aDlgLoginLua, 0);
       goto LABEL_9;
     }
 LABEL_8:
@@ -1332016,7 +1332041,7 @@ LABEL_9:
   v91 = v14;
   v94 = 3;
   if ( v14 != nullptr )
-    v15 = sub_11347C0(v14, a2, a3, &off_188997C, 0);
+    v15 = sub_11347C0(v14, a2, a3, &aDlgServerListL, 0);
   else
     v15 = 0;
   v94 = -1;
@@ -1332062,7 +1332087,7 @@ LABEL_9:
   v91 = v26;
   v94 = 5;
   if ( v26 != nullptr )
-    v27 = sub_11347C0(v26, a2, a3, &off_188995C, 0);
+    v27 = sub_11347C0(v26, a2, a3, &aDlgCreditLua, 0);
   else
     v27 = 0;
   v94 = -1;
@@ -1332074,7 +1332099,7 @@ LABEL_9:
   v91 = v29;
   v94 = 6;
   if ( v29 != nullptr )
-    v30 = sub_11347C0(v29, a2, a3, &off_188992C, 0);
+    v30 = sub_11347C0(v29, a2, a3, &aDlgCreditContr, 0);
   else
     v30 = 0;
   v94 = -1;
@@ -1332128,7 +1332153,7 @@ LABEL_9:
     v78 = 0;
     v64 = v88;
     v94 = 15;
-    v38 = sub_4076A0(v67, &off_1889750);
+    v38 = sub_4076A0(v67, &aBtnHistory);
     sub_408170(v38, v64);
     v39 = sub_40A5E0(v66, v92);
     v12 = v39[5] < 8;
@@ -1332187,7 +1332212,7 @@ LABEL_9:
   v90 = v45;
   v94 = 19;
   if ( v45 != nullptr )
-    v46 = sub_11347C0(v45, a2, a3, &off_1889900, 0);
+    v46 = sub_11347C0(v45, a2, a3, &aDlgOtpInputBox, 0);
   else
     v46 = 0;
   v94 = -1;
@@ -1332202,7 +1332227,7 @@ LABEL_9:
     v90 = v49;
     v94 = 20;
     if ( v49 != nullptr )
-      v50 = sub_11347C0(v49, a2, a3, &off_18898C8, 0);
+      v50 = sub_11347C0(v49, a2, a3, &aDlg2ndPassword_2, 0);
     else
       v50 = 0;
     v94 = -1;
@@ -1332214,7 +1332239,7 @@ LABEL_9:
     v90 = v52;
     v94 = 21;
     if ( v52 != nullptr )
-      v53 = sub_11347C0(v52, a2, a3, &off_1889894, 0);
+      v53 = sub_11347C0(v52, a2, a3, &aDlg2ndPassword_1, 0);
     else
       v53 = 0;
     v94 = -1;
@@ -1332226,7 +1332251,7 @@ LABEL_9:
     v90 = v55;
     v94 = 22;
     if ( v55 != nullptr )
-      v56 = sub_11347C0(v55, a2, a3, &off_188985C, 0);
+      v56 = sub_11347C0(v55, a2, a3, &aDlg2ndPassword_0, 0);
     else
       v56 = 0;
     v94 = -1;
@@ -1332234,14 +1332259,14 @@ LABEL_9:
     v57 = sub_11361F0();
     sub_1137860(v57, *(a1 + 56), 0);
     sub_112C1A0(*(a1 + 56), 0);
-    v58 = sub_112FC50(*(a1 + 56), &off_1889844, nullptr);
+    v58 = sub_112FC50(*(a1 + 56), &aBtnKeyDel, nullptr);
     if ( v58 != nullptr )
-      sub_11217D0(v58, byte_1889840);
+      sub_11217D0(v58, asc_1889840);
     v59 = sub_13D6EF6(0x278u);
     v90 = v59;
     v94 = 23;
     if ( v59 != nullptr )
-      v60 = sub_11347C0(v59, a2, a3, &off_1889804, 0);
+      v60 = sub_11347C0(v59, a2, a3, &aDlg2ndPassword, 0);
     else
       v60 = 0;
     v94 = -1;
@@ -1332252,7 +1332277,7 @@ LABEL_9:
   }
   else
   {
-    v62 = sub_112FC50(*(a1 + 28), &off_18897E0, nullptr);
+    v62 = sub_112FC50(*(a1 + 28), &aBtn2ndPassword, nullptr);
     if ( v62 != 0 )
       (*(*v62 + 52))(v62, 0);
   }
@@ -1332458,7 +1332483,7 @@ char __usercall sub_A788C0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       }
       else
       {
-        sub_112EF20(v32, &off_1889A0C);
+        sub_112EF20(v32, &aDlgLoginBgDds);
       }
       sub_1129810(a1[6], 1920.0, 1);
       sub_1129860(a1[6], 1080.0, 1);
@@ -1332506,7 +1332531,7 @@ char __usercall sub_A788C0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   else
   {
     v43 = &CNKBLLogTraceNum::`vftable';
-    v44 = &off_1889A30;
+    v44 = &aCcwcstateserve_5;
     v45 = 2183;
     v46 = 1;
     LOBYTE(v12) = CNKBLLogTraceNum::sub_403B00(&v43, 10966, L"Login World is NULL");
@@ -1332945,7 +1332970,7 @@ void __fastcall sub_A79010(int a1, int a2)
       v47 = 0;
       v36 = v57;
       LOBYTE(v68) = 28;
-      v27 = sub_4076A0(v38, &off_1889A74);
+      v27 = sub_4076A0(v38, &aBtnKey);
       sub_408170(v27, v36);
       v28 = sub_40A5E0(v37, v63);
       LOBYTE(v68) = 29;
@@ -1333394,8 +1333419,8 @@ void __userpurge sub_A79D00(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char a
         }
       }
     }
-    v23 = sub_112FC50(*(a1 + 56), &off_1889B88, nullptr);
-    v24 = sub_112FC50(*(a1 + 56), &off_1889B6C, nullptr);
+    v23 = sub_112FC50(*(a1 + 56), &aBtnPassword, nullptr);
+    v24 = sub_112FC50(*(a1 + 56), &aBtnPassword2, nullptr);
     if ( v24 != 0 )
     {
       (*(*v24 + 52))(v24, *(a1 + 204));
@@ -1333472,7 +1333497,7 @@ void __userpurge sub_A79D00(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char a
         *(v27 + 256) = v37;
       }
     }
-    v38 = sub_112FC50(*(a1 + 56), &off_1889B18, nullptr);
+    v38 = sub_112FC50(*(a1 + 56), &aBtnReset, nullptr);
     if ( v38 != nullptr )
     {
       if ( *(a1 + 204) == 1 )
@@ -1334992,7 +1335017,7 @@ void __userpurge sub_A7C320(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char 
     v6 = a1[9];
     if ( v6 != 0 )
     {
-      v7 = sub_112FC50(v6, &off_1889E5C, nullptr);
+      v7 = sub_112FC50(v6, &aBtnHistory_0, nullptr);
       if ( v7 != nullptr )
       {
         v8 = sub_13A7290();
@@ -1335431,7 +1335456,7 @@ LABEL_19:
       v71 = *(a1 + 56);
       if ( v71 == 0 )
         return 1;
-      v100 = sub_112FC50(v71, &off_1889B88, nullptr);
+      v100 = sub_112FC50(v71, &aBtnPassword, nullptr);
       if ( v100 == 0 )
         return 1;
       if ( a7 == nullptr )
@@ -1335668,14 +1335693,14 @@ char __thiscall CCWCStateStartLogo::sub_A7D0F0(int this)
   float v41; // [esp+54h] [ebp-4h]
 
   *ArgList = COERCE_FLOAT(&CNKBLLogTraceNum::`vftable');
-  v38 = COERCE_FLOAT(&off_188A0C0);
+  v38 = COERCE_FLOAT(&aCcwcstatestart);
   v39 = 118;
   v40 = 1;
   CNKBLLogTraceNum::sub_403B00(ArgList, 30056, &Read);
   if ( sub_10C1040() != 0 )
   {
     *ArgList = COERCE_FLOAT(&CNKBLLogTraceNum::`vftable');
-    v38 = COERCE_FLOAT(&off_188A0C0);
+    v38 = COERCE_FLOAT(&aCcwcstatestart);
     v39 = 121;
     v40 = 1;
     CNKBLLogTraceNum::sub_403B00(ArgList, 30156, &Read);
@@ -1335698,7 +1335723,7 @@ char __thiscall CCWCStateStartLogo::sub_A7D0F0(int this)
   *(this + 68) = 0.0;
   *(this + 92) = 0;
   *ArgList = COERCE_FLOAT(&CNKBLLogTraceNum::`vftable');
-  v38 = COERCE_FLOAT(&off_188A0C0);
+  v38 = COERCE_FLOAT(&aCcwcstatestart);
   v39 = 129;
   v40 = 1;
   CNKBLLogTraceNum::sub_403B00(ArgList, 30157, &Read);
@@ -1335762,7 +1335787,7 @@ LABEL_16:
   {
 LABEL_18:
     *ArgList = COERCE_FLOAT(&CNKBLLogTraceNum::`vftable');
-    v38 = COERCE_FLOAT(&off_188A0C0);
+    v38 = COERCE_FLOAT(&aCcwcstatestart);
     v39 = 226;
     v40 = 1;
     CNKBLLogTraceNum::sub_403B00(ArgList, 30158, &Read);
@@ -1335772,13 +1335797,13 @@ LABEL_18:
     if ( v27 != 0 )
       *(this + 16) = *(v27 + 96);
     *ArgList = COERCE_FLOAT(&CNKBLLogTraceNum::`vftable');
-    v38 = COERCE_FLOAT(&off_188A0C0);
+    v38 = COERCE_FLOAT(&aCcwcstatestart);
     v39 = 272;
     v40 = 1;
     CNKBLLogTraceNum::sub_403B00(ArgList, 30159, &Read);
     *(sub_11E3DE0() + 28) = 1;
     *ArgList = COERCE_FLOAT(&CNKBLLogTraceNum::`vftable');
-    v38 = COERCE_FLOAT(&off_188A0C0);
+    v38 = COERCE_FLOAT(&aCcwcstatestart);
     v39 = 274;
     v40 = 1;
     LOBYTE(v21) = CNKBLLogTraceNum::sub_403B00(ArgList, 30160, &Read);
@@ -1336440,7 +1336465,7 @@ LABEL_15:
     {
       v16 = sub_123E960();
       v17 = sub_7E91D0();
-      *(v17 + 360) = sub_123FF00(v16, &off_188A240, 0, 1);
+      *(v17 + 360) = sub_123FF00(v16, &aClosersbiAvi, 0, 1);
     }
   }
   v18 = sub_126E670();
@@ -1336537,7 +1336562,7 @@ LABEL_37:
       {
         *(a1 + 100) = 1;
         v66[0] = &CNKBLLogTraceNum::`vftable';
-        v66[1] = &off_188A200;
+        v66[1] = &aCcwcstatestart_0;
         v66[2] = 607;
         v66[3] = 1;
         CNKBLLogTraceNum::sub_403B00(v66, 30059, &Read);
@@ -1339590,7 +1339615,7 @@ char __usercall CCWCStateTown::sub_A80E90@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
     if ( result == 1 )
     {
       *ArgList = &CNKBLLogTraceNum::`vftable';
-      v13 = &off_188A2E0;
+      v13 = &aCcwcstatetownS_1;
       v14 = 299;
       v15 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1000523, &Read);
@@ -1339762,7 +1339787,7 @@ char __usercall sub_A81200@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
       if ( v15[5] >= 8 )
         operator delete(v15[0]);
       v13[0] = &CNKBLLogTraceNum::`vftable';
-      v13[1] = &off_188A348;
+      v13[1] = &aCcwcstatetownS_0;
       v13[2] = 452;
       v13[3] = 3;
       return CNKBLLogTraceNum::sub_403B00(v13, 1040093, &Read);
@@ -1340350,12 +1340375,12 @@ char __usercall CCWCStateTown::sub_A81CF0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
   LOBYTE(v41) = 0;
   v13 = sub_9A8E90(v12, v23[0], v23[1], v23[2], v23[3], v24, v25, v26, v27);
   v37 = &CNKBLLogTraceNum::`vftable';
-  v38 = &off_188A498;
+  v38 = &aCcwcstatetownS;
   if ( v13 == 1 )
   {
     v39 = 333;
     v40 = 3;
-    CNKBLLogTraceNum::sub_403B00(&v37, 1000524, &word_188758C);
+    CNKBLLogTraceNum::sub_403B00(&v37, 1000524, &asc_188758C);
     v14 = sub_9A7C90();
     v15 = sub_9A77B0(v14);
     qmemcpy(v28, (sub_9A7C90() + 56), sizeof(v28));
@@ -1340385,7 +1340410,7 @@ char __usercall CCWCStateTown::sub_A81CF0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
   {
     v39 = 344;
     v40 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v37, 10986, &word_1887570);
+    CNKBLLogTraceNum::sub_403B00(&v37, 10986, &asc_1887570);
     v27 = 0;
     v26 = 0;
     v25 = 1;
@@ -1341110,7 +1341135,7 @@ LABEL_31:
     qmemcpy(v43, (sub_9A7C90() + 56), sizeof(v43));
     (*(*v27 + 24))(v27, 1, v43, v47);
     v54[0] = &CNKBLLogTraceNum::`vftable';
-    v54[1] = &off_188A5D8;
+    v54[1] = &aCcwcstatelogin_4;
     v54[2] = 1099;
     v54[3] = 3;
     CNKBLLogTraceNum::sub_403B00(v54, 1000508, &Read);
@@ -1341274,7 +1341299,7 @@ char __usercall sub_A82E10@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   {
     v62 = 1;
     if ( v6 != nullptr )
-      v8 = sub_11347C0(v6, a2, a3, &off_18899A4, 0);
+      v8 = sub_11347C0(v6, a2, a3, &aDlgLoginLua, 0);
     else
       v8 = 0;
   }
@@ -1341289,7 +1341314,7 @@ char __usercall sub_A82E10@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   PrivateProfileIntW = v11;
   v62 = 2;
   if ( v11 != nullptr )
-    v12 = sub_11347C0(v11, a2, a3, &off_188A7B0, 0);
+    v12 = sub_11347C0(v11, a2, a3, &aDlgLoginInputB, 0);
   else
     v12 = 0;
   *(a1 + 28) = v12;
@@ -1341407,7 +1341432,7 @@ char __usercall sub_A82E10@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v27 = sub_40A5E0(v41, v59);
       if ( v27[5] >= 8 )
         v27 = *v27;
-      GetPrivateProfileStringW(L"LOGIN_ID", &off_188A724, &Read, ReturnedString, 0x80u, v27);
+      GetPrivateProfileStringW(L"LOGIN_ID", &aId_11, &Read, ReturnedString, 0x80u, v27);
       if ( v60 >= 8 )
         operator delete(v59[0]);
       v60 = 7;
@@ -1341433,7 +1341458,7 @@ char __usercall sub_A82E10@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   PrivateProfileIntW = v29;
   v62 = 21;
   if ( v29 != nullptr )
-    v30 = sub_11347C0(v29, a2, a3, &off_188A6FC, 0);
+    v30 = sub_11347C0(v29, a2, a3, &aDlgUserRegistL, 0);
   else
     v30 = 0;
   v62 = -1;
@@ -1341811,7 +1341836,7 @@ char __usercall CCWCStateLogin::sub_A83A40@<al>(int *a1@<ecx>, __m64 a2@<mm0>, _
   if ( v4 == 0 )
   {
     v54 = &CNKBLLogTraceNum::`vftable';
-    v55 = &off_188A8A8;
+    v55 = &aCcwcstatelogin_3;
     v56 = 870;
     v57 = 3;
     CNKBLLogTraceNum::sub_403B00(&v54, 1000507, &Read);
@@ -1341824,14 +1341849,14 @@ char __usercall CCWCStateLogin::sub_A83A40@<al>(int *a1@<ecx>, __m64 a2@<mm0>, _
   if ( v7 == 0 )
     return 0;
   v54 = &CNKBLLogTraceNum::`vftable';
-  v55 = &off_188A8A8;
+  v55 = &aCcwcstatelogin_3;
   v56 = 882;
   v57 = 3;
   v8 = *(sub_FFF580() + 14);
   v9 = sub_FFF580();
   if ( v9[5] >= 8u )
     v9 = *v9;
-  (*v54)(&v54, 120016, &off_188A848, v9, v8);
+  (*v54)(&v54, 120016, &aSenderNpsdLogi_5, v9, v8);
   sub_8E15C0(v49);
   v10 = *(v6 + 656);
   v58 = 0;
@@ -1341909,7 +1341934,7 @@ char __usercall CCWCStateLogin::sub_A83A40@<al>(int *a1@<ecx>, __m64 a2@<mm0>, _
       v43 = v29;
       v42 = &Read;
     }
-    WritePrivateProfileStringW(L"LOGIN_ID", &off_188A724, v42, v43);
+    WritePrivateProfileStringW(L"LOGIN_ID", &aId_11, v42, v43);
     sub_405F90(v52);
     v30 = sub_9A7C90();
     v31 = sub_9A77B0(v30);
@@ -1341921,7 +1341946,7 @@ char __usercall CCWCStateLogin::sub_A83A40@<al>(int *a1@<ecx>, __m64 a2@<mm0>, _
       v32 = sub_7E91D0();
       sub_7ED420(v32, v42, v43);
       v54 = &CNKBLLogTraceNum::`vftable';
-      v55 = &off_188A8A8;
+      v55 = &aCcwcstatelogin_3;
       v56 = 910;
       v57 = 3;
       CNKBLLogTraceNum::sub_403B00(&v54, 1000507, &Read);
@@ -1342017,7 +1342042,7 @@ char __userpurge CCWCStateLogin::sub_A83E70@<al>(
   if ( v7 == 0 )
   {
     v36 = &CNKBLLogTraceNum::`vftable';
-    v37 = &off_188A918;
+    v37 = &aCcwcstatelogin_2;
     v38 = 930;
     v39 = 3;
     CNKBLLogTraceNum::sub_403B00(&v36, 1000507, &Read);
@@ -1342054,7 +1342079,7 @@ char __userpurge CCWCStateLogin::sub_A83E70@<al>(
       v16 = sub_40A5E0(v29, v35);
       if ( v16[5] >= 8 )
         v16 = *v16;
-      WritePrivateProfileStringW(L"LOGIN_ID", &off_188A724, *(v33 + 164), v16);
+      WritePrivateProfileStringW(L"LOGIN_ID", &aId_11, *(v33 + 164), v16);
       v17 = v35;
     }
     else
@@ -1342062,7 +1342087,7 @@ char __userpurge CCWCStateLogin::sub_A83E70@<al>(
       v18 = sub_40A5E0(v29, v34);
       if ( v18[5] >= 8 )
         v18 = *v18;
-      WritePrivateProfileStringW(L"LOGIN_ID", &off_188A724, &Read, v18);
+      WritePrivateProfileStringW(L"LOGIN_ID", &aId_11, &Read, v18);
       v17 = v34;
     }
     sub_405F90(v17);
@@ -1342112,7 +1342137,7 @@ char __userpurge CCWCStateLogin::sub_A83E70@<al>(
   else
   {
     v36 = &CNKBLLogTraceNum::`vftable';
-    v37 = &off_188A918;
+    v37 = &aCcwcstatelogin_2;
     v38 = 947;
     v39 = 1;
     CNKBLLogTraceNum::sub_403B00(&v36, 30179, L"No AuthManager!!");
@@ -1342203,7 +1342228,7 @@ char __userpurge CCWCStateLogin::sub_A84100@<al>(
   if ( v7 == 0 )
   {
     v63 = &CNKBLLogTraceNum::`vftable';
-    v64 = &off_188A970;
+    v64 = &aCcwcstatelogin_1;
     v65 = 1284;
     v66 = 3;
     CNKBLLogTraceNum::sub_403B00(&v63, 1000507, &Read);
@@ -1342285,7 +1342310,7 @@ char __userpurge CCWCStateLogin::sub_A84100@<al>(
     v47 = v21;
     v46 = &Read;
   }
-  WritePrivateProfileStringW(L"LOGIN_ID", &off_188A724, v46, v47);
+  WritePrivateProfileStringW(L"LOGIN_ID", &aId_11, v46, v47);
   sub_405F90(v60);
   v47 = *(sub_FFF580() + 14);
   v22 = sub_FFF580();
@@ -1342337,7 +1342362,7 @@ char __userpurge CCWCStateLogin::sub_A84100@<al>(
     v35 = sub_7E91D0();
     sub_7ED420(v35, v46, v47);
     v63 = &CNKBLLogTraceNum::`vftable';
-    v64 = &off_188A970;
+    v64 = &aCcwcstatelogin_1;
     v65 = 1359;
     v66 = 3;
     v36 = *(sub_FFF580() + 14);
@@ -1342346,7 +1342371,7 @@ char __userpurge CCWCStateLogin::sub_A84100@<al>(
       v37 = *v37;
     v47 = v36;
     v46 = v37;
-    v45 = &off_1887210;
+    v45 = &aSenderNpsdLogi_1;
     goto LABEL_47;
   }
   v25 = sub_9A7C90();
@@ -1342367,7 +1342392,7 @@ char __userpurge CCWCStateLogin::sub_A84100@<al>(
     v28 = sub_7E91D0();
     sub_7ED420(v28, v46, v47);
     v63 = &CNKBLLogTraceNum::`vftable';
-    v64 = &off_188A970;
+    v64 = &aCcwcstatelogin_1;
     v65 = 1346;
     v66 = 3;
     v29 = *(sub_FFF580() + 14);
@@ -1342376,7 +1342401,7 @@ char __userpurge CCWCStateLogin::sub_A84100@<al>(
       v30 = *v30;
     v47 = v29;
     v46 = v30;
-    v45 = &off_1887270;
+    v45 = &aSenderNpsdLogi_0;
 LABEL_47:
     (*v63)(&v63, 1030018, v45, v46, v47);
   }
@@ -1342496,7 +1342521,7 @@ char __thiscall CCWCStateLogin::sub_A84660(char *this)
   else
   {
     v19 = &CNKBLLogTraceNum::`vftable';
-    v20 = &off_188A9D8;
+    v20 = &aCcwcstatelogin_0;
     v21 = 103;
     v22 = 1;
     CNKBLLogTraceNum::sub_403B00(&v19, 10929, L"Login World is NULL");
@@ -1342611,7 +1342636,7 @@ _BYTE *__usercall CCWCStateLogin::sub_A84820@<eax>(int a1@<ecx>, __m64 a2@<mm0>,
 
   *&v93 = 0.0;
   *&v97 = COERCE_FLOAT(&CNKBLLogTraceNum::`vftable');
-  v98 = COERCE_FLOAT(&off_188AA14);
+  v98 = COERCE_FLOAT(&aCcwcstatelogin);
   v99 = 138;
   v100 = 1;
   CNKBLLogTraceNum::sub_403B00(&v97, 30078, &Read);
@@ -1343554,7 +1343579,7 @@ LABEL_18:
     v44 = &off_188AAD0;
     v45 = 199;
     v46 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v43, 10988, aSi_11);
+    CNKBLLogTraceNum::sub_403B00(&v43, 10988, L"SICCWCMain()->GetGameTown() is NULL");
   }
   return 1;
 }
@@ -1345063,7 +1345088,7 @@ char __userpurge sub_A872E0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int *a3)
       v14 = 7;
       v13 = 0;
       LOWORD(v12[0]) = 0;
-      sub_407500(v12, v8, &off_188ADD0, 0x15u);
+      sub_407500(v12, v8, &aNewUserTutoria, 0x15u);
       v16 = 0;
       v9 = sub_7E91D0();
       v16 = -1;
@@ -1345311,7 +1345336,7 @@ int __usercall sub_A875C0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v127 = v4;
   v134 = 0;
   if ( v4 != nullptr )
-    v5 = sub_11347C0(v4, a2, a3, &off_188AF4C, 0);
+    v5 = sub_11347C0(v4, a2, a3, &aDlgUnitCreateL, 0);
   else
     v5 = 0;
   v134 = -1;
@@ -1345325,7 +1345350,7 @@ int __usercall sub_A875C0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v127 = v8;
   v134 = 1;
   if ( v8 != nullptr )
-    v9 = sub_11347C0(v8, a2, a3, &off_188AF18, 0);
+    v9 = sub_11347C0(v8, a2, a3, &aDlgUnitCreateB_1, 0);
   else
     v9 = 0;
   v134 = -1;
@@ -1345339,7 +1345364,7 @@ int __usercall sub_A875C0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v127 = v12;
   v134 = 2;
   if ( v12 != nullptr )
-    v13 = sub_11347C0(v12, a2, a3, &off_188AED0, 0);
+    v13 = sub_11347C0(v12, a2, a3, &aDlgUnitCreateC_1, 0);
   else
     v13 = 0;
   v134 = -1;
@@ -1345353,7 +1345378,7 @@ int __usercall sub_A875C0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v127 = v16;
   v134 = 3;
   if ( v16 != nullptr )
-    v17 = sub_11347C0(v16, a2, a3, &off_188AE90, 0);
+    v17 = sub_11347C0(v16, a2, a3, &aDlgUnitCreateC_2, 0);
   else
     v17 = 0;
   v134 = -1;
@@ -1345365,7 +1345390,7 @@ int __usercall sub_A875C0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v127 = v19;
   v134 = 4;
   if ( v19 != nullptr )
-    v20 = sub_11347C0(v19, a2, a3, &off_188AE50, 0);
+    v20 = sub_11347C0(v19, a2, a3, &aDlgUnitCreateC_3, 0);
   else
     v20 = 0;
   v134 = -1;
@@ -1345377,7 +1345402,7 @@ int __usercall sub_A875C0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v127 = v22;
   v134 = 5;
   if ( v22 != nullptr )
-    v23 = sub_11347C0(v22, a2, a3, &off_188AE14, 0);
+    v23 = sub_11347C0(v22, a2, a3, &aDlgUnitCreateI, 0);
   else
     v23 = 0;
   v134 = -1;
@@ -1345474,7 +1345499,7 @@ int __usercall sub_A875C0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v36 = v124;
     v57 = v124;
     LOBYTE(v134) = 23;
-    v37 = sub_4076A0(v101, &off_188ADFC);
+    v37 = sub_4076A0(v101, &aBaseSlot);
     sub_408170(v37, v57);
     v57 = v36;
     v38 = sub_4076A0(v65, L"COVER_SLOT_");
@@ -1345821,7 +1345846,7 @@ void __stdcall sub_A88180(int a1, int a2, int a3, int a4)
   if ( *(v13 + 20) >= 8u )
     v13 = *v13;
   v14 = sub_4076A0(v28, v13);
-  sub_4076A0(v14, &off_188AFC0);
+  sub_4076A0(v14, &aSlot_1);
   LOBYTE(v45) = 11;
   if ( v41 >= 8 )
     operator delete(v40[0]);
@@ -1345847,7 +1345872,7 @@ void __stdcall sub_A88180(int a1, int a2, int a3, int a4)
   if ( v19[5] >= 8 )
     v19 = *v19;
   v20 = sub_4076A0(v18, v19);
-  sub_4076A0(v20, &off_188AFA4);
+  sub_4076A0(v20, &aSelect_1);
   LOBYTE(v45) = 11;
   if ( v41 >= 8 )
     operator delete(v40[0]);
@@ -1345860,7 +1345885,7 @@ void __stdcall sub_A88180(int a1, int a2, int a3, int a4)
   if ( v22[5] >= 8 )
     v22 = *v22;
   v23 = sub_4076A0(v21, v22);
-  sub_4076A0(v23, &off_188AF88);
+  sub_4076A0(v23, &aSelectWait);
   LOBYTE(v45) = 11;
   if ( v41 >= 8 )
     operator delete(v40[0]);
@@ -1346425,7 +1346450,7 @@ void __usercall CCWCStateUnitCreate::sub_A88BE0(int a1@<ecx>, __m64 a2@<mm0>, __
         v42 = 7;
         v41 = 0;
         LOWORD(v40[0]) = 0;
-        sub_407500(v40, v38, &off_188AFEC, 0x14u);
+        sub_407500(v40, v38, &aNewUserUnitCre, 0x14u);
         v52 = 0;
         v39 = sub_7E91D0();
         v52 = -1;
@@ -1347535,7 +1347560,7 @@ void __userpurge sub_A89FC0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
       if ( !v10 )
         v29 = *v29;
       v92 = v29;
-      v30 = sub_4076A0(v144, &off_188B088);
+      v30 = sub_4076A0(v144, &aDlgUnitCreateT_0);
       sub_4076A0(v30, v92);
       LOBYTE(v164) = 53;
       if ( v160 >= 8 )
@@ -1347601,7 +1347626,7 @@ void __userpurge sub_A89FC0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
       if ( !v10 )
         v38 = *v38;
       v92 = v38;
-      v39 = sub_4076A0(v144, &off_188B050);
+      v39 = sub_4076A0(v144, &aDlgUnitCreateT);
       sub_4076A0(v39, v92);
       LOBYTE(v164) = 63;
       if ( v160 >= 8 )
@@ -1349668,7 +1349693,7 @@ char __usercall CCWCStateUnitCreate::sub_A8D1B0@<al>(int *a1@<ecx>, __m64 a2@<mm
   if ( a1[3] == 0 )
   {
     v39[0] = &CNKBLLogTraceNum::`vftable';
-    v39[1] = &off_188B198;
+    v39[1] = &aCcwcstateunitc_2;
     v39[2] = 66;
     v39[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v39, 10989, L"m_pWorld NULL: WI_UNIT_CREATE");
@@ -1352124,7 +1352149,7 @@ LABEL_7:
     LOBYTE(v45) = 0;
     sub_405F90(v41);
     v42[0] = &CNKBLLogTraceNum::`vftable';
-    v42[1] = &off_188B298;
+    v42[1] = &aCcwcstateunitc_1;
     v43 = 975;
     v44 = 3;
     CNKBLLogTraceNum::sub_403B00(v42, 1000525, &Read);
@@ -1352174,7 +1352199,7 @@ char __userpurge sub_A8FBE0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int *a3)
       v14 = 7;
       v13 = 0;
       LOWORD(v12[0]) = 0;
-      sub_407500(v12, v8, &off_188ADD0, 0x15u);
+      sub_407500(v12, v8, &aNewUserTutoria, 0x15u);
       v16 = 0;
       v9 = sub_7E91D0();
       v16 = -1;
@@ -1353715,7 +1353740,7 @@ char __usercall sub_A91E10@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>
         if ( v42 >= 8 )
           operator delete(v41[0]);
         v44 = &CNKBLLogTraceNum::`vftable';
-        v45 = &off_188B328;
+        v45 = &aCcwcstateunitc_0;
         v46 = 1095;
         v47 = 3;
         CNKBLLogTraceNum::sub_403B00(&v44, 1000526, &Read);
@@ -1353839,7 +1353864,7 @@ void __thiscall sub_A92190(int *this)
   v4 = *(this + 67);
   v5 = v3;
   v20 = v3;
-  v6 = sub_112FC50(v4, &off_182114C, nullptr);
+  v6 = sub_112FC50(v4, &aScroll, nullptr);
   v7 = v6;
   if ( v5 == 0 || v6 == nullptr )
     return;
@@ -1354197,7 +1354222,7 @@ void __usercall sub_A92760(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v33 = v4;
   v34 = 0;
   if ( v4 != nullptr )
-    v5 = sub_11347C0(v4, a2, a3, &off_188AF4C, 0);
+    v5 = sub_11347C0(v4, a2, a3, &aDlgUnitCreateL, 0);
   else
     v5 = 0;
   v34 = -1;
@@ -1354211,7 +1354236,7 @@ void __usercall sub_A92760(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v33 = v8;
   v34 = 1;
   if ( v8 != nullptr )
-    v9 = sub_11347C0(v8, a2, a3, &off_188B4B4, 0);
+    v9 = sub_11347C0(v8, a2, a3, &aDlgUnitCreateB, 0);
   else
     v9 = 0;
   v34 = -1;
@@ -1354225,7 +1354250,7 @@ void __usercall sub_A92760(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v33 = v12;
   v34 = 2;
   if ( v12 != nullptr )
-    v13 = sub_11347C0(v12, a2, a3, &off_188B484, 0);
+    v13 = sub_11347C0(v12, a2, a3, &aDlgUnitCreateB_0, 0);
   else
     v13 = 0;
   v34 = -1;
@@ -1354239,7 +1354264,7 @@ void __usercall sub_A92760(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v33 = v16;
   v34 = 3;
   if ( v16 != nullptr )
-    v17 = sub_11347C0(v16, a2, a3, &off_188AE14, 0);
+    v17 = sub_11347C0(v16, a2, a3, &aDlgUnitCreateI, 0);
   else
     v17 = 0;
   v34 = -1;
@@ -1354251,7 +1354276,7 @@ void __usercall sub_A92760(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v33 = v19;
   v34 = 4;
   if ( v19 != nullptr )
-    v20 = sub_11347C0(v19, a2, a3, &off_188B450, 0);
+    v20 = sub_11347C0(v19, a2, a3, &aDlgUnitCreateD, 0);
   else
     v20 = 0;
   v34 = -1;
@@ -1354271,7 +1354296,7 @@ void __usercall sub_A92760(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v34 = 5;
     if ( v25 != nullptr )
     {
-      v26 = sub_11347C0(v25, a2, a3, &off_188B408, 0);
+      v26 = sub_11347C0(v25, a2, a3, &aDlgUnitCreateC, 0);
       goto LABEL_22;
     }
   }
@@ -1354282,7 +1354307,7 @@ void __usercall sub_A92760(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v34 = 6;
     if ( v27 != nullptr )
     {
-      v26 = sub_11347C0(v27, a2, a3, &off_188B3C0, 0);
+      v26 = sub_11347C0(v27, a2, a3, &aDlgUnitCreateC_0, 0);
       goto LABEL_22;
     }
   }
@@ -1355966,7 +1355991,7 @@ void __userpurge sub_A942B0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, _DWORD
               if ( !v25 )
                 v24 = *v24;
               v48 = *&v24;
-              v26 = sub_4076A0(v50, &off_188B088);
+              v26 = sub_4076A0(v50, &aDlgUnitCreateT_0);
               sub_4076A0(v26, LODWORD(v48));
               LOBYTE(v60) = 0;
               sub_405F90(v59);
@@ -1355994,7 +1356019,7 @@ void __userpurge sub_A942B0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, _DWORD
                 sub_40ED50(v30, LODWORD(v48));
               }
             }
-            v31 = sub_112FC50(*(a1 + 268), &off_182114C, nullptr);
+            v31 = sub_112FC50(*(a1 + 268), &aScroll, nullptr);
             if ( v31 != nullptr )
               sub_1145EC0(v31, 0.0);
             v32 = sub_40D5A0(v22, 3);
@@ -1356757,7 +1356782,7 @@ char __usercall CCWCStateUnitCreateNew::sub_A95160@<al>(int *a1@<ecx>, __m64 a2@
   if ( a1[3] == 0 )
   {
     v45[0] = &CNKBLLogTraceNum::`vftable';
-    v45[1] = &off_188B6C8;
+    v45[1] = &aCcwcstateunitc;
     v45[2] = 136;
     v45[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v45, 10989, L"m_pWorld NULL: WI_UNIT_CREATE");
@@ -1357630,7 +1357655,7 @@ void __usercall CCWCStateUnitCreateNew::sub_A96480(int a1@<ecx>, __m64 a2@<mm0>,
     if ( v28 != 0 && ((*(v28 + 316) - *(v28 + 312)) & 0xFFFFFFFC) == 0 )
     {
       *&v37 = COERCE_FLOAT(v35);
-      sub_408A00(v35, &off_188AFEC);
+      sub_408A00(v35, &aNewUserUnitCre);
       v38 = 0;
       v29 = sub_7E91D0();
       v38 = -1;
@@ -1358289,7 +1358314,7 @@ char __thiscall sub_A97130(_DWORD *this)
   if ( *(this + 12) == 0 )
   {
     v4[0] = &CNKBLLogTraceNum::`vftable';
-    v4[1] = &off_188B730;
+    v4[1] = &aCcwcstateunits_12;
     v4[2] = 3108;
     v4[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v4, 90032, L"m_pDLG_UNIT_SELECT_TEAM_BUFF_LIST is NULL");
@@ -1358864,13 +1358889,13 @@ LABEL_16:
       }
     }
   }
-  v10 = sub_112FC50(*(a1 + 56), &off_188B854, nullptr);
+  v10 = sub_112FC50(*(a1 + 56), &aBtnAgit, nullptr);
   if ( v10 != 0 )
   {
     (*(*v10 + 52))(v10, *(a1 + 328));
     sub_1122730(v10, *(a1 + 328));
   }
-  v11 = sub_112FC50(*(a1 + 56), &off_188B83C, nullptr);
+  v11 = sub_112FC50(*(a1 + 56), &aBtnMyroom, nullptr);
   v12 = v11;
   if ( v11 != nullptr )
   {
@@ -1359133,7 +1359158,7 @@ char __usercall sub_A97DD0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v28 = -1;
       sub_405F90(v26);
       v27[0] = &CNKBLLogTraceNum::`vftable';
-      v27[1] = &off_188B898;
+      v27[1] = &aCcwcstateunits_11;
       v27[2] = 3680;
       v27[3] = 3;
       CNKBLLogTraceNum::sub_403B00(v27, 1000528, &Read);
@@ -1359220,7 +1359245,7 @@ char __usercall sub_A97F90@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v28 = -1;
       sub_405F90(v26);
       v27[0] = &CNKBLLogTraceNum::`vftable';
-      v27[1] = &off_188B938;
+      v27[1] = &aCcwcstateunits_10;
       v27[2] = 3726;
       v27[3] = 3;
       CNKBLLogTraceNum::sub_403B00(v27, 1000528, &Read);
@@ -1359319,7 +1359344,7 @@ char __usercall CCWCStateUnitSelect::sub_A98200@<al>(__m64 a1@<mm0>, __m64 a2@<m
     if ( result == 1 )
     {
       v13[0] = &CNKBLLogTraceNum::`vftable';
-      v13[1] = &off_188B9D8;
+      v13[1] = &aCcwcstateunits_9;
       v13[2] = 3854;
       v13[3] = 3;
       CNKBLLogTraceNum::sub_403B00(v13, 1000529, &Read);
@@ -1359679,12 +1359704,12 @@ char __userpurge sub_A988C0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, char a3, int a4
     if ( result == 1 )
     {
       *ArgList = &CNKBLLogTraceNum::`vftable';
-      v16 = &off_188BAA8;
+      v16 = &aCcwcstateunits_8;
       v17 = 4117;
       v18 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1120037, &Read);
       v8 = sub_13A7290();
-      v10 = sub_13A7D30(v9, v8, v21, &off_1821BFC);
+      v10 = sub_13A7D30(v9, v8, v21, &aStDialogCommon);
       v23 = 0;
       if ( *(v10 + 5) >= 8u )
         v10 = *v10;
@@ -1359875,7 +1359900,7 @@ char __userpurge sub_A98B90@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
   v20 = sub_7FD110();
   sub_7FA110(v20, 0);
   v25[0] = &CNKBLLogTraceNum::`vftable';
-  v25[1] = &off_188BB30;
+  v25[1] = &aCcwcstateunits_7;
   v25[2] = 3661;
   v25[3] = 3;
   CNKBLLogTraceNum::sub_403B00(v25, 1001258, &Read);
@@ -1360007,12 +1360032,12 @@ LABEL_16:
                 if ( (*(*v22 + 808))(v22, 1, v32, v33) == 1 )
                 {
                   *ArgList = &CNKBLLogTraceNum::`vftable';
-                  v39 = &off_188BB98;
+                  v39 = &aCcwcstateunits_6;
                   v40 = 4019;
                   v41 = 3;
                   CNKBLLogTraceNum::sub_403B00(ArgList, 1040066, &Read);
                   v23 = sub_13A7290();
-                  v25 = sub_13A7D30(v24, v23, v37, &off_1821BFC);
+                  v25 = sub_13A7D30(v24, v23, v37, &aStDialogCommon);
                   v12 = *(v25 + 5) < 8u;
                   LOBYTE(v42) = 6;
                   if ( !v12 )
@@ -1360241,7 +1360266,7 @@ void __thiscall sub_A992B0(int *this)
         v12 = sub_4076A0(v21, v10);
         v13 = sub_4076A0(v12, &OutputString);
         v14 = sub_408170(v13, v2);
-        v15 = sub_4076A0(v14, asc_18236D4);
+        v15 = sub_4076A0(v14, L"/");
         sub_408170(v15, v3);
         LOBYTE(v27) = 0;
         if ( v26 >= 8 )
@@ -1360562,7 +1360587,7 @@ LABEL_31:
           }
           while ( i != v19[98] );
         }
-        v20 = sub_112FC50(v16[15], &off_182114C, nullptr);
+        v20 = sub_112FC50(v16[15], &aScroll, nullptr);
         v21 = v20;
         if ( v20 != 0 )
         {
@@ -1360954,7 +1360979,7 @@ void __thiscall sub_A9A380(int *this)
           v12 = *(this + 84);
           v21 = 0;
           v13 = sub_408170(v17, v12 + 1);
-          v14 = sub_4076A0(v13, asc_18236D4);
+          v14 = sub_4076A0(v13, L"/");
           sub_408170(v14, v7);
           v15 = sub_40A5E0(v16, v19);
           LOBYTE(v21) = 1;
@@ -1361192,7 +1361217,7 @@ int __userpurge sub_A9A720@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
         if ( a4 < 100020 || a5 > 100024 )
         {
           v91[0] = &CNKBLLogTraceNum::`vftable';
-          v91[1] = &off_188BDA8;
+          v91[1] = &aCcwcstateunits_1;
           v91[2] = 2525;
           v91[3] = 1;
           v8 = sub_1257C00();
@@ -1361282,7 +1361307,7 @@ int __userpurge sub_A9A720@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
       v13 = v96;
       v50 = v96;
       LOBYTE(v107) = 17;
-      v14 = sub_4076A0(v74, &off_188BD04);
+      v14 = sub_4076A0(v74, &aBtnTeam);
       sub_408170(v14, v50);
       v50 = v13;
       v15 = sub_4076A0(v56, L"TEAM_");
@@ -1361559,7 +1361584,7 @@ char __usercall sub_A9B0A0@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>
     else
     {
       v12[0] = &CNKBLLogTraceNum::`vftable';
-      v12[1] = &off_188BDF8;
+      v12[1] = &aCcwcstateunits_2;
       v12[2] = 2641;
       v12[3] = 1;
       LOBYTE(v5) = CNKBLLogTraceNum::sub_403B00(v12, 90028, L"m_pDLG_UNIT_SELECT_TEAM_WORK is NULL");
@@ -1362358,7 +1362383,7 @@ void __stdcall sub_A9C0C0(int a1, int a2, int a3, int a4, int a5)
   if ( *(v14 + 20) >= 8u )
     v14 = *v14;
   v15 = sub_4076A0(v30, v14);
-  v16 = sub_4076A0(v15, &off_188AFC0);
+  v16 = sub_4076A0(v15, &aSlot_1);
   sub_408170(v16, a1);
   LOBYTE(v47) = 11;
   if ( v43 >= 8 )
@@ -1362385,7 +1362410,7 @@ void __stdcall sub_A9C0C0(int a1, int a2, int a3, int a4, int a5)
   if ( v21[5] >= 8 )
     v21 = *v21;
   v22 = sub_4076A0(v20, v21);
-  sub_4076A0(v22, &off_188AFA4);
+  sub_4076A0(v22, &aSelect_1);
   LOBYTE(v47) = 11;
   if ( v43 >= 8 )
     operator delete(v42[0]);
@@ -1362398,7 +1362423,7 @@ void __stdcall sub_A9C0C0(int a1, int a2, int a3, int a4, int a5)
   if ( v24[5] >= 8 )
     v24 = *v24;
   v25 = sub_4076A0(v23, v24);
-  sub_4076A0(v25, &off_188AF88);
+  sub_4076A0(v25, &aSelectWait);
   LOBYTE(v47) = 11;
   if ( v43 >= 8 )
     operator delete(v42[0]);
@@ -1362523,12 +1362548,12 @@ char __usercall CCWCStateUnitSelect::sub_A9C590@<al>(__m64 a1@<mm0>, __m64 a2@<m
   LOBYTE(v40) = 0;
   v12 = sub_9A8E90(v11, v22[0], v22[1], v22[2], v22[3], v23, v24, v25, v26);
   v36 = &CNKBLLogTraceNum::`vftable';
-  v37 = &off_188BF00;
+  v37 = &aCcwcstateunits;
   if ( v12 == 1 )
   {
     v38 = 3896;
     v39 = 3;
-    CNKBLLogTraceNum::sub_403B00(&v36, 1000530, &word_188758C);
+    CNKBLLogTraceNum::sub_403B00(&v36, 1000530, &asc_188758C);
     v13 = sub_9A7C90();
     v14 = sub_9A77B0(v13);
     qmemcpy(v27, (sub_9A7C90() + 56), sizeof(v27));
@@ -1362558,7 +1362583,7 @@ char __usercall CCWCStateUnitSelect::sub_A9C590@<al>(__m64 a1@<mm0>, __m64 a2@<m
   {
     v38 = 3907;
     v39 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v36, 10994, &word_1887570);
+    CNKBLLogTraceNum::sub_403B00(&v36, 10994, &asc_1887570);
     v26 = 0;
     v25 = 0;
     v24 = 1;
@@ -1363425,7 +1363450,7 @@ char __usercall sub_A9D000@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     LOBYTE(v247) = 44;
     v40 = sub_4076A0(v173, L"COVER_SLOT_");
     sub_408170(v40, v127);
-    v41 = sub_4076A0(v157, &off_188ADFC);
+    v41 = sub_4076A0(v157, &aBaseSlot);
     sub_408170(v41, v39);
     v42 = sub_4076A0(v165, L"COVER_LOCK_");
     sub_408170(v42, v39);
@@ -1363627,7 +1363652,7 @@ LABEL_193:
       LOBYTE(v247) = 55;
       v64 = sub_4076A0(v143, L"COVER_SLOT_");
       sub_408170(v64, v128);
-      v65 = sub_4076A0(v146, &off_188ADFC);
+      v65 = sub_4076A0(v146, &aBaseSlot);
       sub_408170(v65, v63);
       v66 = sub_4076A0(v134, L"COVER_LOCK_");
       sub_408170(v66, v63);
@@ -1363701,14 +1363726,14 @@ LABEL_193:
       if ( v218 == nullptr )
       {
         v223 = &CNKBLLogTraceNum::`vftable';
-        v224 = &off_188C010;
+        v224 = &aCcwcstateunits_0;
         v225 = 1847;
         v226 = 1;
         v76 = sub_40A5E0(v142, v245);
         LOBYTE(v247) = 62;
         if ( v76[5] >= 8 )
           v76 = *v76;
-        (*v223)(&v223, 10991, &off_188BFE0, v76);
+        (*v223)(&v223, 10991, &aPunitbuttonIsN, v76);
         if ( v246 >= 8 )
           operator delete(v245[0]);
         goto LABEL_192;
@@ -1363716,14 +1363741,14 @@ LABEL_193:
       if ( v70 == nullptr )
       {
         v241 = &CNKBLLogTraceNum::`vftable';
-        v242 = &off_188C010;
+        v242 = &aCcwcstateunits_0;
         v243 = 1852;
         v244 = 1;
         v77 = sub_40A5E0(v145, v245);
         LOBYTE(v247) = 63;
         if ( v77[5] >= 8 )
           v77 = *v77;
-        (*v241)(&v241, 10992, &off_188BFBC, v77);
+        (*v241)(&v241, 10992, &aPunitdescIsNul, v77);
         if ( v246 >= 8 )
           operator delete(v245[0]);
         goto LABEL_192;
@@ -1363915,7 +1363940,7 @@ LABEL_150:
       if ( v97 == 0 || v216 == 0 )
       {
         v236 = &CNKBLLogTraceNum::`vftable';
-        v237 = &off_188C010;
+        v237 = &aCcwcstateunits_0;
         v238 = 1934;
         v239 = 1;
         v112 = sub_40A5E0(v145, v245);
@@ -1364349,7 +1364374,7 @@ void __userpurge sub_A9EB20(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
     while ( 1 )
     {
       v17 = *ArgList;
-      sub_421630(&Src, aBa, *ArgList);
+      sub_421630(&Src, L"BASE_SLOT_%d", *ArgList);
       sub_421630(&v128, L"COVER_SLOT_%d", v17);
       v18 = sub_112FC50(*(a1 + 28), Src, nullptr);
       v69 = v128;
@@ -1364963,7 +1364988,7 @@ char __userpurge CPen::sub_A9FBC0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<m
       v77 = -1;
       sub_405F90(v72);
       v74[0] = &CNKBLLogTraceNum::`vftable';
-      v74[1] = &off_188C0E8;
+      v74[1] = &aCcwcstateunits_3;
       v75 = 3607;
       v76 = 3;
       CNKBLLogTraceNum::sub_403B00(v74, 1000527, &Read);
@@ -1365239,19 +1365264,19 @@ char __userpurge sub_AA0480@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
     else
     {
       v6 = &CNKBLLogTraceNum::`vftable';
-      v7 = &off_188C270;
+      v7 = &aCcwcstateunits_4;
       v8 = 4437;
       v9 = 1;
-      return CNKBLLogTraceNum::sub_403B00(&v6, 10994, aMo_9);
+      return CNKBLLogTraceNum::sub_403B00(&v6, 10994, L"MoveToMyRoom m_pSelectUnitViewer->GetUnitData() is NULL");
     }
   }
   else
   {
     v6 = &CNKBLLogTraceNum::`vftable';
-    v7 = &off_188C270;
+    v7 = &aCcwcstateunits_4;
     v8 = 4431;
     v9 = 1;
-    return CNKBLLogTraceNum::sub_403B00(&v6, 10994, aMo_10);
+    return CNKBLLogTraceNum::sub_403B00(&v6, 10994, L"MoveToMyRoom m_pSelectUnitViewer is NULL");
   }
 }
 // 181D02C: using guessed type void *CNKBLLogTraceNum::`vftable';
@@ -1366916,7 +1366941,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   if ( a1[3] == 0 )
   {
     v45[0] = &CNKBLLogTraceNum::`vftable';
-    v45[1] = &off_188C738;
+    v45[1] = &aCcwcstateunits_5;
     v45[2] = 153;
     v45[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v45, 10990, L"m_pWorld NULL: WI_UNIT_SELECT_TEAM_OFFICE");
@@ -1366927,7 +1366952,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   v48 = v20;
   v50 = 1;
   if ( v20 != nullptr )
-    v21 = sub_11347C0(v20, v18, v19, &off_188C700, 1);
+    v21 = sub_11347C0(v20, v18, v19, &aDlgUnitSelectT_1, 1);
   else
     v21 = 0;
   v50 = -1;
@@ -1366936,7 +1366961,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   v48 = v22;
   v50 = 2;
   if ( v22 != nullptr )
-    v23 = sub_11347C0(v22, v18, v19, &off_188C6B8, 1);
+    v23 = sub_11347C0(v22, v18, v19, &aDlgUnitSelectC, 1);
   else
     v23 = 0;
   v50 = -1;
@@ -1366945,7 +1366970,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   v48 = v24;
   v50 = 3;
   if ( v24 != nullptr )
-    v25 = sub_11347C0(v24, v18, v19, &off_188C684, 1);
+    v25 = sub_11347C0(v24, v18, v19, &aDlgUnitDeleteB, 1);
   else
     v25 = 0;
   v50 = -1;
@@ -1366954,7 +1366979,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   v48 = v26;
   v50 = 4;
   if ( v26 != nullptr )
-    v27 = sub_11347C0(v26, v18, v19, &off_188C648, 1);
+    v27 = sub_11347C0(v26, v18, v19, &aDlgUnitSelectT_0, 1);
   else
     v27 = 0;
   v50 = -1;
@@ -1366963,7 +1366988,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   v48 = v28;
   v50 = 5;
   if ( v28 != nullptr )
-    v29 = sub_11347C0(v28, v18, v19, &off_188C648, 1);
+    v29 = sub_11347C0(v28, v18, v19, &aDlgUnitSelectT_0, 1);
   else
     v29 = 0;
   v50 = -1;
@@ -1366972,7 +1366997,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   v48 = v30;
   v50 = 6;
   if ( v30 != nullptr )
-    v31 = sub_11347C0(v30, v18, v19, &off_188C648, 1);
+    v31 = sub_11347C0(v30, v18, v19, &aDlgUnitSelectT_0, 1);
   else
     v31 = 0;
   v50 = -1;
@@ -1366981,7 +1367006,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   v48 = v32;
   v50 = 7;
   if ( v32 != nullptr )
-    v33 = sub_11347C0(v32, v18, v19, &off_188C600, 1);
+    v33 = sub_11347C0(v32, v18, v19, &aDlgUnitSelectT, 1);
   else
     v33 = 0;
   v50 = -1;
@@ -1366990,7 +1367015,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   v48 = v34;
   v50 = 8;
   if ( v34 != nullptr )
-    v35 = sub_11347C0(v34, v18, v19, &off_188C5C8, 1);
+    v35 = sub_11347C0(v34, v18, v19, &aDlgUnitNameCha, 1);
   else
     v35 = 0;
   v50 = -1;
@@ -1366999,7 +1367024,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   v48 = v36;
   v50 = 9;
   if ( v36 != nullptr )
-    v37 = sub_11347C0(v36, v18, v19, &off_188C594, 1);
+    v37 = sub_11347C0(v36, v18, v19, &aDlgUnitSelectE_0, 1);
   else
     v37 = 0;
   v50 = -1;
@@ -1367008,7 +1367033,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   v48 = v38;
   v50 = 10;
   if ( v38 != nullptr )
-    v39 = sub_11347C0(v38, v18, v19, &off_188C550, 1);
+    v39 = sub_11347C0(v38, v18, v19, &aDlgUnitSelectW, 1);
   else
     v39 = 0;
   v50 = -1;
@@ -1367017,7 +1367042,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   v48 = v40;
   v50 = 11;
   if ( v40 != nullptr )
-    v41 = sub_11347C0(v40, v18, v19, &off_188C508, 1);
+    v41 = sub_11347C0(v40, v18, v19, &aDlgChangeUnitL, 1);
   else
     v41 = 0;
   v50 = -1;
@@ -1367026,7 +1367051,7 @@ char __usercall CCWCStateUnitSelect::sub_AA2600@<al>(int *a1@<ecx>, __m64 a2@<mm
   v48 = v42;
   v50 = 12;
   if ( v42 != nullptr )
-    v43 = sub_11347C0(v42, v18, v19, &off_188C4D0, 1);
+    v43 = sub_11347C0(v42, v18, v19, &aDlgUnitSelectE, 1);
   else
     v43 = 0;
   a1[17] = v43;
@@ -1368089,7 +1368114,7 @@ LABEL_161:
         else
         {
           v152 = sub_13A7290();
-          v153 = sub_13A7D30(v274, v152, v274, &off_188C970);
+          v153 = sub_13A7D30(v274, v152, v274, &aSumTutorialRes);
           v19 = *(v153 + 20) < 8u;
           v292 = 24;
           if ( !v19 )
@@ -1368129,7 +1368154,7 @@ LABEL_161:
               else
               {
                 v164 = sub_13A7290();
-                v166 = sub_13A7D30(v165, v164, v270, &off_188C970);
+                v166 = sub_13A7D30(v165, v164, v270, &aSumTutorialRes);
                 v19 = *(v166 + 20) < 8u;
                 v292 = 26;
                 if ( !v19 )
@@ -1368342,7 +1368367,7 @@ LABEL_61:
     case 0xBEu:
       if ( a7 != 0 && a7 == sub_112FC50(*(a1 + 60), &off_1823BB4, nullptr) )
       {
-        v179 = sub_112FC50(*(a1 + 60), &off_182114C, nullptr);
+        v179 = sub_112FC50(*(a1 + 60), &aScroll, nullptr);
         if ( v179 != nullptr )
         {
           v258 = v179[213] - 1.0;
@@ -1368354,7 +1368379,7 @@ LABEL_61:
     case 0xBFu:
       if ( a7 != 0 && a7 == sub_112FC50(*(a1 + 60), &off_182B860, nullptr) )
       {
-        v180 = sub_112FC50(*(a1 + 60), &off_182114C, nullptr);
+        v180 = sub_112FC50(*(a1 + 60), &aScroll, nullptr);
         if ( v180 != nullptr )
         {
           v258 = v180[213] + 1.0;
@@ -1368888,7 +1368913,7 @@ int __usercall CCWCStateUnitSelect::sub_AA4940@<eax>(int a1@<ecx>, __m64 a2@<mm0
     v52 = 7;
     v51 = 0;
     LOWORD(v47) = 0;
-    sub_407500(&v47, 0, &off_188CB60, 0xBu);
+    sub_407500(&v47, 0, &aUnitSelect_0, 0xBu);
     v56 = 1;
     v45 = sub_7E91D0();
     v56 = -1;
@@ -1370465,7 +1370490,7 @@ char __stdcall CCWCGameTown::sub_AA60E0(int a1, int a2)
   if ( result == 1 )
   {
     v6[0] = &CNKBLLogTraceNum::`vftable';
-    v6[1] = &off_188CBB0;
+    v6[1] = &aCcwcgametownSe;
     v6[2] = 1172;
     v6[3] = 3;
     return CNKBLLogTraceNum::sub_403B00(v6, 1030016, aSe_47);
@@ -1371427,7 +1371452,7 @@ char __thiscall CCWCGameTown::sub_AA6F10(int **this, __int64 a2)
     if ( v2 == 1 )
     {
       v7[0] = &CNKBLLogTraceNum::`vftable';
-      v7[1] = &off_188CC10;
+      v7[1] = &aCcwcgametownSe_0;
       v7[2] = 1133;
       v7[3] = 3;
       LOBYTE(v2) = CNKBLLogTraceNum::sub_403B00(v7, 1030016, aSe_48);
@@ -1371454,7 +1371479,7 @@ char sub_AA6FB0()
   if ( (*(*v1 + 976))(v1, 1, v3, &v5) == 1 )
   {
     v4[0] = &CNKBLLogTraceNum::`vftable';
-    v4[1] = &off_188CC70;
+    v4[1] = &aCcwcgametownSe_1;
     v4[2] = 1274;
     v4[3] = 3;
     CNKBLLogTraceNum::sub_403B00(v4, 1000054, &Read);
@@ -1371496,7 +1371521,7 @@ char __userpurge sub_AA7030@<al>(int a1@<edi>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
   sub_1137F20(v4, a2, a3);
   v22 = *(a4 + 86);
   v24 = &CNKBLLogTraceNum::`vftable';
-  v25 = &off_188CCD8;
+  v25 = &aCcwcgametownRe;
   v26 = 1823;
   v27 = 4;
   CNKBLLogTraceNum::sub_403B00(&v24, 50088, L"User State %d ", v22);
@@ -1371544,7 +1371569,7 @@ char __userpurge sub_AA7030@<al>(int a1@<edi>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
   else
   {
     v24 = &CNKBLLogTraceNum::`vftable';
-    v25 = &off_188CCD8;
+    v25 = &aCcwcgametownRe;
     v26 = 1859;
     v27 = 1;
     CNKBLLogTraceNum::sub_403B00(&v24, 10530, &word_187ADCC);
@@ -1374566,7 +1374591,7 @@ LABEL_31:
         v41 = sub_7E91D0();
         sub_7ED420(v41, 2189, 1);
         *ArgList = &CNKBLLogTraceNum::`vftable';
-        v67 = &off_188CDA8;
+        v67 = &aCcwcgametownSe_2;
         v68 = 1736;
         v69 = 3;
         CNKBLLogTraceNum::sub_403B00(ArgList, 1000055, &Read);
@@ -1375948,7 +1375973,7 @@ char __thiscall sub_AAB1D0(int this, int a2, int a3)
   if ( v6 == nullptr )
   {
     v7 = sub_13A7290();
-    v9 = sub_13A7D30(v8, v7, v32, &off_188CDFC);
+    v9 = sub_13A7D30(v8, v7, v32, &aPrcNotFindUser);
     v33 = 0;
 LABEL_3:
     if ( *(v9 + 20) >= 8u )
@@ -1375971,7 +1375996,7 @@ LABEL_3:
   if ( v30 == nullptr )
   {
     v12 = sub_13A7290();
-    v9 = sub_13A7D30(v13, v12, v32, &off_188CDFC);
+    v9 = sub_13A7D30(v13, v12, v32, &aPrcNotFindUser);
     v33 = 1;
     goto LABEL_3;
   }
@@ -1375979,7 +1376004,7 @@ LABEL_3:
   if ( sub_6C4B00(v6, SLOBYTE(v31)) == 0 )
   {
     v14 = sub_13A7290();
-    v9 = sub_13A7D30(v15, v14, v32, &off_188CDFC);
+    v9 = sub_13A7D30(v15, v14, v32, &aPrcNotFindUser);
     v33 = 2;
     goto LABEL_3;
   }
@@ -1378117,17 +1378142,17 @@ int *__userpurge CCWCGameTown::sub_AAD570@<eax>(
   if ( a62 != 0 )
   {
     v102 = &a63;
-    v82 = sub_4076A0(v108, &off_1836FB0);
+    v82 = sub_4076A0(v108, &aTownuserCreate);
     v101 = sub_407960(v82, &a13);
     v83 = sub_4076A0(v101, L", circleName ");
   }
   else
   {
     v102 = &a13;
-    v83 = sub_4076A0(v108, &off_1836FB0);
+    v83 = sub_4076A0(v108, &aTownuserCreate);
   }
   v84 = sub_407960(v83, v102);
-  v85 = sub_4076A0(v84, asc_1821D04);
+  v85 = sub_4076A0(v84, L"(");
   v86 = sub_408360(v85, v105, v106);
   sub_4076A0(v86, asc_18203F8);
   sub_40A5E0(v107, Src);
@@ -1378659,14 +1378684,14 @@ int *__userpurge sub_AADE10@<eax>(
   if ( a62 != 0 )
   {
     v91 = &a63;
-    v70 = sub_4076A0(v95, &off_1836FB0);
+    v70 = sub_4076A0(v95, &aTownuserCreate);
     v90 = sub_407960(v70, &a13);
     v71 = sub_4076A0(v90, L", circleName ");
   }
   else
   {
     v91 = &a13;
-    v71 = sub_4076A0(v95, &off_1836FB0);
+    v71 = sub_4076A0(v95, &aTownuserCreate);
   }
   v72 = sub_407960(v71, v91);
   v73 = sub_4076A0(v72, &asc_1821D04);
@@ -1378907,7 +1378932,7 @@ int __userpurge CCWCGameTown::sub_AAE340@<eax>(
     if ( (*(*v69 + 20))(v69, ArgList, a9, 1) == 0 )
     {
       *v95 = &CNKBLLogTraceNum::`vftable';
-      v96 = &off_188CE74;
+      v96 = &aCcwcgametownCr;
       v97 = 1375;
       v98 = 1;
       CNKBLLogTraceNum::sub_403B00(
@@ -1378971,7 +1378996,7 @@ LABEL_11:
         else
         {
           v99[0] = &CNKBLLogTraceNum::`vftable';
-          v99[1] = &off_188CE74;
+          v99[1] = &aCcwcgametownCr;
           v100 = 1418;
           v101 = 1;
           v91 = sub_1257C00();
@@ -1379179,7 +1379204,7 @@ int *__userpurge sub_AAE680@<eax>(
       {
         v49 = *(v30 - 1);
         LODWORD(v77) = &CNKBLLogTraceNum::`vftable';
-        HIDWORD(v77) = &off_188CF30;
+        HIDWORD(v77) = &aCcwcgametownCr_0;
         v78 = 1979;
         v79 = 1;
         CNKBLLogTraceNum::sub_403B00(&v77, 120021, L"CreateGameUnitStatue ItemTemplet is NULL : ItemID[%d]", v49);
@@ -1379195,7 +1379220,7 @@ int *__userpurge sub_AAE680@<eax>(
     if ( (*(*v38 + 20))(v38, *ArgList, v71, 4) == 0 )
     {
       LODWORD(v77) = &CNKBLLogTraceNum::`vftable';
-      HIDWORD(v77) = &off_188CF30;
+      HIDWORD(v77) = &aCcwcgametownCr_0;
       v78 = 2007;
       v79 = 1;
       CNKBLLogTraceNum::sub_403B00(
@@ -1379302,7 +1379327,7 @@ int *__userpurge sub_AAE680@<eax>(
     else
     {
       v64[0] = &CNKBLLogTraceNum::`vftable';
-      v64[1] = &off_188CF30;
+      v64[1] = &aCcwcgametownCr_0;
       v65[0] = 2028;
       v65[1] = 1;
       v42 = sub_1257C00();
@@ -1380210,7 +1380235,7 @@ LABEL_86:
   {
     v11 = *(v6 + 4);
     v150 = &CNKBLLogTraceNum::`vftable';
-    v151 = &off_188D02C;
+    v151 = &aCcwcgametownGa;
     v152[0] = 105;
     v152[1] = 1;
     v12 = *(v11 + 328);
@@ -1380219,7 +1380244,7 @@ LABEL_86:
     v157 = 0;
     if ( v14[5] >= 8u )
       v14 = *v14;
-    (*v150)(&v150, 10528, &off_188D004, v14);
+    (*v150)(&v150, 10528, &aPtowndataSNull, v14);
     if ( v156 >= 8 )
       operator delete(v154);
     return 0;
@@ -1380281,10 +1380306,10 @@ char __userpurge sub_AAFAF0@<al>(unsigned int *a1@<ecx>, __m64 a2@<mm0>, __m64 a
             if ( v6 == 1 )
             {
               v16[0] = &CNKBLLogTraceNum::`vftable';
-              v16[1] = &off_188D060;
+              v16[1] = &aCcwcgametownSe_3;
               v16[2] = 2125;
               v16[3] = 3;
-              CNKBLLogTraceNum::sub_403B00(v16, 1110051, aSe_55);
+              CNKBLLogTraceNum::sub_403B00(v16, 1110051, L"Sender_NPSD_UNIT_VIEW_STATUE_REQ");
               v12 = sub_11361F0();
               sub_113B640(v12, a2, a3, L"..", 0, nullptr);
               v13 = sub_7E91D0();
@@ -1389031,7 +1389056,7 @@ LABEL_19:
     v22[2] = 2031;
     v22[3] = 1;
     v20 = sub_1257C00();
-    v21 = sub_1259110(v20, v23, &off_1824084, a4);
+    v21 = sub_1259110(v20, v23, &aPnetReturnCode, a4);
     v23[10] = nullptr;
     if ( v21[5] >= 8u )
       v21 = *v21;
@@ -1389191,7 +1389216,7 @@ void __userpurge sub_ABAF70(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
     v16[2] = 2152;
     v16[3] = 1;
     v14 = sub_1257C00();
-    v15 = sub_1259110(v14, v17, &off_1824084, a4);
+    v15 = sub_1259110(v14, v17, &aPnetReturnCode, a4);
     v17[10] = nullptr;
     if ( v15[5] >= 8u )
       v15 = *v15;
@@ -1389466,7 +1389491,7 @@ char __userpurge sub_ABB390@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int *a3)
       v17[1] = &off_188E3B8;
       v17[2] = 171;
       v17[3] = 1;
-      CNKBLLogTraceNum::sub_403B00(v17, 11035, aUn_1);
+      CNKBLLogTraceNum::sub_403B00(v17, 11035, L"UnitData is NULL");
       return 1;
     }
     *(*(v12 + 4) + 332) = 1;
@@ -1389523,7 +1389548,7 @@ char __userpurge sub_ABB4E0@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3)
       v12[1] = &off_188E420;
       v12[2] = 215;
       v12[3] = 1;
-      CNKBLLogTraceNum::sub_403B00(v12, 11037, aUn_1);
+      CNKBLLogTraceNum::sub_403B00(v12, 11037, L"UnitData is NULL");
       return 1;
     }
     *(*(v9 + 4) + 332) = 2;
@@ -1389738,7 +1389763,7 @@ void __usercall sub_ABB730(__m64 a1@<mm0>, __m64 a2@<mm1>)
       v26 = &off_188E560;
       v27 = 136;
       v28 = 1;
-      CNKBLLogTraceNum::sub_403B00(ArgList, 11034, aUn_1);
+      CNKBLLogTraceNum::sub_403B00(ArgList, 11034, L"UnitData is NULL");
     }
   }
 }
@@ -1389799,7 +1389824,7 @@ void __usercall sub_ABB950(__m64 a1@<mm0>, __m64 a2@<mm1>)
     v12 = &off_188E600;
     v13 = 193;
     v14 = 1;
-    CNKBLLogTraceNum::sub_403B00(ArgList, 11036, aUn_1);
+    CNKBLLogTraceNum::sub_403B00(ArgList, 11036, L"UnitData is NULL");
   }
 }
 // ABBA45: variable 'v6' is possibly undefined
@@ -1390699,15 +1390724,15 @@ void __thiscall sub_ABC600(int this)
   {
     if ( *(this + 172) == 1 )
     {
-      sub_11257F0(v15, &off_183A7F0, 0);
-      sub_111F500(v16, &off_183A7D0);
-      sub_111F550(v16, &off_183A7F0);
+      sub_11257F0(v15, &aBtnZoomin, 0);
+      sub_111F500(v16, &aBtnZoominOver);
+      sub_111F550(v16, &aBtnZoomin);
     }
     else
     {
-      sub_11257F0(v15, &off_183A7B8, 0);
-      sub_111F500(v16, &off_183A794);
-      sub_111F550(v16, &off_183A7B8);
+      sub_11257F0(v15, &aBtnZoomout, 0);
+      sub_111F500(v16, &aBtnZoomoutOver);
+      sub_111F550(v16, &aBtnZoomout);
     }
   }
 }
@@ -1391238,7 +1391263,7 @@ LABEL_17:
   }
 LABEL_18:
   v9 = sub_112FC50(*(this + 112), &off_1830640, nullptr);
-  v10 = sub_112FC50(*(this + 112), &off_1830610, nullptr);
+  v10 = sub_112FC50(*(this + 112), &aBtnRotateRight, nullptr);
   if ( v9 != 0 && *(v9 + 334) == 1 )
   {
     v11 = *(this + 132);
@@ -1391619,7 +1391644,7 @@ void __usercall sub_ABD5D0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           else
           {
             v15 = sub_13A7290();
-            v17 = sub_13A7D30(v16, v15, v35, &off_1821BD0);
+            v17 = sub_13A7D30(v16, v15, v35, &aStClientString_153);
             v12 = *(v17 + 5) < 8u;
             v36 = 1;
             if ( !v12 )
@@ -1393201,7 +1393226,7 @@ void __fastcall sub_ABF260(int a1, int a2)
       sub_407500(Src, a2, &off_1834F3C, 6u);
       if ( v4 != 100021 )
         break;
-      sub_408A70(Src, &off_183A964);
+      sub_408A70(Src, &aAstandTown);
       goto LABEL_33;
     case 1:
       sub_407500(Src, a2, &off_183AB00, 4u);
@@ -1394947,7 +1394972,7 @@ void __usercall sub_AC12C0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v22 = sub_408170(v44, v21);
   v23 = sub_4076A0(v22, L" / ");
   sub_408170(v23, v14);
-  v24 = sub_112FC50(*(a1 + 120), &off_1821E04, nullptr);
+  v24 = sub_112FC50(*(a1 + 120), &aTextPage, nullptr);
   v25 = v24;
   if ( v24 != 0 )
   {
@@ -1395183,7 +1395208,7 @@ void __usercall sub_AC18D0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v82 = 0;
   for ( i = 0; i < 8; ++i )
     sub_AC0450(a1, a2, a3, i, 0);
-  v5 = sub_112FC50(*(a1 + 112), &off_1821E04, nullptr);
+  v5 = sub_112FC50(*(a1 + 112), &aTextPage, nullptr);
   v80 = v5;
   if ( v5 != nullptr )
   {
@@ -1395526,7 +1395551,7 @@ int __userpurge sub_AC20A0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
   void *v20[7]; // [esp+20h] [ebp-2Ch] BYREF
 
   v5 = sub_1257C00();
-  sub_1259110(v5, v20, &off_1824084, *a4);
+  sub_1259110(v5, v20, &aPnetReturnCode, *a4);
   if ( v20[5] >= 8 )
     operator delete(v20[0]);
   v6 = sub_7E91D0();
@@ -1395560,7 +1395585,7 @@ int __userpurge sub_AC20A0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
   else
   {
     v19 = sub_118B020();
-    return sub_118CC00(v19, &off_183A838, 0, COERCE_INT(0.0), COERCE_INT(0.0), COERCE_INT(0.0), 10, 0);
+    return sub_118CC00(v19, &aItemFailOgg, 0, COERCE_INT(0.0), COERCE_INT(0.0), COERCE_INT(0.0), 10, 0);
   }
 }
 // AC2152: variable 'v8' is possibly undefined
@@ -1396914,7 +1396939,7 @@ void __thiscall sub_AC3BE0(int this)
           goto LABEL_33;
         v31 = v4;
         v5 = sub_1257C00();
-        v6 = sub_1259110(v5, v42, &off_1821DC8, v4);
+        v6 = sub_1259110(v5, v42, &aEquipPosition, v4);
         v7 = *(v6 + 20) < 8u;
         v44 = 0;
         if ( !v7 )
@@ -1397619,11 +1397644,11 @@ LABEL_14:
     v10 = *(a1[33] + 384);
     if ( v10 != 0 )
     {
-      v11 = sub_11691B0(v10, &off_183A964);
+      v11 = sub_11691B0(v10, &aAstandTown);
       v15 = 0.0;
       v12 = *(a1[33] + 384);
       if ( v11 == 1 )
-        sub_116C330(v12, &off_183A964, 1, v15);
+        sub_116C330(v12, &aAstandTown, 1, v15);
       else
         sub_116C330(v12, &off_1834F3C, 1, v15);
       sub_1164670(*(a1[33] + 384), 0);
@@ -1448887,7 +1448912,7 @@ LABEL_85:
           else
           {
             v85 = sub_13A7290();
-            v87 = sub_13A7D30(v86, v85, v241, &off_1825A90);
+            v87 = sub_13A7D30(v86, v85, v241, &aStNotLoginChar);
             v18 = v87[5] < 8u;
             LOBYTE(v258) = 12;
             if ( !v18 )
@@ -1449309,7 +1449334,7 @@ LABEL_92:
               else
               {
                 v177 = sub_13A7290();
-                v178 = sub_13A7D30(v235, v177, v235, &off_1825948);
+                v178 = sub_13A7D30(v235, v177, v235, &aStClientNoPart);
                 v18 = v178[5] < 8u;
                 v258 = 17;
                 if ( !v18 )
@@ -1459118,7 +1459143,7 @@ int __userpurge sub_B1DB60@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, c
   v34[16] = 0;
   LOBYTE(v47) = 12;
   v6 = sub_4076A0(v33, a4);
-  sub_4076A0(v6, &off_182F5F0);
+  sub_4076A0(v6, &aLua_0);
   v7 = sub_13D6EF6(0x278u);
   v41 = v7;
   LOBYTE(v47) = 13;
@@ -1476758,7 +1476783,7 @@ char __userpurge CCWCUnitNPC::sub_B34EF0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m6
     v6 = *(a1 + 4136) == 0;
     v172 = 1;
     v171 = 0;
-    v170 = &off_182EBB4;
+    v170 = &aBip01;
     v169 = 1;
     v168 = *v197;
     v167 = 0.0;
@@ -1478096,7 +1478121,7 @@ void __thiscall sub_B36DD0(char **this, int *a2)
         if ( v7 != 0 )
         {
           v14[0] = &CNKBLLogTraceNum::`vftable';
-          v14[1] = &off_1892708;
+          v14[1] = &aCcwcunitnpcGet;
           v14[2] = 939;
           v14[3] = 2;
           v9 = sub_13B7AF0((v7 + 288), v8, v18);
@@ -1478106,7 +1478131,7 @@ void __thiscall sub_B36DD0(char **this, int *a2)
           else
             v10 = *v9;
           v11 = (*(*this + 17))(this);
-          (*v14[0])(v14, 30188, &off_18926D8, **(v11 + 4), *(*(v11 + 4) + 4), v10);
+          (*v14[0])(v14, 30188, &aUnituidI64dDam, **(v11 + 4), *(*(v11 + 4) + 4), v10);
           LOBYTE(v19) = 0;
           if ( v18[5] >= 8 )
             operator delete(v18[0]);
@@ -1482058,7 +1482083,7 @@ int __thiscall CCWCUnitUser::sub_B3B440(int *this)
   if ( (*(v2 + 468) - *(v2 + 464)) / 204 > v3 )
     return *((*(*this + 64))(this) + 464) + 204 * v3;
   v8[0] = &CNKBLLogTraceNum::`vftable';
-  v8[1] = &off_18927BC;
+  v8[1] = &aCcwcunituserGe;
   v8[2] = 200;
   v8[3] = 1;
   v4 = sub_1257C00();
@@ -1482441,7 +1482466,7 @@ LABEL_52:
           if ( sub_664580(v57, v69) == 0 )
           {
             v79[0] = &CNKBLLogTraceNum::`vftable';
-            v79[1] = &off_189282C;
+            v79[1] = &aCcwcunituserCa;
             v79[2] = 4319;
             v79[3] = 1;
             CNKBLLogTraceNum::sub_403B00(v79, 40092, L"INVALID BEAT!");
@@ -1482523,13 +1482548,13 @@ int __thiscall sub_B3BE50(void *this)
     {
       v4 = *(*this + 68);
       v7[0] = &CNKBLLogTraceNum::`vftable';
-      v7[1] = &off_1892958;
+      v7[1] = &aCcwcunituserUs_1;
       v7[2] = 5358;
       v7[3] = 3;
       v5 = (*(v4(this) + 4) + 36);
       if ( v5[5] >= 8u )
         v5 = *v5;
-      return (*v7[0])(v7, 1000542, &off_18928F8, v5);
+      return (*v7[0])(v7, 1000542, &aNpsdGameDungeo, v5);
     }
   }
   return result;
@@ -1482563,13 +1482588,13 @@ int __thiscall sub_B3BF10(void *this)
     {
       v4 = *(*this + 68);
       v7[0] = &CNKBLLogTraceNum::`vftable';
-      v7[1] = &off_18929D8;
+      v7[1] = &aCcwcunituserUs_0;
       v7[2] = 5486;
       v7[3] = 3;
       v5 = (*(v4(this) + 4) + 36);
       if ( v5[5] >= 8u )
         v5 = *v5;
-      return (*v7[0])(v7, 1000543, &off_18928F8, v5);
+      return (*v7[0])(v7, 1000543, &aNpsdGameDungeo, v5);
     }
   }
   return result;
@@ -1488090,16 +1488115,16 @@ char __userpurge CCWCUnitUser::sub_B42B70@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>,
   if ( *(sub_126E670() + 48) == 0 )
   {
     v154 = &CNKBLLogTraceNum::`vftable';
-    v155 = &off_1892C60;
+    v155 = &aCcwcunituserUs;
     v156 = 4377;
     v157 = 3;
     v9 = sub_1257C00();
-    v10 = sub_1259110(v9, &v148, &off_1825778, a4);
+    v10 = sub_1259110(v9, &v148, &aSkillId, a4);
     v11 = v10[5] < 8u;
     v158 = 0;
     if ( !v11 )
       v10 = *v10;
-    (*v154)(&v154, 30178, &off_1892C00, v10);
+    (*v154)(&v154, 30178, &aNpsdSkillUseRe, v10);
     v158 = -1;
     sub_405F90(&v148);
   }
@@ -1488112,16 +1488137,16 @@ char __userpurge CCWCUnitUser::sub_B42B70@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>,
   if ( *(sub_126E670() + 48) == 0 )
   {
     v154 = &CNKBLLogTraceNum::`vftable';
-    v155 = &off_1892C60;
+    v155 = &aCcwcunituserUs;
     v156 = 4382;
     v157 = 3;
     v17 = sub_1257C00();
-    v18 = sub_1259110(v17, &v148, &off_1825778, v144);
+    v18 = sub_1259110(v17, &v148, &aSkillId, v144);
     v11 = v18[5] < 8u;
     v158 = 1;
     if ( !v11 )
       v18 = *v18;
-    (*v154)(&v154, 30178, &off_1892BA0, v18);
+    (*v154)(&v154, 30178, &aNpsdSkillUseRe_0, v18);
     v158 = -1;
     sub_405F90(&v148);
   }
@@ -1488331,7 +1488356,7 @@ LABEL_68:
     }
   }
   v72 = sub_1257C00();
-  sub_1259110(v72, &v148, &off_1825778, v144);
+  sub_1259110(v72, &v148, &aSkillId, v144);
   sub_405F90(&v148);
   v73 = (*(*a1 + 68))(a1);
   v128 = -*&v135;
@@ -1488463,15 +1488488,15 @@ LABEL_68:
   if ( *(sub_126E670() + 48) == 0 )
   {
     v154 = &CNKBLLogTraceNum::`vftable';
-    v155 = &off_1892C60;
+    v155 = &aCcwcunituserUs;
     v156 = 4716;
     v157 = 3;
     v101 = sub_1257C00();
-    v102 = sub_1259110(v101, &v148, &off_1825778, v144);
+    v102 = sub_1259110(v101, &v148, &aSkillId, v144);
     LOBYTE(v158) = 12;
     if ( v102[5] >= 8u )
       v102 = *v102;
-    (*v154)(&v154, 30178, &off_1892AD8, v102);
+    (*v154)(&v154, 30178, &aNpsdSkillUseRe_2, v102);
     LOBYTE(v158) = 11;
     sub_405F90(&v148);
   }
@@ -1488561,16 +1488586,16 @@ LABEL_147:
       LOBYTE(v140) = *(v113 + 12);
       BYTE1(v140) = v141;
       v154 = &CNKBLLogTraceNum::`vftable';
-      v155 = &off_1892C60;
+      v155 = &aCcwcunituserUs;
       v156 = 4796;
       v157 = 3;
       v114 = sub_1257C00();
-      v115 = sub_1259110(v114, &v148, &off_1825778, v111);
+      v115 = sub_1259110(v114, &v148, &aSkillId, v111);
       v11 = v115[5] < 8u;
       LOBYTE(v158) = 17;
       if ( !v11 )
         v115 = *v115;
-      (*v154)(&v154, 30178, &off_1892AA4, v115);
+      (*v154)(&v154, 30178, &aNpsdSkillUseRe_1, v115);
       LOBYTE(v158) = 11;
       sub_405F90(&v148);
       v116 = sub_9AC040();
@@ -1490407,7 +1490432,7 @@ char __userpurge CCWCUnitUser::sub_B462F0@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m
   {
     v130 = 1;
     v129 = 0;
-    v128 = &off_182EBB4;
+    v128 = &aBip01;
     v127 = 1;
     v126 = *v138;
     v125 = 0;
@@ -1492189,7 +1492214,7 @@ char __thiscall CCWCUnitUser::sub_B485C0(int this, __int16 a2, int a3, int a4, c
         v155 = 3459;
         v156 = 1;
         v27 = sub_1257C00();
-        v28 = sub_1259110(v27, &v162, &off_1825778, v26);
+        v28 = sub_1259110(v27, &v162, &aSkillId, v26);
         v29 = v170[0];
         LOBYTE(v174) = 3;
         if ( v173 < 8 )
@@ -1493515,7 +1493540,7 @@ char __userpurge sub_B4A480@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, c
   v7 = *(a1 + 376);
   v42 = 1;
   v41 = nullptr;
-  v40 = &off_182EBB4;
+  v40 = &aBip01;
   v39 = 1;
   v38 = a6;
   v37 = v7;
@@ -1496416,7 +1496441,7 @@ char __userpurge sub_B4DF50@<al>(
   v13 = *(a1 + 376);
   v99 = 1;
   v98 = 0;
-  v97 = &off_182EBB4;
+  v97 = &aBip01;
   v96 = 1;
   v95 = *v112;
   v94 = v13;
@@ -1497219,7 +1497244,7 @@ LABEL_92:
     v105 = 1014;
     v106 = 1;
     v58 = sub_1257C00();
-    v59 = sub_1259110(v58, v111, &off_1821DC8, v109);
+    v59 = sub_1259110(v58, v111, &aEquipPosition, v109);
     LOBYTE(v112) = 5;
     if ( v59[5] >= 8u )
       v59 = *v59;
@@ -1520477,7 +1520502,7 @@ int *__thiscall sub_B66540(_DWORD *this, int a2, unsigned int *a3, char a4)
   if ( v11 <= 0 || v11 >= 254 )
     return nullptr;
   v12 = sub_1257C00();
-  v13 = sub_1259110(v12, v38, &off_1821DC8, *v10);
+  v13 = sub_1259110(v12, v38, &aEquipPosition, *v10);
   if ( *(v13 + 20) >= 8u )
     v13 = *v13;
   v14 = wcscmp(v13, &Read) == 0;
@@ -1524767,7 +1524792,7 @@ LABEL_8:
     if ( v51 != nullptr )
     {
       v20 = sub_13A7290();
-      v21 = sub_13A7D30(v53, v20, v53, &off_18211FC);
+      v21 = sub_13A7D30(v53, v20, v53, &aStClientString_154);
       v22 = *(v21 + 20) < 8u;
       v57 = 1;
       if ( v22 )
@@ -1557306,7 +1557331,7 @@ int __thiscall sub_B8A6F0(int *this, int a2)
 
   if ( !sub_E41890(a2) )
     return 0;
-  v3 = sub_112FC50(*(this + 8), &off_1821DE8, nullptr);
+  v3 = sub_112FC50(*(this + 8), &aVisualSlot, nullptr);
   if ( v3 == 0 )
     return 0;
   v4 = 16;
@@ -1557440,7 +1557465,7 @@ int __thiscall sub_B8A930(int *this, int a2)
 
   v2 = 0;
   v3 = sub_1257C00();
-  v4 = sub_1259110(v3, v13, &off_1821DC8, a2);
+  v4 = sub_1259110(v3, v13, &aEquipPosition, a2);
   v5 = *(v4 + 20) < 8u;
   v20 = 0;
   if ( v5 )
@@ -1558776,7 +1558801,7 @@ int __thiscall sub_B8C5C0(_DWORD *this, int a2)
   v15[16] = 0;
   v25 = 7;
   v4 = sub_1257C00();
-  v5 = sub_1259110(v4, v23, &off_1821DC8, a2);
+  v5 = sub_1259110(v4, v23, &aEquipPosition, a2);
   LOBYTE(v25) = 8;
   if ( *(v5 + 5) >= 8u )
     v5 = *v5;
@@ -1558885,7 +1558910,7 @@ int __thiscall sub_B8C800(_DWORD *this, int a2)
   v15[16] = 0;
   v25 = 7;
   v4 = sub_1257C00();
-  v5 = sub_1259110(v4, v23, &off_1821DC8, a2);
+  v5 = sub_1259110(v4, v23, &aEquipPosition, a2);
   LOBYTE(v25) = 8;
   if ( *(v5 + 5) >= 8u )
     v5 = *v5;
@@ -1559927,7 +1559952,7 @@ void __thiscall sub_B8D6A0(int *this)
               sub_40A4B0(v92, 3, 1);
               LOBYTE(v137) = 24;
               v50 = sub_1257C00();
-              v51 = sub_1259110(v50, v130, &off_1825778, v40);
+              v51 = sub_1259110(v50, v130, &aSkillId, v40);
               LOBYTE(v137) = 25;
               if ( *(v51 + 5) >= 8u )
                 v51 = *v51;
@@ -1560845,7 +1560870,7 @@ void __usercall sub_B8EB30(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v32 = sub_112FC50(*(a1 + 36), &off_18459E4, nullptr);
     if ( v32 != 0 )
       (*(*v32 + 52))(v32, 0);
-    v33 = sub_112FC50(*(a1 + 36), &off_182109C, nullptr);
+    v33 = sub_112FC50(*(a1 + 36), &aBtnSkin, nullptr);
     if ( v33 != 0 )
       (*(*v33 + 52))(v33, 0);
     v34 = sub_112FC50(*(a1 + 36), &off_1845814, nullptr);
@@ -1562944,11 +1562969,11 @@ char __usercall CCWCPVEPeekCharacterInfoUI::sub_B91D00@<al>(int *a1@<ecx>, __m64
     v46 = sub_126E670();
     if ( sub_126EB90(v46, 769, 1) == 0 )
     {
-      v47 = sub_112FC50(a1[8], &off_1821A9C, nullptr);
+      v47 = sub_112FC50(a1[8], &aEpAvatarOnePie, nullptr);
       if ( v47 != 0 )
       {
         (*(*v47 + 52))(v47, 0);
-        sub_112D380(a1[8], &off_1821A9C);
+        sub_112D380(a1[8], &aEpAvatarOnePie);
       }
       v48 = sub_112FC50(a1[8], &off_1845BC8, nullptr);
       if ( v48 != 0 )
@@ -1567437,7 +1567462,7 @@ char __userpurge sub_B97000@<al>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, i
       v20 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1040019, &Read);
       v10 = sub_13A7290();
-      v12 = sub_13A7D30(v11, v10, v23, &off_1821BFC);
+      v12 = sub_13A7D30(v11, v10, v23, &aStDialogCommon);
       v25 = 0;
       if ( *(v12 + 5) >= 8u )
         v12 = *v12;
@@ -1567624,7 +1567649,7 @@ void __usercall sub_B97390(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             v37 = 3;
             CNKBLLogTraceNum::sub_403B00(ArgList, 1040023, &Read);
             v21 = sub_13A7290();
-            v23 = sub_13A7D30(v22, v21, v31, &off_1821BFC);
+            v23 = sub_13A7D30(v22, v21, v31, &aStDialogCommon);
             v38 = 2;
             if ( *(v23 + 5) >= 8u )
               v23 = *v23;
@@ -1567734,7 +1567759,7 @@ void __usercall sub_B97660(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         v27 = 3;
         CNKBLLogTraceNum::sub_403B00(ArgList, 1040024, &Read);
         v11 = sub_13A7290();
-        v13 = sub_13A7D30(v12, v11, v21, &off_1821BFC);
+        v13 = sub_13A7D30(v12, v11, v21, &aStDialogCommon);
         v28 = 1;
         if ( *(v13 + 5) >= 8u )
           v13 = *v13;
@@ -1567866,7 +1567891,7 @@ void __usercall sub_B97860(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
                 v44 = 3;
                 CNKBLLogTraceNum::sub_403B00(ArgList, 1040026, &Read);
                 v25 = sub_13A7290();
-                v26 = sub_13A7D30(v39, v25, v39, &off_1821BFC);
+                v26 = sub_13A7D30(v39, v25, v39, &aStDialogCommon);
                 v13 = *(v26 + 5) < 8u;
                 v45 = 2;
                 if ( !v13 )
@@ -1567883,7 +1567908,7 @@ void __usercall sub_B97860(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             else
             {
               v18 = sub_13A7290();
-              v20 = sub_13A7D30(v19, v18, v40, &off_1821BD0);
+              v20 = sub_13A7D30(v19, v18, v40, &aStClientString_153);
               v13 = *(v20 + 5) < 8u;
               v45 = 1;
               if ( !v13 )
@@ -1570136,7 +1570161,7 @@ LABEL_29:
               v55 = 3;
               CNKBLLogTraceNum::sub_403B00(ArgList, 1040018, &Read);
               v34 = sub_13A7290();
-              v36 = sub_13A7D30(v35, v34, v49, &off_1821BFC);
+              v36 = sub_13A7D30(v35, v34, v49, &aStDialogCommon);
               v25 = *(v36 + 5) < 8u;
               v56 = 5;
               if ( !v25 )
@@ -1570756,7 +1570781,7 @@ LABEL_18:
       v66 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1040009, &Read);
       v23 = sub_13A7290();
-      v25 = sub_13A7D30(v24, v23, v61, &off_1821BFC);
+      v25 = sub_13A7D30(v24, v23, v61, &aStDialogCommon);
       v26 = *(v25 + 5) < 8u;
       LOBYTE(v67) = 6;
       if ( !v26 )
@@ -1570885,7 +1570910,7 @@ void __userpurge sub_B9B5A0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, char a
         v29 = 3;
         CNKBLLogTraceNum::sub_403B00(ArgList, 1040009, &Read);
         v13 = sub_13A7290();
-        v15 = sub_13A7D30(v14, v13, v24, &off_1821BFC);
+        v15 = sub_13A7D30(v14, v13, v24, &aStDialogCommon);
         LOBYTE(v30) = 2;
         if ( *(v15 + 5) >= 8u )
           v15 = *v15;
@@ -1571281,7 +1571306,7 @@ LABEL_33:
           goto LABEL_35;
         }
         v18 = sub_1257C00();
-        v16 = sub_1259400(v18, v103, &off_1821DC8, *(a1 + 72));
+        v16 = sub_1259400(v18, v103, &aEquipPosition, *(a1 + 72));
         v106 = 4;
       }
     }
@@ -1575020,7 +1575045,7 @@ void __thiscall sub_B9F890(int *this)
     sub_1122730(v88, 1);
   }
 LABEL_158:
-  v93 = sub_112FC50(v86[5], &off_1821E04, nullptr);
+  v93 = sub_112FC50(v86[5], &aTextPage, nullptr);
   v94 = v93;
   if ( v93 != nullptr )
   {
@@ -1576914,7 +1576939,7 @@ void __thiscall sub_BA27D0(int *this)
       {
         v78 = v189;
       }
-      v81 = sub_112FC50(v78[7], &off_1821E04, nullptr);
+      v81 = sub_112FC50(v78[7], &aTextPage, nullptr);
       v82 = v81;
       if ( v81 != 0 )
       {
@@ -1577658,7 +1577683,7 @@ void __usercall sub_BA3D20(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           sub_112EE30(a1[10], a2, a3, 0, 0, 1);
         v94 = sub_112FC50(a1[10], &off_1828D74, nullptr);
         v95 = sub_112FC50(a1[10], &off_1828D90, nullptr);
-        *&v145 = COERCE_FLOAT(sub_112FC50(a1[10], &off_1821E04, nullptr));
+        *&v145 = COERCE_FLOAT(sub_112FC50(a1[10], &aTextPage, nullptr));
         if ( v94 != 0 )
         {
           if ( a1[74] == 1 )
@@ -1578074,7 +1578099,7 @@ LABEL_43:
     v72 = 3;
     CNKBLLogTraceNum::sub_403B00(ArgList, 1040020, &Read);
     v46 = sub_13A7290();
-    v48 = sub_13A7D30(v47, v46, v66, &off_1821BFC);
+    v48 = sub_13A7D30(v47, v46, v66, &aStDialogCommon);
     v12 = *(v48 + 20) < 8u;
     v73 = 9;
     if ( !v12 )
@@ -1578204,7 +1578229,7 @@ void __usercall sub_BA5630(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
                 v53 = 3;
                 CNKBLLogTraceNum::sub_403B00(ArgList, 1040025, &Read);
                 v32 = sub_13A7290();
-                v34 = sub_13A7D30(v33, v32, v47, &off_1821BFC);
+                v34 = sub_13A7D30(v33, v32, v47, &aStDialogCommon);
                 v28 = *(v34 + 5) < 8u;
                 v54 = 5;
                 if ( !v28 )
@@ -1581266,7 +1581291,7 @@ LABEL_52:
         if ( sub_126EB90(v22, 769, 1) == 1 && v119[17] == 6 )
         {
           v23 = sub_1257C00();
-          v24 = sub_1259400(v23, v123, &off_1821DC8, 97);
+          v24 = sub_1259400(v23, v123, &aEquipPosition, 97);
           LOBYTE(v162) = 7;
           if ( *(v24 + 5) >= 8u )
             v24 = *v24;
@@ -1581287,7 +1581312,7 @@ LABEL_52:
         if ( v14 != 81 )
         {
           v17 = sub_1257C00();
-          v18 = sub_1259400(v17, v127, &off_1821DC8, v14);
+          v18 = sub_1259400(v17, v127, &aEquipPosition, v14);
           LOBYTE(v162) = 6;
           if ( *(v18 + 5) >= 8u )
             v18 = *v18;
@@ -1588224,7 +1588249,7 @@ LABEL_146:
   v98 = v39[49];
   v190 = 58;
   sub_408170(v100, v98);
-  v86 = sub_112FC50(v39[4], &off_1821E04, nullptr);
+  v86 = sub_112FC50(v39[4], &aTextPage, nullptr);
   v87 = v86;
   if ( v86 != 0 )
   {
@@ -1590136,7 +1590161,7 @@ char __usercall sub_BB3530@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         }
       }
     }
-    v87 = sub_112FC50(v52[4], &off_1821E04, nullptr);
+    v87 = sub_112FC50(v52[4], &aTextPage, nullptr);
     if ( v87 != 0 )
     {
       v88 = *(v87 + 604) - *(v87 + 600);
@@ -1592530,7 +1592555,7 @@ LABEL_45:
           v109 = 1427;
           v110 = 1;
           v33 = sub_1257C00();
-          v34 = sub_1259400(v33, v105, &off_1821DC8, v19[9]);
+          v34 = sub_1259400(v33, v105, &aEquipPosition, v19[9]);
           v116 = 9;
           v35 = sub_1257C00();
           v36 = sub_1259400(v35, v111, L"GAME_UNIT_SUB_TYPE", v19[10]);
@@ -1595242,7 +1595267,7 @@ void __usercall sub_BB9A50(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             else
             {
               v31 = sub_13A7290();
-              v32 = sub_13A7D30(v42, v31, v42, &off_1821BD0);
+              v32 = sub_13A7D30(v42, v31, v42, &aStClientString_153);
               v22 = v32[5] < 8u;
               v45 = 5;
               if ( !v22 )
@@ -1595417,7 +1595442,7 @@ void __usercall sub_BB9D50(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             else
             {
               v20 = sub_13A7290();
-              v22 = sub_13A7D30(v21, v20, v40, &off_1821BD0);
+              v22 = sub_13A7D30(v21, v20, v40, &aStClientString_153);
               v14 = v22[5] < 8u;
               v41 = 2;
               if ( !v14 )
@@ -1597227,7 +1597252,7 @@ char __usercall CAvatarUpgradeUI::sub_BBB3C0@<al>(int *a1@<ecx>, __m64 a2@<mm0>,
         {
           *(v48 + 100) = i;
           v57 = sub_1257C00();
-          v58 = sub_1259110(v57, v161, &off_1821DC8, v50);
+          v58 = sub_1259110(v57, v161, &aEquipPosition, v50);
           LOBYTE(v166) = 33;
           if ( *(v58 + 5) >= 8u )
             v58 = *v58;
@@ -1598357,7 +1598382,7 @@ void __usercall sub_BBD030(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     std::ios_base::_Ios_base_dtor(v63);
     ++v75;
   }
-  v28 = sub_112FC50(*(v76 + 16), &off_1821E04, nullptr);
+  v28 = sub_112FC50(*(v76 + 16), &aTextPage, nullptr);
   if ( v28 != 0 )
   {
     v29 = *(v28 + 604) - *(v28 + 600);
@@ -1599373,7 +1599398,7 @@ int *__userpurge sub_BBE2D0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>,
               v74 = sub_407960(v128, v153);
               v75 = sub_4076A0(v74, &asc_1821D04);
               v76 = sub_49E010(v75, v62);
-              v77 = sub_4076A0(v76, asc_18236D4);
+              v77 = sub_4076A0(v76, L"/");
               v78 = sub_49E010(v77, v63);
               sub_4076A0(v78, L")#CX");
               v79 = sub_40A5E0(v125, v148);
@@ -1601711,7 +1601736,7 @@ LABEL_21:
           sub_40A4B0(v72, 3, 1);
           v90 = 9;
           v59 = sub_1257C00();
-          v60 = sub_1259110(v59, v80, &off_1821DC8, *(v7 + 180));
+          v60 = sub_1259110(v59, v80, &aEquipPosition, *(v7 + 180));
           LOBYTE(v90) = 10;
           if ( *(v60 + 5) >= 8u )
             v60 = *v60;
@@ -1604924,7 +1604949,7 @@ void __thiscall sub_BC4C60(_DWORD *this)
       (*(*v15 + 52))(v15, 1);
       sub_1122730(v15, 1);
     }
-    v16 = sub_112FC50(v12[5], &off_1821E04, nullptr);
+    v16 = sub_112FC50(v12[5], &aTextPage, nullptr);
     v17 = v16;
     if ( v16 != 0 )
     {
@@ -1605237,7 +1605262,7 @@ void __userpurge sub_BC5690(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, unsign
                 v54 = 3;
                 CNKBLLogTraceNum::sub_403B00(ArgList, 1130016, aSe_82);
                 v32 = sub_13A7290();
-                v34 = sub_13A7D30(v33, v32, v47, &off_1821BFC);
+                v34 = sub_13A7D30(v33, v32, v47, &aStDialogCommon);
                 v12 = *(v34 + 5) < 8u;
                 v55 = 6;
                 if ( !v12 )
@@ -1606111,7 +1606136,7 @@ LABEL_112:
       if ( v95 < v96 )
       {
         v106 = sub_13A7290();
-        v108 = sub_13A7D30(v107, v106, v166, &off_182C29C, v95, v96);
+        v108 = sub_13A7D30(v107, v106, v166, &aStDialogCircle_7, v95, v96);
         LOBYTE(v173) = 27;
         v109 = sub_13A7290();
         v110 = sub_13A7D30(v167, v109, v167, L"ST_DIALOG_DUNGEON_DUNGEON_CLEAR_RATE");
@@ -1606146,7 +1606171,7 @@ LABEL_112:
         }
         else
         {
-          v100 = sub_13A7D30(v99, v98, v166, &off_182C29C, v96, v96);
+          v100 = sub_13A7D30(v99, v98, v166, &aStDialogCircle_7, v96, v96);
           LOBYTE(v173) = 24;
           v101 = sub_13A7290();
           v102 = sub_13A7D30(v167, v101, v167, L"ST_DIALOG_DUNGEON_DUNGEON_CLEAR_RATE");
@@ -1609419,7 +1609444,7 @@ LABEL_16:
   if ( sub_792360(v36, v45[3], &v46, &v48, v33, 1, 0.0) == 0 )
   {
     v37 = sub_13A7290();
-    v38 = sub_13A7D30(v49, v37, v49, &off_1821BD0);
+    v38 = sub_13A7D30(v49, v37, v49, &aStClientString_153);
     v39 = v38[5] < 8u;
     v51 = 7;
     if ( !v39 )
@@ -1610217,7 +1610242,7 @@ int __userpurge sub_BCAC00@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, c
   wchar_t Buffer[32]; // [esp+4Ch] [ebp-50h] BYREF
   int v39; // [esp+98h] [ebp-4h]
 
-  v5 = sub_112FC50(*(a1 + 16), &off_1821D10, nullptr);
+  v5 = sub_112FC50(*(a1 + 16), &aTextCount, nullptr);
   v6 = v5;
   if ( v5 != 0 )
   {
@@ -1610420,7 +1610445,7 @@ void __usercall sub_BCB010(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   wchar_t Buffer[32]; // [esp+70h] [ebp-50h] BYREF
   int v51; // [esp+BCh] [ebp-4h]
 
-  v4 = sub_112FC50(*(a1 + 16), &off_1821D10, nullptr);
+  v4 = sub_112FC50(*(a1 + 16), &aTextCount, nullptr);
   v5 = v4;
   if ( v4 != 0 )
   {
@@ -1610532,7 +1610557,7 @@ LABEL_18:
         else
         {
           v28 = sub_13A7290();
-          v29 = sub_13A7D30(String, v28, String, &off_1821BD0);
+          v29 = sub_13A7D30(String, v28, String, &aStClientString_153);
           v21 = v29[5] < 8u;
           v51 = 4;
           if ( !v21 )
@@ -1611865,7 +1611890,7 @@ void __usercall sub_BCC9E0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     std::ios_base::_Ios_base_dtor(v63);
     ++v75;
   }
-  v28 = sub_112FC50(*(v76 + 16), &off_1821E04, nullptr);
+  v28 = sub_112FC50(*(v76 + 16), &aTextPage, nullptr);
   if ( v28 != 0 )
   {
     v29 = *(v28 + 604) - *(v28 + 600);
@@ -1612165,7 +1612190,7 @@ void __userpurge sub_BCD100(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3)
     v26 = sub_112FC50(v68, L"INGREDIENT_SLOT_WIN_POINT", nullptr);
     if ( v26 != 0 )
       (*(*v26 + 52))(v26, 0);
-    v27 = sub_112FC50(v25, &off_1821D10, nullptr);
+    v27 = sub_112FC50(v25, &aTextCount, nullptr);
     if ( v27 != 0 )
     {
       memset(Buffer, 0, sizeof(Buffer));
@@ -1612318,7 +1612343,7 @@ void __fastcall sub_BCD840(
       v10 = sub_112FC50(v9, L"TEXT_NAME", nullptr);
       v11 = *(a1 + 28);
       v99 = v10;
-      v12 = sub_112FC50(v11, &off_1821D10, nullptr);
+      v12 = sub_112FC50(v11, &aTextCount, nullptr);
       v13 = sub_112FC50(*(a1 + 28), L"TEXT_NOTICE", nullptr);
       v14 = COERCE_FLOAT(sub_112FC50(*(a1 + 28), &aTextTime, nullptr));
       v15 = *(a1 + 28);
@@ -1613335,7 +1613360,7 @@ LABEL_43:
           v73 = sub_407960(v72, v185);
           v74 = sub_4076A0(v73, L" (");
           v75 = sub_408170(v74, v67);
-          v76 = sub_4076A0(v75, asc_18236D4);
+          v76 = sub_4076A0(v75, L"/");
           v77 = sub_408170(v76, v136);
           v78 = sub_4076A0(v77, &asc_18203F8);
           sub_4076A0(v78, off_18203C8);
@@ -1613534,7 +1613559,7 @@ LABEL_43:
             v112 = sub_407960(v152, v180);
             v113 = sub_4076A0(v112, &asc_1821D04);
             v114 = sub_49E010(v113, v100);
-            v115 = sub_4076A0(v114, asc_18236D4);
+            v115 = sub_4076A0(v114, L"/");
             v116 = sub_49E010(v115, v101);
             sub_4076A0(v116, L")#CX");
             v117 = sub_40A5E0(v151, v184);
@@ -1613627,7 +1613652,7 @@ LABEL_43:
     v85[9] = v169;
     v85[11] = sub_BC9230(v137, 1, 1) > 0;
   }
-  v127 = sub_112FC50(v177, &off_1821D10, nullptr);
+  v127 = sub_112FC50(v177, &aTextCount, nullptr);
   if ( v127 != 0 )
   {
     memset(Buffer, 0, sizeof(Buffer));
@@ -1614607,7 +1614632,7 @@ LABEL_14:
   v20 = *(a1 + 16);
   if ( v20 != 0 )
   {
-    v21 = sub_112FC50(v20, &off_1821D10, nullptr);
+    v21 = sub_112FC50(v20, &aTextCount, nullptr);
     if ( v21 != 0 )
     {
       memset(Buffer, 0, sizeof(Buffer));
@@ -1615667,7 +1615692,7 @@ LABEL_70:
         v54 = sub_BC9230(*(a1 + 36), 1, 1);
         v55 = *(a1 + 16);
         *(a1 + 44) = v54;
-        v56 = sub_112FC50(v55, &off_1821D10, nullptr);
+        v56 = sub_112FC50(v55, &aTextCount, nullptr);
         if ( v56 != 0 )
         {
           memset(Buffer, 0, sizeof(Buffer));
@@ -1615676,7 +1615701,7 @@ LABEL_70:
         }
         return 0;
       case 0x244u:
-        v57 = sub_112FC50(*(a1 + 16), &off_1821D10, nullptr);
+        v57 = sub_112FC50(*(a1 + 16), &aTextCount, nullptr);
         v58 = v57;
         if ( v57 != 0 )
         {
@@ -1615694,7 +1615719,7 @@ LABEL_70:
         *(a1 + 44) = v61 + 1;
         goto LABEL_83;
       case 0x245u:
-        v58 = sub_112FC50(*(a1 + 16), &off_1821D10, nullptr);
+        v58 = sub_112FC50(*(a1 + 16), &aTextCount, nullptr);
         if ( v58 != 0 )
         {
           sub_408A00(String, *(v58 + 656));
@@ -1617249,7 +1617274,7 @@ int *__usercall sub_BD32E0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         v19 = 3;
         CNKBLLogTraceNum::sub_403B00(ArgList, 1110044, aSe_83);
         v9 = sub_13A7290();
-        v11 = sub_13A7D30(v10, v9, v33, &off_1821BFC);
+        v11 = sub_13A7D30(v10, v9, v33, &aStDialogCommon);
         v35 = 0;
         if ( *(v11 + 5) >= 8u )
           v11 = *v11;
@@ -1618249,7 +1618274,7 @@ LABEL_30:
       v43 = 1043;
       v44 = 1;
       v13 = sub_1257C00();
-      v14 = sub_1259110(v13, v47, &off_1825778, *(v7 + 64));
+      v14 = sub_1259110(v13, v47, &aSkillId, *(v7 + 64));
       v15 = v14[5] < 8u;
       LOBYTE(v48) = 9;
       if ( !v15 )
@@ -1618268,7 +1618293,7 @@ LABEL_28:
       v43 = 1049;
       v44 = 1;
       v17 = sub_1257C00();
-      v18 = sub_1259110(v17, v47, &off_1825778, *(v7 + 64));
+      v18 = sub_1259110(v17, v47, &aSkillId, *(v7 + 64));
       v15 = v18[5] < 8u;
       LOBYTE(v48) = 10;
       if ( !v15 )
@@ -1618888,7 +1618913,7 @@ void __usercall sub_BD4B50(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     sub_112EE30(v112[4], a2, a3, 0, v108, 1);
     if ( v21[15] != 0 )
     {
-      v24 = sub_112FC50(v21[4], &off_182114C, nullptr);
+      v24 = sub_112FC50(v21[4], &aScroll, nullptr);
       v25 = v24;
       if ( v24 != nullptr )
       {
@@ -1620108,7 +1620133,7 @@ float *__thiscall sub_BD69F0(int *this)
     std::ios_base::_Ios_base_dtor(v83);
   }
   while ( SLODWORD(v97) < 5 );
-  result = sub_112FC50(v95[5], &off_182114C, nullptr);
+  result = sub_112FC50(v95[5], &aScroll, nullptr);
   v19 = result;
   if ( result != nullptr )
   {
@@ -1621193,7 +1621218,7 @@ void __thiscall sub_BD83B0(int *this)
               v22 = -1;
               sub_405F90(Src);
             }
-            v14 = sub_112FC50(*(this + 5), &off_182114C, nullptr);
+            v14 = sub_112FC50(*(this + 5), &aScroll, nullptr);
             v15 = v14;
             if ( v14 != 0 )
             {
@@ -1622433,7 +1622458,7 @@ LABEL_49:
       v34 = a1[4];
       a1[24] = 0;
       a1[25] = -1;
-      v35 = sub_112FC50(v34, &off_182114C, nullptr);
+      v35 = sub_112FC50(v34, &aScroll, nullptr);
       v36 = v35;
       if ( v35 != nullptr )
       {
@@ -1632670,7 +1632695,7 @@ void __usercall CGMToolUI::sub_BE64D0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm
       *(v52 + 1120) = 1750;
       sub_1122730(v52, 0);
     }
-    v53 = sub_112FC50(*(v48 + 20), &off_1889B18, nullptr);
+    v53 = sub_112FC50(*(v48 + 20), &aBtnReset, nullptr);
     if ( v53 != 0 )
       sub_1122730(v53, 0);
     v118 = 0;
@@ -1633538,7 +1633563,7 @@ void __thiscall sub_BE7160(int *this)
         }
       }
     }
-    v63 = sub_112FC50(v58[5], &off_1821E04, nullptr);
+    v63 = sub_112FC50(v58[5], &aTextPage, nullptr);
     v64 = v63;
     if ( v63 != nullptr )
     {
@@ -1636152,7 +1636177,7 @@ LABEL_19:
             v43[1] = 3;
             CNKBLLogTraceNum::sub_403B00(ArgList, 1110059, aSe_84);
             v30 = sub_13A7290();
-            v31 = sub_13A7D30(v60, v30, v60, &off_1821BFC);
+            v31 = sub_13A7D30(v60, v30, v60, &aStDialogCommon);
             LOBYTE(v63) = 5;
             if ( *(v31 + 20) >= 8u )
               v31 = *v31;
@@ -1636182,7 +1636207,7 @@ LABEL_19:
               goto LABEL_19;
           }
           v24 = sub_13A7290();
-          v25 = sub_13A7D30(v60, v24, v60, &off_1821BD0);
+          v25 = sub_13A7D30(v60, v24, v60, &aStClientString_153);
           LOBYTE(v63) = 2;
           if ( *(v25 + 20) >= 8u )
             v25 = *v25;
@@ -1636508,7 +1636533,7 @@ void __usercall sub_BEBEC0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             v33 = 3;
             CNKBLLogTraceNum::sub_403B00(ArgList, 1110057, aSe_85);
             v14 = sub_13A7290();
-            v16 = sub_13A7D30(v15, v14, v28, &off_1821BFC);
+            v16 = sub_13A7D30(v15, v14, v28, &aStDialogCommon);
             v17 = *(v16 + 5) < 8u;
             LOBYTE(v34) = 2;
             if ( !v17 )
@@ -1637616,7 +1637641,7 @@ void __thiscall sub_BED590(int *this)
       sub_112C3A0(*(this + 7), 0);
       v3 = sub_112FC50(*(this + 4), &off_1828D74, nullptr);
       v4 = sub_112FC50(*(this + 4), &off_1828D90, nullptr);
-      v5 = sub_112FC50(*(this + 4), &off_1821E04, nullptr);
+      v5 = sub_112FC50(*(this + 4), &aTextPage, nullptr);
       v6 = v5;
       if ( v3 != 0 && v4 != 0 && v5 != 0 )
       {
@@ -1639855,7 +1639880,7 @@ LABEL_9:
               v48 = 3;
               CNKBLLogTraceNum::sub_403B00(v45, 1120007, &Read);
               v25 = sub_13A7290();
-              v27 = sub_13A7D30(v26, v25, v42, &off_1821BFC);
+              v27 = sub_13A7D30(v26, v25, v42, &aStDialogCommon);
               v49 = 2;
               if ( *(v27 + 5) >= 8u )
                 v27 = *v27;
@@ -1642079,7 +1642104,7 @@ void __thiscall sub_BF1B20(int *this, int ArgList)
           sub_112C3A0(*(this + 7), 1);
           v27 = sub_112FC50(*(this + 4), &off_1828D74, nullptr);
           v28 = sub_112FC50(*(this + 4), &off_1828D90, nullptr);
-          v29 = sub_112FC50(*(this + 4), &off_1821E04, nullptr);
+          v29 = sub_112FC50(*(this + 4), &aTextPage, nullptr);
           v42 = v29;
           if ( v29 != nullptr )
             v47 = sub_40D5A0(v29, 0);
@@ -1643063,7 +1643088,7 @@ LABEL_12:
       LOBYTE(v234) = 8;
       v40 = sub_4076A0(v213, L"MARKER_EX_");
       v41 = sub_408170(v40, v38 + 1);
-      sub_4076A0(v41, &off_188AFA4);
+      sub_4076A0(v41, &aSelect_1);
       v42 = sub_40A5E0(v212, v233);
       v12 = v42[5] < 8;
       LOBYTE(v234) = 9;
@@ -1645302,7 +1645327,7 @@ LABEL_12:
     v242 = 10;
     v51 = sub_4076A0(v222, L"MARKER_HELL_SMALL_");
     v52 = sub_408170(v51, v50);
-    sub_4076A0(v52, &off_188AFA4);
+    sub_4076A0(v52, &aSelect_1);
     v53 = sub_40A5E0(v221, v241);
     LOBYTE(v242) = 11;
     if ( v53[5] >= 8 )
@@ -1647205,7 +1647230,7 @@ LABEL_14:
     LOBYTE(v149) = 10;
     v52 = sub_4076A0(v123, L"MARKER_HELL_SMALL_");
     v53 = sub_408170(v52, v47);
-    sub_4076A0(v53, &off_188AFA4);
+    sub_4076A0(v53, &aSelect_1);
     v54 = sub_40A5E0(v122, v143);
     LOBYTE(v149) = 11;
     if ( v54[5] >= 8 )
@@ -1647759,7 +1647784,7 @@ void __usercall sub_BF8AC0(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       v7 = v234;
       v252 = 0;
       sub_BF43F0(v234, v6, &v221);
-      v8 = sub_112FC50(v7[6], &off_182114C, nullptr);
+      v8 = sub_112FC50(v7[6], &aScroll, nullptr);
       v9 = sub_112FC50(v7[6], &off_1823BB4, nullptr);
       v10 = sub_112FC50(v7[6], &off_182B860, nullptr);
       v11 = v10;
@@ -1648453,7 +1648478,7 @@ LABEL_140:
             v160 = *(v124 + 8);
             LOBYTE(v252) = 84;
             v127 = sub_408170(v165, v126);
-            v128 = sub_4076A0(v127, asc_18236D4);
+            v128 = sub_4076A0(v127, L"/");
             sub_408170(v128, v160);
             v129 = sub_40A5E0(v164, v247);
             v32 = v129[5] < 8;
@@ -1649157,7 +1649182,7 @@ void __userpurge sub_BFAC30(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a
                         v77 = v47 + 1;
                         v48 = sub_4076A0(v68, L"MARKER_EX_");
                         v49 = sub_408170(v48, v47 + 1);
-                        sub_4076A0(v49, &off_188AFA4);
+                        sub_4076A0(v49, &aSelect_1);
                         v50 = sub_40A5E0(v67, v83);
                         v11 = v50[5] < 8;
                         LOBYTE(v85) = 11;
@@ -1649439,12 +1649464,12 @@ void __userpurge sub_BFB410(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, in
       }
       else
       {
-        v9 = sub_112FC50(a1[6], &off_182114C, nullptr);
+        v9 = sub_112FC50(a1[6], &aScroll, nullptr);
         if ( v9 != nullptr )
           sub_1145EC0(v9, 0.0);
         *(v6 + 576) = a4;
         sub_BF8AC0(a1, a2, a3);
-        v10 = sub_112FC50(a1[6], &off_1821E04, nullptr);
+        v10 = sub_112FC50(a1[6], &aTextPage, nullptr);
         if ( v10 != nullptr )
         {
           v11 = sub_40D5A0(v10, 0);
@@ -1650271,7 +1650296,7 @@ LABEL_52:
         sub_BFC280(a1, a2, a3);
         return 1;
       case 0x6B4u:
-        v25 = sub_112FC50(a1[6], &off_182114C, nullptr);
+        v25 = sub_112FC50(a1[6], &aScroll, nullptr);
         v26 = v25;
         if ( v25 == 0 )
           return 1;
@@ -1650281,7 +1650306,7 @@ LABEL_52:
           goto LABEL_61;
         goto LABEL_64;
       case 0x6B5u:
-        v28 = sub_112FC50(a1[6], &off_182114C, nullptr);
+        v28 = sub_112FC50(a1[6], &aScroll, nullptr);
         v26 = v28;
         if ( v28 == 0 )
           return 1;
@@ -1650761,7 +1650786,7 @@ char __userpurge CSpecialOrderUI::sub_BFCC60@<al>(int *a1@<ecx>, __m64 a2@<mm0>,
   }
   v7 = sub_13D6EF6(0x278u);
   if ( v7 != nullptr )
-    v8 = sub_11347C0(v7, a2, a3, &off_189FC20, 1);
+    v8 = sub_11347C0(v7, a2, a3, &aDlgSpecialOrde, 1);
   else
     v8 = 0;
   a1[4] = v8;
@@ -1650778,7 +1650803,7 @@ char __userpurge CSpecialOrderUI::sub_BFCC60@<al>(int *a1@<ecx>, __m64 a2@<mm0>,
   }
   v11 = sub_13D6EF6(0x278u);
   if ( v11 != nullptr )
-    v12 = sub_11347C0(v11, a2, a3, &off_189FBE8, 1);
+    v12 = sub_11347C0(v11, a2, a3, &aDlgSpecialOrde_0, 1);
   else
     v12 = 0;
   a1[5] = v12;
@@ -1650795,7 +1650820,7 @@ char __userpurge CSpecialOrderUI::sub_BFCC60@<al>(int *a1@<ecx>, __m64 a2@<mm0>,
   }
   v15 = sub_13D6EF6(0x278u);
   if ( v15 != nullptr )
-    v16 = sub_11347C0(v15, a2, a3, &off_189FBB0, 1);
+    v16 = sub_11347C0(v15, a2, a3, &aDlgSpecialOrde_1, 1);
   else
     v16 = 0;
   a1[6] = v16;
@@ -1650812,7 +1650837,7 @@ char __userpurge CSpecialOrderUI::sub_BFCC60@<al>(int *a1@<ecx>, __m64 a2@<mm0>,
   }
   v19 = sub_13D6EF6(0x278u);
   if ( v19 != nullptr )
-    v20 = sub_11347C0(v19, a2, a3, &off_189FB70, 1);
+    v20 = sub_11347C0(v19, a2, a3, &aDlgSpecialOrde_2, 1);
   else
     v20 = 0;
   a1[8] = v20;
@@ -1650863,7 +1650888,7 @@ char __userpurge CSpecialOrderUI::sub_BFCC60@<al>(int *a1@<ecx>, __m64 a2@<mm0>,
   }
   v31 = sub_13D6EF6(0x278u);
   if ( v31 != nullptr )
-    v32 = sub_11347C0(v31, a2, a3, &off_189FB30, 1);
+    v32 = sub_11347C0(v31, a2, a3, &aDlgSpecialOrde_3, 1);
   else
     v32 = 0;
   a1[10] = v32;
@@ -1650880,7 +1650905,7 @@ char __userpurge CSpecialOrderUI::sub_BFCC60@<al>(int *a1@<ecx>, __m64 a2@<mm0>,
   }
   v35 = sub_13D6EF6(0x278u);
   if ( v35 != nullptr )
-    v36 = sub_11347C0(v35, a2, a3, &off_189FAF0, 1);
+    v36 = sub_11347C0(v35, a2, a3, &aDlgSpecialOrde_4, 1);
   else
     v36 = 0;
   a1[11] = v36;
@@ -1651386,7 +1651411,7 @@ LABEL_18:
   }
 LABEL_19:
   v9 = sub_112FC50(*(this + 32), &off_1830640, nullptr);
-  result = sub_112FC50(*(this + 32), &off_1830610, nullptr);
+  result = sub_112FC50(*(this + 32), &aBtnRotateRight, nullptr);
   if ( v9 != 0 && *(v9 + 334) == 1 )
   {
     v10 = *(this + 64);
@@ -1651573,10 +1651598,10 @@ void __usercall sub_BFDC50(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   if ( sub_7ECCA0(v4, 2281, 1) == 1 )
   {
     v51[0] = &CNKBLLogTraceNum::`vftable';
-    v51[1] = &off_189FCA0;
+    v51[1] = &aCspecialorderu;
     v52 = 3624;
     v53 = 1;
-    CNKBLLogTraceNum::sub_403B00(v51, 1130026, aSe_89);
+    CNKBLLogTraceNum::sub_403B00(v51, 1130026, L"Sender_NPSD_ITEM_CRAFT_REQ_SpecialOrderUI PacketLock");
     return;
   }
   v5 = *(sub_126E670() + 44);
@@ -1651685,7 +1651710,7 @@ LABEL_21:
   else
   {
     v36 = sub_13A7290();
-    v38 = sub_13A7D30(v37, v36, v49, &off_1821BD0);
+    v38 = sub_13A7D30(v37, v36, v49, &aStClientString_153);
     v22 = v38[5] < 8u;
     v54 = 6;
     if ( !v22 )
@@ -1654810,7 +1654835,7 @@ void __thiscall sub_C015E0(int *this)
         v86 = 0;
         v144 = 36;
         v48 = sub_1257C00();
-        v49 = sub_1259110(v48, v139, &off_1821DC8, v135);
+        v49 = sub_1259110(v48, v139, &aEquipPosition, v135);
         LOBYTE(v144) = 37;
         if ( *(v49 + 20) >= 8u )
           v49 = *v49;
@@ -1655051,7 +1655076,7 @@ void __thiscall sub_C02470(int *this, int a2)
           operator delete(Src[0]);
       }
     }
-    v13 = sub_112FC50(v2[9], &off_1821D10, nullptr);
+    v13 = sub_112FC50(v2[9], &aTextCount, nullptr);
     v14 = v13;
     if ( v13 != 0 )
     {
@@ -1655715,7 +1655740,7 @@ void __fastcall sub_C031E0(int a1, int a2)
       sub_407500(Src, a2, &off_1834F3C, 6u);
       if ( v4 != 100021 )
         break;
-      sub_408A70(Src, &off_183A964);
+      sub_408A70(Src, &aAstandTown);
       goto LABEL_33;
     case 1:
       sub_407500(Src, a2, &off_183AB00, 4u);
@@ -1656252,7 +1656277,7 @@ LABEL_91:
             (*(*v45 + 52))(v45, 1);
             sub_1122730(v45, 1);
           }
-          v46 = sub_112FC50(v29[11], &off_1821E04, nullptr);
+          v46 = sub_112FC50(v29[11], &aTextPage, nullptr);
           v116 = v46;
           if ( v46 == 0 )
             goto LABEL_147;
@@ -1658657,7 +1658682,7 @@ LABEL_157:
       sub_40A4B0(v107, 3, 1);
       v86 = v191[8];
       LOBYTE(v220) = 57;
-      v87 = sub_112FC50(v86, &off_1821E04, nullptr);
+      v87 = sub_112FC50(v86, &aTextPage, nullptr);
       v88 = v87;
       if ( v87 != 0 )
       {
@@ -1659546,7 +1659571,7 @@ void __thiscall sub_C086F0(_DWORD *this)
     {
       v32 = v4;
       v5 = sub_1257C00();
-      v6 = sub_1259110(v5, v43, &off_1821DC8, v4);
+      v6 = sub_1259110(v5, v43, &aEquipPosition, v4);
       v45 = 0;
       if ( *(v6 + 20) >= 8u )
         v6 = *v6;
@@ -1660142,11 +1660167,11 @@ int __usercall sub_C091C0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   result = *(v7 + 384);
   if ( result != 0 )
   {
-    v12 = sub_11691B0(result, &off_183A964);
+    v12 = sub_11691B0(result, &aAstandTown);
     v17 = 0.0;
     v13 = *(*(a1 + 64) + 384);
     if ( v12 == 1 )
-      sub_116C330(v13, &off_183A964, 1, v17);
+      sub_116C330(v13, &aAstandTown, 1, v17);
     else
       sub_116C330(v13, &off_1834F3C, 1, v17);
     sub_1164670(*(*(a1 + 64) + 384), 0);
@@ -1664278,7 +1664303,7 @@ LABEL_11:
               v46 = 3;
               CNKBLLogTraceNum::sub_403B00(ArgList, 1040081, &Read);
               v27 = sub_13A7290();
-              v29 = sub_13A7D30(v28, v27, v40, &off_1821BFC);
+              v29 = sub_13A7D30(v28, v27, v40, &aStDialogCommon);
               v47 = 4;
               if ( *(v29 + 5) >= 8u )
                 v29 = *v29;
@@ -1665982,7 +1666007,7 @@ void __thiscall sub_C10320(int this)
   *(this + 356) = v5;
   if ( v4 != 0 )
   {
-    v6 = sub_112FC50(v4, &off_18210D4, nullptr);
+    v6 = sub_112FC50(v4, &aBtnOkay, nullptr);
     if ( v6 != nullptr )
     {
       v7 = sub_13A7290();
@@ -1666224,7 +1666249,7 @@ void __usercall sub_C10780(__m64 a1@<mm0>, __m64 a2@<mm1>)
           v27 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1040072, &Read);
           v13 = sub_13A7290();
-          v14 = sub_13A7D30(v22, v13, v22, &off_1821BFC);
+          v14 = sub_13A7D30(v22, v13, v22, &aStDialogCommon);
           v15 = *(v14 + 5) < 8u;
           v28 = 1;
           if ( !v15 )
@@ -1666318,12 +1666343,12 @@ void __usercall sub_C10940(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         if ( (*(*v12 + 4120))(v12, 1, v19, &v20) == 1 )
         {
           *ArgList = &CNKBLLogTraceNum::`vftable';
-          v24 = &off_18A12D0;
+          v24 = &aCpnauiSenderNp_3;
           v25 = 6799;
           v26 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1040076, &Read);
           v13 = sub_13A7290();
-          v14 = sub_13A7D30(v21, v13, v21, &off_1821BFC);
+          v14 = sub_13A7D30(v21, v13, v21, &aStDialogCommon);
           v9 = *(v14 + 5) < 8u;
           v27 = 1;
           if ( !v9 )
@@ -1666418,12 +1666443,12 @@ void __userpurge sub_C10AF0(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, in
         if ( (*(*v30 + 4168))(v30, 1, v23, &v24) == 1 )
         {
           *ArgList = &CNKBLLogTraceNum::`vftable';
-          v35 = &off_18A1360;
+          v35 = &aCpnauiSenderNp_2;
           v36 = 7077;
           v37 = 3;
-          CNKBLLogTraceNum::sub_403B00(ArgList, 1120005, aNp_38);
+          CNKBLLogTraceNum::sub_403B00(ArgList, 1120005, L"NPSD_PNA_UPGRADE_REQ");
           v16 = sub_13A7290();
-          v18 = sub_13A7D30(v17, v16, v32, &off_1821BFC);
+          v18 = sub_13A7D30(v17, v16, v32, &aStDialogCommon);
           v11 = *(v18 + 5) < 8u;
           v38 = 1;
           if ( !v11 )
@@ -1666519,12 +1666544,12 @@ void __userpurge sub_C10D20(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, int a4
             if ( (*(*v16 + 4152))(v16, 1, v24, &v25) == 1 )
             {
               *ArgList = &CNKBLLogTraceNum::`vftable';
-              v31 = &off_18A13D8;
+              v31 = &aCpnauiSenderNp;
               v32 = 7252;
               v33 = 3;
               CNKBLLogTraceNum::sub_403B00(ArgList, 1120007, &Read);
               v17 = sub_13A7290();
-              v18 = sub_13A7D30(v28, v17, v28, &off_1821BFC);
+              v18 = sub_13A7D30(v28, v17, v28, &aStDialogCommon);
               v19 = *(v18 + 5) < 8u;
               v34 = 1;
               if ( !v19 )
@@ -1666598,12 +1666623,12 @@ char __usercall sub_C10F30@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>)
     if ( result == 1 )
     {
       *ArgList = &CNKBLLogTraceNum::`vftable';
-      v13 = &off_18A1428;
+      v13 = &aCpnauiSenderNp_0;
       v14 = 7437;
       v15 = 3;
       CNKBLLogTraceNum::sub_403B00(ArgList, 1120009, &Read);
       v6 = sub_13A7290();
-      v7 = sub_13A7D30(v17, v6, v17, &off_1821BFC);
+      v7 = sub_13A7D30(v17, v6, v17, &aStDialogCommon);
       v19 = 0;
       if ( *(v7 + 5) >= 8u )
         v7 = *v7;
@@ -1666864,10 +1666889,10 @@ char __thiscall sub_C112C0(_DWORD *this)
     if ( v7 == nullptr )
     {
       v28[0] = &CNKBLLogTraceNum::`vftable';
-      v28[1] = &off_18A1530;
+      v28[1] = &aCpnauiCheckequ;
       v29 = 6421;
       v30 = 1;
-      CNKBLLogTraceNum::sub_403B00(v28, 140001, aPp_3, v5[4]);
+      CNKBLLogTraceNum::sub_403B00(v28, 140001, L"pPnaTemplet is NULL ( PNA ID : %d )", v5[4]);
       return 0;
     }
     v8 = sub_7E91D0();
@@ -1666902,7 +1666927,7 @@ LABEL_8:
       return 1;
   }
   v11 = sub_13A7290();
-  v12 = sub_13A7D30(v27, v11, v27, &off_18A14B4);
+  v12 = sub_13A7D30(v27, v11, v27, &aPrcItemEquipLe);
   v31 = 0;
   if ( *(v12 + 20) >= 8u )
     v12 = *v12;
@@ -1667336,12 +1667361,12 @@ LABEL_13:
         if ( (*(*v20 + 4104))(v20, 1, v28, &v33) == 1 )
         {
           *ArgList = &CNKBLLogTraceNum::`vftable';
-          v37 = &off_18A1580;
+          v37 = &aCpnauiSenderNp_1;
           v38 = 6711;
           v39 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1040074, &Read);
           v21 = sub_13A7290();
-          v23 = sub_13A7D30(v22, v21, v34, &off_1821BFC);
+          v23 = sub_13A7D30(v22, v21, v34, &aStDialogCommon);
           v16 = *(v23 + 5) < 8u;
           v40 = 2;
           if ( !v16 )
@@ -1667919,7 +1667944,7 @@ void __thiscall sub_C12020(int *this)
       sub_405F90(Src);
     }
   }
-  v56 = sub_112FC50(v38[8], &off_18A1658, nullptr);
+  v56 = sub_112FC50(v38[8], &aBodyLine, nullptr);
   v57 = sub_112FC50(v38[8], &off_18433DC, nullptr);
   v58 = v57;
   HIDWORD(v153) = v57;
@@ -1667977,7 +1668002,7 @@ LABEL_86:
     if ( !v16 )
       v87 = *v87;
     v130 = v87;
-    v88 = sub_4076A0(v140, &off_18A15D0);
+    v88 = sub_4076A0(v140, &aCa0a0a0);
     v89 = sub_4076A0(v88, v130);
     sub_4309A0(v89, "#CX\n");
     LOBYTE(v160) = 15;
@@ -1668014,15 +1668039,15 @@ LABEL_86:
           if ( v151[29] >= 8 )
             v75 = *v75;
           v128 = v75;
-          v76 = sub_4076A0(v140, &off_18A15F4);
+          v76 = sub_4076A0(v140, &aCecec00);
           v77 = sub_4076A0(v76, v128);
-          sub_4076A0(v77, &off_18235A8);
+          sub_4076A0(v77, &aCx_11);
           v129 = v71;
-          v78 = sub_4076A0(v142, &off_18A15F4);
+          v78 = sub_4076A0(v142, &aCecec00);
 LABEL_83:
           v83 = sub_4076A0(v78, L"X ");
           v84 = sub_408170(v83, v129);
-          sub_4076A0(v84, &off_18235A8);
+          sub_4076A0(v84, &aCx_11);
         }
       }
     }
@@ -1668050,7 +1668075,7 @@ LABEL_83:
           if ( *(v79 + 5) >= 8u )
             v79 = *v79;
           v82 = sub_4076A0(v140, v79);
-          sub_4076A0(v82, &off_18235A8);
+          sub_4076A0(v82, &aCx_11);
           v129 = v71;
           v78 = v142;
           goto LABEL_83;
@@ -1669701,7 +1669726,7 @@ LABEL_306:
                   }
                   else
                   {
-                    sub_408A00(&v199, &off_182C594);
+                    sub_408A00(&v199, &aListUp);
                   }
                   sub_40EA10(v101, v199, v200, v201, v202, v203, v204, v205, v206);
                 }
@@ -1669761,7 +1669786,7 @@ LABEL_306:
                   if ( v60 )
                     sub_407500(&v199, v88, &off_182C5A4, 9u);
                   else
-                    sub_407500(&v199, 0, &off_182C594, 7u);
+                    sub_407500(&v199, 0, &aListUp, 7u);
                   sub_40EA10(v89, v199, v200, v201, v202, v203, v204, v205, v206);
                 }
               }
@@ -1669820,7 +1669845,7 @@ LABEL_306:
                 if ( v60 )
                   sub_407500(&v199, v76, &off_182C5A4, 9u);
                 else
-                  sub_407500(&v199, 0, &off_182C594, 7u);
+                  sub_407500(&v199, 0, &aListUp, 7u);
                 sub_40EA10(v77, v199, v200, v201, v202, v203, v204, v205, v206);
               }
             }
@@ -1671004,9 +1671029,9 @@ LABEL_302:
               *(v196 + 25) = v260;
               (*(*v116 + 52))(v116, 0);
               sub_1122730(v116, 0);
-              sub_1128190(v116, &off_1820FB8);
-              sub_1120330(v116, &off_1820FB8);
-              sub_1120460(v116, &off_1820FB8);
+              sub_1128190(v116, &aIconEmptyPng);
+              sub_1120330(v116, &aIconEmptyPng);
+              sub_1120460(v116, &aIconEmptyPng);
               v116[25] = 0;
             }
             else
@@ -1671191,9 +1671216,9 @@ LABEL_302:
                 v181 = v260;
                 if ( v260 < 30 )
                 {
-                  sub_1128190(v116, &off_1820FB8);
+                  sub_1128190(v116, &aIconEmptyPng);
                   sub_1120330(v116, L"HQ_ICON_OVER.png");
-                  sub_1120460(v116, &off_1820FB8);
+                  sub_1120460(v116, &aIconEmptyPng);
                   sub_111F640(v116, &Read);
                   sub_111F6F0(v116, &Read);
                   HIDWORD(v205) = L"HQ_ICON_OVER.PNG";
@@ -1671260,9 +1671285,9 @@ LABEL_302:
                   LOWORD(v274[0]) = 0;
                   if ( v187 != nullptr && v189 != 0 && v191 != 0 )
                   {
-                    sub_1128190(v187, &off_1820FB8);
+                    sub_1128190(v187, &aIconEmptyPng);
                     sub_1120330(v187, L"HQ_ICON_OVER.png");
-                    sub_1120460(v187, &off_1820FB8);
+                    sub_1120460(v187, &aIconEmptyPng);
                     sub_111F640(v187, &Read);
                     sub_111F6F0(v187, &Read);
                     v187[26] = v260;
@@ -1671475,7 +1671500,7 @@ void __thiscall sub_C17850(int *this)
     v8 = sub_112FC50(*(this + 9), L"HELP_MATERIAL", nullptr);
     if ( v8 != 0 )
       (*(*v8 + 52))(v8, v23);
-    v9 = sub_112FC50(*(this + 9), &off_1821E04, nullptr);
+    v9 = sub_112FC50(*(this + 9), &aTextPage, nullptr);
     v10 = v9;
     if ( v9 != 0 )
     {
@@ -1672441,7 +1672466,7 @@ LABEL_28:
   }
   while ( v153 < 4 );
   v55 = v154;
-  v56 = sub_112FC50(*(v154 + 52), &off_1821E04, nullptr);
+  v56 = sub_112FC50(*(v154 + 52), &aTextPage, nullptr);
   v57 = v56;
   if ( v56 != 0 )
   {
@@ -1672765,7 +1672790,7 @@ LABEL_35:
     v18 = sub_13A7D30(v17, v16, v58, L"ST_CLIENT_STRING_165");
     LOBYTE(v59) = 2;
     v19 = sub_13A7290();
-    v20 = sub_13A7D30(v57, v19, v57, &off_18A14B4);
+    v20 = sub_13A7D30(v57, v19, v57, &aPrcItemEquipLe);
     LOBYTE(v59) = 3;
     if ( *(v18 + 20) >= 8u )
       v18 = *v18;
@@ -1674327,7 +1674352,7 @@ LABEL_133:
     goto LABEL_92;
   }
 LABEL_141:
-  v90 = sub_112FC50(v102[13], &off_18210D4, nullptr);
+  v90 = sub_112FC50(v102[13], &aBtnOkay, nullptr);
   if ( v90 != nullptr )
   {
     v91 = sub_13A7290();
@@ -1678444,7 +1678469,7 @@ int *__userpurge sub_C206B0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>,
       else if ( *(a4 + 16) != 1 )
       {
         v72[0] = &CNKBLLogTraceNum::`vftable';
-        v72[1] = &off_18A2640;
+        v72[1] = &aCpnauiRecverNp;
         *v73 = 7154;
         LODWORD(v74) = 1;
         v26 = sub_1257C00();
@@ -1678453,7 +1678478,7 @@ int *__userpurge sub_C206B0@<eax>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>,
         v80 = 0;
         if ( !v28 )
           v27 = *v27;
-        (*v72[0])(v72, 40243, &off_18A25F8, v27);
+        (*v72[0])(v72, 40243, &aInvalidPnaUpgr, v27);
         v80 = -1;
         sub_405F90(v79);
       }
@@ -1681223,7 +1681248,7 @@ void __usercall sub_C23190(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             sub_40EA10(v240, v318[0], v318[1], v319[0], v319[1], v319[2], v319[3], v320, v321);
             v321 = 1;
             v361 = v318;
-            sub_408A00(v318, &off_1839F34);
+            sub_408A00(v318, &aBg2);
             if ( ((v238[147] - v238[146]) & 0xFFFFFFFC) <= 64 )
               v241 = 0;
             else
@@ -1681231,7 +1681256,7 @@ void __usercall sub_C23190(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             sub_40EA10(v241, v318[0], v318[1], v319[0], v319[1], v319[2], v319[3], v320, v321);
             v321 = 1;
             v361 = v318;
-            sub_408A00(v318, &off_1839F28);
+            sub_408A00(v318, &aBg3);
             if ( ((v238[147] - v238[146]) & 0xFFFFFFFC) <= 68 )
               v242 = 0;
             else
@@ -1681265,7 +1681290,7 @@ void __usercall sub_C23190(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
           {
             v321 = 0;
             v361 = v318;
-            sub_408A00(v318, &off_18A281C);
+            sub_408A00(v318, &aListSlot);
             if ( ((v238[147] - v238[146]) & 0xFFFFFFFC) <= 72 )
               v247 = 0;
             else
@@ -1681273,7 +1681298,7 @@ void __usercall sub_C23190(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             sub_40EA10(v247, v318[0], v318[1], v319[0], v319[1], v319[2], v319[3], v320, v321);
             v321 = 0;
             v361 = v318;
-            sub_408A00(v318, &off_18A27B0);
+            sub_408A00(v318, &aListSlot2);
             if ( ((v238[147] - v238[146]) & 0xFFFFFFFC) <= 76 )
               v248 = 0;
             else
@@ -1681281,7 +1681306,7 @@ void __usercall sub_C23190(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
             sub_40EA10(v248, v318[0], v318[1], v319[0], v319[1], v319[2], v319[3], v320, v321);
             v321 = 0;
             v361 = v318;
-            sub_408A00(v318, &off_18A2798);
+            sub_408A00(v318, &aListSlot3);
             if ( ((v238[147] - v238[146]) & 0xFFFFFFFC) <= 80 )
               v249 = 0;
             else
@@ -1681536,7 +1681561,7 @@ void __usercall sub_C23190(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
       while ( v271 < 4 );
 LABEL_607:
       v306 = v365;
-      v307 = sub_112FC50(*(v365 + 48), &off_1821E04, nullptr);
+      v307 = sub_112FC50(*(v365 + 48), &aTextPage, nullptr);
       v308 = v307;
       if ( v307 != 0 )
       {
@@ -1681619,7 +1681644,7 @@ LABEL_607:
             sub_40EA10(v139, v318[0], v318[1], v319[0], v319[1], v319[2], v319[3], v320, v321);
             v321 = 1;
             v361 = v318;
-            sub_408A00(v318, &off_1839F34);
+            sub_408A00(v318, &aBg2);
             if ( ((v137[147] - v137[146]) & 0xFFFFFFFC) <= 64 )
               v140 = 0;
             else
@@ -1681627,7 +1681652,7 @@ LABEL_607:
             sub_40EA10(v140, v318[0], v318[1], v319[0], v319[1], v319[2], v319[3], v320, v321);
             v321 = 1;
             v361 = v318;
-            sub_408A00(v318, &off_1839F28);
+            sub_408A00(v318, &aBg3);
             if ( ((v137[147] - v137[146]) & 0xFFFFFFFC) <= 68 )
               v141 = 0;
             else
@@ -1681661,7 +1681686,7 @@ LABEL_607:
           {
             v321 = 0;
             v361 = v318;
-            sub_408A00(v318, &off_18A281C);
+            sub_408A00(v318, &aListSlot);
             if ( ((v137[147] - v137[146]) & 0xFFFFFFFC) <= 72 )
               v146 = 0;
             else
@@ -1681669,7 +1681694,7 @@ LABEL_607:
             sub_40EA10(v146, v318[0], v318[1], v319[0], v319[1], v319[2], v319[3], v320, v321);
             v321 = 0;
             v361 = v318;
-            sub_408A00(v318, &off_18A27B0);
+            sub_408A00(v318, &aListSlot2);
             if ( ((v137[147] - v137[146]) & 0xFFFFFFFC) <= 76 )
               v147 = 0;
             else
@@ -1681677,7 +1681702,7 @@ LABEL_607:
             sub_40EA10(v147, v318[0], v318[1], v319[0], v319[1], v319[2], v319[3], v320, v321);
             v321 = 0;
             v361 = v318;
-            sub_408A00(v318, &off_18A2798);
+            sub_408A00(v318, &aListSlot3);
             if ( ((v137[147] - v137[146]) & 0xFFFFFFFC) <= 80 )
               v148 = 0;
             else
@@ -1681842,7 +1681867,7 @@ LABEL_607:
               v222 = *v222;
             v321 = off_18203C8;
             v320 = v222;
-            v223 = sub_4076A0(v326, &off_18A15D0);
+            v223 = sub_4076A0(v326, &aCa0a0a0);
             v224 = sub_4076A0(v223, v320);
             sub_4076A0(v224, v321);
             LOBYTE(v417) = 59;
@@ -1681870,9 +1681895,9 @@ LABEL_607:
           }
           (*(*v175 + 52))(v175, 1);
           sub_1122730(v175, 0);
-          sub_1128190(v177, &off_1820FB8);
-          sub_1120330(v177, &off_1820FB8);
-          sub_1120460(v177, &off_1820FB8);
+          sub_1128190(v177, &aIconEmptyPng);
+          sub_1120330(v177, &aIconEmptyPng);
+          sub_1120460(v177, &aIconEmptyPng);
           v226 = *(*v177 + 52);
           v321 = 0;
           *(v177 + 100) = 0;
@@ -1681883,7 +1681908,7 @@ LABEL_607:
           if ( v364 < 10 )
           {
             v227 = v365;
-            v228 = sub_112FC50(*(v365 + 48), &off_18A2784, nullptr);
+            v228 = sub_112FC50(*(v365 + 48), &aIconBg0, nullptr);
             v321 = 0;
             v320 = L"LOCK_0";
 LABEL_441:
@@ -1681921,7 +1681946,7 @@ LABEL_441:
           if ( v364 < 20 )
           {
             v227 = v365;
-            v228 = sub_112FC50(*(v365 + 48), &off_18A2760, nullptr);
+            v228 = sub_112FC50(*(v365 + 48), &aIconBg1, nullptr);
             v321 = 0;
             v320 = L"LOCK_1";
             goto LABEL_441;
@@ -1681929,7 +1681954,7 @@ LABEL_441:
           if ( v364 < 30 )
           {
             v227 = v365;
-            v228 = sub_112FC50(*(v365 + 48), &off_18A273C, nullptr);
+            v228 = sub_112FC50(*(v365 + 48), &aIconBg2, nullptr);
             v321 = 0;
             v320 = L"LOCK_2";
             goto LABEL_441;
@@ -1682043,14 +1682068,14 @@ LABEL_441:
                 if ( v364 >= 30 )
                   goto LABEL_454;
                 v199 = v365;
-                v200 = sub_112FC50(*(v365 + 48), &off_18A273C, nullptr);
+                v200 = sub_112FC50(*(v365 + 48), &aIconBg2, nullptr);
                 v321 = 0;
                 v320 = L"LOCK_2";
               }
               else
               {
                 v199 = v365;
-                v200 = sub_112FC50(*(v365 + 48), &off_18A2760, nullptr);
+                v200 = sub_112FC50(*(v365 + 48), &aIconBg1, nullptr);
                 v321 = 0;
                 v320 = L"LOCK_1";
               }
@@ -1682058,7 +1682083,7 @@ LABEL_441:
             else
             {
               v199 = v365;
-              v200 = sub_112FC50(*(v365 + 48), &off_18A2784, nullptr);
+              v200 = sub_112FC50(*(v365 + 48), &aIconBg0, nullptr);
               v321 = 0;
               v320 = L"LOCK_0";
             }
@@ -1682094,7 +1682119,7 @@ LABEL_441:
               v208 = *v208;
             v321 = off_18203C8;
             v320 = v208;
-            v209 = sub_4076A0(v326, &off_18A15D0);
+            v209 = sub_4076A0(v326, &aCa0a0a0);
             v210 = sub_4076A0(v209, v320);
             sub_4076A0(v210, v321);
             LOBYTE(v417) = 56;
@@ -1682114,9 +1682139,9 @@ LABEL_441:
             std::ios_base::_Ios_base_dtor(v327);
             (*(*v175 + 52))(v175, 1);
             sub_1122730(v175, 0);
-            sub_1128190(v177, &off_1820FB8);
-            sub_1120330(v177, &off_1820FB8);
-            sub_1120460(v177, &off_1820FB8);
+            sub_1128190(v177, &aIconEmptyPng);
+            sub_1120330(v177, &aIconEmptyPng);
+            sub_1120460(v177, &aIconEmptyPng);
             v212 = *(*v177 + 52);
             v321 = 1;
             *(v177 + 100) = 0;
@@ -1682134,14 +1682159,14 @@ LABEL_441:
                 if ( v213 >= 30 )
                   goto LABEL_454;
                 v214 = v365;
-                v215 = sub_112FC50(*(v365 + 48), &off_18A273C, nullptr);
+                v215 = sub_112FC50(*(v365 + 48), &aIconBg2, nullptr);
                 v321 = 0;
                 v320 = L"LOCK_2";
               }
               else
               {
                 v214 = v365;
-                v215 = sub_112FC50(*(v365 + 48), &off_18A2760, nullptr);
+                v215 = sub_112FC50(*(v365 + 48), &aIconBg1, nullptr);
                 v321 = 0;
                 v320 = L"LOCK_1";
               }
@@ -1682149,7 +1682174,7 @@ LABEL_441:
             else
             {
               v214 = v365;
-              v215 = sub_112FC50(*(v365 + 48), &off_18A2784, nullptr);
+              v215 = sub_112FC50(*(v365 + 48), &aIconBg0, nullptr);
               v321 = 0;
               v320 = L"LOCK_0";
             }
@@ -1682201,7 +1682226,7 @@ LABEL_454:
           {
             v321 = 1;
             v361 = v318;
-            sub_408A00(v318, &off_18A2830);
+            sub_408A00(v318, &aBg4);
             if ( ((v63[147] - v63[146]) & 0xFFFFFFFC) <= 60 )
               v65 = 0;
             else
@@ -1682209,7 +1682234,7 @@ LABEL_454:
             sub_40EA10(v65, v318[0], v318[1], v319[0], v319[1], v319[2], v319[3], v320, v321);
             v321 = 1;
             v361 = v318;
-            sub_408A00(v318, &off_18A2830);
+            sub_408A00(v318, &aBg4);
             if ( ((v63[147] - v63[146]) & 0xFFFFFFFC) <= 64 )
               v66 = 0;
             else
@@ -1682234,7 +1682259,7 @@ LABEL_454:
           {
             v321 = 0;
             v361 = v318;
-            sub_408A00(v318, &off_18A281C);
+            sub_408A00(v318, &aListSlot);
             if ( ((v63[147] - v63[146]) & 0xFFFFFFFC) <= 72 )
               v70 = 0;
             else
@@ -1682242,7 +1682267,7 @@ LABEL_454:
             sub_40EA10(v70, v318[0], v318[1], v319[0], v319[1], v319[2], v319[3], v320, v321);
             v321 = 0;
             v361 = v318;
-            sub_408A00(v318, &off_18A281C);
+            sub_408A00(v318, &aListSlot);
             if ( ((v63[147] - v63[146]) & 0xFFFFFFFC) <= 76 )
               v71 = 0;
             else
@@ -1682424,7 +1682449,7 @@ LABEL_454:
             v90[34] = 7;
             v90[25] = *v109;
 LABEL_198:
-            v110 = sub_112FC50(*(v365 + 48), &off_18A2808, nullptr);
+            v110 = sub_112FC50(*(v365 + 48), &aIconBg3, nullptr);
             v111 = v110;
             if ( v110 != nullptr )
             {
@@ -1682466,7 +1682491,7 @@ LABEL_198:
               v125 = *v125;
             v321 = off_18203C8;
             v320 = v125;
-            v126 = sub_4076A0(v326, &off_18A15D0);
+            v126 = sub_4076A0(v326, &aCa0a0a0);
             v127 = sub_4076A0(v126, v320);
             sub_4076A0(v127, v321);
             LOBYTE(v417) = 71;
@@ -1682490,9 +1682515,9 @@ LABEL_198:
             sub_40ED50(v362, &Read);
             (*(*v88 + 52))(v88, 1);
             sub_1122730(v88, 0);
-            sub_1128190(v90, &off_1820FB8);
-            sub_1120330(v90, &off_1820FB8);
-            sub_1120460(v90, &off_1820FB8);
+            sub_1128190(v90, &aIconEmptyPng);
+            sub_1120330(v90, &aIconEmptyPng);
+            sub_1120460(v90, &aIconEmptyPng);
             v129 = *(*v90 + 52);
             v321 = 1;
             v90[25] = 0;
@@ -1685602,7 +1685627,7 @@ LABEL_89:
             sub_4076A0(v98, &aCff0000_1);
           v77 = sub_4076A0(v98, L" (");
           v78 = sub_49E010(v77, v64);
-          v79 = sub_4076A0(v78, asc_18236D4);
+          v79 = sub_4076A0(v78, L"/");
           v80 = sub_408170(v79, v76);
           sub_4076A0(v80, L")#CX");
           v81 = sub_40A5E0(v97, v125);
@@ -1685681,7 +1685706,7 @@ LABEL_69:
   }
   while ( v115 < 7 );
   v52 = v117;
-  v53 = sub_112FC50(*(v117 + 16), &off_1821D10, nullptr);
+  v53 = sub_112FC50(*(v117 + 16), &aTextCount, nullptr);
   if ( v53 != 0 )
   {
     v54 = *(v53 + 656);
@@ -1686746,7 +1686771,7 @@ char __userpurge CPowerAdapterInvenUI::sub_C2B580@<al>(
         sub_C2A350(a1, a2, a3);
         return 1;
       case 0x588u:
-        v28 = sub_112FC50(a1[4], &off_1821D10, nullptr);
+        v28 = sub_112FC50(a1[4], &aTextCount, nullptr);
         v86 = v28;
         if ( v28 == 0 )
           return 0;
@@ -1686819,7 +1686844,7 @@ LABEL_54:
         v45 = v89;
         goto LABEL_59;
       case 0x589u:
-        v46 = sub_112FC50(a1[4], &off_1821D10, nullptr);
+        v46 = sub_112FC50(a1[4], &aTextCount, nullptr);
         if ( v46 == 0 )
           return 0;
         v47 = _wtoi(*(v46 + 656)) - 1;
@@ -1686837,7 +1686862,7 @@ LABEL_54:
         v45 = v90;
         goto LABEL_59;
       case 0x58Au:
-        v49 = sub_112FC50(a1[4], &off_1821D10, nullptr);
+        v49 = sub_112FC50(a1[4], &aTextCount, nullptr);
         v86 = v49;
         if ( v49 == nullptr )
           return 0;
@@ -1686914,7 +1686939,7 @@ LABEL_59:
           sub_C2A2F0(a1);
           return 1;
         }
-        v63 = sub_112FC50(a1[4], &off_1821D10, nullptr);
+        v63 = sub_112FC50(a1[4], &aTextCount, nullptr);
         if ( v63 == 0 )
           goto LABEL_116;
         v85 = _wtoi(*(v63 + 656));
@@ -1687358,7 +1687383,7 @@ void __userpurge CPowerAdapterInvenUI::sub_C2C290(int a1@<ecx>, __m64 a2@<mm0>, 
     v5 = v35;
     *(v4 + 28) = v35;
     if ( v5 > 0.0
-      || (v6 = *(v4 + 16), *(v4 + 28) = 0.0, *(v4 + 24) = 0, (v7 = sub_112FC50(v6, &off_1821D10, nullptr)) == 0) )
+      || (v6 = *(v4 + 16), *(v4 + 28) = 0.0, *(v4 + 24) = 0, (v7 = sub_112FC50(v6, &aTextCount, nullptr)) == 0) )
     {
 LABEL_31:
       v26 = sub_112FC50(*(v4 + 16), L"LOADING_CRAFT_GAUGE", nullptr);
@@ -1698610,7 +1698635,7 @@ LABEL_39:
         ArgList = v31;
         v32 = sub_407960(v154, v169);
         v33 = sub_4076A0(v32, ArgList);
-        sub_4076A0(v33, &off_18235A8);
+        sub_4076A0(v33, &aCx_11);
         sub_405F90(v173);
         LOBYTE(v178) = 9;
         sub_405F90(v171);
@@ -1698705,7 +1698730,7 @@ LABEL_55:
           }
         }
         v57 = v161;
-        v58 = sub_112FC50(v161[8], &off_18A1658, nullptr);
+        v58 = sub_112FC50(v161[8], &aBodyLine, nullptr);
         v59 = sub_112FC50(v57[8], &off_18433DC, nullptr);
         v60 = v59;
         if ( v58 != 0 && v59 != 0 )
@@ -1702199,25 +1702224,25 @@ char __userpurge CPVPMatchingStartUI::sub_C3EAE0@<al>(_DWORD *a1@<ecx>, __m64 a2
 
   v5 = sub_13D6EF6(0x278u);
   if ( v5 != nullptr )
-    v6 = sub_11347C0(v5, a2, a3, &off_18A3630, 1);
+    v6 = sub_11347C0(v5, a2, a3, &aDlgPvpBgLua, 1);
   else
     v6 = 0;
   a1[4] = v6;
   v7 = sub_13D6EF6(0x278u);
   if ( v7 != nullptr )
-    v8 = sub_11347C0(v7, a2, a3, &off_18A3600, 1);
+    v8 = sub_11347C0(v7, a2, a3, &aDlgPvpStartMen, 1);
   else
     v8 = 0;
   a1[5] = v8;
   v9 = sub_13D6EF6(0x278u);
   if ( v9 != nullptr )
-    v10 = sub_11347C0(v9, a2, a3, &off_18A35D4, 1);
+    v10 = sub_11347C0(v9, a2, a3, &aDlgPvpMatching, 1);
   else
     v10 = 0;
   a1[6] = v10;
   v11 = sub_13D6EF6(0x278u);
   if ( v11 != nullptr )
-    v12 = sub_11347C0(v11, a2, a3, &off_18A359C, 1);
+    v12 = sub_11347C0(v11, a2, a3, &aDlgPvpHotTimeN, 1);
   else
     v12 = 0;
   a1[7] = v12;
@@ -1702416,7 +1702441,7 @@ char __stdcall sub_C3EEF0(int a1, int a2, int a3)
   if ( (*(*v4 + 1712))(v4, 1, v6, v7) == 1 )
   {
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_18A3650;
+    v11[1] = &aCpvpmatchingst;
     v11[2] = 1433;
     v11[3] = 3;
     CNKBLLogTraceNum::sub_403B00(v11, 30176, L"AutoReject User");
@@ -1702756,10 +1702781,10 @@ void __usercall sub_C3F4C0(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
         if ( (*(*v17 + 4880))(v17, 1, v24, &v26) == 1 )
         {
           v25[0] = &CNKBLLogTraceNum::`vftable';
-          v25[1] = &off_18A3778;
+          v25[1] = &aCpvpmatchingst_0;
           v25[2] = 1736;
           v25[3] = 3;
-          CNKBLLogTraceNum::sub_403B00(v25, 30182, aNp_18);
+          CNKBLLogTraceNum::sub_403B00(v25, 30182, L"NPSD_PVP_OBSERVER_START_MATCH_REQ");
           v18 = sub_11361F0();
           sub_113B640(v18, a2, a3, L"..", 0, nullptr);
           v19 = sub_7E91D0();
@@ -1702827,10 +1702852,10 @@ void __userpurge sub_C3F720(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, ch
     if ( (*(*v11 + 4880))(v11, 1, v14, v15) == 1 )
     {
       v16[0] = &CNKBLLogTraceNum::`vftable';
-      v16[1] = &off_18A3778;
+      v16[1] = &aCpvpmatchingst_0;
       v16[2] = 2074;
       v16[3] = 3;
-      CNKBLLogTraceNum::sub_403B00(v16, 30182, aRe_14);
+      CNKBLLogTraceNum::sub_403B00(v16, 30182, L"Rematch NPSD_PVP_OBSERVER_START_MATCH_REQ");
       v12 = sub_11361F0();
       sub_113B640(v12, a2, a3, L"..", 0, nullptr);
       v13 = sub_7E91D0();
@@ -1712259,7 +1712284,7 @@ void __thiscall sub_C4A570(int this, char a2)
         (*(*v4 + 52))(v4, 1);
         sub_1122730(v4, 1);
       }
-      v5 = sub_112FC50(*(this + 28), &off_18210D4, nullptr);
+      v5 = sub_112FC50(*(this + 28), &aBtnOkay, nullptr);
       if ( v5 != nullptr )
       {
         v6 = sub_13A7290();
@@ -1712526,7 +1712551,7 @@ char __userpurge sub_C4AA00@<al>(__m64 a1@<mm0>, __m64 a2@<mm1>, int a3)
           v22 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1040138, &Read);
           v11 = sub_13A7290();
-          v12 = sub_13A7D30(v30, v11, v30, &off_1821BFC);
+          v12 = sub_13A7D30(v30, v11, v30, &aStDialogCommon);
           v13 = *(v12 + 5) < 8u;
           v31 = 0;
           if ( !v13 )
@@ -1712900,7 +1712925,7 @@ LABEL_10:
     v25 = 3;
     CNKBLLogTraceNum::sub_403B00(ArgList, 1040135, &Read);
     v13 = sub_13A7290();
-    v15 = sub_13A7D30(v14, v13, v27, &off_1821BFC);
+    v15 = sub_13A7D30(v14, v13, v27, &aStDialogCommon);
     v29 = 0;
     if ( *(v15 + 5) >= 8u )
       v15 = *v15;
@@ -1714441,7 +1714466,7 @@ void __thiscall sub_C4C8E0(int this)
       ++v52;
     }
     while ( v52 <= 4u );
-    v9 = sub_112FC50(*(v49 + 20), &off_1821E04, nullptr);
+    v9 = sub_112FC50(*(v49 + 20), &aTextPage, nullptr);
     v10 = v9;
     if ( v9 != 0 )
     {
@@ -1717034,7 +1717059,7 @@ int __usercall sub_C4F950@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
     v6 = sub_112FC50(v5, L"ANI_MONSTER", nullptr);
     if ( v6 != 0 )
       (*(*v6 + 52))(v6, 0);
-    v7 = sub_112FC50(*(a1 + 28), &off_18210D4, nullptr);
+    v7 = sub_112FC50(*(a1 + 28), &aBtnOkay, nullptr);
     if ( v7 != nullptr )
     {
       v8 = sub_13A7290();
@@ -1718786,7 +1718811,7 @@ void __usercall CSpecialDungeonUI::sub_C50C10(int *a1@<ecx>, __m64 a2@<mm0>, __m
       v121 = sub_112FC50(v120, &off_18A4FE0, nullptr);
       if ( v121 != 0 )
         (*(*v121 + 52))(v121, 1);
-      v122 = sub_112FC50(v3[4], &off_183058C, nullptr);
+      v122 = sub_112FC50(v3[4], &aBgInfo, nullptr);
       v123 = v122;
       if ( v122 != 0 )
       {
@@ -1719941,7 +1719966,7 @@ LABEL_120:
       }
       else
       {
-        sub_1128190(v89, &off_1820FB8);
+        sub_1128190(v89, &aIconEmptyPng);
       }
     }
     v94 = sub_112FC50(*(v327 + 16), L"DUNGEON_DESC", nullptr);
@@ -1733719,7 +1733744,7 @@ void __usercall sub_C61AF0(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v270 = v3;
   if ( v4 == 0 )
     return;
-  v5 = sub_112FC50(v4, &off_1846ABC, nullptr);
+  v5 = sub_112FC50(v4, &aJoystickKeyGui, nullptr);
   if ( v5 != 0 )
   {
     v6 = sub_1263730();
@@ -1733886,7 +1733911,7 @@ LABEL_27:
         sub_40A4B0(v228, 3, 1);
         v174 = v168[6];
         v221 = LODWORD(v170) + 1;
-        v220 = asc_18236D4;
+        v220 = L"/";
         LOBYTE(v289) = 57;
         v175 = sub_408170(v229, v174 + 1);
         v176 = sub_4076A0(v175, v220);
@@ -1738228,7 +1738253,7 @@ unsigned __int8 __usercall sub_C66A30@<al>(int **a1@<ecx>, __m64 a2@<mm0>, __m64
           v41 = 3;
           CNKBLLogTraceNum::sub_403B00(ArgList, 1120007, &Read);
           v11 = sub_13A7290();
-          v13 = sub_13A7D30(v12, v11, v44, &off_1821BFC);
+          v13 = sub_13A7D30(v12, v11, v44, &aStDialogCommon);
           v14 = *(v13 + 5) < 8u;
           v45 = 0;
           if ( !v14 )
@@ -1757553,11 +1757578,11 @@ void __usercall CUnitViewUI::sub_C7C0F0(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@
     v27 = sub_126E670();
     if ( sub_126EB90(v27, 769, 1) == 0 )
     {
-      v28 = sub_112FC50(a1[5], &off_1821A9C, nullptr);
+      v28 = sub_112FC50(a1[5], &aEpAvatarOnePie, nullptr);
       if ( v28 != 0 )
       {
         (*(*v28 + 52))(v28, 0);
-        sub_112D380(a1[5], &off_1821A9C);
+        sub_112D380(a1[5], &aEpAvatarOnePie);
       }
       v29 = sub_112FC50(a1[5], &off_1845BC8, nullptr);
       if ( v29 != 0 )
@@ -1757761,11 +1757786,11 @@ char __usercall sub_C7C6D0@<al>(int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v8 = *(a1[37] + 384);
   if ( v8 != 0 )
   {
-    v9 = sub_11691B0(v8, &off_183A964);
+    v9 = sub_11691B0(v8, &aAstandTown);
     v38 = 0.0;
     v10 = *(a1[37] + 384);
     if ( v9 == 1 )
-      sub_116C330(v10, &off_183A964, 1, v38);
+      sub_116C330(v10, &aAstandTown, 1, v38);
     else
       sub_116C330(v10, &off_1834F3C, 1, v38);
     sub_1164670(*(a1[37] + 384), 0);
@@ -1757975,7 +1758000,7 @@ void __thiscall sub_C7CBE0(int this, int a2)
 
   v20 = a2;
   v3 = sub_1257C00();
-  v4 = sub_1259110(v3, v21, &off_1821DC8, a2);
+  v4 = sub_1259110(v3, v21, &aEquipPosition, a2);
   v5 = *(v4 + 20) < 8u;
   v28 = 0;
   if ( v5 )
@@ -1771532,7 +1771557,7 @@ bool __thiscall sub_C89360(_DWORD *this, _DWORD *a2, _BYTE *a3)
   {
     v30 = 1;
     *v32 = 0;
-    if ( sub_123C300(a2, v6, 1, &off_1825778, v32) == 1 )
+    if ( sub_123C300(a2, v6, 1, &aSkillId, v32) == 1 )
     {
       while ( 1 )
       {
@@ -1771552,7 +1771577,7 @@ bool __thiscall sub_C89360(_DWORD *this, _DWORD *a2, _BYTE *a3)
         if ( v27 == 0 )
         {
           v19 = sub_1257C00();
-          sub_1259110(v19, v35, &off_1825778, v8);
+          sub_1259110(v19, v35, &aSkillId, v8);
           if ( v36 < 8 )
             goto LABEL_43;
           goto LABEL_42;
@@ -1771560,11 +1771585,11 @@ bool __thiscall sub_C89360(_DWORD *this, _DWORD *a2, _BYTE *a3)
         *v32 = 0;
         ++v30;
         v3 = v10;
-        if ( sub_123C300(a2, v12, v30, &off_1825778, v32) != 1 )
+        if ( sub_123C300(a2, v12, v30, &aSkillId, v32) != 1 )
           goto LABEL_24;
       }
       v17 = sub_1257C00();
-      sub_1259110(v17, v35, &off_1825778, v8);
+      sub_1259110(v17, v35, &aSkillId, v8);
       v40 = 1;
       v18 = sub_1257C00();
       sub_1259110(v18, v33, L"ROOM_TYPE", v7);
@@ -1786277,7 +1786302,7 @@ char __thiscall sub_C98D90(char *this, _DWORD *a2)
   sub_123C990(a2, L"m_GroupID", this);
   sub_123C990(v2, L"m_Index", this + 1);
   a2 = nullptr;
-  if ( sub_123D330(v2, v4, L"m_EquipPosition", &off_1821DC8, &a2) != 0 )
+  if ( sub_123D330(v2, v4, L"m_EquipPosition", &aEquipPosition, &a2) != 0 )
   {
     v5 = a2;
     *(this + 2) = a2;
@@ -1788648,7 +1788673,7 @@ LABEL_25:
         v62 = 160;
         v63 = 1;
         v24 = sub_1257C00();
-        v25 = sub_1259400(v24, v93, &off_1821DC8, v78);
+        v25 = sub_1259400(v24, v93, &aEquipPosition, v78);
         LOBYTE(v101) = 4;
         v26 = sub_1257C00();
         v27 = sub_1259400(v26, v94, L"GAME_UNIT_SUB_TYPE", v79);
@@ -1807166,7 +1807191,7 @@ LABEL_264:
     if ( v191 == 1 )
       sub_4076A0(v173, &asc_181D540);
     v138 = sub_13A7290();
-    v140 = sub_13A7D30(v139, v138, v234, &off_1825A64);
+    v140 = sub_13A7D30(v139, v138, v234, &aStClientString_157);
     LOBYTE(v244) = 58;
     v141 = sub_13A7290();
     v142 = sub_13A7D30(v241, v141, v241, L"ST_BUFF_ENFORCE_COOLTIME");
@@ -1808308,7 +1808333,7 @@ LABEL_119:
   {
     v97 = 1;
     *ArgList = 0;
-    if ( sub_123C300(v2, v71, 1, &off_1825778, ArgList) == 1 )
+    if ( sub_123C300(v2, v71, 1, &aSkillId, ArgList) == 1 )
     {
       do
       {
@@ -1808374,7 +1808399,7 @@ LABEL_119:
         }
         ++v97;
       }
-      while ( sub_123C300(v2, ArgList, v97, &off_1825778, ArgList) == 1 );
+      while ( sub_123C300(v2, ArgList, v97, &aSkillId, ArgList) == 1 );
     }
     sub_1239CF0(v2);
   }
@@ -1813278,7 +1813303,7 @@ LABEL_91:
   {
     v82 = 1;
     v85 = nullptr;
-    if ( sub_123C300(v3, v41, 1, &off_1821DC8, &v85) == 1 )
+    if ( sub_123C300(v3, v41, 1, &aEquipPosition, &v85) == 1 )
     {
       do
       {
@@ -1813349,7 +1813374,7 @@ LABEL_91:
         *(v40 + 4) += 4;
         v82 = v57 + 1;
       }
-      while ( sub_123C300(v3, v43, v57 + 1, &off_1821DC8, &v85) == 1 );
+      while ( sub_123C300(v3, v43, v57 + 1, &aEquipPosition, &v85) == 1 );
       v4 = v81;
     }
     sub_1239CF0(v3);
@@ -1873004,7 +1873029,7 @@ char __thiscall sub_CEE610(_DWORD *this, _DWORD *a2)
   }
   sub_123AD60(a2, "m_UniqueID", v2 + 14);
   *&i = 0.0;
-  v7 = sub_123C1C0(a2, "m_MainSkillID", &off_1825778, &i);
+  v7 = sub_123C1C0(a2, "m_MainSkillID", &aSkillId, &i);
   v135 = v2 + 16;
   v2[15] = v7 != 0 ? i : nullptr;
   sub_123AD60(a2, "m_MaxDamageCount", v135);
@@ -1879170,7 +1879195,7 @@ LABEL_13:
   }
 LABEL_57:
   v8[0] = &CNKBLLogTraceNum::`vftable';
-  v8[1] = &off_18AC104;
+  v8[1] = &aCcwdamagemanag_6;
   v8[2] = 536;
   v8[3] = 1;
   v4 = sub_1257C00();
@@ -1879183,7 +1879208,7 @@ LABEL_57:
     v5 = *v5;
   if ( v7[5] >= 8u )
     v7 = *v7;
-  (*v8[0])(v8, 11107, &unk_18AC0BC, v7, v5);
+  (*v8[0])(v8, 11107, &aSS_8, v7, v5);
   if ( v12 >= 8 )
     operator delete(v11[0]);
   v12 = 7;
@@ -1879216,10 +1879241,10 @@ _DWORD *__stdcall sub_CF4DE0(int a1, _DWORD *ArgList, int a3)
   if ( sub_103D6E0(v5, v3, a3, nullptr, 0) == nullptr )
   {
     v8[0] = &CNKBLLogTraceNum::`vftable';
-    v8[1] = &off_18AC138;
+    v8[1] = &aCcwdamagemanag_5;
     v8[2] = 2618;
     v8[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v8, 11108, &word_18AC184, v3);
+    CNKBLLogTraceNum::sub_403B00(v8, 11108, &aPskilltempletD, v3);
     return nullptr;
   }
   v6 = *(a1 + 116);
@@ -1879261,7 +1879286,7 @@ int __thiscall sub_CF4E80(int this)
   else
   {
     v4[0] = &CNKBLLogTraceNum::`vftable';
-    v4[1] = &off_18AC1B8;
+    v4[1] = &aCcwsecurevaria;
     v4[2] = 266;
     v4[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v4, 30188, aVa);
@@ -1881589,14 +1881614,14 @@ char __thiscall sub_CF7280(char *ArgList, _DWORD *a2)
           {
             v3 = *(v2 + 20) < 8u;
             v8[0] = &CNKBLLogTraceNum::`vftable';
-            v8[1] = &off_18AC464;
+            v8[1] = &aDamagetempletL;
             v8[2] = 2972;
             v8[3] = 2;
             if ( v3 )
               v6 = v2;
             else
               v6 = *v2;
-            CNKBLLogTraceNum::sub_403B00(v8, 30099, aRe_147, v6);
+            CNKBLLogTraceNum::sub_403B00(v8, 30099, L"Read ForceCritical : %s", v6);
           }
         }
         if ( *(v2 + 36) != 0 )
@@ -1881618,12 +1881643,12 @@ char __thiscall sub_CF7280(char *ArgList, _DWORD *a2)
       {
         v3 = *(v2 + 20) < 8u;
         v9[0] = &CNKBLLogTraceNum::`vftable';
-        v9[1] = &off_18AC464;
+        v9[1] = &aDamagetempletL;
         v9[2] = 2928;
         v9[3] = 1;
         if ( !v3 )
           v2 = *v2;
-        CNKBLLogTraceNum::sub_403B00(v9, 11144, aM_14, v2);
+        CNKBLLogTraceNum::sub_403B00(v9, 11144, L"[MinMax] %s, m_BackGravity", v2);
         return 0;
       }
     }
@@ -1881631,12 +1881656,12 @@ char __thiscall sub_CF7280(char *ArgList, _DWORD *a2)
     {
       v3 = *(v2 + 20) < 8u;
       v10[0] = &CNKBLLogTraceNum::`vftable';
-      v10[1] = &off_18AC464;
+      v10[1] = &aDamagetempletL;
       v10[2] = 2923;
       v10[3] = 1;
       if ( !v3 )
         v2 = *v2;
-      CNKBLLogTraceNum::sub_403B00(v10, 11143, aM_15, v2);
+      CNKBLLogTraceNum::sub_403B00(v10, 11143, L"[MinMax] %s, m_BackSpeed", v2);
       return 0;
     }
   }
@@ -1881644,11 +1881669,11 @@ char __thiscall sub_CF7280(char *ArgList, _DWORD *a2)
   {
     v3 = *(v2 + 20) < 8u;
     v11[0] = &CNKBLLogTraceNum::`vftable';
-    v11[1] = &off_18AC464;
+    v11[1] = &aDamagetempletL;
     v12 = 0x100000B66LL;
     if ( !v3 )
       v2 = *v2;
-    CNKBLLogTraceNum::sub_403B00(v11, 11142, aM_16, v2);
+    CNKBLLogTraceNum::sub_403B00(v11, 11142, L"[MinMax] %s, m_BackSpeedKeepTime", v2);
     return 0;
   }
 }
@@ -1882846,10 +1882871,10 @@ int __fastcall sub_CF8CF0(int a1, int a2, unsigned __int16 *ArgList)
   if ( v7 != *(a1 + 32) )
     return v7[10];
   v6[0] = &CNKBLLogTraceNum::`vftable';
-  v6[1] = &off_18AC590;
+  v6[1] = &aCcwdamagemanag_4;
   v6[2] = 309;
   v6[3] = 1;
-  CNKBLLogTraceNum::sub_403B00(v6, 11106, aNo_6, ArgList);
+  CNKBLLogTraceNum::sub_403B00(v6, 11106, L"NO DamageTemplet: %s", ArgList);
   return 0;
 }
 // CF8D3A: variable 'v4' is possibly undefined
@@ -1882997,11 +1883022,11 @@ char __stdcall sub_CF8DB0(
           if ( sub_5028B0(a11) < 0 )
           {
             v38[0] = &CNKBLLogTraceNum::`vftable';
-            v38[1] = &off_18AC7B0;
+            v38[1] = &aCcwdamagemanag_1;
             v38[2] = 647;
             v38[3] = 1;
             v30 = sub_1257C00();
-            v31 = sub_1259110(v30, v50, &off_1825778, *v48);
+            v31 = sub_1259110(v30, v50, &aSkillId, *v48);
             v51 = 0;
             if ( v31[5] >= 8u )
               v31 = *v31;
@@ -1883152,7 +1883177,7 @@ char __thiscall sub_CF9120(
   if ( v32 != *(a2 + 116) && v32 == -16 && *v22 != 101 && *v22 != 204 )
   {
     v31[0] = &CNKBLLogTraceNum::`vftable';
-    v31[1] = &off_18AC898;
+    v31[1] = &aCcwdamagemanag_2;
     v31[2] = 711;
     v31[3] = 1;
     v23 = sub_1257C00();
@@ -1883162,7 +1883187,7 @@ char __thiscall sub_CF9120(
     v38 = sub_1259110(v25, v46, L"GAME_UNIT_SUB_TYPE", *(a2 + 28));
     LOBYTE(v47) = 1;
     v26 = sub_1257C00();
-    v27 = sub_1259110(v26, v44, &off_1825778, *v22);
+    v27 = sub_1259110(v26, v44, &aSkillId, *v22);
     LOBYTE(v47) = 2;
     if ( v24[5] >= 8u )
       v24 = *v24;
@@ -1883974,7 +1883999,7 @@ char __stdcall sub_CFB070(float a1, int a2, int a3, int a4, int a5, int *a6, int
     if ( a2 == 0 || (v14 = *(a2 + 32)) == *(a2 + 36) )
     {
       v23[0] = &CNKBLLogTraceNum::`vftable';
-      v23[1] = &off_18AC8E8;
+      v23[1] = &aCcwdamagemanag_3;
       v23[2] = 1055;
       v23[3] = 1;
       CNKBLLogTraceNum::sub_403B00(v23, 20082, L"pAttacker == %p && pBuff == %p", 0, a2);
@@ -1884357,7 +1884382,7 @@ LABEL_27:
     if ( *&v71 == 0.0 || (v50 = *(v71 + 32)) == *(v71 + 36) )
     {
       v66 = &CNKBLLogTraceNum::`vftable';
-      v67 = &off_18AC978;
+      v67 = &aCcwdamagemanag_0;
       *&v68 = 0x1000004AFLL;
       CNKBLLogTraceNum::sub_403B00(&v66, 20083, L"pAttacker == %p && pBuff == %p", 0, v71);
     }
@@ -1884374,7 +1884399,7 @@ LABEL_27:
     if ( v49 == 0 || (v52 = *(v49 + 32)) == *(v49 + 36) )
     {
       v66 = &CNKBLLogTraceNum::`vftable';
-      v67 = &off_18AC978;
+      v67 = &aCcwdamagemanag_0;
       *&v68 = 0x1000004CELL;
       CNKBLLogTraceNum::sub_403B00(&v66, 20084, L"pAttacker == %p && pBuff == %p", 0, v49);
     }
@@ -1885922,10 +1885947,10 @@ char __thiscall sub_CFEC00(int this, int a2, int a3, _DWORD *a4, int a5, float a
   if ( v13 >> 2 <= v12 || v12 < 0 || (v49 = *(*(this + 44) + 4 * v12)) == 0 )
   {
     v38[0] = &CNKBLLogTraceNum::`vftable';
-    v38[1] = &off_18AC9E0;
+    v38[1] = &aCcwdamagemanag;
     v38[2] = 2173;
     v38[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v38, 11109, &word_18ACA24, v55);
+    CNKBLLogTraceNum::sub_403B00(v38, 11109, &aMDamageidindex, v55);
     v14 = v53;
     *(v53 + 20) = 0.0;
     *(v14 + 24) = 0.0;
@@ -1887217,7 +1887242,7 @@ LABEL_20:
                 v59 = 13;
                 if ( !v9 )
                   v25 = *v25;
-                (*v54)(&v54, 11122, &off_18ACE10, v25);
+                (*v54)(&v54, 11122, &aMinmaxSMFdamag_10, v25);
                 goto LABEL_20;
               }
               if ( sub_CF1780((this + 208), a2, 38, (this + 208)) != 0 )
@@ -1887235,7 +1887260,7 @@ LABEL_20:
                     v59 = 16;
                     if ( !v9 )
                       v30 = *v30;
-                    (*v54)(&v54, 11127, &off_18ACD28, v30);
+                    (*v54)(&v54, 11127, &aMinmaxSMFdamag_7, v30);
                     goto LABEL_20;
                   }
                   if ( sub_CF1780((this + 232), a2, 41, (this + 232)) != 0 )
@@ -1887253,7 +1887278,7 @@ LABEL_20:
                         v59 = 19;
                         if ( !v9 )
                           v35 = *v35;
-                        (*v54)(&v54, 11135, &off_18ACC38, v35);
+                        (*v54)(&v54, 11135, &aMinmaxSMFdamag_4, v35);
                         goto LABEL_20;
                       }
                       if ( sub_CF1780((this + 256), a2, 44, (this + 256)) != 0 )
@@ -1887271,7 +1887296,7 @@ LABEL_20:
                             v59 = 22;
                             if ( !v9 )
                               v40 = *v40;
-                            (*v54)(&v54, 11140, &off_18ACB28, v40);
+                            (*v54)(&v54, 11140, &aMinmaxSMFdamag_1, v40);
                             goto LABEL_20;
                           }
                           if ( sub_CF1780((this + 264), a2, 47, (this + 264)) != 0 )
@@ -1887283,7 +1887308,7 @@ LABEL_20:
                               sub_123A750(a2, 51, (this + 328));
                               sub_123A750(a2, 52, (this + 332));
                               v53 = 0;
-                              if ( sub_123C300(a2, v45, 54, &off_1825778, &v53) != 0 )
+                              if ( sub_123C300(a2, v45, 54, &aSkillId, &v53) != 0 )
                                 *(this + 336) = v53;
                               sub_CF8C70((this + 296));
                               if ( sub_1239C20(a2, "m_vecDTFactorLevelData") == 1 )
@@ -1887293,7 +1887318,7 @@ LABEL_20:
                                   *&v57 = 0.0;
                                   *&v56 = 0.0;
                                   v53 = 0;
-                                  v47 = sub_123C300(a2, &v53, 1, &off_1825778, &v53);
+                                  v47 = sub_123C300(a2, &v53, 1, &aSkillId, &v53);
                                   v56 = v47 != 0 ? v53 : 0;
                                   if ( sub_123A750(a2, 2, &v57) == 0 )
                                     *&v57 = 0.0;
@@ -1887342,7 +1887367,7 @@ LABEL_20:
                               v59 = 24;
                               if ( !v9 )
                                 v44 = *v44;
-                              (*v54)(&v54, 11138, &off_18ACA78, v44);
+                              (*v54)(&v54, 11138, &aMinmaxSMFdamag, v44);
                               sub_405F90(v58);
                               return 0;
                             }
@@ -1887358,7 +1887383,7 @@ LABEL_20:
                             v59 = 23;
                             if ( !v9 )
                               v42 = *v42;
-                            (*v54)(&v54, 11137, &off_18ACAD0, v42);
+                            (*v54)(&v54, 11137, &aMinmaxSMFdamag_0, v42);
                             sub_405F90(v58);
                             return 0;
                           }
@@ -1887374,7 +1887399,7 @@ LABEL_20:
                           v59 = 21;
                           if ( !v9 )
                             v39 = *v39;
-                          (*v54)(&v54, 11139, &off_18ACB80, v39);
+                          (*v54)(&v54, 11139, &aMinmaxSMFdamag_2, v39);
                           sub_405F90(v58);
                           return 0;
                         }
@@ -1887390,7 +1887415,7 @@ LABEL_20:
                         v59 = 20;
                         if ( !v9 )
                           v37 = *v37;
-                        (*v54)(&v54, 11136, &off_18ACBE0, v37);
+                        (*v54)(&v54, 11136, &aMinmaxSMFdamag_3, v37);
                         sub_405F90(v58);
                         return 0;
                       }
@@ -1887406,7 +1887431,7 @@ LABEL_20:
                       v59 = 18;
                       if ( !v9 )
                         v34 = *v34;
-                      (*v54)(&v54, 11125, &off_18ACC90, v34);
+                      (*v54)(&v54, 11125, &aMinmaxSMFdamag_5, v34);
                       sub_405F90(v58);
                       return 0;
                     }
@@ -1887422,7 +1887447,7 @@ LABEL_20:
                     v59 = 17;
                     if ( !v9 )
                       v32 = *v32;
-                    (*v54)(&v54, 11124, &off_18ACCD8, v32);
+                    (*v54)(&v54, 11124, &aMinmaxSMFdamag_6, v32);
                     sub_405F90(v58);
                     return 0;
                   }
@@ -1887438,7 +1887463,7 @@ LABEL_20:
                   v59 = 15;
                   if ( !v9 )
                     v29 = *v29;
-                  (*v54)(&v54, 11126, &off_18ACD78, v29);
+                  (*v54)(&v54, 11126, &aMinmaxSMFdamag_8, v29);
                   sub_405F90(v58);
                   return 0;
                 }
@@ -1887454,7 +1887479,7 @@ LABEL_20:
                 v59 = 14;
                 if ( !v9 )
                   v27 = *v27;
-                (*v54)(&v54, 11123, &off_18ACDC8, v27);
+                (*v54)(&v54, 11123, &aMinmaxSMFdamag_9, v27);
                 sub_405F90(v58);
                 return 0;
               }
@@ -1976345,28 +1976370,28 @@ char __thiscall sub_D57800(_DWORD *this, _DWORD *a2)
   if ( sub_123BC90(a2, "m_DashAttackZLastState", this + 40, 0) == 0 )
     sub_407290((this + 10), this + 10, 0, 0xFFFFFFFF);
   j = 0;
-  if ( sub_123C1C0(a2, "m_FirstSkillID", &off_1825778, &j) != 0 )
+  if ( sub_123C1C0(a2, "m_FirstSkillID", &aSkillId, &j) != 0 )
     *(this + 17) = j;
   j = 0;
-  if ( sub_123C1C0(a2, "m_SecondSkillID", &off_1825778, &j) != 0 )
+  if ( sub_123C1C0(a2, "m_SecondSkillID", &aSkillId, &j) != 0 )
     *(this + 18) = j;
   j = 0;
-  if ( sub_123C1C0(a2, "m_ThirdSkillID", &off_1825778, &j) != 0 )
+  if ( sub_123C1C0(a2, "m_ThirdSkillID", &aSkillId, &j) != 0 )
     *(this + 19) = j;
   j = 0;
-  if ( sub_123C1C0(a2, "m_EvadeSkillID", &off_1825778, &j) != 0 )
+  if ( sub_123C1C0(a2, "m_EvadeSkillID", &aSkillId, &j) != 0 )
     *(this + 20) = j;
   j = 0;
-  if ( sub_123C1C0(a2, "m_CancelSkillID", &off_1825778, &j) != 0 )
+  if ( sub_123C1C0(a2, "m_CancelSkillID", &aSkillId, &j) != 0 )
     *(this + 21) = j;
   j = 0;
-  if ( sub_123C1C0(a2, "m_CharSkillID", &off_1825778, &j) != 0 )
+  if ( sub_123C1C0(a2, "m_CharSkillID", &aSkillId, &j) != 0 )
     *(this + 22) = j;
   j = 0;
-  if ( sub_123C1C0(a2, "m_HyperActiveSkillID", &off_1825778, &j) != 0 )
+  if ( sub_123C1C0(a2, "m_HyperActiveSkillID", &aSkillId, &j) != 0 )
     *(this + 35) = j;
   j = 0;
-  if ( sub_123C1C0(a2, "m_HyperModeSKillID", &off_1825778, &j) != 0 )
+  if ( sub_123C1C0(a2, "m_HyperModeSKillID", &aSkillId, &j) != 0 )
     *(this + 36) = j;
   if ( sub_123C600(a2, L"m_vecFirstAddOnState") == 1 )
   {
@@ -1976605,7 +1976630,7 @@ LABEL_86:
           v77 = 5289;
           v78 = 1;
           v53 = sub_1257C00();
-          v54 = sub_1259110(v53, &v69, &off_1825778, v65[17]);
+          v54 = sub_1259110(v53, &v69, &aSkillId, v65[17]);
           LOBYTE(i) = 4;
           if ( v54[5] >= 8u )
             v54 = *v54;
@@ -2001056,7 +2001081,7 @@ LABEL_86:
                 LOBYTE(v167) = 14;
                 if ( v156 != 0 )
                 {
-                  sub_42FB60(v153, &off_182F5F0, 4u);
+                  sub_42FB60(v153, &aLua_0, 4u);
                   v67 = v153[0];
                   if ( v157 < 8 )
                     v67 = v153;
@@ -2002078,7 +2002103,7 @@ int *__userpurge CCWDungeonManager::sub_D77900@<eax>(int a1@<ecx>, __m64 a2@<mm0
   LOWORD(v23) = 0;
   if ( v21 != 0 )
   {
-    sub_42FB60(v20, &off_182F5F0, 4u);
+    sub_42FB60(v20, &aLua_0, 4u);
     v12 = v20[0];
     if ( v22 < 8 )
       v12 = v20;
@@ -2028455,7 +2028480,7 @@ double __thiscall sub_D8EDF0(int **this, int a2, int a3)
     v12[2] = 1281;
     v12[3] = 1;
     v6 = sub_1257C00();
-    v7 = sub_1259110(v6, v15, &off_1821DC8, *(a3 + 36));
+    v7 = sub_1259110(v6, v15, &aEquipPosition, *(a3 + 36));
     v15[10] = nullptr;
     if ( v7[5] >= 8u )
       v7 = *v7;
@@ -2028515,7 +2028540,7 @@ double __thiscall sub_D8EF40(int **this, int ArgList, int a3)
     v10[2] = 1306;
     v10[3] = 1;
     v6 = sub_1257C00();
-    v7 = sub_1259110(v6, v12, &off_1821DC8, *v3);
+    v7 = sub_1259110(v6, v12, &aEquipPosition, *v3);
     v12[10] = nullptr;
     if ( v7[5] >= 8u )
       v7 = *v7;
@@ -2028604,7 +2028629,7 @@ double __thiscall sub_D8F170(int **this, int ArgList, int a3)
     v10[2] = 1342;
     v10[3] = 1;
     v6 = sub_1257C00();
-    v7 = sub_1259110(v6, v12, &off_1821DC8, *v3);
+    v7 = sub_1259110(v6, v12, &aEquipPosition, *v3);
     v12[10] = nullptr;
     if ( v7[5] >= 8u )
       v7 = *v7;
@@ -2030398,7 +2030423,7 @@ char __thiscall sub_D91330(unsigned int *this, _DWORD *ArgList)
 
   v2 = ArgList;
   v17 = 0;
-  v4 = sub_123C1C0(ArgList, "m_EquipPos", &off_1821DC8, &v17);
+  v4 = sub_123C1C0(ArgList, "m_EquipPos", &aEquipPosition, &v17);
   *this = v4 != 0 ? v17 : 0;
   if ( sub_123C600(v2, L"m_mapDefaultStat") == 1 )
   {
@@ -2030484,7 +2030509,7 @@ char __thiscall sub_D91490(unsigned int *this, _DWORD *ArgList)
 
   v2 = ArgList;
   v17 = 0;
-  v4 = sub_123C1C0(ArgList, "m_EquipPos", &off_1821DC8, &v17);
+  v4 = sub_123C1C0(ArgList, "m_EquipPos", &aEquipPosition, &v17);
   *this = v4 != 0 ? v17 : 0;
   if ( sub_123C600(v2, L"m_mapDefaultStatFactor") == 1 )
   {
@@ -2030570,7 +2030595,7 @@ char __thiscall sub_D915F0(unsigned int *this, _DWORD *ArgList)
 
   v2 = ArgList;
   v17 = 0;
-  v4 = sub_123C1C0(ArgList, "m_EquipPos", &off_1821DC8, &v17);
+  v4 = sub_123C1C0(ArgList, "m_EquipPos", &aEquipPosition, &v17);
   *this = v4 != 0 ? v17 : 0;
   if ( sub_123C600(v2, L"m_mapFactor") == 1 )
   {
@@ -2042599,7 +2042624,7 @@ LABEL_22:
           v66 = 188;
           v67 = 1;
           v10 = sub_1257C00();
-          v11 = sub_1259110(v10, &v80[1], &off_1821DC8, v71);
+          v11 = sub_1259110(v10, &v80[1], &aEquipPosition, v71);
           LOBYTE(v86) = 4;
           if ( v11[5] >= 8u )
             v11 = *v11;
@@ -2042666,7 +2042691,7 @@ LABEL_22:
           v66 = 214;
           v67 = 1;
           v18 = sub_1257C00();
-          v19 = sub_1259110(v18, &v80[1], &off_1821DC8, v71);
+          v19 = sub_1259110(v18, &v80[1], &aEquipPosition, v71);
           v20 = v19[5] < 8u;
           LOBYTE(v86) = 9;
           if ( !v20 )
@@ -2042745,7 +2042770,7 @@ LABEL_28:
           v66 = 246;
           v67 = 1;
           v25 = sub_1257C00();
-          v26 = sub_1259110(v25, &v80[1], &off_1821DC8, v71);
+          v26 = sub_1259110(v25, &v80[1], &aEquipPosition, v71);
           v20 = v26[5] < 8u;
           LOBYTE(v86) = 14;
           if ( !v20 )
@@ -2058310,7 +2058335,7 @@ char __thiscall sub_DAED80(void *this, _DWORD *a2)
   if ( sub_123C1C0(v2, "m_SkillMasteryLess", L"SKILL_MASTERY", &a2) != 0 )
     *(this + 1) = a2;
   a2 = nullptr;
-  if ( sub_123C1C0(v2, "m_ReqSkillID", &off_1825778, &a2) != 0 )
+  if ( sub_123C1C0(v2, "m_ReqSkillID", &aSkillId, &a2) != 0 )
     *(this + 2) = a2;
   sub_123B3C0(v2, "m_ReqSkillLevel", this + 12);
   sub_123B3C0(v2, "m_ReqSkillLevelLess", this + 13);
@@ -2097199,7 +2097224,7 @@ char __thiscall sub_DD1E90(void *this, int a2, int a3)
   if ( sub_123C1C0(v3, "m_SkillMasteryLess", L"SKILL_MASTERY", &a2) != 0 )
     *(this + 1) = a2;
   a2 = 0;
-  if ( sub_123C1C0(v3, "m_ReqSkillID", &off_1825778, &a2) != 0 )
+  if ( sub_123C1C0(v3, "m_ReqSkillID", &aSkillId, &a2) != 0 )
     *(this + 2) = a2;
   sub_123B3C0(v3, "m_ReqSkillLevel", this + 12);
   sub_123B3C0(v3, "m_ReqSkillLevelLess", this + 13);
@@ -2097394,7 +2097419,7 @@ char __thiscall sub_DD2380(char *this, int a2)
   if ( sub_123C1C0(v2, "m_SkillMasteryLess", L"SKILL_MASTERY", &a2) != 0 )
     *(this + 1) = a2;
   a2 = 0;
-  if ( sub_123C1C0(v2, "m_ReqSkillID", &off_1825778, &a2) != 0 )
+  if ( sub_123C1C0(v2, "m_ReqSkillID", &aSkillId, &a2) != 0 )
     *(this + 2) = a2;
   sub_123B3C0(v2, "m_ReqSkillLevel", this + 12);
   sub_123B3C0(v2, "m_ReqSkillLevelLess", this + 13);
@@ -2097555,7 +2097580,7 @@ char __thiscall sub_DD2830(char *this, _DWORD *a2)
   if ( sub_123C1C0(a2, "m_SkillMasteryLess", L"SKILL_MASTERY", &v23) != 0 )
     *(v3 + 1) = v23;
   v23 = 0;
-  if ( sub_123C1C0(a2, "m_ReqSkillID", &off_1825778, &v23) != 0 )
+  if ( sub_123C1C0(a2, "m_ReqSkillID", &aSkillId, &v23) != 0 )
     *(v3 + 2) = v23;
   sub_123B3C0(a2, "m_ReqSkillLevel", v3 + 12);
   sub_123B3C0(a2, "m_ReqSkillLevelLess", v3 + 13);
@@ -2097695,7 +2097720,7 @@ char __thiscall sub_DD2B40(char *this, _DWORD *a2)
   if ( sub_123C1C0(a2, "m_SkillMasteryLess", L"SKILL_MASTERY", &v28) != 0 )
     *(this + 1) = v28;
   v28 = 0;
-  if ( sub_123C1C0(a2, "m_ReqSkillID", &off_1825778, &v28) != 0 )
+  if ( sub_123C1C0(a2, "m_ReqSkillID", &aSkillId, &v28) != 0 )
     *(this + 2) = v28;
   sub_123B3C0(a2, "m_ReqSkillLevel", this + 12);
   sub_123B3C0(a2, "m_ReqSkillLevelLess", this + 13);
@@ -2097715,7 +2097740,7 @@ char __thiscall sub_DD2B40(char *this, _DWORD *a2)
   sub_123B940(a2, "m_fEventTimeMin", this + 8);
   sub_123B940(a2, "m_fEventTimeMax", this + 9);
   v28 = 0;
-  if ( sub_123C1C0(a2, "m_LockSkillID", &off_1825778, &v28) != 0 )
+  if ( sub_123C1C0(a2, "m_LockSkillID", &aSkillId, &v28) != 0 )
     *(this + 10) = v28;
   v5 = *(this + 9) - *v4;
   if ( v5 > 0.0 && v5 < 0.032999999821186066 )
@@ -2097843,7 +2097868,7 @@ char __thiscall sub_DD2E60(int this, _DWORD *a2)
   if ( sub_123C1C0(v3, "m_SkillMasteryLess", L"SKILL_MASTERY", &a2) != 0 )
     *(this + 8) = a2;
   a2 = nullptr;
-  if ( sub_123C1C0(v3, "m_ReqSkillID", &off_1825778, &a2) != 0 )
+  if ( sub_123C1C0(v3, "m_ReqSkillID", &aSkillId, &a2) != 0 )
     *(this + 12) = a2;
   sub_123B3C0(v3, "m_ReqSkillLevel", (this + 16));
   sub_123B3C0(v3, "m_ReqSkillLevelLess", (this + 17));
@@ -2102178,7 +2102203,7 @@ char __thiscall sub_DD8500(_DWORD *this, _DWORD *a2)
     if ( sub_123BE30(a2, 1, v19, 0) == 0 )
       sub_407290(v19, v19, 0, 0xFFFFFFFF);
     v17 = 0;
-    if ( sub_123C300(a2, &v17, 2, &off_1825778, &v17) != 0 )
+    if ( sub_123C300(a2, &v17, 2, &aSkillId, &v17) != 0 )
       v4 = v17;
     v14 = 0;
     v15 = 0;
@@ -2102351,7 +2102376,7 @@ char __thiscall sub_DD8A00(void *this, _DWORD *a2)
   if ( sub_123C1C0(a2, "m_SkillMasteryLess", L"SKILL_MASTERY", &v27) != 0 )
     *(this + 1) = v27;
   v27 = 0;
-  if ( sub_123C1C0(a2, "m_ReqSkillID", &off_1825778, &v27) != 0 )
+  if ( sub_123C1C0(a2, "m_ReqSkillID", &aSkillId, &v27) != 0 )
     *(this + 2) = v27;
   sub_123B3C0(a2, "m_ReqSkillLevel", this + 12);
   sub_123B3C0(a2, "m_ReqSkillLevelLess", this + 13);
@@ -2115713,7 +2115738,7 @@ void __fastcall sub_DEA650(int a1, int a2, int a3, int a4)
   if ( *(a1 + 12) != v391[3] )
   {
     v33 = sub_1257C00();
-    v34 = sub_1259110(v33, v429, &off_1825778, *(a1 + 12));
+    v34 = sub_1259110(v33, v429, &aSkillId, *(a1 + 12));
     v14 = *(v34 + 20) < 8u;
     LOBYTE(v438) = 8;
     if ( v14 )
@@ -2116369,7 +2116394,7 @@ LABEL_322:
         v197 = v435;
       v366 = v196;
       v198 = sub_4076A0(v195, v197);
-      v199 = sub_4076A0(v198, &off_182F458);
+      v199 = sub_4076A0(v198, &aMEffectname_0);
       v200 = sub_4076A0(v199, L" = \"");
       v201 = sub_4076A0(v200, v366);
       sub_4076A0(v201, L"\",\n");
@@ -2121085,7 +2121110,7 @@ void __userpurge CCWGameUnitManager::sub_DF0800(int **a1@<ecx>, __m64 a2@<mm0>, 
     LOBYTE(v77) = 8;
     if ( *(v7 + 20) >= 8u )
       v7 = *v7;
-    v40 = &off_182F5F0;
+    v40 = &aLua_0;
   }
   v8 = sub_4076A0(v54, v7);
   sub_4076A0(v8, v40);
@@ -2122084,7 +2122109,7 @@ char __thiscall sub_DF1D30(int this, _DWORD *a2)
   sub_123AD60(a2, "m_AnimChangeSetID", (this + 8));
   sub_123AD60(a2, "m_SetCount", (this + 12));
   v29 = 0;
-  if ( sub_123C1C0(a2, "m_EquipPos", &off_1821DC8, &v29) != 0 )
+  if ( sub_123C1C0(a2, "m_EquipPos", &aEquipPosition, &v29) != 0 )
     *(this + 16) = v29;
   sub_123AD60(a2, "m_ItemID", (this + 20));
   if ( sub_123BC90(a2, "m_AnimName", (this + 24), 0) == 0 )
@@ -2122612,7 +2122637,7 @@ char __thiscall sub_DF2880(int this, _DWORD *a2)
   if ( sub_123C1C0(a2, "m_SkillMasteryLess", L"SKILL_MASTERY", &v50) != 0 )
     *(this + 8) = v50;
   v50 = 0;
-  if ( sub_123C1C0(a2, "m_ReqSkillID", &off_1825778, &v50) != 0 )
+  if ( sub_123C1C0(a2, "m_ReqSkillID", &aSkillId, &v50) != 0 )
     *(this + 12) = v50;
   sub_123B3C0(a2, "m_ReqSkillLevel", (this + 16));
   sub_123B3C0(a2, "m_ReqSkillLevelLess", (this + 17));
@@ -2123006,7 +2123031,7 @@ char __thiscall sub_DF33C0(int this, _DWORD *a2)
   if ( sub_123C1C0(a2, "m_SkillMasteryLess", L"SKILL_MASTERY", &v52) != 0 )
     *(this + 8) = v52;
   v52 = 0;
-  if ( sub_123C1C0(a2, "m_ReqSkillID", &off_1825778, &v52) != 0 )
+  if ( sub_123C1C0(a2, "m_ReqSkillID", &aSkillId, &v52) != 0 )
     *(this + 12) = v52;
   sub_123B3C0(a2, "m_ReqSkillLevel", (this + 16));
   sub_123B3C0(a2, "m_ReqSkillLevelLess", (this + 17));
@@ -2123490,7 +2123515,7 @@ char __thiscall sub_DF3F80(void *this, int a2)
   if ( sub_123C1C0(v2, "m_SkillMasteryLess", L"SKILL_MASTERY", &a2) != 0 )
     *(v3 + 140) = a2;
   a2 = 0;
-  if ( sub_123C1C0(v2, "m_ReqSkillID", &off_1825778, &a2) != 0 )
+  if ( sub_123C1C0(v2, "m_ReqSkillID", &aSkillId, &a2) != 0 )
     *(v3 + 144) = a2;
   sub_123B3C0(v2, "m_ReqSkillLevel", (v3 + 148));
   sub_123B3C0(v2, "m_ReqSkillLevelLess", (v3 + 149));
@@ -2123659,13 +2123684,13 @@ char __thiscall sub_DF43F0(int this, _DWORD *a2)
   sub_123B940(a2, "m_fEventTimeMin", (this + 8));
   sub_123B940(a2, "m_fEventTimeMax", (this + 12));
   v33 = 0;
-  if ( sub_123C1C0(a2, "m_HideEquipPosition", &off_1821DC8, &v33) != 0 )
+  if ( sub_123C1C0(a2, "m_HideEquipPosition", &aEquipPosition, &v33) != 0 )
     *this = v33;
   sub_123AD60(a2, "m_reqVisualEquipItem", (this + 24));
   if ( *(this + 24) != 0 )
   {
     v33 = 0;
-    if ( sub_123C1C0(a2, "m_reqEquipPosition", &off_1821DC8, &v33) != 0 )
+    if ( sub_123C1C0(a2, "m_reqEquipPosition", &aEquipPosition, &v33) != 0 )
       *(this + 20) = v33;
     *(this + 16) = *(this + 20) + 51;
   }
@@ -2123677,7 +2123702,7 @@ char __thiscall sub_DF43F0(int this, _DWORD *a2)
     v30 = 8639;
     v31 = 1;
     v4 = sub_1257C00();
-    v5 = sub_1259110(v4, v34, &off_1821DC8, *this);
+    v5 = sub_1259110(v4, v34, &aEquipPosition, *this);
     v35 = 0;
     if ( v5[5] >= 8u )
       v5 = *v5;
@@ -2131508,7 +2131533,7 @@ char __thiscall sub_DFEF40(int this, _DWORD *a2)
   if ( sub_123C1C0(a2, "m_SkillMasteryLess", L"SKILL_MASTERY", &v7) != 0 )
     *(this + 76) = v7;
   v7 = 0;
-  if ( sub_123C1C0(a2, "m_ReqSkillID", &off_1825778, &v7) != 0 )
+  if ( sub_123C1C0(a2, "m_ReqSkillID", &aSkillId, &v7) != 0 )
     *(this + 80) = v7;
   sub_123B3C0(a2, "m_ReqSkillLevel", (this + 84));
   sub_123B3C0(a2, "m_ReqSkillLevelLess", (this + 85));
@@ -2133337,7 +2133362,7 @@ char __thiscall sub_E017B0(char *this, _DWORD *a2)
   if ( sub_123C1C0(a2, "m_SkillMasteryLess", L"SKILL_MASTERY", v50) != 0 )
     *(this + 1) = *v50;
   *v50 = 0;
-  if ( sub_123C1C0(a2, "m_ReqSkillID", &off_1825778, v50) != 0 )
+  if ( sub_123C1C0(a2, "m_ReqSkillID", &aSkillId, v50) != 0 )
     *(this + 2) = *v50;
   sub_123B3C0(a2, "m_ReqSkillLevel", this + 12);
   sub_123B3C0(a2, "m_ReqSkillLevelLess", this + 13);
@@ -2136882,7 +2136907,7 @@ void __thiscall sub_E05CE0(void *this, int **a2, int a3, int *a4, int *a5, char 
         if ( *a5 != 0 )
         {
           v17 = sub_1257C00();
-          sub_1259110(v17, v43, &off_1825778, *a5);
+          sub_1259110(v17, v43, &aSkillId, *a5);
           if ( v43[5] >= 8 )
             operator delete(v43[0]);
         }
@@ -2143902,13 +2143927,13 @@ char __userpurge CCWGameUnitManager::sub_E0E9C0@<al>(
         operator delete(v177[0]);
       if ( v16 != 0 )
       {
-        if ( sub_123CF30(v169, &off_18B9460, &v156) == 0 )
+        if ( sub_123CF30(v169, &aFbattlerevisio, &v156) == 0 )
           *&v156 = 0.0;
-        if ( sub_123CF30(v169, &off_18B9438, &pExceptionObject) == 0 )
+        if ( sub_123CF30(v169, &aFphysiccoeffic, &pExceptionObject) == 0 )
           pExceptionObject = 0.0;
-        if ( sub_123CF30(v169, &off_18B9414, &v158) == 0 )
+        if ( sub_123CF30(v169, &aFmagiccoeffici, &v158) == 0 )
           *&v158 = 0.0;
-        if ( sub_123CF30(v169, &off_18B93E8, &v159) == 0 )
+        if ( sub_123CF30(v169, &aFatkspeedcoeff, &v159) == 0 )
           *&v159 = 0.0;
         v17 = v167;
         v161 = v156;
@@ -2144011,7 +2144036,7 @@ char __userpurge CCWGameUnitManager::sub_E0E9C0@<al>(
           goto LABEL_52;
       }
       v161 = &CNKBLLogTraceNum::`vftable';
-      v162 = &off_18B92A8;
+      v162 = &aCcwgameunitman;
       v163 = 111;
       v164 = 1;
       v36 = sub_1257C00();
@@ -2144019,7 +2144044,7 @@ char __userpurge CCWGameUnitManager::sub_E0E9C0@<al>(
       LOBYTE(v182) = 13;
       if ( v37[5] >= 8u )
         v37 = *v37;
-      (*v161)(&v161, 40000, &off_18B9248, v37);
+      (*v161)(&v161, 40000, &aMMapcreatetown_1, v37);
       if ( v181 >= 8 )
         operator delete(v177[0]);
       goto LABEL_64;
@@ -2144073,10 +2144098,10 @@ LABEL_52:
     if ( sub_1237A00(v35, v8, v9, v165, 1) == 0 )
     {
       v161 = &CNKBLLogTraceNum::`vftable';
-      v162 = &off_18B92A8;
+      v162 = &aCcwgameunitman;
       v163 = 147;
       v164 = 1;
-      CNKBLLogTraceNum::sub_403B00(&v161, 20018, aUn_15);
+      CNKBLLogTraceNum::sub_403B00(&v161, 20018, L"UnitManager FullLoad LoadLuaTableInclude Load Fail");
       LOBYTE(v182) = 0;
       sub_12399B0(v165);
 LABEL_64:
@@ -2147727,7 +2147752,7 @@ LABEL_18:
   *(this + 900) = 0;
   *(this + 920) = 1;
   *(this + 392) = 1;
-  sub_13B7A00(this + 197, v23, &off_182EBB4);
+  sub_13B7A00(this + 197, v23, &aBip01);
   *(this + 231) = 25.0;
   v36 = 1.0;
   *(this + 238) = 0;
@@ -2149159,7 +2149184,7 @@ LABEL_141:
     {
       v177 = 1;
       *&v179 = 0.0;
-      if ( sub_123C300(a2, v56, 1, &off_1825778, &v179) == 1 )
+      if ( sub_123C300(a2, v56, 1, &aSkillId, &v179) == 1 )
       {
         do
         {
@@ -2149191,7 +2149216,7 @@ LABEL_141:
           *(this + 292) += 4;
           v177 = v68 + 1;
         }
-        while ( sub_123C300(a2, &v179, (v68 + 1), &off_1825778, &v179) == 1 );
+        while ( sub_123C300(a2, &v179, (v68 + 1), &aSkillId, &v179) == 1 );
       }
       sub_1239CF0(a2);
     }
@@ -2149199,7 +2149224,7 @@ LABEL_141:
     {
       v177 = 1;
       *&v179 = 0.0;
-      if ( sub_123C300(a2, v69, 1, &off_1825778, &v179) == 1 )
+      if ( sub_123C300(a2, v69, 1, &aSkillId, &v179) == 1 )
       {
         do
         {
@@ -2149231,7 +2149256,7 @@ LABEL_141:
           *(this + 308) += 4;
           v177 = v76 + 1;
         }
-        while ( sub_123C300(a2, &v179, (v76 + 1), &off_1825778, &v179) == 1 );
+        while ( sub_123C300(a2, &v179, (v76 + 1), &aSkillId, &v179) == 1 );
       }
       sub_1239CF0(a2);
     }
@@ -2151994,7 +2152019,7 @@ LABEL_31:
       operator delete(v30[0]);
     return nullptr;
   }
-  sub_42FB60(v30, &off_182F5F0, 4u);
+  sub_42FB60(v30, &aLua_0, 4u);
   sub_1239970(v23);
   v7 = v30[0];
   LOBYTE(v33) = 3;
@@ -2152613,7 +2152638,7 @@ char *__userpurge CCWGameUnitManager::sub_E1BED0@<eax>(int a1@<ecx>, __m64 a2@<m
     v11 = v29 < 8;
     goto LABEL_30;
   }
-  sub_42FB60(Src, &off_182F5F0, 4u);
+  sub_42FB60(Src, &aLua_0, 4u);
   v8 = Src[0];
   if ( v29 < 8 )
     v8 = Src;
@@ -2152757,7 +2152782,7 @@ char *__userpurge CCWGameUnitManager::sub_E1C1D0@<eax>(int a1@<ecx>, __m64 a2@<m
     v12 = v30 < 8;
     goto LABEL_30;
   }
-  sub_42FB60(Src, &off_182F5F0, 4u);
+  sub_42FB60(Src, &aLua_0, 4u);
   v9 = Src[0];
   if ( v30 < 8 )
     v9 = Src;
@@ -2168075,7 +2168100,7 @@ LABEL_57:
           v55 = 273;
           v56 = 1;
           v28 = sub_1257C00();
-          v29 = sub_1259110(v28, v84, &off_1825778, *v62);
+          v29 = sub_1259110(v28, v84, &aSkillId, *v62);
           LOBYTE(v89) = 8;
           if ( v29[5] >= 8u )
             v29 = *v29;
@@ -2168149,7 +2168174,7 @@ LABEL_57:
           v55 = 321;
           v56 = 1;
           v39 = sub_1257C00();
-          v40 = sub_1259110(v39, v84, &off_1825778, *v62);
+          v40 = sub_1259110(v39, v84, &aSkillId, *v62);
           LOBYTE(v89) = 9;
           if ( v40[5] >= 8u )
             v40 = *v40;
@@ -2210512,7 +2210537,7 @@ char __thiscall sub_E54230(char *this, _DWORD *a2)
   sub_1239D20(a2, "m_bItemStatRate", this + 27);
   sub_1239D20(a2, "m_bSkillStatRate", this + 28);
   v24 = 0;
-  if ( sub_123C1C0(a2, "m_SkillIDForStat", &off_1825778, &v24) != 0 )
+  if ( sub_123C1C0(a2, "m_SkillIDForStat", &aSkillId, &v24) != 0 )
     *(this + 8) = v24;
   v24 = 0;
   if ( sub_123C1C0(a2, "m_StatType", L"STAT_TYPE", &v24) != 0 )
@@ -2210535,7 +2210560,7 @@ char __thiscall sub_E54230(char *this, _DWORD *a2)
   sub_123B940(a2, "m_fStaticStatVal", this + 14);
   sub_123B940(a2, "m_fSkillCoolTimeReduceSec", this + 15);
   v24 = 0;
-  if ( sub_123C1C0(a2, "m_SkillUP", &off_1825778, &v24) != 0 )
+  if ( sub_123C1C0(a2, "m_SkillUP", &aSkillId, &v24) != 0 )
     *(this + 16) = v24;
   v3 = (this + 68);
   sub_123B3C0(a2, "m_SkillUPLevel", this + 68);
@@ -2210547,7 +2210572,7 @@ char __thiscall sub_E54230(char *this, _DWORD *a2)
     v22 = 4765;
     v23 = 1;
     v4 = sub_1257C00();
-    v5 = sub_1259110(v4, &v29, &off_1825778, *(this + 16));
+    v5 = sub_1259110(v4, &v29, &aSkillId, *(this + 16));
     v6 = v5[5] < 8u;
     v34 = 0;
     if ( !v6 )
@@ -2211145,7 +2211170,7 @@ char __thiscall sub_E54F00(int **this, int *a2, int a3, char *a4)
   }
   if ( a2[6] != 30 )
   {
-    v30 = &off_18BF004;
+    v30 = &aInvalidItemTyp;
     v29 = 50000;
     v34 = 7370;
 LABEL_47:
@@ -2211312,7 +2211337,7 @@ char __thiscall sub_E55220(int **this, int a2, _DWORD *a3, unsigned __int8 a4)
       if ( LODWORD(v20) == *(this + 73) || (v7 = (LODWORD(v20) + 16), v20 == NAN) )
       {
         v15 = &CNKBLLogTraceNum::`vftable';
-        v16 = &off_18BF078;
+        v16 = &aCcwitemmanager;
         v17 = 7679;
         v18 = 1;
         CNKBLLogTraceNum::sub_403B00(&v15, 30125, L"No QualityGroupID : %d", v6);
@@ -2211351,7 +2211376,7 @@ char __thiscall sub_E55220(int **this, int a2, _DWORD *a3, unsigned __int8 a4)
               return 1;
           }
           v15 = &CNKBLLogTraceNum::`vftable';
-          v16 = &off_18BF078;
+          v16 = &aCcwitemmanager;
           v17 = 7689;
           v18 = 1;
           CNKBLLogTraceNum::sub_403B00(&v15, 30126, L"Wrong Stat Type");
@@ -2211367,7 +2211392,7 @@ char __thiscall sub_E55220(int **this, int a2, _DWORD *a3, unsigned __int8 a4)
   else
   {
     v15 = &CNKBLLogTraceNum::`vftable';
-    v16 = &off_18BF078;
+    v16 = &aCcwitemmanager;
     v17 = 7667;
     v18 = 1;
     CNKBLLogTraceNum::sub_403B00(&v15, 30123, aPi_3);
@@ -2213400,7 +2213425,7 @@ LABEL_40:
               {
                 v47 = *(v41 + 16);
                 v83 = &CNKBLLogTraceNum::`vftable';
-                v84 = &off_18BF2B0;
+                v84 = &aCcwitemmanager_0;
                 v85 = 1716;
                 v86 = 1;
                 CNKBLLogTraceNum::sub_403B00(
@@ -2213466,7 +2213491,7 @@ LABEL_40:
           {
             v46 = *(v41 + 16);
             v80[0] = &CNKBLLogTraceNum::`vftable';
-            v80[1] = &off_18BF2B0;
+            v80[1] = &aCcwitemmanager_0;
             v80[2] = 1705;
             v80[3] = 1;
             CNKBLLogTraceNum::sub_403B00(
@@ -2213488,7 +2213513,7 @@ LABEL_40:
           v31 = v101;
 LABEL_84:
           v81[0] = &CNKBLLogTraceNum::`vftable';
-          v81[1] = &off_18BF2B0;
+          v81[1] = &aCcwitemmanager_0;
           v81[2] = 1760;
           v81[3] = 1;
           v55 = sub_1257C00();
@@ -2213497,7 +2213522,7 @@ LABEL_84:
           LOBYTE(v106) = 4;
           if ( !v57 )
             v56 = *v56;
-          (*v81[0])(v81, 40006, &off_18BF108, *(v90 + 16), *v31, v56, v87);
+          (*v81[0])(v81, 40006, &aVecweightedopt, *(v90 + 16), *v31, v56, v87);
           if ( v105[5] >= 8 )
             operator delete(v105[0]);
           LOBYTE(v106) = 2;
@@ -2213596,7 +2213621,7 @@ LABEL_121:
   }
   v79 = *(v90 + 16);
   v83 = &CNKBLLogTraceNum::`vftable';
-  v84 = &off_18BF2B0;
+  v84 = &aCcwitemmanager_0;
   v85 = 1687;
   v86 = 1;
   CNKBLLogTraceNum::sub_403B00(&v83, 11345, L"Option Rate is too low - ItemID : %d", v79);
@@ -2213865,7 +2213890,7 @@ LABEL_51:
           if ( *(v17 + 100) == -1 )
           {
             v76[0] = &CNKBLLogTraceNum::`vftable';
-            v76[1] = &off_18BF3C8;
+            v76[1] = &aCcwitemmanager_1;
             v77 = 1926;
             v78 = 1;
             CNKBLLogTraceNum::sub_403B00(v76, 120020, L"ItemOptionServer data is -1, rvecOptionID[i]: %d", v15);
@@ -2213914,7 +2213939,7 @@ LABEL_51:
       else
       {
         v58 = &CNKBLLogTraceNum::`vftable';
-        v59 = &off_18BF3C8;
+        v59 = &aCcwitemmanager_1;
         v60 = 1915;
         v61 = 1;
         CNKBLLogTraceNum::sub_403B00(&v58, 120020, L"GetItemOption( nOptionID[i] ) is NULL, nOptionID[i]: %d", v15);
@@ -2213940,7 +2213965,7 @@ LABEL_51:
       goto LABEL_92;
     }
     v58 = &CNKBLLogTraceNum::`vftable';
-    v59 = &off_18BF3C8;
+    v59 = &aCcwitemmanager_1;
     v60 = 1985;
     v61 = 1;
     v49 = sub_1257C00();
@@ -2215235,7 +2215260,7 @@ LABEL_9:
       if ( (v4 - 80) > 0x32 && (v4 - 131) > 0x31 )
         goto LABEL_21;
       v15 = sub_1257C00();
-      v14 = sub_1259400(v15, v27, &off_1821DC8, *(this + 9));
+      v14 = sub_1259400(v15, v27, &aEquipPosition, *(this + 9));
       LOBYTE(v28) = 13;
       break;
   }
@@ -2215601,7 +2215626,7 @@ LABEL_29:
   if ( (*(this + 24) & 1) == 0 )
   {
     if ( v4 == 1 )
-      sub_4076A0(v27, asc_18236D4);
+      sub_4076A0(v27, L"/");
     v17 = sub_13A7290();
     v18 = sub_13A7D30(v39, v17, v39, L"ST_DIALOG_DESTROY_IMPOSSIBLE");
     LOBYTE(v41) = 14;
@@ -2217900,7 +2217925,7 @@ char __thiscall sub_E5C880(int *this, _DWORD *a2)
   if ( sub_123C1C0(a2, "m_ItemGrade", &off_1859F40, ArgList) != 0 )
     v3[8] = *ArgList;
   *ArgList = 0;
-  if ( sub_123C1C0(a2, "m_EquipPos", &off_1821DC8, ArgList) != 0 )
+  if ( sub_123C1C0(a2, "m_EquipPos", &aEquipPosition, ArgList) != 0 )
     v3[9] = *ArgList;
   *ArgList = 0;
   if ( sub_123C1C0(a2, "m_UnitType", L"GAME_UNIT_SUB_TYPE", ArgList) != 0 )
@@ -2218839,7 +2218864,7 @@ LABEL_408:
   if ( sub_123BC90(v2, "m_UseNPCControlStateName", v3 + 284, 0) == 0 )
     sub_407290((v3 + 71), v3 + 71, 0, 0xFFFFFFFF);
   i = nullptr;
-  if ( sub_123C1C0(v2, "m_SkillID", &off_1825778, &i) != 0 )
+  if ( sub_123C1C0(v2, "m_SkillID", &aSkillId, &i) != 0 )
     v3[78] = i;
   i = nullptr;
   if ( sub_123C1C0(v2, "m_SkillCubeMastery", L"SKILL_MASTERY", &i) != 0 )
@@ -2218936,7 +2218961,7 @@ LABEL_408:
   {
     *ArgList = 0;
     v176 = 1;
-    if ( sub_123C300(v2, v175, 1, &off_1825778, ArgList) == 1 )
+    if ( sub_123C300(v2, v175, 1, &aSkillId, ArgList) == 1 )
     {
       do
       {
@@ -2218950,7 +2218975,7 @@ LABEL_408:
         }
         ++v176;
       }
-      while ( sub_123C300(v2, v177, v176, &off_1825778, ArgList) == 1 );
+      while ( sub_123C300(v2, v177, v176, &aSkillId, ArgList) == 1 );
     }
     sub_1239CF0(v2);
   }
@@ -2235376,7 +2235401,7 @@ char __thiscall sub_E70020(_DWORD *this, _DWORD *a2)
     }
     v154 = 1;
     v152 = 0;
-    if ( sub_123C300(a2, &v152, 1, &off_1821DC8, &v152) == 1 )
+    if ( sub_123C300(a2, &v152, 1, &aEquipPosition, &v152) == 1 )
     {
       do
       {
@@ -2235445,7 +2235470,7 @@ LABEL_81:
         v5[1] += 4;
         v154 = v22 + 1;
       }
-      while ( sub_123C300(v157, v6, (v22 + 1), &off_1821DC8, &v152) == 1 );
+      while ( sub_123C300(v157, v6, (v22 + 1), &aEquipPosition, &v152) == 1 );
       v2 = v157;
     }
     sub_1239CF0(v2);
@@ -2235475,7 +2235500,7 @@ LABEL_81:
         {
           v155 = 1;
           v152 = 0;
-          if ( sub_123C300(v157, &v152, 1, &off_1821DC8, &v152) == 1 )
+          if ( sub_123C300(v157, &v152, 1, &aEquipPosition, &v152) == 1 )
           {
             do
             {
@@ -2235536,7 +2235561,7 @@ LABEL_81:
               v150 = ++v23;
               v155 = v155 + 1;
             }
-            while ( sub_123C300(v157, &v152, v155, &off_1821DC8, &v152) == 1 );
+            while ( sub_123C300(v157, &v152, v155, &aEquipPosition, &v152) == 1 );
           }
           sub_1239CF0(v157);
           if ( v24 != v23 )
@@ -2281238,7 +2281263,7 @@ LABEL_26:
   {
     v20 = 1;
     a2 = nullptr;
-    if ( sub_123C300(v3, v19, 1, &off_182F99C, &a2) == 1 )
+    if ( sub_123C300(v3, v19, 1, &aMyRoomPosition, &a2) == 1 )
     {
       do
       {
@@ -2281257,7 +2281282,7 @@ LABEL_26:
             CNKBLLogTraceNum::sub_403B00(&v50, 1060033, L"m_setMascotPosition duplicate myRoomPosition[%d]", a2);
           }
         }
-        v22 = sub_123C300(v3, &a2, v20, &off_182F99C, &a2);
+        v22 = sub_123C300(v3, &a2, v20, &aMyRoomPosition, &a2);
         v2 = v57;
       }
       while ( v22 == 1 );
@@ -2281274,7 +2281299,7 @@ LABEL_26:
         ++v23;
         *v58 = 0;
         HIBYTE(a2) = 0;
-        sub_123C300(v3, v24, 1, &off_182F99C, v58);
+        sub_123C300(v3, v24, 1, &aMyRoomPosition, v58);
         sub_123A090(v3, 2, &a2 + 3);
         if ( SHIBYTE(a2) > 0 )
         {
@@ -2281968,7 +2281993,7 @@ LABEL_74:
       {
         v93 = 0;
         *v239 = 0.0;
-        if ( sub_123C300(*v230, v239, 1, &off_182F99C, v239) != 0 )
+        if ( sub_123C300(*v230, v239, 1, &aMyRoomPosition, v239) != 0 )
           v93 = *v239;
         if ( sub_123A750(*v230, 2, &v245) == 0 )
           *&v245 = 0.0;
@@ -2282473,7 +2282498,7 @@ LABEL_74:
   {
     v203 = 1;
     v228 = 0;
-    if ( sub_123C300(v191, v202, 1, &off_182F99C, &v228) == 1 )
+    if ( sub_123C300(v191, v202, 1, &aMyRoomPosition, &v228) == 1 )
     {
       do
       {
@@ -2282486,7 +2282511,7 @@ LABEL_74:
         }
         ++v203;
       }
-      while ( sub_123C300(v191, v204, v203, &off_182F99C, &v228) == 1 );
+      while ( sub_123C300(v191, v204, v203, &aMyRoomPosition, &v228) == 1 );
     }
     sub_1239CF0(v191);
     v196 = v229;
@@ -2283617,7 +2283642,7 @@ char __thiscall sub_EA2460(unsigned __int8 *this, _DWORD *a2)
       {
         v34 = 0;
         v36[0] = 0;
-        sub_123C300(a2, v4, 1, &off_182F99C, &v34);
+        sub_123C300(a2, v4, 1, &aMyRoomPosition, &v34);
         sub_123A3D0(a2, 2, v36);
         if ( v34 <= 30 || v34 >= 43 )
           break;
@@ -2283632,7 +2283657,7 @@ char __thiscall sub_EA2460(unsigned __int8 *this, _DWORD *a2)
           *v47 = 1589;
           v48 = 1;
           v6 = sub_1257C00();
-          v7 = sub_1259110(v6, v42, &off_182F99C, v34);
+          v7 = sub_1259110(v6, v42, &aMyRoomPosition, v34);
           LOBYTE(v49) = 4;
           if ( v7[5] >= 8u )
             v7 = *v7;
@@ -2283659,7 +2283684,7 @@ char __thiscall sub_EA2460(unsigned __int8 *this, _DWORD *a2)
       *v47 = 1581;
       v48 = 1;
       v9 = sub_1257C00();
-      v10 = sub_1259110(v9, v42, &off_182F99C, v34);
+      v10 = sub_1259110(v9, v42, &aMyRoomPosition, v34);
       LOBYTE(v49) = 2;
       if ( v10[5] >= 8u )
         v10 = *v10;
@@ -2286322,7 +2286347,7 @@ char __thiscall sub_EA5A50(int *this, char *a2)
           v38 = nullptr;
           sub_407500(v36, v4, &Read, 0);
           v41 = 0;
-          sub_123C300(a2, ArgList, 1, &off_182F99C, ArgList);
+          sub_123C300(a2, ArgList, 1, &aMyRoomPosition, ArgList);
           sub_123BE30(a2, 2, v36, 0);
           v27 = *ArgList;
           v6 = sub_E98FC0(&v31, &v27, v36);
@@ -2541839,7 +2541864,7 @@ char __thiscall sub_FC9E90(_DWORD *this, _DWORD *a2)
         v3 = 1;
         v61 = 1;
         v46 = 0;
-        if ( sub_123C300(a2, v4, 1, &off_1825778, &v46) != 0 )
+        if ( sub_123C300(a2, v4, 1, &aSkillId, &v46) != 0 )
           v53 = v46;
         sub_123A3D0(a2, 2, v54);
         if ( sub_1239C90(a2, 3) == 1 )
@@ -2541868,7 +2541893,7 @@ char __thiscall sub_FC9E90(_DWORD *this, _DWORD *a2)
         if ( v44 )
         {
           v8 = sub_1257C00();
-          sub_1259110(v8, v49, &off_1825778, v53);
+          sub_1259110(v8, v49, &aSkillId, v53);
           if ( v52 >= 8 )
             operator delete(v49[0]);
         }
@@ -2541957,7 +2541982,7 @@ LABEL_34:
           if ( sub_123C300(a2, &v46, 3, L"QUICK_SLOT_TYPE", &v46) != 0 )
             v42 = v46;
           v46 = 0;
-          if ( sub_123C300(a2, v22, 4, &off_1825778, &v46) != 0 )
+          if ( sub_123C300(a2, v22, 4, &aSkillId, &v46) != 0 )
             v21 = v46;
           v23 = v45[11];
           v43 = v21;
@@ -2541992,7 +2542017,7 @@ LABEL_34:
             v36[2] = 131;
             v36[3] = 1;
             v27 = sub_1257C00();
-            v28 = sub_1259110(v27, &v55, &off_1825778, v21);
+            v28 = sub_1259110(v27, &v55, &aSkillId, v21);
             LOBYTE(v61) = 4;
             if ( v28[5] >= 8u )
               v28 = *v28;
@@ -2553570,14 +2553595,14 @@ char __thiscall sub_FD5980(_DWORD *this, _DWORD *a2)
     v8 = sub_13A7290();
     *(this + 2) = sub_13A7B70(v8, L"BLANK", 0);
     v60 = &CNKBLLogTraceNum::`vftable';
-    v61 = &off_18C9EA8;
+    v61 = &aQuestepisodete;
     v62 = 1617;
     v63 = 1;
     v9 = sub_40A5E0(v38, v57);
     LOBYTE(v64) = 9;
     if ( v9[5] >= 8 )
       v9 = *v9;
-    (*v60)(&v60, 11407, &unk_18C9E6C, *v3, v9);
+    (*v60)(&v60, 11407, &aEDMPnameS, *v3, v9);
     if ( v58 >= 8 )
       operator delete(v57[0]);
   }
@@ -2553623,14 +2553648,14 @@ char __thiscall sub_FD5980(_DWORD *this, _DWORD *a2)
     v14 = sub_13A7290();
     *(this + 3) = sub_13A7B70(v14, L"BLANK", 0);
     v60 = &CNKBLLogTraceNum::`vftable';
-    v61 = &off_18C9EA8;
+    v61 = &aQuestepisodete;
     v62 = 1626;
     v63 = 1;
     v15 = sub_40A5E0(v46, v57);
     LOBYTE(v64) = 19;
     if ( v15[5] >= 8 )
       v15 = *v15;
-    (*v60)(&v60, 11408, &unk_18C9E10, *v3, v15);
+    (*v60)(&v60, 11408, &aEDMPdescS, *v3, v15);
     LOBYTE(v64) = 17;
     if ( v58 >= 8 )
       operator delete(v57[0]);
@@ -2579811,7 +2579836,7 @@ char __thiscall sub_FEFA70(int this, _DWORD *a2, int a3)
   if ( *(this + 16) == 0 || sub_404B40(v32, 0, v33, &Read, 0) == 0 )
   {
     v22 = &CNKBLLogTraceNum::`vftable';
-    v23 = &off_18CB998;
+    v23 = &aRespawntargetu;
     v24 = 2124;
     v25 = 1;
     CNKBLLogTraceNum::sub_403B00(&v22, 11443, aRe_149);
@@ -2579836,7 +2579861,7 @@ LABEL_50:
   if ( sub_139F770(a2, "m_RandomBuffCount", (this + 124), (this + 128), (this + 124)) == 0 )
   {
     v22 = &CNKBLLogTraceNum::`vftable';
-    v23 = &off_18CB998;
+    v23 = &aRespawntargetu;
     v24 = 2144;
     v25 = 1;
     v9 = sub_1257C00();
@@ -2579844,7 +2579869,7 @@ LABEL_50:
     LOBYTE(v35) = 3;
     if ( v10[5] >= 8u )
       v10 = *v10;
-    (*v22)(&v22, 11445, &off_18CB948, v10);
+    (*v22)(&v22, 11445, &aMinmaxISMRando, v10);
     if ( v29[5] >= 8 )
       operator delete(v29[0]);
     v11 = v34 < 8;
@@ -2587021,7 +2587046,7 @@ char __thiscall sub_FF92D0(int this, _DWORD *a2)
   if ( sub_123BC90(a2, "m_DynamicRespawnID", this, 0) == 0 )
     sub_407290(this, this, 0, 0xFFFFFFFF);
   v7 = 0;
-  if ( sub_123C1C0(a2, "m_PowerLevelPerSkillLevel", &off_1825778, &v7) != 0 )
+  if ( sub_123C1C0(a2, "m_PowerLevelPerSkillLevel", &aSkillId, &v7) != 0 )
     *(this + 44) = v7;
   sub_1239D20(a2, "m_bForceRight", (this + 48));
   if ( sub_1239C20(a2, "m_vecDynamicRespawnData") == 1 )
@@ -2641465,15 +2641490,15 @@ LABEL_39:
   if ( sub_123D180(v133, L"m_TagIconName", v73, 0) == 0 )
     sub_407290(v73, v73, 0, 0xFFFFFFFF);
   if ( *(v72 + 8) == 0 )
-    sub_407500(v73, v74, &off_1820FB8, 0xEu);
+    sub_407500(v73, v74, &aIconEmptyPng, 0xEu);
   if ( sub_123D180(v71, L"m_BannerName", v72 + 44, 0) == 0 )
     sub_407290((v72 + 44), v72 + 11, 0, 0xFFFFFFFF);
   if ( *(v72 + 15) == 0 )
-    sub_407500(v72 + 44, v75, &off_1820FB8, 0xEu);
+    sub_407500(v72 + 44, v75, &aIconEmptyPng, 0xEu);
   if ( sub_123D180(v71, L"m_MainBgName", v72 + 72, 0) == 0 )
     sub_407290((v72 + 72), v72 + 18, 0, 0xFFFFFFFF);
   if ( *(v72 + 22) == 0 )
-    sub_407500(v72 + 72, v76, &off_1820FB8, 0xEu);
+    sub_407500(v72 + 72, v76, &aIconEmptyPng, 0xEu);
   v77 = v72;
   v78 = *(v72 + 40);
   v79 = *(v72 + 39);
@@ -2644076,7 +2644101,7 @@ char __thiscall sub_1032380(int *this, int a2, int a3, char a4, int a5)
     || v15 == -16 )
   {
     v10 = sub_1257C00();
-    sub_1259110(v10, v16, &off_1825778, v8);
+    sub_1259110(v10, v16, &aSkillId, v8);
     if ( v16[5] >= 8 )
       operator delete(v16[0]);
     return 0;
@@ -2645061,7 +2645086,7 @@ char __thiscall sub_1033790(int this, _DWORD *a2)
   sub_123AD60(a2, "m_SkillCubeID", this);
   sub_123AD60(v2, "m_UniqueID", (this + 16));
   a2 = nullptr;
-  if ( sub_123C1C0(v2, "m_SkillID", &off_1825778, &a2) != 0 )
+  if ( sub_123C1C0(v2, "m_SkillID", &aSkillId, &a2) != 0 )
     *(this + 4) = a2;
   a2 = nullptr;
   if ( sub_123C1C0(v2, "m_SkillMastery", L"SKILL_MASTERY", &a2) != 0 )
@@ -2651272,7 +2651297,7 @@ int __stdcall sub_1038880(int a1)
   if ( (a1 - 1401) <= 0x11 )
     return 100023;
   v2 = sub_1257C00();
-  sub_1259110(v2, v3, &off_1825778, a1);
+  sub_1259110(v2, v3, &aSkillId, a1);
   sub_405F90(v3);
   return 0;
 }
@@ -2654243,7 +2654268,7 @@ void __stdcall sub_103BDC0(int *a1)
       v3 = sub_1259110(v2, v63, L"GAME_UNIT_SUB_TYPE", a1[20]);
       v65 = 0;
       v4 = sub_1257C00();
-      v5 = sub_1259110(v4, v61, &off_1825778, *a1);
+      v5 = sub_1259110(v4, v61, &aSkillId, *a1);
       LOBYTE(v65) = 1;
       if ( v3[5] >= 8u )
         v3 = *v3;
@@ -2655579,7 +2655604,7 @@ LABEL_14:
       v12 = sub_1259110(v11, v24, L"ROOM_TYPE", v19);
       v27 = 0;
       v13 = sub_1257C00();
-      v14 = sub_1259110(v13, v25, &off_1825778, v22);
+      v14 = sub_1259110(v13, v25, &aSkillId, v22);
       LOBYTE(v27) = 1;
       if ( v12[5] >= 8u )
         v12 = *v12;
@@ -2655724,7 +2655749,7 @@ char __thiscall sub_103D970(int *this, _DWORD *a2)
     *(this + 10) = *ArgList;
   sub_123AD60(a2, "m_SkillCubeUniqueID", this + 11);
   v7 = 0;
-  if ( sub_123C1C0(a2, "m_ReqSkillID", &off_1825778, &v7) != 0 )
+  if ( sub_123C1C0(a2, "m_ReqSkillID", &aSkillId, &v7) != 0 )
     *(this + 12) = v7;
   sub_123AEA0(a2, "m_ReqSkillLevel", this + 52);
   return sub_123AEA0(a2, "m_ReqSkillLevelLess", this + 53);
@@ -2659211,7 +2659236,7 @@ char __thiscall sub_1042340(_DWORD *this, _DWORD *a2, int a3, int a4, int a5)
   v81[16] = 0;
   v107 = 7;
   v6 = sub_1257C00();
-  v7 = sub_1259110(v6, v94, &off_1825778, v88);
+  v7 = sub_1259110(v6, v94, &aSkillId, v88);
   v8 = *(v7 + 20) < 8u;
   LOBYTE(v107) = 8;
   if ( !v8 )
@@ -2659282,7 +2659307,7 @@ char __thiscall sub_1042340(_DWORD *this, _DWORD *a2, int a3, int a4, int a5)
       *v105 = 807;
       v106 = 1;
       v15 = sub_1257C00();
-      v16 = sub_1259110(v15, v97, &off_1825778, v88);
+      v16 = sub_1259110(v15, v97, &aSkillId, v88);
       v8 = v16[5] < 8u;
       LOBYTE(v107) = 12;
       if ( !v8 )
@@ -2659319,7 +2659344,7 @@ char __thiscall sub_1042340(_DWORD *this, _DWORD *a2, int a3, int a4, int a5)
       *v105 = 812;
       v106 = 1;
       v21 = sub_1257C00();
-      v22 = sub_1259110(v21, v97, &off_1825778, v88);
+      v22 = sub_1259110(v21, v97, &aSkillId, v88);
       v8 = v22[5] < 8u;
       LOBYTE(v107) = 14;
       if ( !v8 )
@@ -2659412,7 +2659437,7 @@ LABEL_142:
         *v105 = 836;
         v106 = 1;
         v41 = sub_1257C00();
-        v42 = sub_1259110(v41, v97, &off_1825778, v88);
+        v42 = sub_1259110(v41, v97, &aSkillId, v88);
         v8 = v42[5] < 8u;
         LOBYTE(v107) = 15;
         if ( !v8 )
@@ -2659431,7 +2659456,7 @@ LABEL_142:
       *v105 = 844;
       v106 = 1;
       v43 = sub_1257C00();
-      v44 = sub_1259110(v43, v97, &off_1825778, v88);
+      v44 = sub_1259110(v43, v97, &aSkillId, v88);
       v8 = v44[5] < 8u;
       LOBYTE(v107) = 16;
       if ( !v8 )
@@ -2659456,7 +2659481,7 @@ LABEL_142:
       v46 = 1;
       *v89 = 0;
       HIBYTE(v90) = 0;
-      if ( sub_123C300(a2, v45, 1, &off_1825778, v89) != 0 )
+      if ( sub_123C300(a2, v45, 1, &aSkillId, v89) != 0 )
       {
         do
         {
@@ -2659472,7 +2659497,7 @@ LABEL_142:
           *v89 = 0;
           HIBYTE(v90) = 0;
         }
-        while ( sub_123C300(a2, v50, v46, &off_1825778, v89) != 0 );
+        while ( sub_123C300(a2, v50, v46, &aSkillId, v89) != 0 );
       }
       sub_1239CF0(a2);
     }
@@ -2659497,7 +2659522,7 @@ LABEL_142:
       *v105 = 890;
       v106 = 1;
       v51 = sub_1257C00();
-      v52 = sub_1259110(v51, v97, &off_1825778, v88);
+      v52 = sub_1259110(v51, v97, &aSkillId, v88);
       v8 = v52[5] < 8u;
       LOBYTE(v107) = 17;
       if ( !v8 )
@@ -2659587,7 +2659612,7 @@ LABEL_142:
         *v105 = 979;
         v106 = 1;
         v55 = sub_1257C00();
-        v56 = sub_1259110(v55, v97, &off_1825778, v88);
+        v56 = sub_1259110(v55, v97, &aSkillId, v88);
         v8 = v56[5] < 8u;
         LOBYTE(v107) = 18;
         if ( !v8 )
@@ -2659612,7 +2659637,7 @@ LABEL_142:
             v100 = 992;
             *ArgList = 1;
             v60 = sub_1257C00();
-            v87 = sub_1259110(v60, v93, &off_1825778, v88);
+            v87 = sub_1259110(v60, v93, &aSkillId, v88);
             LOBYTE(v107) = 19;
             v61 = sub_1257C00();
             *&v106 = COERCE_FLOAT(sub_1259110(v61, v92, L"BUFF_TIME_TYPE", *(v59 + 23)));
@@ -2659643,7 +2659668,7 @@ LABEL_142:
             *v105 = 996;
             v106 = 1;
             v67 = sub_1257C00();
-            v87 = sub_1259110(v67, v92, &off_1825778, v88);
+            v87 = sub_1259110(v67, v92, &aSkillId, v88);
             LOBYTE(v107) = 22;
             v68 = sub_1257C00();
             v69 = sub_1259110(v68, v93, L"BUFF_TIME_TYPE", *(v59 + 23));
@@ -2659669,7 +2659694,7 @@ LABEL_142:
         *v105 = 1002;
         v106 = 1;
         v71 = sub_1257C00();
-        v72 = sub_1259110(v71, v97, &off_1825778, v88);
+        v72 = sub_1259110(v71, v97, &aSkillId, v88);
         LOBYTE(v107) = 24;
         if ( v72[5] >= 8u )
           v72 = *v72;
@@ -2661712,7 +2661737,7 @@ char __thiscall sub_1045A90(int this, _DWORD *a2, _DWORD *a3, int a4)
   int i; // [esp+A4h] [ebp-4h]
 
   v25 = 0;
-  if ( sub_123C1C0(a2, "m_SkillID", &off_1825778, &v25) != 0 )
+  if ( sub_123C1C0(a2, "m_SkillID", &aSkillId, &v25) != 0 )
     *this = v25;
   if ( *this == 0 )
     return 0;
@@ -2661721,7 +2661746,7 @@ char __thiscall sub_1045A90(int this, _DWORD *a2, _DWORD *a3, int a4)
     *(this + 344) = v25;
   sub_407500((this + 4), v6, L"HQ_ICON_SKILL_", 0xEu);
   v7 = sub_1257C00();
-  v8 = sub_1259110(v7, &v33, &off_1825778, *this);
+  v8 = sub_1259110(v7, &v33, &aSkillId, *this);
   v9 = *(v8 + 20) < 8u;
   i = 0;
   if ( v9 )
@@ -2661800,11 +2661825,11 @@ char __thiscall sub_1045A90(int this, _DWORD *a2, _DWORD *a3, int a4)
     sub_1239CF0(a2);
   }
   v25 = 0;
-  if ( sub_123C1C0(a2, "m_ExTargetSkillID", &off_1825778, &v25) != 0 )
+  if ( sub_123C1C0(a2, "m_ExTargetSkillID", &aSkillId, &v25) != 0 )
     *(this + 564) = v25;
   sub_123B3C0(a2, "m_ReqExTargetLevel", (this + 568));
   v25 = 0;
-  if ( sub_123C1C0(a2, "m_ExSourceSkillID", &off_1825778, &v25) != 0 )
+  if ( sub_123C1C0(a2, "m_ExSourceSkillID", &aSkillId, &v25) != 0 )
     *(this + 572) = v25;
   if ( sub_1239C20(a2, "m_vecSkillCoolLevel") == 1 )
   {
@@ -2661859,14 +2661884,14 @@ char __thiscall sub_1045A90(int this, _DWORD *a2, _DWORD *a3, int a4)
       v41 = 0;
       v42 = nullptr;
       v24 = nullptr;
-      if ( sub_123C1C0(a2, "m_ReqSkillID", &off_1825778, &v24) != 0 )
+      if ( sub_123C1C0(a2, "m_ReqSkillID", &aSkillId, &v24) != 0 )
         v40 = v24;
       sub_123AEA0(a2, "m_ReqSkillLevel", &v41);
       sub_123AEA0(a2, "m_ReqSkillLevelLess", &v41 + 1);
       sub_1239D20(a2, "m_bDungeonOnly", &v41 + 2);
       sub_1239D20(a2, "m_bPVPOnly", &v41 + 3);
       v24 = nullptr;
-      if ( sub_123C1C0(a2, "m_TargetSkillID", &off_1825778, &v24) != 0 )
+      if ( sub_123C1C0(a2, "m_TargetSkillID", &aSkillId, &v24) != 0 )
         v42 = v24;
       sub_123B940(a2, "m_fDecreaseTime", &v43);
       sub_123B940(a2, "m_fDecreaseTimeAdvance", &v44);
@@ -2661877,7 +2661902,7 @@ char __thiscall sub_1045A90(int this, _DWORD *a2, _DWORD *a3, int a4)
         if ( 0.0 == *&v43 && 0.0 == *&v44 && 0.0 == *&v45 && *&v46 == 0.0 )
         {
           v22 = sub_1257C00();
-          sub_1259110(v22, v26, &off_1825778, *this);
+          sub_1259110(v22, v26, &aSkillId, *this);
           sub_405F90(v26);
         }
         else
@@ -2661888,7 +2661913,7 @@ char __thiscall sub_1045A90(int this, _DWORD *a2, _DWORD *a3, int a4)
       else
       {
         v21 = sub_1257C00();
-        sub_1259110(v21, &v33, &off_1825778, *this);
+        sub_1259110(v21, &v33, &aSkillId, *this);
         if ( v38 >= 8 )
           operator delete(v33);
       }
@@ -2663508,7 +2663533,7 @@ void __thiscall sub_1047930(int this, int **a2)
         else
         {
           v13 = sub_1257C00();
-          sub_1259110(v13, v23, &off_1825778, v3[1]);
+          sub_1259110(v13, v23, &aSkillId, v3[1]);
           v28 = 4;
           v14 = sub_1257C00();
           sub_1259110(v14, v24, L"SKILL_MASTERY", *v9);
@@ -2665686,7 +2665711,7 @@ char __userpurge sub_1049E30@<al>(
     v62 = &off_18D0BA4;
     v63 = 47;
     v64 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v61, 80003, aS_30, L"SKILL_CUBE_TEMPLET.lua");
+    CNKBLLogTraceNum::sub_403B00(&v61, 80003, L"%s load fail", L"SKILL_CUBE_TEMPLET.lua");
   }
   if ( sub_1239C20(v66, "SkillCubeList") == 1 && a7 == 1 )
   {
@@ -2665853,7 +2665878,7 @@ LABEL_24:
                       else
                       {
                         v37 = sub_1257C00();
-                        sub_1259110(v37, &v81[2], &off_1825778, v75[0]);
+                        sub_1259110(v37, &v81[2], &aSkillId, v75[0]);
                         LOBYTE(v84) = 8;
                         v38 = sub_1257C00();
                         sub_1259110(v38, &v80[2], L"ROOM_TYPE", v7);
@@ -2665886,7 +2665911,7 @@ LABEL_24:
                     else
                     {
                       v30 = sub_1257C00();
-                      sub_1259110(v30, &v81[2], &off_1825778, v75[0]);
+                      sub_1259110(v30, &v81[2], &aSkillId, v75[0]);
                       LOBYTE(v84) = 6;
                       v31 = sub_1257C00();
                       sub_1259110(v31, &v80[2], L"ROOM_TYPE", v7);
@@ -2666622,9 +2666647,9 @@ unsigned int __stdcall sub_104B350(_DWORD *a1)
     sub_4303F0(a1, v2, i, 2u, &Read, 0);
   for ( j = sub_42D890(a1, L"#c", 0x200000000uLL); j != -1; j = sub_42D890(a1, L"#c", 0x200000000uLL) )
     sub_4303F0(a1, v4, j, 2u, &Read, 0);
-  for ( result = sub_42D890(a1, off_1824054, 0x200000000uLL);
+  for ( result = sub_42D890(a1, asc_1824054, 0x200000000uLL);
         result != -1;
-        result = sub_42D890(a1, off_1824054, 0x200000000uLL) )
+        result = sub_42D890(a1, asc_1824054, 0x200000000uLL) )
   {
     sub_4303F0(a1, v6, result, 2u, &Read, 0);
   }
@@ -2668268,7 +2668293,7 @@ LABEL_22:
     v17[1] = &off_18D0D58;
     v17[2] = 28;
     v17[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v17, 40010, aS_30, ArgList);
+    CNKBLLogTraceNum::sub_403B00(v17, 40010, L"%s load fail", ArgList);
     v22 = -1;
     sub_12399B0(v18);
     return 0;
@@ -2669097,7 +2669122,7 @@ char __thiscall sub_104E190(_DWORD *this, int a2, int a3, int a4, int a5, _DWORD
     v20[2] = 828;
     v20[3] = 1;
     v9 = sub_1257C00();
-    v10 = sub_1259110(v9, v25, &off_1825778, a2);
+    v10 = sub_1259110(v9, v25, &aSkillId, a2);
     v26 = 0;
     if ( v10[5] >= 8u )
       v10 = *v10;
@@ -2695397,7 +2695422,7 @@ LABEL_44:
               LOBYTE(v60) = 3;
               if ( v58 != 0 )
               {
-                sub_42FB60(v57, &off_182F5F0, 4u);
+                sub_42FB60(v57, &aLua_0, 4u);
                 v15 = v57[0];
                 if ( v59 < 8 )
                   v15 = v57;
@@ -2710424,7 +2710449,7 @@ LABEL_3:
   v19 = 7;
   v18 = 0;
   LOWORD(v17[0]) = 0;
-  sub_407500(v17, 0, asc_18236D4, 1u);
+  sub_407500(v17, 0, L"/", 1u);
   LOBYTE(v29) = 2;
   while ( 1 )
   {
@@ -2716143,7 +2716168,7 @@ void __thiscall sub_10881C0(int this, int a2, float a3)
     if ( LOBYTE(a3) == 1 )
     {
       a2 = (off_1D18F40[3])(&off_1D18F40) + 16;
-      sub_D38D80(&a2, aRe_143, L"03_DOF_1_CopyBackBuffer");
+      sub_D38D80(&a2, L"RenderingStep_%s.png", L"03_DOF_1_CopyBackBuffer");
       v5 = a2;
       D3DXSaveTextureToFileW(a2, 0, *(*(this + 8) + 28), 0);
       if ( _InterlockedDecrement((v5 - 16 + 12)) <= 0 )
@@ -2716155,7 +2716180,7 @@ void __thiscall sub_10881C0(int this, int a2, float a3)
       if ( LOBYTE(a3) == 1 )
       {
         a2 = (off_1D18F40[3])(&off_1D18F40) + 16;
-        sub_D38D80(&a2, aRe_143, L"03_DOF_1_CopyBackBuffer");
+        sub_D38D80(&a2, L"RenderingStep_%s.png", L"03_DOF_1_CopyBackBuffer");
         v6 = a2;
         D3DXSaveTextureToFileW(a2, 0, *(*(this + 16) + 28), 0);
         if ( _InterlockedDecrement((v6 - 16 + 12)) <= 0 )
@@ -2716165,7 +2716190,7 @@ void __thiscall sub_10881C0(int this, int a2, float a3)
       if ( LOBYTE(a3) == 1 )
       {
         a2 = (off_1D18F40[3])(&off_1D18F40) + 16;
-        sub_D38D80(&a2, aRe_143, L"03_DOF_2_GetBright");
+        sub_D38D80(&a2, L"RenderingStep_%s.png", L"03_DOF_2_GetBright");
         v7 = a2;
         D3DXSaveTextureToFileW(a2, 0, *(*(this + 16) + 28), 0);
         if ( _InterlockedDecrement((v7 - 16 + 12)) <= 0 )
@@ -2716175,7 +2716200,7 @@ void __thiscall sub_10881C0(int this, int a2, float a3)
       if ( LOBYTE(a3) == 1 )
       {
         a2 = (off_1D18F40[3])(&off_1D18F40) + 16;
-        sub_D38D80(&a2, aRe_143, L"03_DOF_3_BlurDepth1");
+        sub_D38D80(&a2, L"RenderingStep_%s.png", L"03_DOF_3_BlurDepth1");
         v8 = a2;
         D3DXSaveTextureToFileW(a2, 0, *(*(this + 16) + 28), 0);
         if ( _InterlockedDecrement((v8 - 16 + 12)) <= 0 )
@@ -2716185,7 +2716210,7 @@ void __thiscall sub_10881C0(int this, int a2, float a3)
       if ( LOBYTE(a3) == 1 )
       {
         a2 = (off_1D18F40[3])(&off_1D18F40) + 16;
-        sub_D38D80(&a2, aRe_143, L"03_DOF_3_BlurDepth2");
+        sub_D38D80(&a2, L"RenderingStep_%s.png", L"03_DOF_3_BlurDepth2");
         v9 = a2;
         D3DXSaveTextureToFileW(a2, 0, *(*(this + 16) + 28), 0);
         if ( _InterlockedDecrement((v9 - 16 + 12)) <= 0 )
@@ -2716195,7 +2716220,7 @@ void __thiscall sub_10881C0(int this, int a2, float a3)
       if ( LOBYTE(a3) == 1 )
       {
         LODWORD(a3) = (off_1D18F40[3])(&off_1D18F40) + 16;
-        sub_D38D80(&a3, aRe_143, L"03_DOF_4_HDR");
+        sub_D38D80(&a3, L"RenderingStep_%s.png", L"03_DOF_4_HDR");
         v10 = a3;
         D3DXSaveTextureToFileW(LODWORD(a3), 0, *(*(this + 12) + 28), 0);
         if ( _InterlockedDecrement((LODWORD(v10) - 16 + 12)) <= 0 )
@@ -2726513,7 +2726538,7 @@ void __fastcall sub_1091F60(unsigned __int16 *a1, int a2, int a3, int a4)
         v10 = v195;
       v190 = v9;
       v11 = sub_4076A0(v8, v10);
-      v12 = sub_4076A0(v11, &off_182F2F8);
+      v12 = sub_4076A0(v11, &aMTransformeven_1);
       v13 = sub_4076A0(v12, L" = \"");
       v14 = sub_4076A0(v13, v190);
       sub_4076A0(v14, L"\",\n");
@@ -2733443,7 +2733468,7 @@ void __fastcall sub_1099140(int a1, int a2, int a3, int a4)
         v27 = v373;
       v352 = *(a1 + 36);
       v28 = sub_4076A0(v26, v27);
-      v29 = sub_4076A0(v28, &off_182F384);
+      v29 = sub_4076A0(v28, &aMFlifetime_0);
       v30 = sub_4076A0(v29, L" = ");
       v31 = sub_408550(v30, v352);
       sub_4076A0(v31, L",\n");
@@ -2733460,7 +2733485,7 @@ void __fastcall sub_1099140(int a1, int a2, int a3, int a4)
       v349 = *(a1 + 40);
       v347 = *(a1 + 36);
       v19 = sub_4076A0(v17, v18);
-      v20 = sub_4076A0(v19, &off_182F384);
+      v20 = sub_4076A0(v19, &aMFlifetime_0);
       v21 = sub_4076A0(v20, L" = { ");
       v22 = sub_408550(v21, v347);
       v23 = sub_4076A0(v22, L", ");
@@ -2733509,7 +2733534,7 @@ void __fastcall sub_1099140(int a1, int a2, int a3, int a4)
         v42 = v373;
       v354 = v41;
       v43 = sub_4076A0(v40, v42);
-      v44 = sub_4076A0(v43, &off_182F2DC);
+      v44 = sub_4076A0(v43, &aMRendername_0);
       v45 = sub_4076A0(v44, L" = \"");
       v46 = sub_4076A0(v45, v354);
       sub_4076A0(v46, L"\",\n");
@@ -2733594,7 +2733619,7 @@ void __fastcall sub_1099140(int a1, int a2, int a3, int a4)
       v68 = v373;
     v356 = *(a1 + 92);
     v69 = sub_4076A0(v67, v68);
-    v70 = sub_4076A0(v69, &off_182F324);
+    v70 = sub_4076A0(v69, &aMFgravity_0);
     v71 = sub_4076A0(v70, L" = ");
     v72 = sub_408550(v71, v356);
     sub_4076A0(v72, L",\n");
@@ -2734440,7 +2734465,7 @@ LABEL_329:
         v255 = v373;
       v360 = v254;
       v256 = sub_4076A0(v253, v255);
-      v257 = sub_4076A0(v256, &off_182F2F8);
+      v257 = sub_4076A0(v256, &aMTransformeven_1);
       v258 = sub_4076A0(v257, L" = \"");
       v259 = sub_4076A0(v258, v360);
       sub_4076A0(v259, L"\",\n");
@@ -2736266,7 +2736291,7 @@ char __userpurge sub_109CA60@<al>(_DWORD *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm
       LOBYTE(v179) = 9;
       v15 = sub_4076A0(v127, L"TRANSFORM_EVENT_DATA_");
       v16 = sub_408170(v15, v6 + 1);
-      sub_4076A0(v16, &off_182F5F0);
+      sub_4076A0(v16, &aLua_0);
       v17 = sub_40A5E0(v124, v170);
       v18 = v17[5] < 8;
       LOBYTE(v179) = 10;
@@ -2736526,7 +2736551,7 @@ LABEL_164:
       LOBYTE(v179) = 35;
       v95 = sub_4076A0(v127, L"EFFECT_RENDER_DATA_");
       v96 = sub_408170(v95, v94);
-      sub_4076A0(v96, &off_182F5F0);
+      sub_4076A0(v96, &aLua_0);
       v97 = sub_40A5E0(v124, v170);
       v18 = v97[5] < 8;
       LOBYTE(v179) = 36;
@@ -2736791,7 +2736816,7 @@ LABEL_224:
     LOBYTE(v179) = 26;
     v59 = sub_4076A0(v127, L"PARTICLE_SYSTEM_DATA_");
     v60 = sub_408170(v59, v52);
-    sub_4076A0(v60, &off_182F5F0);
+    sub_4076A0(v60, &aLua_0);
     v61 = sub_40A5E0(v124, v170);
     v18 = v61[5] < 8;
     LOBYTE(v179) = 27;
@@ -2739103,7 +2739128,7 @@ LABEL_564:
       v375 = L" = FALSE,\n";
     }
     v308 = sub_4076A0(v306, v307);
-    v309 = sub_4076A0(v308, &off_182F33C);
+    v309 = sub_4076A0(v308, &aMBapplyattacks_0);
     sub_4076A0(v309, v375);
   }
   if ( *(v378 + 148) != 0 )
@@ -2739767,7 +2739792,7 @@ void __fastcall sub_10A0760(_DWORD *a1, int a2, unsigned __int8 a3, int a4)
             v9 = v6;
           else
             v9 = *v6;
-          CNKBLLogTraceNum::sub_403B00(&v174, 40239, aIn_5, v9);
+          CNKBLLogTraceNum::sub_403B00(&v174, 40239, L"Invalid File : %s", v9);
           goto LABEL_129;
         }
         if ( *(v6 + 5) < 8u )
@@ -2739791,7 +2739816,7 @@ void __fastcall sub_10A0760(_DWORD *a1, int a2, unsigned __int8 a3, int a4)
           v14 = v6;
         else
           v14 = *v6;
-        CNKBLLogTraceNum::sub_403B00(&v178, 40240, aNo_5, v14);
+        CNKBLLogTraceNum::sub_403B00(&v178, 40240, L"Not CheckOut : %s", v14);
 LABEL_128:
         v4 = v190;
 LABEL_129:
@@ -2740197,7 +2740222,7 @@ LABEL_130:
               v78 = v70;
             else
               v78 = *v70;
-            CNKBLLogTraceNum::sub_403B00(&v174, 40240, aNo_5, v78);
+            CNKBLLogTraceNum::sub_403B00(&v174, 40240, L"Not CheckOut : %s", v78);
           }
           else
           {
@@ -2740371,7 +2740396,7 @@ LABEL_130:
             v73 = v70;
           else
             v73 = *v70;
-          CNKBLLogTraceNum::sub_403B00(&v178, 40239, aIn_5, v73);
+          CNKBLLogTraceNum::sub_403B00(&v178, 40239, L"Invalid File : %s", v73);
         }
         v70 += 28;
         v27 = v191-- == 1;
@@ -2740434,7 +2740459,7 @@ LABEL_130:
               v122 = v114;
             else
               v122 = *v114;
-            CNKBLLogTraceNum::sub_403B00(&v174, 40240, aNo_5, v122);
+            CNKBLLogTraceNum::sub_403B00(&v174, 40240, L"Not CheckOut : %s", v122);
           }
           else
           {
@@ -2740570,7 +2740595,7 @@ LABEL_130:
             v117 = v114;
           else
             v117 = *v114;
-          CNKBLLogTraceNum::sub_403B00(&v178, 40239, aIn_5, v117);
+          CNKBLLogTraceNum::sub_403B00(&v178, 40239, L"Invalid File : %s", v117);
         }
         v114 += 28;
         v27 = v188-- == 1;
@@ -2746393,7 +2746418,7 @@ int __thiscall sub_10A7BB0(
   v65 = *(this + 584);
   v137 = 1;
   v136 = nullptr;
-  v135 = &off_182EBB4;
+  v135 = &aBip01;
   v134 = 1;
   v66 = (v63 + 119);
   v133 = 0;
@@ -2761962,7 +2761987,7 @@ LABEL_29:
       v27 = v65;
       if ( *v65 == 1 )
       {
-        sub_42FB60(v72, off_182405C, 3u);
+        sub_42FB60(v72, asc_182405C, 3u);
         v28 = sub_11361F0();
         v29 = sub_1135280(v28);
         v30 = v56;
@@ -2762024,7 +2762049,7 @@ LABEL_29:
           }
           if ( *v65 == 1 )
           {
-            sub_42FB60(v72, off_182405C, 3u);
+            sub_42FB60(v72, asc_182405C, 3u);
             v44 = sub_11361F0();
             v45 = sub_1135280(v44);
             v46 = v56;
@@ -2762047,7 +2762072,7 @@ LABEL_29:
       if ( v14 >= *a3 )
       {
         if ( *v65 == 1 )
-          sub_42FB60(v72, off_182405C, 3u);
+          sub_42FB60(v72, asc_182405C, 3u);
 LABEL_86:
         sub_42EC90(v64, v72, 0, 0xFFFFFFFF);
         v42 = v72[0];
@@ -2762073,7 +2762098,7 @@ LABEL_64:
   }
   if ( *v65 == 1 )
   {
-    sub_42FB60(v72, off_182405C, 3u);
+    sub_42FB60(v72, asc_182405C, 3u);
     v38 = sub_11361F0();
     v39 = sub_1135280(v38);
     v40 = v56;
@@ -2762255,7 +2762280,7 @@ void __thiscall sub_10B6DF0(
         }
         if ( v10 != nullptr && HIBYTE(v43) == 1 && v13 != -1 && v13 < (v10[1] - *v10) / 216 )
         {
-          sub_42FB60(v44, off_1824054, 2u);
+          sub_42FB60(v44, asc_1824054, 2u);
           v15 = *v10 + 216 * v13;
           v16 = v48 + 4;
           v17 = sub_477170(v48, *(v48 + 1), v15);
@@ -2766182,7 +2766207,7 @@ _DWORD *__thiscall sub_10BBC00(unsigned int *this, int a2, void *a3)
   v11 = sub_11B4420(v10, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30);
   v30 = 1;
   v29 = 0;
-  v28 = &off_182EBB4;
+  v28 = &aBip01;
   v27 = 1;
   v4[26] = v11;
   v8 = v4[32] < 8u;
@@ -2774065,7 +2774090,7 @@ int __thiscall CNKDGMeshMotionBlur::possible_ctor_or_dtor(int this, int a2, char
   {
     v49 = 1;
     v48 = nullptr;
-    v47 = &off_182EBB4;
+    v47 = &aBip01;
     v46 = 1;
     v45 = 0;
     v44 = 0;
@@ -2783391,7 +2783416,7 @@ char __thiscall sub_10CE900(_DWORD *this, char *Src)
 
   v19 = this;
   v17 = 0x100000000LL;
-  v16 = &off_182EBB4;
+  v16 = &aBip01;
   v15 = 1;
   v14 = 1;
   v13 = 0;
@@ -2783899,7 +2783924,7 @@ char *__thiscall sub_10CF370(char *this)
     {
       v4 = v1[5] < 8;
       v41 = 0x100000000LL;
-      v40 = &off_182EBB4;
+      v40 = &aBip01;
       v39 = 1;
       v38 = 0;
       v37 = 0;
@@ -2784187,7 +2784212,7 @@ int __thiscall sub_10CF8C0(_DWORD *this, void *a2)
     v4 = *(this + 117);
     v29 = 1;
     v28 = 0;
-    v27 = &off_182EBB4;
+    v27 = &aBip01;
     v26 = 1;
     v25 = 1;
     v24 = v4;
@@ -2819259,7 +2819284,7 @@ void __userpurge sub_10F6AF0(unsigned int *a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<m
 
   v91 = 1;
   v90 = 0;
-  v89 = &off_182EBB4;
+  v89 = &aBip01;
   v5 = a1;
   v6 = a1[130];
   v88 = 1;
@@ -2841981,7 +2842006,7 @@ int __thiscall sub_110F430(int this, int *a2, int a3)
       }
       v44 = 1;
       v43 = 0;
-      v42 = &off_182EBB4;
+      v42 = &aBip01;
       v41 = 1;
       v40 = a3;
       v39 = 0;
@@ -2856900,7 +2856925,7 @@ char *__thiscall sub_111FC70(char *this)
   *(this + 157) = 5;
   *(this + 158) = 5;
   sub_407500(v2, COERCE_INT(0.0), &off_184DD24, 0x13u);
-  sub_407500(this + 692, v3, &off_184F290, 0x15u);
+  sub_407500(this + 692, v3, &aButtonMouseDow, 0x15u);
   *(this + 95) = 0;
   return this;
 }
@@ -2860685,7 +2860710,7 @@ char __thiscall CNKDGUIControl::sub_1124740(int this)
           v29 = *(*(this + 516) + 32);
           LODWORD(v83[0]) = (off_1D18F40[3])(&off_1D18F40) + 16;
           v90 = 0;
-          sub_D38D80(v83, aRe_143, L"01_MainRenderChain");
+          sub_D38D80(v83, L"RenderingStep_%s.png", L"01_MainRenderChain");
           v70 = v29;
           v30 = v83[0];
           D3DXSaveSurfaceToFileW(LODWORD(v83[0]), 0, v70, 0, 0);
@@ -2888146,7 +2888171,7 @@ LABEL_58:
     return v50;
   }
   v24 = sub_118B020();
-  sub_118CC00(v24, &off_184F290, 0, COERCE_INT(0.0), COERCE_INT(0.0), COERCE_INT(0.0), 10, 0);
+  sub_118CC00(v24, &aButtonMouseDow, 0, COERCE_INT(0.0), COERCE_INT(0.0), COERCE_INT(0.0), 10, 0);
   *(a1 + 860) = 1;
   *(sub_11361F0() + 40) = a1;
   if ( *(a1 + 816) == 1 )
@@ -2900210,7 +2900235,7 @@ char __thiscall sub_1154B50(int this, _DWORD *a2)
             v5 = L"EventWorldCamera::LoadFromLUA";
             v6 = 1367;
             v7 = 1;
-            CNKBLLogTraceNum::sub_403B00(&v4, 10211, aM_32);
+            CNKBLLogTraceNum::sub_403B00(&v4, 10211, L"[MinMax] m_Time");
             return 0;
           }
         }
@@ -2900220,7 +2900245,7 @@ char __thiscall sub_1154B50(int this, _DWORD *a2)
           v5 = L"EventWorldCamera::LoadFromLUA";
           v6 = 1361;
           v7 = 1;
-          CNKBLLogTraceNum::sub_403B00(&v4, 10210, aM_33);
+          CNKBLLogTraceNum::sub_403B00(&v4, 10210, L"[MinMax] m_Gap");
           return 0;
         }
       }
@@ -2900230,7 +2900255,7 @@ char __thiscall sub_1154B50(int this, _DWORD *a2)
         v5 = L"EventWorldCamera::LoadFromLUA";
         v6 = 1355;
         v7 = 1;
-        CNKBLLogTraceNum::sub_403B00(&v4, 10209, aM_34);
+        CNKBLLogTraceNum::sub_403B00(&v4, 10209, L"[MinMax] m_Accel");
         return 0;
       }
     }
@@ -2900250,7 +2900275,7 @@ char __thiscall sub_1154B50(int this, _DWORD *a2)
     v5 = L"EventWorldCamera::LoadFromLUA";
     v6 = 1343;
     v7 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v4, 10207, aM_35);
+    CNKBLLogTraceNum::sub_403B00(&v4, 10207, L"[MinMax] m_LoopTime");
     return 0;
   }
 }
@@ -2913015,7 +2913040,7 @@ char __thiscall sub_1164150(int this, char *a2, char *a3)
     v8 = *(this + 968);
     v55 = 1;
     v54 = 0;
-    v53 = &off_182EBB4;
+    v53 = &aBip01;
     v52 = a2;
     v51 = a3;
     v50 = v8;
@@ -2921265,7 +2921290,7 @@ char __thiscall sub_116CDC0(int this, char a2)
     v72 = 1;
     v90 = v8;
     v71 = 0;
-    v70 = &off_182EBB4;
+    v70 = &aBip01;
     *(this + 228) = v90;
     v69 = 1;
     v68 = 1;
@@ -2922214,7 +2922239,7 @@ char __thiscall sub_116E3E0(_DWORD *this, unsigned __int16 *Src, int a3, int a4,
   HIWORD(v6) = HIWORD(a3);
   v24 = 1;
   v23 = a5;
-  v22 = &off_182EBB4;
+  v22 = &aBip01;
   v21 = a4;
   v20 = a3;
   v19 = 0;
@@ -2926477,7 +2926502,7 @@ int __thiscall sub_1172910(int this, char *Src)
   *(*(this + 480) + 89) = 1;
   v22 = 1;
   v21 = 0;
-  v20 = &off_182EBB4;
+  v20 = &aBip01;
   v19 = 1;
   v18 = 0;
   v17 = 0;
@@ -2942611,7 +2942636,7 @@ int __thiscall sub_1182C20(_DWORD *this)
         v11 = (v52 + v53[34]);
         v12 = v11[5] < 8u;
         v49 = 0x100000000LL;
-        v48 = &off_182EBB4;
+        v48 = &aBip01;
         v47 = 1;
         v46 = 0;
         v45 = 0;
@@ -2945245,7 +2945270,7 @@ char __thiscall sub_1185A50(
   {
     v180 = 1;
     v179 = 0;
-    v178 = &off_182EBB4;
+    v178 = &aBip01;
     v177 = 1;
     v176 = 0;
     v173 = 0;
@@ -2945304,7 +2945329,7 @@ char __thiscall sub_1185A50(
     v23 = *(this + 392);
     v180 = 1;
     v179 = 0;
-    v178 = &off_182EBB4;
+    v178 = &aBip01;
     v177 = 1;
     v176 = v22;
     v24 = 28 * v21;
@@ -2945389,7 +2945414,7 @@ LABEL_21:
           v43 = *(*(this + 392) + 136);
           v180 = 1;
           v179 = 0;
-          v178 = &off_182EBB4;
+          v178 = &aBip01;
           v177 = 1;
           v176 = 0x100000000LL;
           *&v187 = COERCE_FLOAT(&v169);
@@ -2949898,7 +2949923,7 @@ char __thiscall sub_118B050(int this)
     v11 = L"CNKDSManager::InitSoundSystem";
     v12 = 187;
     v13 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v10, 50009, aM_2, DriverCaps);
+    CNKBLLogTraceNum::sub_403B00(&v10, 50009, L" m_pSoundSystem->getDriverCaps Failed! - %d", DriverCaps);
     *(this + 324) = 0;
   }
   v3 = FMOD::System::setSpeakerMode(*(this + 40), v14);
@@ -2951462,7 +2951487,7 @@ __int64 __thiscall sub_118C7E0(int this, __int64 a2, char a3, float a4, float a5
     v42 = 0;
     if ( !v25 )
       v23 = *v23;
-    (**v33)(v33, 80015, &off_18DB350, v31, v23);
+    (**v33)(v33, 80015, &aFmodLimitOverD, v31, v23);
     v42 = -1;
     sub_405F90(v41);
     v26 = *(this + 248);
@@ -2958575,7 +2958600,7 @@ LABEL_16:
     v15[1] = L"CNKDSManager::CNKDSManager";
     v15[2] = 117;
     v15[3] = 1;
-    CNKBLLogTraceNum::sub_403B00(v15, 50009, aM_3);
+    CNKBLLogTraceNum::sub_403B00(v15, 50009, L" m_pSoundSystem->getVersion Failed!");
     *(this + 324) = 0;
   }
   sub_118B050(this);
@@ -2995703,7 +2995728,7 @@ LABEL_24:
     v41 = L"CNKDXDeviceSound::RealLoad";
     v42 = 90;
     v43 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v40, 50012, aM_36);
+    CNKBLLogTraceNum::sub_403B00(&v40, 50012, L" m_pCNKDXDeviceSoundData->m_pDeviceSound->release Failed");
   }
   v22 = *(a1 + 112);
   v23 = *(v22 + 36);
@@ -2996854,7 +2996879,7 @@ char __usercall sub_11BA040@<al>(int a1@<edx>, int a2@<ecx>, __m64 a3@<mm0>, __m
     return 0;
   sub_40DEB0(a2, a1, Src);
   v38 = 0;
-  sub_7DA3B0(Src, v5, Src[4] - 4, &off_18DC2BC, 5u);
+  sub_7DA3B0(Src, v5, Src[4] - 4, &aGlow, 5u);
   memset(v29, 0, 0x1FEu);
   v30 = 0;
   v31 = 0;
@@ -2998691,7 +2998716,7 @@ LABEL_20:
     LOBYTE(v60) = 7;
     if ( !v8 )
       v24 = *v24;
-    (*v40)(&v40, 20098, &off_18DC3B0, v24, v39, LastError, Buffer);
+    (*v40)(&v40, 20098, &aTexLoadFailSHr, v24, v39, LastError, Buffer);
     LOBYTE(v60) = 4;
     if ( v55 >= 8 )
       operator delete(v54[0]);
@@ -3005095,7 +3005120,7 @@ LABEL_60:
             v35 = v87;
           v77 = v34;
           v36 = sub_4076A0(v33, v35);
-          v37 = sub_4076A0(v36, &off_18DC620);
+          v37 = sub_4076A0(v36, &aOrgtexname_0);
           v38 = sub_4076A0(v37, L" = \"");
           v39 = sub_4076A0(v38, v77);
           sub_4076A0(v39, L"\",\n");
@@ -3005914,7 +3005939,7 @@ char __thiscall sub_11C2020(int this, _DWORD *a2)
   else
   {
     v4[0] = &CNKBLLogTraceNum::`vftable';
-    v4[1] = &off_18DC6F0;
+    v4[1] = &aUvoffsetLoadfr;
     v4[2] = 432;
     v4[3] = 1;
     CNKBLLogTraceNum::sub_403B00(v4, 10280, aM_4);
@@ -3032312,7 +3032337,7 @@ void __fastcall sub_11DD2B0(int a1, int a2, double *a3)
       {
         sub_40DEB0(v28, v14, Src);
         LOBYTE(v59) = 2;
-        sub_7DA3B0(Src, v57 - 4, v57 - 4, &off_18DC2BC, 5u);
+        sub_7DA3B0(Src, v57 - 4, v57 - 4, &aGlow, 5u);
         v33 = Src[0];
         if ( v58 < 8 )
           v33 = Src;
@@ -3032330,7 +3032355,7 @@ void __fastcall sub_11DD2B0(int a1, int a2, double *a3)
       {
         sub_40DEB0(v28, v14, Src);
         LOBYTE(v59) = 3;
-        sub_7DA3B0(Src, v57 - 4, v57 - 4, &off_18DC2BC, 5u);
+        sub_7DA3B0(Src, v57 - 4, v57 - 4, &aGlow, 5u);
         v35 = Src[0];
         if ( v58 < 8 )
           v35 = Src;
@@ -3040319,7 +3040344,7 @@ int __usercall sub_11E5DA0@<eax>(int a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>)
   v50 = nullptr;
   v5 = sub_11E5BE0(&dword_1D2B34C, v49);
   sub_11E5AA0(&dword_1D2B34C, v49, v5, nullptr);
-  *v49 = &off_182EBB4;
+  *v49 = &aBip01;
   v50 = 1;
   v6 = sub_11E5BE0(&dword_1D2B34C, v49);
   sub_11E5AA0(&dword_1D2B34C, v49, v6, nullptr);
@@ -3113196,7 +3113221,7 @@ char __thiscall sub_1241F60(void *this, int a2)
     v47 = L"NKBuffer::Allocate";
     v48 = 157;
     v49 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v46, 20090, aCa);
+    CNKBLLogTraceNum::sub_403B00(&v46, 20090, L"calloc NULL");
     v17 = dword_1D2DFE0;
     if ( dword_1D2DFE0 != nullptr )
       EnterCriticalSection(dword_1D2DFE0);
@@ -3113258,7 +3113283,7 @@ char __thiscall sub_1241F60(void *this, int a2)
       v29 = dword_1D2DFE4;
       if ( v28 != nullptr )
         LeaveCriticalSection(v28);
-      (*v46)(&v46, 30185, &off_1925B68, v29[1].LockSemaphore, v27, v41, RecursionCount);
+      (*v46)(&v46, 30185, &aMallocFailedDe, v29[1].LockSemaphore, v27, v41, RecursionCount);
       v30 = 0;
       while ( 1 )
       {
@@ -3113291,7 +3113316,7 @@ char __thiscall sub_1241F60(void *this, int a2)
           v39[1] = L"NKBuffer::Allocate";
           v39[2] = 181;
           v39[3] = 1;
-          CNKBLLogTraceNum::sub_403B00(v39, 20089, aCa);
+          CNKBLLogTraceNum::sub_403B00(v39, 20089, L"calloc NULL");
           unexpected();
         }
       }
@@ -3121288,7 +3121313,7 @@ _DWORD *__stdcall sub_124AC80(_DWORD *a1, int a2)
   v3 = sub_4076A0(v11, L"DAT/");
   v4 = sub_4076A0(v3, L"DAT");
   v5 = sub_408170(v4, a2 / 500);
-  sub_4076A0(v5, asc_18236D4);
+  sub_4076A0(v5, L"/");
   v6 = sub_40A5E0(v10, v20);
   v7 = v6[5] < 8;
   LOBYTE(v22) = 9;
@@ -3124961,10 +3124986,10 @@ char __thiscall sub_124EEC0(void *this, wchar_t *Source, int a3, int a4)
         wcscpy_s(&Destination, 0x104u, Source);
         v6 = Source[wcslen(Source) - 1];
         if ( v6 != 92 && v6 != 47 )
-          wcscat_s(&Destination, 0x104u, asc_18236D4);
+          wcscat_s(&Destination, 0x104u, L"/");
         wcscat_s(&Destination, 0x104u, FindFileData.cFileName);
         sub_407500(Src, v36, &Destination, wcslen(&Destination));
-        sub_42FB60(Src, asc_18236D4, 1u);
+        sub_42FB60(Src, L"/", 1u);
         sub_124EEC0(&Destination, v23, v24);
         v37 = -1;
         if ( v33 >= 8 )
@@ -3124979,7 +3125004,7 @@ char __thiscall sub_124EEC0(void *this, wchar_t *Source, int a3, int a4)
         wcscpy_s(&Destination, 0x104u, Source);
         v7 = Source[wcslen(Source) - 1];
         if ( v7 != 92 && v7 != 47 )
-          wcscat_s(&Destination, 0x104u, asc_18236D4);
+          wcscat_s(&Destination, 0x104u, L"/");
         v13[0] = &unk_181D424;
         v14[0] = &unk_181D41C;
         v25 |= 1u;
@@ -3126576,10 +3126601,10 @@ char __thiscall sub_12510D0(_DWORD *this, wchar_t *Source)
       wcscpy_s(&Destination, 0x104u, v2);
       v4 = v2[wcslen(v2) - 1];
       if ( v4 != 92 && v4 != 47 )
-        wcscat_s(&Destination, 0x104u, asc_18236D4);
+        wcscat_s(&Destination, 0x104u, L"/");
       wcscat_s(&Destination, 0x104u, FindFileData.cFileName);
       sub_407500(Src, &v22, &Destination, wcslen(&Destination));
-      sub_42FB60(Src, asc_18236D4, 1u);
+      sub_42FB60(Src, L"/", 1u);
       v5 = Src[0];
       if ( v19 < 8 )
         v5 = Src;
@@ -3127065,7 +3127090,7 @@ void __thiscall sub_1251830(void *this, const unsigned __int16 *a2, int a3, int 
         v55 = 0;
         v42 = (v6 + 19);
         v41 = (v6 + 12);
-        v40 = asc_18236D4;
+        v40 = L"/";
         LOBYTE(v103) = 9;
         v9 = sub_4076A0(v44, v85);
         v10 = sub_4076A0(v9, v40);
@@ -3147873,7 +3147898,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v50 = 7;
   v49 = 0;
   *v48 = 0;
-  sub_407500(v48, a2, &off_19278F4, 0x15u);
+  sub_407500(v48, a2, &aDlgJoystickXbo, 0x15u);
   *v51 = 0;
   v212 = 0;
   v53 = 7;
@@ -3147883,7 +3147908,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v56 = 7;
   v55 = 0;
   *v54 = 0;
-  sub_407500(v54, 0, &off_19278F4, 0x15u);
+  sub_407500(v54, 0, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 2;
   v59 = 7;
   v58 = 0;
@@ -3147893,7 +3147918,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   LOBYTE(v212) = 3;
   v62 = 7;
   v61 = 0;
-  sub_407500(v60, v4, &off_19278F4, 0x15u);
+  sub_407500(v60, v4, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 4;
   v65 = 7;
   v64 = 0;
@@ -3147903,7 +3147928,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v68 = 7;
   v67 = 0;
   *v66 = 0;
-  sub_407500(v66, v5, &off_19278F4, 0x15u);
+  sub_407500(v66, v5, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 6;
   *v69 = 0;
   v71 = 7;
@@ -3147913,7 +3147938,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v74 = 7;
   v73 = 0;
   *v72 = 0;
-  sub_407500(v72, 0, &off_19278F4, 0x15u);
+  sub_407500(v72, 0, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 8;
   v77 = 7;
   v76 = 0;
@@ -3147923,7 +3147948,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   LOBYTE(v212) = 9;
   v80 = 7;
   v79 = 0;
-  sub_407500(v78, v8, &off_19278F4, 0x15u);
+  sub_407500(v78, v8, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 10;
   v83 = 7;
   v82 = 0;
@@ -3147933,7 +3147958,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v86 = 7;
   v85 = 0;
   *v84 = 0;
-  sub_407500(v84, v9, &off_19278F4, 0x15u);
+  sub_407500(v84, v9, &aDlgJoystickXbo, 0x15u);
   *v87 = 0;
   LOBYTE(v212) = 12;
   v89 = 7;
@@ -3147943,7 +3147968,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v92 = 7;
   v91 = 0;
   *v90 = 0;
-  sub_407500(v90, 0, &off_19278F4, 0x15u);
+  sub_407500(v90, 0, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 14;
   v95 = 7;
   v94 = 0;
@@ -3147953,7 +3147978,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   LOBYTE(v212) = 15;
   v98 = 7;
   v97 = 0;
-  sub_407500(v96, v12, &off_19278F4, 0x15u);
+  sub_407500(v96, v12, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 16;
   v101 = 7;
   v100 = 0;
@@ -3147963,7 +3147988,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v104 = 7;
   v103 = 0;
   *v102 = 0;
-  sub_407500(v102, v13, &off_19278F4, 0x15u);
+  sub_407500(v102, v13, &aDlgJoystickXbo, 0x15u);
   *v105 = 0;
   LOBYTE(v212) = 18;
   v107 = 7;
@@ -3147973,7 +3147998,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v110 = 7;
   v109 = 0;
   *v108 = 0;
-  sub_407500(v108, 0, &off_19278F4, 0x15u);
+  sub_407500(v108, 0, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 20;
   v113 = 7;
   v112 = 0;
@@ -3147983,7 +3148008,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   LOBYTE(v212) = 21;
   v116 = 7;
   v115 = 0;
-  sub_407500(v114, v16, &off_19278F4, 0x15u);
+  sub_407500(v114, v16, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 22;
   v119 = 7;
   v118 = 0;
@@ -3147993,7 +3148018,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v122 = 7;
   v121 = 0;
   *v120 = 0;
-  sub_407500(v120, v17, &off_19278F4, 0x15u);
+  sub_407500(v120, v17, &aDlgJoystickXbo, 0x15u);
   *v123 = 0;
   LOBYTE(v212) = 24;
   v125 = 7;
@@ -3148003,7 +3148028,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v128 = 7;
   v127 = 0;
   *v126 = 0;
-  sub_407500(v126, 0, &off_19278F4, 0x15u);
+  sub_407500(v126, 0, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 26;
   v131 = 7;
   v130 = 0;
@@ -3148013,7 +3148038,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   LOBYTE(v212) = 27;
   v134 = 7;
   v133 = 0;
-  sub_407500(v132, v20, &off_19278F4, 0x15u);
+  sub_407500(v132, v20, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 28;
   v137 = 7;
   v136 = 0;
@@ -3148023,7 +3148048,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v140 = 7;
   v139 = 0;
   *v138 = 0;
-  sub_407500(v138, v21, &off_19278F4, 0x15u);
+  sub_407500(v138, v21, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 30;
   v143 = 7;
   v142 = 0;
@@ -3148033,7 +3148058,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v146 = 7;
   v145 = 0;
   *v144 = 0;
-  sub_407500(v144, 0, &off_19278F4, 0x15u);
+  sub_407500(v144, 0, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 32;
   v149 = 7;
   v148 = 0;
@@ -3148043,7 +3148068,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   LOBYTE(v212) = 33;
   v152 = 7;
   v151 = 0;
-  sub_407500(v150, v24, &off_19278F4, 0x15u);
+  sub_407500(v150, v24, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 34;
   v155 = 7;
   v154 = 0;
@@ -3148053,7 +3148078,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v158 = 7;
   v157 = 0;
   *v156 = 0;
-  sub_407500(v156, v25, &off_19278F4, 0x15u);
+  sub_407500(v156, v25, &aDlgJoystickXbo, 0x15u);
   *v159 = 0;
   LOBYTE(v212) = 36;
   v161 = 7;
@@ -3148063,7 +3148088,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v164 = 7;
   v163 = 0;
   *v162 = 0;
-  sub_407500(v162, 0, &off_19278F4, 0x15u);
+  sub_407500(v162, 0, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 38;
   v167 = 7;
   v166 = 0;
@@ -3148073,7 +3148098,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   LOBYTE(v212) = 39;
   v170 = 7;
   v169 = 0;
-  sub_407500(v168, v28, &off_19278F4, 0x15u);
+  sub_407500(v168, v28, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 40;
   v173 = 7;
   v172 = 0;
@@ -3148083,7 +3148108,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v176 = 7;
   v175 = 0;
   *v174 = 0;
-  sub_407500(v174, v29, &off_19278F4, 0x15u);
+  sub_407500(v174, v29, &aDlgJoystickXbo, 0x15u);
   *v177 = 0;
   LOBYTE(v212) = 42;
   v179 = 7;
@@ -3148093,7 +3148118,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v182 = 7;
   v181 = 0;
   *v180 = 0;
-  sub_407500(v180, 0, &off_19278F4, 0x15u);
+  sub_407500(v180, 0, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 44;
   v185 = 7;
   v184 = 0;
@@ -3148103,7 +3148128,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   LOBYTE(v212) = 45;
   v188 = 7;
   v187 = 0;
-  sub_407500(v186, v32, &off_19278F4, 0x15u);
+  sub_407500(v186, v32, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 46;
   v191 = 7;
   v190 = 0;
@@ -3148113,7 +3148138,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v194 = 7;
   v193 = 0;
   *v192 = 0;
-  sub_407500(v192, v33, &off_19278F4, 0x15u);
+  sub_407500(v192, v33, &aDlgJoystickXbo, 0x15u);
   *v195 = 0;
   LOBYTE(v212) = 48;
   v197 = 7;
@@ -3148123,7 +3148148,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   v200 = 7;
   v199 = 0;
   *v198 = 0;
-  sub_407500(v198, 0, &off_19278F4, 0x15u);
+  sub_407500(v198, 0, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 50;
   v203 = 7;
   v202 = 0;
@@ -3148133,7 +3148158,7 @@ void __fastcall sub_12690F0(unsigned int *a1, int a2)
   LOBYTE(v212) = 51;
   v206 = 7;
   v205 = 0;
-  sub_407500(v204, v36, &off_19278F4, 0x15u);
+  sub_407500(v204, v36, &aDlgJoystickXbo, 0x15u);
   LOBYTE(v212) = 52;
   v209 = 7;
   v208 = 0;
@@ -3150094,7 +3150119,7 @@ _BYTE *sub_126C3A0()
       GetNativeSystemInfo(&SystemInfo);
       if ( ((SystemInfo.lpMaximumApplicationAddress - SystemInfo.lpMinimumApplicationAddress) & 0xFFF00000) < 0xB5400000 )
       {
-        sub_408A00(&SystemInfo.lpMinimumApplicationAddress, &off_19279B0);
+        sub_408A00(&SystemInfo.lpMinimumApplicationAddress, &aSetPaeForceena);
         v10 = 0;
         sub_408A00(v6, L"C:/Windows/system32/bcdedit.exe");
         sub_126C330(&SystemInfo.lpMinimumApplicationAddress, v6);
@@ -3150106,7 +3150131,7 @@ _BYTE *sub_126C3A0()
         v10 = -1;
         if ( SystemInfo.dwAllocationGranularity >= 8 )
           operator delete(SystemInfo.lpMinimumApplicationAddress);
-        sub_408A00(v8, &off_1927938);
+        sub_408A00(v8, &aSetIncreaseuse);
         v10 = 1;
         sub_408A00(v3, L"C:/Windows/system32/bcdedit.exe");
         sub_126C330(v8, v3);
@@ -3169389,7 +3169414,7 @@ void __userpurge sub_13AC660(int ***a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, ch
     v37 = 7;
     v36 = 0;
     LOWORD(v35[0]) = 0;
-    sub_407500(v35, 0, &off_1A0BCD8, 0x12u);
+    sub_407500(v35, 0, &aFileTableTwnLu, 0x12u);
     LOBYTE(v38) = 20;
     sub_43AFD0(&v29, v35);
     LOBYTE(v38) = 0;
@@ -3169398,7 +3169423,7 @@ void __userpurge sub_13AC660(int ***a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, ch
     v37 = 7;
     v36 = 0;
     LOWORD(v35[0]) = 0;
-    sub_407500(v35, 0, &off_1A0BCA4, 0x18u);
+    sub_407500(v35, 0, &aFileTableTwnSo, 0x18u);
     LOBYTE(v38) = 21;
     sub_43AFD0(&v29, v35);
     LOBYTE(v38) = 0;
@@ -3169407,7 +3169432,7 @@ void __userpurge sub_13AC660(int ***a1@<ecx>, __m64 a2@<mm0>, __m64 a3@<mm1>, ch
     v37 = 7;
     v36 = 0;
     LOWORD(v35[0]) = 0;
-    sub_407500(v35, 0, &off_1A0BC78, 0x15u);
+    sub_407500(v35, 0, &aFileTableTwnUi, 0x15u);
     LOBYTE(v38) = 22;
     sub_43AFD0(&v29, v35);
     LOBYTE(v38) = 0;
@@ -3185480,7 +3185505,7 @@ bool __thiscall sub_13C0B60(struct sockaddr *name, int ArgList, int a3, int a4, 
     v15 = L"CNKBLSMTP::Send";
     v16 = 70;
     v17 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v14, 10063, aMa_5);
+    CNKBLLogTraceNum::sub_403B00(&v14, 10063, aMa_1);
     *(name + 474) = 1;
   }
   if ( LOBYTE(v6->sa_family) != 2 || *(name + 17) != 2 )
@@ -3185489,7 +3185514,7 @@ bool __thiscall sub_13C0B60(struct sockaddr *name, int ArgList, int a3, int a4, 
     v15 = L"CNKBLSMTP::Send";
     v16 = 75;
     v17 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v14, 10064, aMa_6);
+    CNKBLLogTraceNum::sub_403B00(&v14, 10064, aMa_5);
     *(name + 474) = 1;
   }
   v7 = socket(2, 1, 0);
@@ -3185500,7 +3185525,7 @@ bool __thiscall sub_13C0B60(struct sockaddr *name, int ArgList, int a3, int a4, 
     v15 = L"CNKBLSMTP::Send";
     v16 = 81;
     v17 = 1;
-    CNKBLLogTraceNum::sub_403B00(&v14, 10065, aMa_7);
+    CNKBLLogTraceNum::sub_403B00(&v14, 10065, aMa_6);
     *(name + 474) = 1;
   }
   name->sa_family = 2;
@@ -3185517,7 +3185542,7 @@ bool __thiscall sub_13C0B60(struct sockaddr *name, int ArgList, int a3, int a4, 
       v15 = L"CNKBLSMTP::Send";
       v16 = 100;
       v17 = 1;
-      CNKBLLogTraceNum::sub_403B00(&v14, 10067, aMa_8);
+      CNKBLLogTraceNum::sub_403B00(&v14, 10067, aMa_7);
       *(name + 474) = 1;
     }
     if ( _time64(&Time) <= 0 )
@@ -3185526,7 +3185551,7 @@ bool __thiscall sub_13C0B60(struct sockaddr *name, int ArgList, int a3, int a4, 
       v15 = L"CNKBLSMTP::Send";
       v16 = 111;
       v17 = 1;
-      CNKBLLogTraceNum::sub_403B00(&v14, 10068, aMa_9);
+      CNKBLLogTraceNum::sub_403B00(&v14, 10068, aMa_8);
       *(name + 474) = 1;
     }
     else
@@ -3201844,11 +3201869,11 @@ LABEL_1178:
                   case -2147418096:
                     return &off_1A3B1E0;
                   case -2147418095:
-                    return &off_1A3B210;
+                    return &aRpcECantcallou_1;
                   case -2147418094:
-                    return &off_1A3B240;
+                    return &aRpcEServerDied_0;
                   case -2147417856:
-                    return &off_1A3B26C;
+                    return &aRpcESysCallFai;
                   case -2147417855:
                     return &off_1A3B188;
                   default:
@@ -3201871,7 +3201896,7 @@ LABEL_1178:
           else
           {
             if ( a1 == -2147418098 )
-              return &off_1A3B298;
+              return &aRpcEServerCant_0;
             if ( a1 <= -2147418108 )
             {
               switch ( a1 )
@@ -3201891,13 +3201916,13 @@ LABEL_1178:
                 case -2147418113:
                   return L"E_UNEXPECTED";
                 case -2147418111:
-                  return &off_1A3B514;
+                  return &aRpcECallReject;
                 case -2147418110:
-                  return &off_1A3B53C;
+                  return &aRpcECallCancel;
                 case -2147418109:
-                  return &off_1A3B564;
+                  return &aRpcECantpostIn;
                 case -2147418108:
-                  return &off_1A3B4BC;
+                  return &aRpcECantcallou_0;
                 default:
                   return &off_18DFF74;
               }
@@ -3201905,31 +3201930,31 @@ LABEL_1178:
             switch ( a1 )
             {
               case -2147418107:
-                result = &off_1A3B478;
+                result = &aRpcECantcallou;
                 break;
               case -2147418106:
-                result = &off_1A3B440;
+                result = &aRpcEConnection;
                 break;
               case -2147418105:
-                result = &off_1A3B41C;
+                result = &aRpcEServerDied;
                 break;
               case -2147418104:
-                result = &off_1A3B3F8;
+                result = &aRpcEClientDied;
                 break;
               case -2147418103:
-                result = &off_1A3B3C4;
+                result = &aRpcEInvalidDat;
                 break;
               case -2147418102:
-                result = &off_1A3B394;
+                result = &aRpcECanttransm;
                 break;
               case -2147418101:
-                result = &off_1A3B358;
+                result = &aRpcEClientCant;
                 break;
               case -2147418100:
-                result = &off_1A3B318;
+                result = &aRpcEClientCant_0;
                 break;
               case -2147418099:
-                result = &off_1A3B2D8;
+                result = &aRpcEServerCant;
                 break;
             }
           }
@@ -3261429,7 +3261454,7 @@ int __thiscall sub_1409F82(volatile signed __int32 **this, unsigned __int16 *Sou
   v10 = v3;
   LOBYTE(v19) = 2;
   if ( sub_13EA3D4(&FullPath, L"\\", 0) == -1
-    && sub_13EA3D4(&FullPath, asc_18236D4, 0) == -1
+    && sub_13EA3D4(&FullPath, L"/", 0) == -1
     && sub_13EA3D4(&FullPath, asc_181DCC4, 0) == -1
     && GetModuleFileNameW(nullptr, Filename, 0x104u) != 0 )
   {
@@ -3265151,8 +3265176,8 @@ int __thiscall sub_140DF06(int this, int a2, void *a3, unsigned __int16 a4, unsi
       sub_4212D0(&Source, v12);
       LOBYTE(v26) = 3;
       sub_146E623(v18, &Source);
-      v13 = wcslen(asc_1821D04);
-      sub_E2D190(&String, asc_1821D04, v13);
+      v13 = wcslen(L"(");
+      sub_E2D190(&String, L"(", v13);
       sub_E2D190(&String, Source, *(Source - 3));
       v14 = wcslen(asc_18203F8);
       sub_E2D190(&String, asc_18203F8, v14);
@@ -3347736,7 +3347761,7 @@ int __thiscall sub_146A749(int this, void *a2, unsigned int a3)
   sub_609C30(&lpFileName, Source);
   v45 = 0;
   if ( sub_13EA3D4(&lpFileName, L"\\", 0) == -1
-    && sub_13EA3D4(&lpFileName, asc_18236D4, 0) == -1
+    && sub_13EA3D4(&lpFileName, L"/", 0) == -1
     && sub_13EA3D4(&lpFileName, asc_181DCC4, 0) == -1
     && GetModuleFileNameW(nullptr, Filename, 0x104u) != 0 )
   {
@@ -3382984,7 +3383009,7 @@ int __thiscall sub_1491923(int this)
     LOBYTE(v25) = 7;
     v12 = sub_14D557A(&v14, 0, 1);
     if ( (*(*v12 + 16))(v12, v23) == 0
-      || (*(*v12 + 84))(v12, &off_188A724, &v18) == 0
+      || (*(*v12 + 84))(v12, &aId_11, &v18) == 0
       || (*(*v12 + 76))(v12, L"Name", &lpString) == 0
       || (*(*v12 + 60))(v12, &off_1A62F30, &v24) == 0 )
     {
@@ -3383150,7 +3383175,7 @@ int __thiscall sub_1491C13(_DWORD *this, int a2)
         (*(*v16 + 12))(v16, v28);
         v17 = *v16;
         v18 = sub_13E68C7(v25);
-        (*(v17 + 56))(v16, &off_188A724, v18);
+        (*(v17 + 56))(v16, &aId_11, v18);
         (*(*v16 + 48))(v16, L"Name", v27);
         v19 = v25;
         (*(*v16 + 32))(v16, &off_1A62F30, v25);
@@ -3423311,8 +3423336,8 @@ LABEL_178:
     LOBYTE(v141) = 7;
     if ( !v10 )
     {
-      v107 = wcslen(a6_2);
-      sub_608680(&v130, a6_2, v107);
+      v107 = wcslen(L"6");
+      sub_608680(&v130, L"6", v107);
     }
     if ( (*(*this + 236))(this) != 0 )
     {
@@ -3427755,7 +3427780,7 @@ int __thiscall CPane::sub_14C2B36(_DWORD *this, unsigned __int16 *Source, int a3
   v7 = sub_14D557A(v14, 0, 1);
   if ( (*(*v7 + 16))(v7, v17[0]) != 0 )
   {
-    (*(*v7 + 84))(v7, &off_188A724, this + 92);
+    (*(*v7 + 84))(v7, &aId_11, this + 92);
     (*(*v7 + 72))(v7, &off_1A68E78, this + 118);
     v10 = this + 162;
     (*(*v7 + 72))(v7, &off_1A68E54, this + 162);
@@ -3427848,7 +3427873,7 @@ int __thiscall CPane::sub_14C2CD1(int this, unsigned __int16 *Source, int a3, in
         *(this + 496) = sub_14C9E2F(v10, v13);
       }
     }
-    (*(*v6 + 56))(v6, &off_188A724, *(this + 368));
+    (*(*v6 + 56))(v6, &aId_11, *(this + 368));
     (*(*v6 + 44))(v6, &off_1A68E78, this + 472);
     (*(*v6 + 44))(v6, &off_1A68E54, this + 520);
     (*(*v6 + 52))(v6, &off_1A68E28, *(this + 488));
@@ -3446116,7 +3446141,7 @@ HICON __thiscall CUserTool::sub_14D5EFD(_DWORD *this)
   pszPath = (sub_606DB0((*(this + 5) - 16)) + 4);
   v9 = 0;
   if ( sub_13EA3D4(&pszPath, L"\\", 0) == -1
-    && sub_13EA3D4(&pszPath, asc_18236D4, 0) == -1
+    && sub_13EA3D4(&pszPath, L"/", 0) == -1
     && sub_13EA3D4(&pszPath, asc_181DCC4, 0) == -1 )
   {
     v2 = (sub_606DB0((*(this + 5) - 16)) + 4);
@@ -3643697,7 +3643722,7 @@ const CHAR **__cdecl sub_15A7060(const CHAR **a1, const CHAR *a2, char **a3)
     if ( sub_15A7540(v9, v10, v3, &v14, v8, &v13) == 0 )
     {
       sub_E2CB20(&a2);
-      sub_15AA7B0(pExceptionObject, aSt_3, v12);
+      sub_15AA7B0(pExceptionObject, L"StringW2A iconv_string_convert exception.", v12);
       _CxxThrowException(pExceptionObject, &_TI2?AVException_Proud__);
     }
     sub_E2CB20(&a2);
@@ -3643769,7 +3643794,7 @@ const WCHAR **__cdecl sub_15A71F0(const WCHAR **a1, const char *a2, char **a3)
     if ( sub_15A7540(v8, v9, a2, &v14, v7, &v13) == 0 )
     {
       sub_82FF00(&v11);
-      sub_15AA7B0(pExceptionObject, aSt_7);
+      sub_15AA7B0(pExceptionObject, L"StringA2W iconv_string_convert exception.");
       _CxxThrowException(pExceptionObject, &_TI2?AVException_Proud__);
     }
     sub_82FF00(&v11);
@@ -3646238,7 +3646263,7 @@ void __noreturn sub_15AA950()
 {
   const CHAR *pExceptionObject[12]; // [esp+0h] [ebp-30h] BYREF
 
-  sub_15AA7B0(pExceptionObject, aAn_2);
+  sub_15AA7B0(pExceptionObject, L"An invalid argument is detected!");
   _CxxThrowException(pExceptionObject, &_TI2?AVException_Proud__);
 }
 
@@ -3853930,7 +3853955,7 @@ LABEL_108:
       if ( v61 <= 0 )
       {
         sub_16A18C0(a1);
-        sub_15AA7B0(pExceptionObject, aUn_11);
+        sub_15AA7B0(pExceptionObject, L"Unexpected at PacketQueue Pop!");
         _CxxThrowException(pExceptionObject, &_TI2?AVException_Proud__);
       }
       if ( *(v60 + 24) != 0 )
@@ -3854210,7 +3854235,7 @@ char __thiscall sub_16A47D0(int *this, int *a2, __int64 a3)
   sub_16A3B10(v4, v9, v8, v9, a2);
   if ( a2[2] == 0 )
   {
-    sub_15AA7B0(pExceptionObject, aUn_12);
+    sub_15AA7B0(pExceptionObject, L"Unexpected state in RemoteToPacketSendMap #2!");
     _CxxThrowException(pExceptionObject, &_TI2?AVException_Proud__);
   }
   *(this + 17) = v4;
@@ -3854419,7 +3854444,7 @@ void __thiscall sub_16A4C00(
     }
     if ( *(v25 + 49) != a5 || *(v25 + 100) != a6 )
     {
-      sub_15AA7B0(pExceptionObject, aPa_7);
+      sub_15AA7B0(pExceptionObject, L"PacketQueue consistency failed!");
       _CxxThrowException(pExceptionObject, &_TI2?AVException_Proud__);
     }
     v29 = a14;
@@ -3854462,7 +3854487,7 @@ LABEL_27:
     }
     if ( sub_1613430(v25) )
     {
-      sub_15AA7B0(pExceptionObject, aPa_8);
+      sub_15AA7B0(pExceptionObject, L"PacketQueue consistency 2 failed!");
       _CxxThrowException(pExceptionObject, &_TI2?AVException_Proud__);
     }
     v36 = a8;
@@ -3860314,7 +3860339,7 @@ unsigned int *__thiscall sub_16AC1B0(unsigned int *this)
   *(this + 1041) = v2;
   if ( sub_16AF2C0(128, v4, this, nullptr) != 0 )
   {
-    sub_15AA7B0(pExceptionObject, aPr_2);
+    sub_15AA7B0(pExceptionObject, L"PRNG MAKE ERROR");
     _CxxThrowException(pExceptionObject, &_TI2?AVException_Proud__);
   }
   return this;
@@ -3860788,7 +3860813,7 @@ int **__cdecl sub_16ACBE0(int **a1, _DWORD *lpMem, LPCWSTR a3, int *a4)
   {
     a3 = lpOutputString;
     v26 = 6;
-    sub_83D7A0(&a3, aIn_36);
+    sub_83D7A0(&a3, L"Incorrect Packet");
     v20 = 0;
     v25 = 0;
     v21 = 0;
