@@ -198,6 +198,8 @@ export function decodeBody(typeName: string, values: Tok[]): unknown {
     if (dw.length) return { values: dw.slice(0, 3) };
   }
   if (typeName === 'SkinWeights') {
+    // The binary template stores the trailing `Matrix4x4 matrixOffset` as 16
+    // floats appended to the weights float list (nWeights + 16 entries).
     const d: Record<string, unknown> = {};
     if (strs.length) d.transformNodeName = strs[0];
     if (dw.length) {
@@ -205,6 +207,8 @@ export function decodeBody(typeName: string, values: Tok[]): unknown {
       d.nWeights = n;
       d.vertexIndices = dw.slice(1, 1 + n);
       d.weights = fl.slice(0, n);
+      if (fl.length >= n + 16) d.matrixOffset = fl.slice(n, n + 16);
+      else if (fl.length > n) d.matrixOffset = fl.slice(n);
     }
     return d;
   }

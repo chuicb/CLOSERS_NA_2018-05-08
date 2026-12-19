@@ -9,6 +9,7 @@ import { parseX, type DataObject } from '../core/xparse.ts';
 import { parseXmd } from '../core/xmd.ts';
 import { chunkToData } from '../core/luaData.ts';
 import { parseChunk } from '../core/lua51.ts';
+import type { XmdFile } from '../core/xmd.ts';
 
 const ROOT = resolve(import.meta.dir, '../../..');
 const WEB = resolve(import.meta.dir, '../..');
@@ -169,7 +170,7 @@ interface ViewerMesh {
   uvs?: number[];
   materialIndex?: number;
   texture?: string | null;
-  skin?: { node: string; indices: number[]; weights: number[] }[];
+  skin?: { node: string; indices: number[]; weights: number[]; offset?: number[] }[];
 }
 interface ViewerScene {
   name: string;
@@ -218,7 +219,7 @@ function buildViewerScene(name: string, sc: ReturnType<typeof parseX>): ViewerSc
         if (ml && Array.isArray(ml.faceIndexes)) out.materialIndex = ml.faceIndexes;
       } else if (c.type === 'SkinWeights') {
         const sd = c.data as any;
-        skin.push({ node: sd.transformNodeName, indices: sd.vertexIndices, weights: sd.weights });
+        skin.push({ node: sd.transformNodeName, indices: sd.vertexIndices, weights: sd.weights, offset: sd.matrixOffset });
       }
     }
     // D3DX Material may also appear directly under Mesh
@@ -263,6 +264,153 @@ function buildViewerScene(name: string, sc: ReturnType<typeof parseX>): ViewerSc
   return { name, format: sc.format, meshes, frames, materials };
 }
 
+// ---------- animation / motion tables ---------------------------------------
+interface XmdTable {
+  unitRows: { unit: string; state: string; xmds: string[] }[];
+  byFile: { x: string; state: string; xmds: string[] }[];
+}
+let xmdTable: XmdTable | null = null;
+
+function getXmdTable(): XmdTable {
+  if (xmdTable) return xmdTable;
+  const sp = loadScriptPack();
+  const ent = sp.entries.find((e) => e.name.toUpperCase() === 'XMD_TABLE.LUA');
+  const tbl = ent ? (chunkToData(readEntry(sp, ent), 300_000_000) as any) : {};
+  const rows = (tbl.m_mapXMDTable ?? []) as any[];
+  const byFileRows = (tbl.m_mapXMDTableByMotionFileName ?? []) as any[];
+  xmdTable = {
+    unitRows: rows.map((r) => ({ unit: String(r[0] ?? ''), state: String(r[1] ?? ''), xmds: (r[2] ?? []).map(String) })),
+    byFile: byFileRows.map((r) => ({ x: String(r[0] ?? ''), state: String(r[1] ?? ''), xmds: (r[2] ?? []).map(String) })),
+  };
+  return xmdTable;
+}
+
+function suffixAfterDigits(name: string): string {
+  return name.replace(/^\d+_/, '').toUpperCase();
+}
+
+function motionsForX(name: string) {
+  const up = name.toUpperCase();
+  const tbl = getXmdTable();
+  const unitPrefix = suffixAfterDigits(up);
+  const units = new Set(tbl.unitRows.map((r) => r.unit.toUpperCase()));
+  let unit: string | null = null;
+  for (const u of units) if (unitPrefix.startsWith(u)) { if (!unit || u.length > unit.length) unit = u; }
+  const out: { xmd: string; x: string | null; state: string; group: string }[] = [];
+  const seen = new Set<string>();
+  if (unit) {
+    for (const r of tbl.unitRows) {
+      if (r.unit.toUpperCase() !== unit) continue;
+      for (const xmd of r.xmds) {
+        const key = r.state + '|' + xmd;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        const x = tbl.byFile.find((b) => b.xmds.includes(xmd))?.x ?? null;
+        out.push({ xmd, x, state: r.state, group: 'unit' });
+      }
+    }
+  }
+  for (const r of tbl.byFile) {
+    if (r.x.toUpperCase() !== up) continue;
+    for (const xmd of r.xmds) {
+      const key = r.state + '|' + xmd;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push({ xmd, x: r.x, state: r.state, group: 'file' });
+    }
+  }
+  return { unit, motions: out };
+}
+
+function skeletonXForXmd(xmdName: string): string | null {
+  const tbl = getXmdTable();
+  for (const r of tbl.byFile) if (r.xmds.some((m) => m.toUpperCase() === xmdName.toUpperCase())) return r.x;
+  const guess = xmdName.replace(/\.XMD$/i, '.X');
+  return getAssetMap().has(guess.toUpperCase()) ? guess : null;
+}
+
+function frameNamesOfX(scene: ReturnType<typeof parseX>): string[] {
+  const names: string[] = [];
+  const walk = (o: DataObject) => {
+    if (o.type === 'Frame' && o.name) names.push(o.name);
+    for (const c of o.children) walk(c);
+  };
+  for (const r of scene.root) walk(r);
+  return names;
+}
+
+const f32 = new Float32Array(1);
+const f32u8 = new Uint8Array(f32.buffer);
+
+function base64F32(arr: Float32Array): string {
+  const bytes = new Uint8Array(arr.buffer, arr.byteOffset, arr.byteLength);
+  let bin = '';
+  const chunk = 0x8000;
+  for (let i = 0; i < bytes.length; i += chunk) {
+    bin += String.fromCharCode(...bytes.subarray(i, i + chunk));
+  }
+  return Buffer.from(bin, 'binary').toString('base64');
+}
+
+function animFor(xmdName: string, setSel: string, refX: string | null) {
+  const found = findAsset(xmdName);
+  if (!found) return { error: 'xmd not found: ' + xmdName };
+  const parsed = parseXmd(readEntry(found.d, found.e));
+  if (parsed.format !== 'xmd' || !parsed.sets) return { error: 'not an XMD animation file', format: parsed.format };
+  const setsOut = parsed.sets.map((s) => ({ name: s.name_a, duration: s.value_f32, keys: s.vec20.length, bones: s.vec20[0] ? (s.vec20[0].v28.length || s.vec20[0].v40.length) : 0 }));
+  if (!setSel) return { xmd: xmdName, sets: setsOut, bones: parsed.header?.u32?.[0] ?? null };
+
+  const set = parsed.sets.find((s) => s.name_a === setSel) ?? parsed.sets.find((s) => s.name_b === setSel) ?? parsed.sets[0];
+  if (!set) return { error: 'no sets in ' + xmdName };
+  const nkeys = set.vec20.length;
+  // Bone name list: sorted frame names of the companion skeleton .X (the XMD
+  // key order is the lexicographic order of the skeleton's frame names).
+  let boneNames: string[] = [];
+  const skelX = skeletonXForXmd(xmdName);
+  for (const cand of [skelX, refX]) {
+    if (!cand) continue;
+    const f = findAsset(cand);
+    if (!f) continue;
+    try {
+      const [kind, body] = unpackAny(readEntry(f.d, f.e));
+      void kind;
+      const sc = parseX(body);
+      const names = frameNamesOfX(sc);
+      boneNames = names.slice().sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
+      if (boneNames.length) break;
+    } catch { /* ignore */ }
+  }
+  const nb = set.vec20[0] ? (set.vec20[0].v28.length || set.vec20[0].v40.length) : 0;
+  const times = new Float32Array(nkeys);
+  // 7 floats per (key,bone): [qx,qy,qz,qw, tx,ty,tz]; scale (v40) applied to pos
+  const tracks = new Float32Array(nkeys * nb * 7);
+  let o = 0;
+  for (let ki = 0; ki < nkeys; ki++) {
+    const k = set.vec20[ki];
+    times[ki] = k.time;
+    const recs = k.v28.length ? k.v28.map((r) => r.floats) : k.v40.map((r) => r.floats);
+    for (let bi = 0; bi < nb; bi++) {
+      const r = recs[bi];
+      if (!r) { tracks[o++] = 0; tracks[o++] = 0; tracks[o++] = 0; tracks[o++] = 1; tracks[o++] = 0; tracks[o++] = 0; tracks[o++] = 0; continue; }
+      if (r.length >= 10) {
+        tracks[o++] = r[0]; tracks[o++] = r[1]; tracks[o++] = r[2]; tracks[o++] = r[3];
+        tracks[o++] = r[7]; tracks[o++] = r[8]; tracks[o++] = r[9];
+      } else {
+        tracks[o++] = r[0]; tracks[o++] = r[1]; tracks[o++] = r[2]; tracks[o++] = r[3];
+        tracks[o++] = r[4]; tracks[o++] = r[5]; tracks[o++] = r[6];
+      }
+    }
+  }
+  void f32; void f32u8;
+  return {
+    xmd: xmdName, set: set.name_a, duration: set.value_f32, nkeys, nbones: nb,
+    boneNames: boneNames.length === nb ? boneNames : boneNames.slice(0, nb),
+    skeletonX: skelX,
+    times: base64F32(times),
+    tracks: base64F32(tracks),
+  };
+}
+
 // ---------- HTTP server -----------------------------------------------------
 const MIME: Record<string, string> = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
@@ -304,6 +452,18 @@ const server = Bun.serve({
         const limit = Math.min(500, Number(url.searchParams.get('limit') ?? 100));
         const offset = Number(url.searchParams.get('offset') ?? 0);
         return Response.json(listAssets(q, ext, limit, offset));
+      }
+
+      if (p === '/api/motions') {
+        const name = url.searchParams.get('name') ?? '';
+        return Response.json(motionsForX(name));
+      }
+
+      if (p === '/api/anim') {
+        const xmd = url.searchParams.get('xmd') ?? '';
+        const set = url.searchParams.get('set') ?? '';
+        const ref = url.searchParams.get('ref');
+        return Response.json(animFor(xmd, set, ref));
       }
 
       if (p === '/api/asset') {

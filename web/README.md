@@ -22,10 +22,11 @@ requests are relative `/api/...` URLs).
 | path | contents |
 | --- | --- |
 | `src/core/` | full decoder stack, no I/O: `sboxes/seed/nkseed` (SEED-CBC + NKSeed payload), `cmf` (DAT/UNC container), `deflate`, `xdeflate` (custom inflate for `.X` chunks), `xmesh` (`.X` bzip zlib chunking), `xparse` (D3DX binary/text `.X` parser), `xmd` (CLOSERS_XMD_0001), `lua51` (chunk parser), `luaData` (Lua 5.1 mini-VM → JSON). |
+| `src/shared/skin.ts` | pure D3DX row-vector matrix / quaternion / clip-sampling helpers shared by client and tests. |
 | `src/server/index.ts` | Bun HTTP server + asset APIs. |
 | `src/client/` | three.js viewer (`main.ts`) and DDS DXT1/3/5 decoder (`dds.ts`). |
 | `public/` | `index.html`, `app.css`. |
-| `test/` | `cmf`, `xmesh` (DAT55 FOOT.X xdeflate fallback), `xmd_lua`, `parity` (40 `.X`, 30 `.XMD`, 20 LUA vs the Python reference). |
+| `test/` | `cmf`, `xmesh` (DAT55 FOOT.X xdeflate fallback), `xmd_lua`, `parity` (40 `.X`, 30 `.XMD`, 20 LUA vs the Python reference), `anim` (XMD bone order, bind-pose quats, `matrixOffset` skinning, helper math). |
 
 ## HTTP API
 
@@ -35,6 +36,9 @@ requests are relative `/api/...` URLs).
 | `GET /api/exts` | asset counts per extension across DAT + SCRIPT_PACK |
 | `GET /api/list?q=&ext=&limit=&offset=` | searchable asset list (`name, ext, raw, dat, src`) |
 | `GET /api/asset?name=<name>` | decode a single asset; see below |
+| `GET /api/motions?name=<X>` | unit type + XMD list for a part (from `XMD_TABLE.LUA`) |
+| `GET /api/anim?xmd=<name>[&set=<set>&ref=<X>]` | set list, or sampled tracks (base64 f32 times + `[key][bone][7]` tracks) |
+| `GET /api/exts` | asset counts per extension across DAT + SCRIPT_PACK |
 | `GET /` `/app.js` `/app.css` | viewer UI (client bundled on first request with `bun build`) |
 
 `/api/asset` returns JSON for `.X` (`kind:"x"`, `container` = `bzip-binary` / `plain` /
@@ -50,15 +54,23 @@ scene), `.LUA` (`kind:"lua"`, global-name → value tree), and raw bytes for `.D
   PNG textures via `createImageBitmap` and DDS DXT1/3/5 via the built-in decoder.
   Skinning data (`SkinWeights`, `XSkinMeshHeader`) is parsed and reported but not
   animated. Camera auto-fits to the bounding box; wireframe / grid / auto-rotate toggles.
-* `.XMD`: lists animation sets (name, duration `value_f32`, key counts, `v40`/`v28` record
-  sizes). `.LUA`: shows top-level globals and shapes.
+* `.X`: skinned meshes are CPU-skinned every frame from the selected motion
+  (`.XMD` sets listed in the bottom bar, `▶/❚❚` toggle, time readout). Bind pose is
+  shown when no motion is selected. `.XMD`: lists animation sets (name, duration
+  `value_f32`, key counts, `v40`/`v28` record sizes). `.LUA`: shows top-level globals
+  and shapes.
 
 ## Notes / limits
 
 * `src/core/deflate.ts` imports `node:zlib`; it is used only server-side, so the client
   bundle contains only `three`, `OrbitControls` and `dds.ts`.
 * XMD v28 (7 floats) = `[qx,qy,qz,qw, tx,ty,tz]` per bone; v40 (10 floats) =
-  `[qx,qy,qz,qw, sx,sy,sz, tx,ty,tz]` for rigid/weapon sets. Bone order follows the `.X`
-  frame traversal.
+  `[qx,qy,qz,qw, sx,sy,sz, tx,ty,tz]` for rigid/weapon sets. Records are ordered by
+  **lexicographic frame name** of the companion `MOTION_*.X` skeleton, and the key quat
+  is the column-vector rotation (D3DX row-vector local = Rᵀ). See
+  `docs/05-animation.md` for the full write-up.
+* `SkinWeights.matrixOffset` is parsed (16 floats appended after the weights in the
+  binary template) and used as `matrixOffset · W_bone` in CPU skinning; verified
+  against the mesh frame world matrix in `test/anim.test.ts`.
 * `tools/xglb.py` (GLB export) is not implemented; the viewer works from the JSON scene
   representation.

@@ -1,0 +1,89 @@
+# 05 — Skeletal Animation (`.X` skin + `.XMD` clips)
+
+This document records the animation/skinning layout discovered while wiring the
+TypeScript viewer, verified by `web/test/anim.test.ts` and the `oneskin` probe.
+
+## 1. `.X` skin data
+
+* `SkinWeights` (binary template) body: `transformNodeName` (string),
+  `nWeights` (DWORD), `vertexIndices` (DWORD[nWeights]), `weights` (FLOAT[nWeights]),
+  **`matrixOffset` (Matrix4x4 = 16 floats appended to the weights float list)**.
+  `xparse.ts` splits them: `weights = fl[0..n]`, `matrixOffset = fl[n..n+16]`.
+  (The text template spells the fields out; the binary form appends the matrix
+  directly after the weights.)
+* `matrixOffset` is stored in **D3DX row-vector convention** (`v' = v * M`,
+  translation in `m[12..14]`), same as `FrameTransformMatrix`.
+* Skinning formula at bind pose, with `W_bone` the world matrix of the named
+  frame (`W = L * W_parent`):
+
+  ```
+  v_out = Σ_i w_i · (v · matrixOffset_i · W_bone_i)
+  ```
+
+  For a rigid (single-bone) part — e.g. `300000101_…WEAPON.X` (`BIP01_PROP1`) and
+  `300000102_…HAIR.X` (`BIP01_HEAD`) — `matrixOffset · W_bone` equals exactly the
+  world matrix of the frame hosting the mesh (`W_A01`, `STRIKER_BASIC_HAIR01`),
+  so the mesh renders in model space at bind pose. Multiple `SkinWeights` blocks per
+  mesh are normal (one per bone, e.g. 18 blocks / 590 verts on the Striker upbody,
+  max 3 influences, weights sum to 1.0).
+* `XSkinMeshHeader` = `[maxSkinWeightsPerVertex, maxSkinWeightsPerFace, bonesPerFace]`.
+* Frame hierarchies of the part `.X` files match the companion `MOTION_*.X`
+  skeleton: all shared frame names have identical parents; the skeleton adds
+  `WSM_*`, `SHADOW_*`, `ATTACK_SPHERE_*`, `COLLISION_SPHERE_*` helper frames.
+
+## 2. `.XMD` key layout
+
+* Header `u32[0]` = **bone count** (122 for `MOTION_STRIKER.XMD`).
+* Each set: `name_a`, `name_b`, `value_f32` = clip duration (s), `flag`, optional
+  set-level `vec40` (empty in all sampled files), `nkeys` × key:
+  `time_u32` (float bits, seconds) + `v40` list + `v28` list.
+* Per-bone record sizes:
+  * `v28` (7 floats): `[qx, qy, qz, qw, tx, ty, tz]`
+  * `v40` (10 floats): `[qx, qy, qz, qw, sx, sy, sz, tx, ty, tz]` (rigid/weapon
+    sets, e.g. `RABBITMAN_3.XMD`, `…WEAPON_ANI.XMD`)
+* **Record order = lexicographic sort of the skeleton's frame names**
+  (`sorted(frameNames)`) — *not* frame traversal order. Verified on
+  `MOTION_STRIKER.X` (122/122 bones: translation match 122/122, rotation 122/122
+  for `_DEFAULT`), `…WITCH_…WEAPON_ANI.X` (8/8) and `RABBITMAN_3.X` (10/10).
+* **Quaternion convention**: the stored quat `(x, y, z, w)` produces the
+  column-vector rotation matrix `R`; the D3DX row-vector local matrix is `Rᵀ`
+  with the translation in row 3. Building `M` that way makes `_DEFAULT` reproduce
+  the `.X` bind local matrices to <1e-3 across all 122 bones.
+* `_DEFAULT` = rest pose (1 key). Other sets are real clips: `ASTAND` 32 keys /
+  2.13 s, `IDLE` 119 keys / 7.93 s, `RUN` 9 keys / 0.60 s, `WALK` 18 / 1.17 s.
+
+## 3. Motion tables (`DAT/SCRIPT_PACK.CMF` → `XMD_TABLE.LUA`)
+
+* `m_mapXMDTable`: `[unitType, XLT_state, [XMD names]]` — 13 unit types
+  (`GUST_USER_STRIKER`, …), 104 rows. `GUST_USER_STRIKER` has 8 states
+  (`XLT_DEFAULT`→`MOTION_STRIKER.XMD`, `XLT_GAME_DUNGEON`→`MOTION_STRIKER_ATTACK.XMD`
+  + `_DAMAGE`/`_SKILL`/…).
+* `m_mapXMDTableByMotionFileName`: `[skeletonX, XLT_state, [XMD names]]` — 165 rows,
+  293 distinct XMDs (`MOTION_STRIKER.XMD` ↔ `MOTION_STRIKER.X`). 1,035 peripheral
+  avatar/accessory XMDs are not in the tables (they pair with their own `*_ANI.X`).
+* `m_mapStateChangeTable`: `[GSI_state, XLT_state]`.
+* Unit type for a part is derived from the name after the numeric prefix
+  (`300000102_GUST_USER_STRIKER_BASIC_…` → `GUST_USER_STRIKER`).
+
+## 4. Viewer / server implementation
+
+* Server (`web/src/server/index.ts`):
+  * `GET /api/motions?name=<X>` → `{ unit, motions: [{ xmd, x, state, group }] }`
+    (unit-table rows for the part's unit + byFile rows for an exact X match).
+  * `GET /api/anim?xmd=<name>` → `{ sets: [{ name, duration, keys, bones }], bones }`.
+  * `GET /api/anim?xmd=<name>&set=<set>&ref=<X>` → `{ nkeys, nbones, duration,
+    boneNames, times (base64 f32), tracks (base64 f32, [key][bone][7]) }`.
+    `boneNames` is the lexicographic frame list of the skeleton `.X` found via the
+    byFile table (or the `ref` X).
+  * `.X` scene JSON now includes `skin[].offset` (`matrixOffset`).
+* Client (`web/src/client/main.ts`):
+  * `applyAnimation(time)` evaluates the clip (shared `src/shared/skin.ts`
+    row-vector helpers), builds local→world, converts world matrices to three's
+    column-vector form and CPU-skins each skinned mesh
+    (`boneMat[s] = matrixOffset · W_bone`; world-space vertex output; meshes
+    parented to `contentRoot`). Frame objects are also attached flat and driven
+    with world matrices so non-skinned meshes follow.
+  * The `#animctrl` select lists the part's motions (first 12 XMDs → all sets);
+    `▶/❚❚` toggles playback; time cursor shown as `t / duration`.
+  * Bind pose is applied via the skinning path at load (`applyAnimation(0)`) so
+    weapon/rigid parts land in model space; camera fit uses the skinned bbox.

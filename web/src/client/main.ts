@@ -43,11 +43,19 @@ function resize() {
 new ResizeObserver(resize).observe(viewerEl);
 resize();
 
+const _clock = new THREE.Clock();
 function animate() {
   requestAnimationFrame(animate);
+  const dt = Math.min(0.1, _clock.getDelta());
   if ($<HTMLInputElement>('autoRotate').checked) {
-    const g = contentRoot;
-    if (g) g.rotation.y += 0.006;
+    contentRoot.rotation.y += 0.006;
+  }
+  if (anim && anim.clip && anim.playing) {
+    anim.time += dt;
+    if (anim.time > anim.clip.duration) anim.time = anim.time % Math.max(0.001, anim.clip.duration);
+    applyAnimation(anim.time);
+    const tt = $('animTime');
+    if (tt) tt.textContent = `${anim.time.toFixed(2)} / ${anim.clip.duration.toFixed(2)}s`;
   }
   controls.update();
   renderer.render(scene, camera);
@@ -58,6 +66,9 @@ const contentRoot = new THREE.Group();
 scene.add(contentRoot);
 
 function clearContent() {
+  anim = null;
+  frameObjByName.clear();
+  $('animctrl').hidden = true;
   for (const c of [...contentRoot.children]) {
     contentRoot.remove(c);
     c.traverse((o: any) => {
@@ -82,17 +93,138 @@ function frameMatrixToThree(m: number[]): THREE.Matrix4 {
   return t;
 }
 
+interface VSkin { node: string; indices: number[]; weights: number[]; offset?: number[] }
 interface VScene {
   name: string;
   format: string;
   meshes: {
     name: string; frame: string; vertices: number[]; faces: number[][];
     normals?: number[]; uvs?: number[]; materialIndex?: number[]; texture?: string | null;
-    skin?: { node: string; indices: number[]; weights: number[] }[];
+    skin?: VSkin[];
   }[];
   frames: { name: string; parent: number | null; matrix: number[] }[];
   materials: { color: number[]; power: number | null; texture: string | null }[];
 }
+
+// ---------- global animation state (CPU skinning, D3DX row-vector math) -----
+import { IDENT, mulRow, rowMatFromQuatPos, sampleClip, type Mat16 } from '../shared/skin.ts';
+
+interface SkinnedPart {
+  geo: THREE.BufferGeometry;
+  orig: Float32Array;
+
+  // unique bones referenced by this mesh (slot -> bone frame name, offset row matrix)
+  slotName: string[];
+  slotOffset: Float32Array[];
+  // flattened per-influence arrays: vertex index, bone slot, weight
+  vIdx: Int32Array;
+  bSlot: Int32Array;
+  w: Float32Array;
+  hasWeight: Uint8Array;
+  // scratch
+  boneMat: Float32Array[]; // slot -> offset * W_bone (world-space skin matrix)
+}
+
+interface AnimClip {
+  times: Float32Array;
+  tracks: Float32Array; // nkeys * nbones * 7 (qx,qy,qz,qw, tx,ty,tz)
+  nkeys: number;
+  nbones: number;
+  duration: number;
+  boneNames: string[];
+}
+
+interface AnimState {
+  clip: AnimClip | null;
+  time: number;
+  playing: boolean;
+  // frame hierarchy of the displayed .X
+  frameNames: string[]; // index -> name (frames order)
+  frameParent: number[]; // index -> parent index (-1 root)
+  frameIndex: Map<string, number>;
+  bindLocal: Mat16[]; // by frame index
+  world: Mat16[]; // scratch by frame index
+  skinned: SkinnedPart[];
+  // skeleton frame objects (for non-skinned mesh attachment); built in showX
+  order: number[]; // frame indices sorted parents-first
+  lastDirty: boolean;
+}
+let anim: AnimState | null = null;
+
+const _sq = new Float32Array(4);
+const _st = new Float32Array(3);
+const _tmpM: Mat16 = new Float32Array(16);
+
+function applyAnimation(time: number): void {
+  const st = anim;
+  if (!st) return;
+  const nf = st.frameNames.length;
+  // 1) local matrices: bind or sampled from clip
+  const locals: Mat16[] = new Array(nf);
+  for (let i = 0; i < nf; i++) locals[i] = st.bindLocal[i];
+  const clip = st.clip;
+  if (clip) {
+    for (let t = 0; t < clip.nbones; t++) {
+      const fi = st.frameIndex.get(clip.boneNames[t]);
+      if (fi === undefined) continue;
+      sampleClip(clip.times, clip.tracks, clip.nkeys, clip.nbones, t, time, _sq, _st);
+      st.bindLocal[fi]; // keep reference (not mutated)
+      locals[fi] = rowMatFromQuatPos(_sq, _st);
+    }
+  }
+  // 2) world matrices: W = L * W_parent (row-vector), parents first
+  for (const fi of st.order) {
+    const p = st.frameParent[fi];
+    const pw = p >= 0 ? st.world[p] : IDENT;
+    mulRow(locals[fi], pw, st.world[fi]);
+  }
+  // 3) non-skinned mesh frame objects (only needed when clip drives the frames)
+  if (frameObjByName.size) {
+    for (const [name, obj] of frameObjByName) {
+      const fi = st.frameIndex.get(name);
+      if (fi === undefined) continue;
+      // convert row-vector world to three column-vector matrix
+      const w = st.world[fi];
+      obj.matrix.set(
+        w[0], w[4], w[8], w[12],
+        w[1], w[5], w[9], w[13],
+        w[2], w[6], w[10], w[14],
+        w[3], w[7], w[11], w[15],
+      );
+      obj.matrixAutoUpdate = false;
+      obj.matrixWorldNeedsUpdate = true;
+    }
+  }
+  // 4) CPU skinning: v_world = sum_i w_i * (v_local * offset_i * W_bone_i)
+  for (const part of st.skinned) {
+    for (let s = 0; s < part.slotName.length; s++) {
+      const fi = st.frameIndex.get(part.slotName[s]);
+      const W = fi !== undefined ? st.world[fi] : IDENT;
+      mulRow(part.slotOffset[s], W, part.boneMat[s]);
+    }
+    const pos = part.geo.getAttribute('position') as THREE.BufferAttribute;
+    const out = pos.array as Float32Array;
+    out.fill(0);
+    const orig = part.orig;
+    const n = part.vIdx.length;
+    for (let k = 0; k < n; k++) {
+      const vi = part.vIdx[k];
+      const M = part.boneMat[part.bSlot[k]];
+      const wt = part.w[k];
+      const x = orig[vi * 3], y = orig[vi * 3 + 1], z = orig[vi * 3 + 2];
+      out[vi * 3] += wt * (x * M[0] + y * M[4] + z * M[8] + M[12]);
+      out[vi * 3 + 1] += wt * (x * M[1] + y * M[5] + z * M[9] + M[13]);
+      out[vi * 3 + 2] += wt * (x * M[2] + y * M[6] + z * M[10] + M[14]);
+    }
+    for (let vi = 0; vi < part.hasWeight.length; vi++) {
+      if (!part.hasWeight[vi]) { out[vi * 3] = orig[vi * 3]; out[vi * 3 + 1] = orig[vi * 3 + 1]; out[vi * 3 + 2] = orig[vi * 3 + 2]; }
+    }
+    pos.needsUpdate = true;
+  }
+  st.lastDirty = false;
+}
+const frameObjByName = new Map<string, THREE.Object3D>();
+void _tmpM;
 
 async function loadTexture(name: string | null): Promise<THREE.Texture | null> {
   if (!name) return null;
@@ -139,37 +271,73 @@ function makeMaterial(m: VScene['materials'][number] | undefined): THREE.MeshSta
 
 let currentTexCache = new Map<string, THREE.Texture>();
 
+function toCol(w: ArrayLike<number>): THREE.Matrix4 {
+  // row-vector D3DX matrix -> three column-vector Matrix4 (transpose)
+  const m = new THREE.Matrix4();
+  m.set(
+    w[0], w[4], w[8], w[12],
+    w[1], w[5], w[9], w[13],
+    w[2], w[6], w[10], w[14],
+    w[3], w[7], w[11], w[15],
+  );
+  return m;
+}
+
 async function showX(sceneData: VScene, name: string, container: string) {
   clearContent();
+  frameObjByName.clear();
   currentTexCache = new Map();
-  // Build frame hierarchy
+  const nf = sceneData.frames.length;
+  const frameNames = sceneData.frames.map((f) => f.name);
+  const frameParent = sceneData.frames.map((f) => (f.parent !== null && f.parent >= 0 ? f.parent : -1));
+  const frameIndex = new Map<string, number>();
+  frameNames.forEach((n, i) => frameIndex.set(n, i));
+  const bindLocal: Mat16[] = sceneData.frames.map((f) => new Float32Array(f.matrix));
+  const world: Mat16[] = [];
+  for (let i = 0; i < nf; i++) world.push(new Float32Array(16));
+  // parents-first order
+  const depth = (i: number): number => { let d = 0, p = frameParent[i]; while (p >= 0) { d++; p = frameParent[p]; } return d; };
+  const order = frameNames.map((_, i) => i).sort((a, b) => depth(a) - depth(b));
+  for (const fi of order) {
+    const p = frameParent[fi];
+    mulRow(bindLocal[fi], p >= 0 ? world[p] : IDENT, world[fi]);
+  }
+
+  const st: AnimState = {
+    clip: null, time: 0, playing: false,
+    frameNames, frameParent, frameIndex, bindLocal, world, skinned: [], order,
+    lastDirty: false,
+  };
+  anim = st;
+
+  // Create three objects per frame for non-skinned attachments
   const frameObjs: THREE.Object3D[] = [];
-  for (const f of sceneData.frames) {
+  for (let i = 0; i < nf; i++) {
     const o = new THREE.Object3D();
-    o.name = f.name;
+    o.name = frameNames[i];
     o.matrixAutoUpdate = false;
-    o.matrix.copy(frameMatrixToThree(f.matrix));
+    o.matrix.copy(toCol(world[i]));
     frameObjs.push(o);
+    frameObjByName.set(frameNames[i], o);
   }
-  for (let i = 0; i < sceneData.frames.length; i++) {
-    const p = sceneData.frames[i].parent;
-    if (p !== null && p >= 0 && p < frameObjs.length) frameObjs[p].add(frameObjs[i]);
-    else contentRoot.add(frameObjs[i]);
-  }
+  // NOTE: all frame objects are attached flat to contentRoot; their matrices
+  // are set to full world transforms (D3DX row-vector world converted to
+  // three's column-vector form). Nesting them would double-apply the world.
+  for (let i = 0; i < nf; i++) contentRoot.add(frameObjs[i]);
 
   let totalV = 0, totalF = 0;
   let box = new THREE.Box3();
   for (const m of sceneData.meshes) {
     const geo = new THREE.BufferGeometry();
-    const pos = new Float32Array(m.vertices);
-    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    const orig = new Float32Array(m.vertices);
+    const pos = new THREE.BufferAttribute(orig.slice(), 3);
+    geo.setAttribute('position', pos);
     if (m.normals && m.normals.length === m.vertices.length) {
       geo.setAttribute('normal', new THREE.BufferAttribute(new Float32Array(m.normals), 3));
     }
     if (m.uvs && m.uvs.length === (m.vertices.length / 3) * 2) {
       geo.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(m.uvs), 2));
     }
-    // triangulate faces (fan for >3)
     const idx: number[] = [];
     for (const f of m.faces) {
       for (let k = 1; k + 1 < f.length; k++) idx.push(f[0], f[k], f[k + 1]);
@@ -179,7 +347,6 @@ async function showX(sceneData: VScene, name: string, container: string) {
     geo.computeBoundingBox();
     if (geo.boundingBox) box.union(geo.boundingBox);
 
-    // materials: use per-face materialIndex if present with multiple materials
     const mat = makeMaterial(undefined);
     if (m.texture && !currentTexCache.has(m.texture)) {
       const t = await loadTexture(m.texture);
@@ -192,21 +359,70 @@ async function showX(sceneData: VScene, name: string, container: string) {
     }
     const meshObj = new THREE.Mesh(geo, mat);
     meshObj.name = m.name;
-    // attach to the frame named by m.frame (fallback: root)
-    const hostName = m.frame;
-    const host = frameObjs.find((o) => o.name === hostName) ?? null;
-    (host ?? contentRoot).add(meshObj);
+    if (m.skin && m.skin.length) {
+      // CPU-skinned: vertices are in model space at bind pose -> attach to root
+      const slotName: string[] = [];
+      const slotOffset: Float32Array[] = [];
+      const slotMap = new Map<string, number>();
+      const vIdx: number[] = [], bSlot: number[] = [], wts: number[] = [];
+      for (const sw of m.skin) {
+        let slot = slotMap.get(sw.node);
+        if (slot === undefined) {
+          slot = slotName.length;
+          slotMap.set(sw.node, slot);
+          slotName.push(sw.node);
+          slotOffset.push(sw.offset ? new Float32Array(sw.offset) : IDENT.slice());
+        }
+        for (let k = 0; k < sw.indices.length; k++) {
+          vIdx.push(sw.indices[k]); bSlot.push(slot); wts.push(sw.weights[k]);
+        }
+      }
+      const hasWeight = new Uint8Array(m.vertices.length / 3);
+      for (const i of vIdx) if (i >= 0 && i < hasWeight.length) hasWeight[i] = 1;
+      st.skinned.push({
+        geo, orig,
+        slotName, slotOffset,
+        vIdx: Int32Array.from(vIdx), bSlot: Int32Array.from(bSlot), w: Float32Array.from(wts),
+        hasWeight,
+        boneMat: slotName.map(() => new Float32Array(16)),
+      });
+      // CPU skinning writes world-space coords (offset * W_bone * v), so the mesh
+      // hangs directly under contentRoot (identity transform).
+      contentRoot.add(meshObj);
+    } else {
+      const host = frameObjByName.get(m.frame) ?? null;
+      (host ?? contentRoot).add(meshObj);
+    }
     totalV += m.vertices.length / 3;
     totalF += m.faces.length;
   }
 
-  // Camera fit
+  // apply bind pose through the skinning path (weapon/rigid parts need
+  // offset * W_bone to move from mesh-local to model space)
+  applyAnimation(0);
+  box = new THREE.Box3();
+  contentRoot.traverse((o: any) => {
+    if (o.isMesh && o.geometry) {
+      const pa = o.geometry.getAttribute('position');
+      if (pa) {
+        o.geometry.computeBoundingBox();
+        if (o.geometry.boundingBox) {
+          const bb = o.geometry.boundingBox.clone();
+          o.updateMatrixWorld(true);
+          bb.applyMatrix4(o.matrixWorld);
+          box.union(bb);
+        }
+      }
+    }
+  });
+  // motion list for this .X
+  await loadMotionsFor(name);
+
   fitCamera(box);
   $('info').textContent = `${sceneData.meshes.length} meshes · ${totalV} verts · ${totalF} faces · ${sceneData.frames.length} frames · ${container}`;
   $('overlay').querySelector('#title')!.textContent = name;
   $('overlay').querySelector('#meta')!.textContent = `format=${sceneData.format} · container=${container}`;
 
-  // detail panel
   const d = $('d-body');
   d.textContent = JSON.stringify({
     name, format: sceneData.format, container,
@@ -217,6 +433,88 @@ async function showX(sceneData: VScene, name: string, container: string) {
     frames: sceneData.frames.length,
     materials: sceneData.materials,
   }, null, 1).slice(0, 20000);
+}
+
+// ---------- motion loading ------------------------------------------------
+let motionSets: { xmd: string; set: string; duration: number }[] = [];
+
+async function loadMotionsFor(xName: string) {
+  motionSets = [];
+  const ctrl = $('animctrl');
+  ctrl.hidden = true;
+  const sel = $<HTMLSelectElement>('animSet');
+  sel.innerHTML = '';
+  try {
+    const r = await fetch('/api/motions?name=' + encodeURIComponent(xName));
+    const res = await r.json();
+    const motions: { xmd: string; state: string }[] = res.motions ?? [];
+    const seen = new Set<string>();
+    for (const mo of motions.slice(0, 12)) {
+      const rr = await fetch('/api/anim?xmd=' + encodeURIComponent(mo.xmd));
+      const info = await rr.json();
+      for (const s of info.sets ?? []) {
+        const key = mo.xmd + '|' + s.name;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        motionSets.push({ xmd: mo.xmd, set: s.name, duration: s.duration });
+      }
+    }
+    if (motionSets.length) {
+      const opt0 = document.createElement('option');
+      opt0.value = '-1';
+      opt0.textContent = '（無動畫／綁定姿態）';
+      sel.appendChild(opt0);
+      motionSets.forEach((ms, i) => {
+        const o = document.createElement('option');
+        o.value = String(i);
+        o.textContent = `${ms.set} · ${ms.xmd.replace(/\.XMD$/i, '')} (${ms.duration.toFixed(2)}s)`;
+        sel.appendChild(o);
+      });
+      sel.value = '0';
+      ctrl.hidden = false;
+      // auto pick the first non-default set if available
+      const pick = motionSets.findIndex((m) => m.set !== '_DEFAULT');
+      sel.value = String(pick >= 0 ? pick : 0);
+      await selectMotion(Number(sel.value), xName);
+    }
+  } catch (e) {
+    console.warn('motions', e);
+  }
+}
+
+async function selectMotion(i: number, refX: string) {
+  if (!anim) return;
+  if (i < 0) {
+    anim.clip = null;
+    anim.playing = false;
+    $<HTMLButtonElement>('animPlay').textContent = '▶';
+    applyAnimation(0);
+    $('animTime').textContent = '';
+    return;
+  }
+  const ms = motionSets[i];
+  if (!ms) return;
+  try {
+    const r = await fetch(`/api/anim?xmd=${encodeURIComponent(ms.xmd)}&set=${encodeURIComponent(ms.set)}&ref=${encodeURIComponent(refX)}`);
+    const a = await r.json();
+    if (a.error) { console.warn(a.error); return; }
+    const times = frameB64ToF32(a.times);
+    const tracks = frameB64ToF32(a.tracks);
+    anim.clip = { times, tracks, nkeys: a.nkeys, nbones: a.nbones, duration: a.duration, boneNames: a.boneNames };
+    anim.time = 0;
+    anim.playing = true;
+    $<HTMLButtonElement>('animPlay').textContent = '❚❚';
+    applyAnimation(0);
+  } catch (e) {
+    console.warn('anim', e);
+  }
+}
+
+function frameB64ToF32(b64: string): Float32Array {
+  const bin = atob(b64);
+  const u8 = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+  return new Float32Array(u8.buffer);
 }
 
 function fitCamera(box: THREE.Box3) {
@@ -397,6 +695,15 @@ $<HTMLInputElement>('wire').addEventListener('change', (e) => {
 });
 $<HTMLInputElement>('grid').addEventListener('change', (e) => {
   grid.visible = (e.target as HTMLInputElement).checked;
+});
+$<HTMLSelectElement>('animSet').addEventListener('change', (e) => {
+  const v = Number((e.target as HTMLSelectElement).value);
+  selectMotion(v, listState.selected);
+});
+$<HTMLButtonElement>('animPlay').addEventListener('click', () => {
+  if (!anim || !anim.clip) return;
+  anim.playing = !anim.playing;
+  $<HTMLButtonElement>('animPlay').textContent = anim.playing ? '❚❚' : '▶';
 });
 
 (async () => {
