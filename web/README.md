@@ -40,7 +40,7 @@ requests are relative `/api/...` URLs).
 | `GET /api/motions?name=<X>` | unit type + XMD list for a part (from `XMD_TABLE.LUA`) |
 | `GET /api/anim?xmd=<name>[&set=<set>&ref=<X>&skel=<MOTION_X>]` | set list, or sampled tracks (base64 f32 times + `[key][bone][7]` tracks); unknown `set` → 404 `{error:'set not found', sets}` |
 | `GET /api/parts?name=<X>` | sibling character parts (`{ group, parts: [{ name, slot, kind }] }`) |
-| `GET /api/export.glb?name=<X>[&xmd=&set=&skel=][&merge=1]` | runs `tools/xglb.py`, streams a binary `.glb` (meshes, skins, PNG textures, animation); `merge=1` adds all sibling character parts |
+| `GET /api/export.glb?name=<X>[&xmd=&set=&skel=][&merge=1][&parts=A.X,B.X]` | runs `tools/xglb.py`, streams a binary `.glb` (meshes, skins, PNG textures, animation); `merge=1` adds all sibling character parts, `parts=` picks an explicit list |
 | `GET /api/exts` | asset counts per extension across DAT + SCRIPT_PACK |
 | `GET /` `/app.js` `/app.css` | viewer UI (client bundled on first request with `bun build`) |
 
@@ -96,7 +96,10 @@ python3 tools/xglb.py --list-motions <PART.X>
   exports as 9 meshes / 9 skins / 122 joints / 1 animation.
 * The viewer's "導出 GLB" button calls `GET /api/export.glb` with the currently
   selected motion/set; when "角色拼合" is ticked (default) it also sends
-  `merge=1` so the whole character is exported in one file.
+  `merge=1` so the whole character is exported in one file. In 角色拼合 mode the
+  control bar shows one checkbox per part slot (HAIR/FACE/UPBODY/…): unticking
+  hides that part in the viewer and sends the remaining names as `parts=`, so
+  the GLB contains only the ticked slots.
 
 ## Notes / limits
 

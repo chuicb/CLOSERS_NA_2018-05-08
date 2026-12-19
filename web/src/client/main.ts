@@ -65,10 +65,17 @@ function animate() {
 const contentRoot = new THREE.Group();
 scene.add(contentRoot);
 
+// Per-slot visibility for a merged character (slot -> part names + meshes)
+interface SlotToggle { slot: string; names: string[]; meshes: THREE.Object3D[] }
+let slotToggles: SlotToggle[] = [];
+
 function clearContent() {
   anim = null;
   frameObjByName.clear();
+  slotToggles = [];
   $('animctrl').hidden = true;
+  const slotsEl = document.getElementById('slots');
+  if (slotsEl) slotsEl.innerHTML = '';
   for (const c of [...contentRoot.children]) {
     contentRoot.remove(c);
     c.traverse((o: any) => {
@@ -482,7 +489,16 @@ async function showGroup(parts: { name: string; slot: string }[], primary: strin
   for (const p of loaded) {
     const r = await addXScene(p.scene, p.name, skinned);
     totalM += r.meshes; totalV += r.verts; totalF += r.faces; totalSk += r.skinned;
+    // Collect this part's meshes (skinned ones hang off contentRoot, others off a frame)
+    const meshes: THREE.Object3D[] = [];
+    const prefix = p.name + '/';
+    contentRoot.traverse((o: any) => { if (o.isMesh && typeof o.name === 'string' && o.name.startsWith(prefix)) meshes.push(o); });
+    let tg = slotToggles.find((t) => t.slot === p.slot);
+    if (!tg) { tg = { slot: p.slot, names: [], meshes: [] }; slotToggles.push(tg); }
+    tg.names.push(p.name);
+    tg.meshes.push(...meshes);
   }
+  buildSlotToggles();
   applyAnimation(0);
   await loadMotionsFor(primary, skeletonSource);
   fitCamera(skinnedBBox());
@@ -497,6 +513,40 @@ async function showGroup(parts: { name: string; slot: string }[], primary: strin
   let h = '';
   for (const p of loaded) h += `<div class="mats"><b>${escapeHtml(p.slot)}</b>${renderMatList(p.scene.materials)}</div>`;
   $('d-extra').innerHTML = h;
+}
+
+function buildSlotToggles(): void {
+  const host = document.getElementById('slots');
+  if (!host) return;
+  host.innerHTML = '';
+  if (slotToggles.length < 2) return;
+  for (const tg of slotToggles) {
+    const lab = document.createElement('label');
+    lab.title = tg.names.join('\n');
+    const cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.checked = true;
+    cb.dataset.slot = tg.slot;
+    cb.addEventListener('change', () => {
+      tg.meshes.forEach((m) => { m.visible = cb.checked; });
+      lab.classList.toggle('off', !cb.checked);
+    });
+    lab.appendChild(cb);
+    lab.appendChild(document.createTextNode(tg.slot));
+    host.appendChild(lab);
+  }
+}
+
+// Names of the parts whose slot checkbox is currently ticked (for GLB export).
+function visibleSlotParts(): string[] | null {
+  if (slotToggles.length < 2) return null;
+  const out: string[] = [];
+  for (const tg of slotToggles) {
+    const cb = document.querySelector<HTMLInputElement>(`#slots input[data-slot="${tg.slot}"]`);
+    if (cb && !cb.checked) continue;
+    out.push(...tg.names);
+  }
+  return out;
 }
 
 // ---------- motion loading ------------------------------------------------
@@ -783,7 +833,11 @@ $<HTMLButtonElement>('exportGlb').addEventListener('click', async () => {
   let q = '/api/export.glb?name=' + encodeURIComponent(nm);
   if (ms) q += '&xmd=' + encodeURIComponent(ms.xmd) + '&set=' + encodeURIComponent(ms.set);
   if (motionSkeletonOverride) q += '&skel=' + encodeURIComponent(motionSkeletonOverride);
-  if ($<HTMLInputElement>('groupToggle').checked) q += '&merge=1';
+  if ($<HTMLInputElement>('groupToggle').checked) {
+    q += '&merge=1';
+    const vis = visibleSlotParts();
+    if (vis && vis.length) q += '&parts=' + encodeURIComponent(vis.join(','));
+  }
   const btn = $<HTMLButtonElement>('exportGlb');
   const old = btn.textContent;
   btn.textContent = '…';

@@ -144,7 +144,9 @@ writes a binary glTF 2.0 file:
   the same single animation. A full Striker BASIC character (hair + weapon +
   upbody + lowbody + foot + hand) exports as 9 meshes / 9 skins / 1 animation
   (`--merge` test in `web/test/xglb.test.ts`).
-* **Server**: `GET /api/export.glb?name=<X>[&xmd=&set=&skel=][&merge=1]` spawns the
-  script and streams the file; `merge=1` adds every sibling part from
-  `/api/parts` (the viewer's "角色拼合" toggle, on by default, sends it). Tests:
-  `web/test/xglb.test.ts` (6 cases).
+* **Server**: `GET /api/export.glb?name=<X>[&xmd=&set=&skel=][&merge=1][&parts=A.X,B.X]`
+  spawns the script and streams the file; `merge=1` adds every sibling part from
+  `/api/parts`, an explicit `parts=` list overrides it (the viewer's "角色拼合"
+  toggle, on by default, sends `merge=1`; its per-slot checkboxes then send
+  `parts=` with only the ticked parts). Tests: `web/test/xglb.test.ts` (6 cases)
+  and `web/test/api.test.ts` (3 cases).

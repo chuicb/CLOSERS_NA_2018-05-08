@@ -486,9 +486,18 @@ const server: ReturnType<typeof Bun.serve> | null = import.meta.main ? Bun.serve
         const set = url.searchParams.get('set') ?? '';
         const skel = url.searchParams.get('skel') ?? '';
         const merge = url.searchParams.get('merge') === '1';
+        const partsParam = url.searchParams.get('parts') ?? '';
         if (!name) return Response.json({ error: 'missing name' }, { status: 400 });
+        // Explicit sibling parts (from the viewer's per-slot toggles) win over merge=1.
         const extraParts: string[] = [];
-        if (merge) {
+        if (partsParam) {
+          const am = getAssetMap();
+          for (const pt of partsParam.split(',').map((x) => x.trim()).filter(Boolean).slice(0, 16)) {
+            if (pt.toUpperCase() === name.toUpperCase()) continue;
+            const hit = [...am.values()].find((loc) => loc.name.toUpperCase() === pt.toUpperCase());
+            if (hit) extraParts.push(hit.name);
+          }
+        } else if (merge) {
           const pn = partsForX(name);
           for (const pt of pn.parts.slice(0, 10)) if (pt.name.toUpperCase() !== name.toUpperCase()) extraParts.push(pt.name);
         }

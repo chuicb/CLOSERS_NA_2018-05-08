@@ -50,3 +50,7 @@ aside { background: var(--panel); display: flex; flex-direction: column; min-hei
 
 #exportGlb { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 4px; font: inherit; padding: 2px 8px; cursor: pointer; }
 #exportGlb:disabled { opacity: .5; }
+
+#slots { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+#slots label { display: inline-flex; gap: 3px; align-items: center; color: var(--text); }
+#slots label.off { opacity: .45; text-decoration: line-through; }
