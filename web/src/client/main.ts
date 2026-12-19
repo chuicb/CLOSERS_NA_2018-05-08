@@ -6,6 +6,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { decodeDds } from './dds.ts';
 import { parsePlanMap } from '../shared/planmap.ts';
+import { parseWorld } from '../shared/world.ts';
 
 const $ = <T extends HTMLElement>(id: string): T => document.getElementById(id) as T;
 const canvas = $<HTMLCanvasElement>('canvas');
@@ -300,7 +301,7 @@ function buildSkeleton(sceneData: VScene): AnimSkeleton {
 
 // Adds one .X scene into the current scene content and records its skinned
 // parts into `skinned`. Frame objects are named `<prefix>:<frame>`.
-async function addXScene(sceneData: VScene, prefix: string, skinned: SkinnedPart[]): Promise<AddSceneResult> {
+async function addXScene(sceneData: VScene, prefix: string, skinned: SkinnedPart[], parent: THREE.Object3D = contentRoot): Promise<AddSceneResult> {
   const nf = sceneData.frames.length;
   const world: Mat16[] = [];
   for (let i = 0; i < nf; i++) world.push(new Float32Array(16));
@@ -321,7 +322,7 @@ async function addXScene(sceneData: VScene, prefix: string, skinned: SkinnedPart
     o.matrix.copy(toCol(world[i]));
     frameObjs.push(o);
     frameObjByName.set(key, o);
-    contentRoot.add(o);
+    parent.add(o);
   }
   let verts = 0, faces = 0, skinnedCount = 0;
   for (const m of sceneData.meshes) {
@@ -381,10 +382,10 @@ async function addXScene(sceneData: VScene, prefix: string, skinned: SkinnedPart
         boneMat: slotName.map(() => new Float32Array(16)),
       });
       // CPU skinning writes world-space coords (offset * W_bone * v)
-      contentRoot.add(meshObj);
+      parent.add(meshObj);
     } else {
       const host = frameObjByName.get(prefix + ':' + m.frame) ?? null;
-      (host ?? contentRoot).add(meshObj);
+      (host ?? parent).add(meshObj);
     }
     verts += m.vertices.length / 3;
     faces += m.faces.length;
@@ -693,15 +694,7 @@ async function showXmd(res: any, name: string) {
 // ---------- plan map (m_PlanMapData) ---------------------------------------
 // Collision planes are drawn as translucent triangles (flat shading), check
 // points as spheres joined by their Next edges, and routes as polylines.
-async function showPlanMap(data: any, name: string) {
-  clearContent();
-  const pm = parsePlanMap(data);
-  $('overlay').querySelector('#title')!.textContent = name;
-  if (!pm) {
-    $('d-body').textContent = 'no m_PlanMapData';
-    $('info').textContent = '';
-    return;
-  }
+function buildPlanMapGroup(pm: NonNullable<ReturnType<typeof parsePlanMap>>): { group: THREE.Group; radius: number } {
   const st = pm.stats;
   const group = new THREE.Group();
   group.name = 'planmap';
@@ -734,28 +727,19 @@ async function showPlanMap(data: any, name: string) {
       depthWrite: false, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1,
     });
     group.add(new THREE.Mesh(geo, mat));
-    geo.computeBoundingBox();
-    if (geo.boundingBox) {
-      const wire = new THREE.LineSegments(
-        new THREE.EdgesGeometry(geo, 1),
-        new THREE.LineBasicMaterial({ color: 0x8899aa, transparent: true, opacity: 0.35 }),
-      );
-      group.add(wire);
-    }
+    group.add(new THREE.LineSegments(
+      new THREE.EdgesGeometry(geo, 1),
+      new THREE.LineBasicMaterial({ color: 0x8899aa, transparent: true, opacity: 0.35 }),
+    ));
   }
   // checkpoints: spheres at m_Pos (or the first Next pos) + directed edges
   const ptMat = new THREE.MeshBasicMaterial({ color: 0xffcc33 });
   const sphere = new THREE.SphereGeometry(1, 10, 8);
-  const cpByPos = new Map<string, THREE.Vector3>();
-  const keyOf = (v: number[]) => `${v[0].toFixed(2)},${v[1].toFixed(2)},${v[2].toFixed(2)}`;
-  const cpPos: [number[], number | null][] = [];
+  const cpPos: number[][] = [];
   for (const cp of pm.checkpoints) {
     const p = cp.pos ?? cp.nextPos[0] ?? null;
-    if (!p) continue;
-    cpPos.push([p, cp.id]);
-    cpByPos.set(keyOf(p), new THREE.Vector3(p[0], p[1], p[2]));
+    if (p) cpPos.push(p);
   }
-  // edge list from Next positions (falls back to Next ids resolved by position)
   const idPos = new Map<number, number[]>();
   for (const cp of pm.checkpoints) { const p = cp.pos ?? cp.nextPos[0]; if (p && cp.id !== null) idPos.set(cp.id, p); }
   const lines: number[] = [];
@@ -778,7 +762,7 @@ async function showPlanMap(data: any, name: string) {
   // scale markers relative to map size
   const extent = st.min && st.max ? Math.max(st.max[0] - st.min[0], st.max[2] - st.min[2], 1) : 1000;
   const r = Math.max(extent * 0.004, 1);
-  for (const [p] of cpPos) {
+  for (const p of cpPos) {
     const m = new THREE.Mesh(sphere, ptMat);
     m.position.set(p[0], p[1], p[2]);
     m.scale.setScalar(r);
@@ -796,6 +780,20 @@ async function showPlanMap(data: any, name: string) {
     rg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(pts), 3));
     group.add(new THREE.LineSegments(rg, new THREE.LineBasicMaterial({ color: 0x55ddff })));
   }
+  return { group, radius: r };
+}
+
+async function showPlanMap(data: any, name: string) {
+  clearContent();
+  const pm = parsePlanMap(data);
+  $('overlay').querySelector('#title')!.textContent = name;
+  if (!pm) {
+    $('d-body').textContent = 'no m_PlanMapData';
+    $('info').textContent = '';
+    return;
+  }
+  const st = pm.stats;
+  const { group } = buildPlanMapGroup(pm);
   contentRoot.add(group);
   const box = new THREE.Box3();
   if (st.min && st.max) box.set(new THREE.Vector3(...st.min), new THREE.Vector3(...st.max));
@@ -817,6 +815,92 @@ async function showPlanMap(data: any, name: string) {
   $('d-extra').innerHTML = st.stages
     .map((s: string) => `<div class="mats"><b>${escapeHtml(s)}</b> ${pm.planes.filter((p) => p.stageId === s).length} planes</div>`)
     .join('');
+}
+
+// ---------- world template (WORLD_TEMPLET) ---------------------------------
+// D3DX left-handed placement matrix: world = T * Rz * Ry * Rx * S (degrees).
+function worldMatrix(p: { move: number[]; rotateDeg: number[]; scale: number[] }): THREE.Matrix4 {
+  const m = new THREE.Matrix4();
+  const s = new THREE.Matrix4().makeScale(p.scale[0], p.scale[1], p.scale[2]);
+  const rx = new THREE.Matrix4().makeRotationX(THREE.MathUtils.degToRad(p.rotateDeg[0]));
+  const ry = new THREE.Matrix4().makeRotationY(THREE.MathUtils.degToRad(p.rotateDeg[1]));
+  const rz = new THREE.Matrix4().makeRotationZ(THREE.MathUtils.degToRad(p.rotateDeg[2]));
+  const t = new THREE.Matrix4().makeTranslation(p.move[0], p.move[1], p.move[2]);
+  m.multiply(t).multiply(rz).multiply(ry).multiply(rx).multiply(s);
+  return m;
+}
+
+async function showWorld(data: any, name: string) {
+  clearContent();
+  const w = parseWorld(data);
+  $('overlay').querySelector('#title')!.textContent = name;
+  if (!w) { $('d-body').textContent = 'no WORLD_TEMPLET'; return; }
+  const group = new THREE.Group();
+  group.name = 'world';
+  let loaded = 0, failed = 0, verts = 0;
+  const BATCH = 8;
+  for (let i = 0; i < w.placements.length; i += BATCH) {
+    const batch = w.placements.slice(i, i + BATCH);
+    const results = await Promise.all(batch.map(async (p) => {
+      try {
+        const r = await fetch('/api/asset?name=' + encodeURIComponent(p.meshName));
+        if (!r.ok) return { p, scene: null };
+        const j = await r.json();
+        return { p, scene: j.kind === 'x' ? (j.scene as VScene) : null };
+      } catch { return { p, scene: null }; }
+    }));
+    for (const { p, scene } of results) {
+      if (!scene) { failed++; continue; }
+      loaded++;
+      const sub = new THREE.Group();
+      sub.name = 'object:' + p.meshName;
+      sub.matrixAutoUpdate = false;
+      sub.matrix.copy(worldMatrix(p));
+      group.add(sub);
+      await addXScene(scene, '', [], sub);
+      for (const m of scene.meshes) verts += m.vertices.length / 3;
+    }
+  }
+  contentRoot.add(group);
+  // Optional plan-map overlay (collision planes + checkpoints) under the same world
+  let pmInfo = '';
+  if (w.planMapLuaResolved) {
+    try {
+      const r = await fetch('/api/planmap?name=' + encodeURIComponent(w.planMapLuaResolved));
+      if (r.ok) {
+        const j = await r.json();
+        if (j.planmap) {
+          const { group: pmGroup } = buildPlanMapGroup(j.planmap);
+          pmGroup.name = 'planmap-overlay';
+          contentRoot.add(pmGroup);
+          pmInfo = ` · planmap ${j.planmap.stats.planes}p/${j.planmap.stats.checkpoints}cp`;
+        }
+      }
+    } catch { /* ignore */ }
+  }
+  const box = new THREE.Box3().setFromObject(contentRoot);
+  fitCamera(box.isEmpty() ? defaultWorldBox(w) : box);
+  $('overlay').querySelector('#meta')!.textContent =
+    `WORLD_TEMPLET · ${loaded} meshes` + (failed ? ` (+${failed} missing)` : '') + ` · sky ${w.stats.sky}${pmInfo}`;
+  $('info').textContent =
+    `${w.stats.objects} objects · ${w.stats.sky} sky · ${loaded} loaded · ${verts} verts${w.bgm ? ' · ' + w.bgm : ''}`;
+  $('d-body').textContent = JSON.stringify({
+    id: w.id, name: w.name, bgm: w.bgm, planMap: w.planMapLua, planMapResolved: w.planMapLuaResolved,
+    planMapMeshes: w.planMapMeshes, startingPos: w.startingPos, fog: w.fog, light: w.light,
+    stats: w.stats,
+    placements: w.placements.slice(0, 200).map((p) => ({
+      mesh: p.meshName, move: p.move, rot: p.rotateDeg, scale: p.scale, layer: p.layer,
+      priority: p.priority, lightColor: p.lightColor, billboard: p.billboard, xet: p.xeXet, sky: p.isSky,
+    })),
+  }, null, 1).slice(0, 40000);
+  $('d-extra').innerHTML = `<div class="mats"><b>${w.stats.objects} objects</b>` +
+    w.stats.layers.map((l) => `<div class="mat">layer ${escapeHtml(l)}</div>`).join('') + '</div>';
+}
+
+function defaultWorldBox(w: ReturnType<typeof parseWorld> & object): THREE.Box3 {
+  const box = new THREE.Box3();
+  for (const p of w.placements) box.expandByPoint(new THREE.Vector3(p.move[0], p.move[1], p.move[2]));
+  return box;
 }
 
 async function showLua(res: any, name: string) {
@@ -919,6 +1003,7 @@ async function selectAsset(name: string) {
       await showXmd(res, name);
     } else if (res.kind === 'lua') {
       if (res.data && res.data.m_PlanMapData) await showPlanMap(res.data, name);
+      else if (res.data && res.data.WORLD_TEMPLET) await showWorld(res.data, name);
       else await showLua(res, name);
     } else {
       $('d-body').textContent = JSON.stringify(res, null, 1).slice(0, 20000);

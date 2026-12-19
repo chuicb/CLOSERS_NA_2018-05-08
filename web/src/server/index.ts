@@ -12,6 +12,7 @@ import { parseChunk } from '../core/lua51.ts';
 import type { XmdFile } from '../core/xmd.ts';
 import { selectParts } from '../shared/parts.ts';
 import { parsePlanMap, type PlanMap } from '../shared/planmap.ts';
+import { parseWorld, type WorldNode } from '../shared/world.ts';
 
 const ROOT = resolve(import.meta.dir, '../../..');
 const WEB = resolve(import.meta.dir, '../..');
@@ -423,6 +424,21 @@ export function planMapFor(name: string): { error: string; name: string } | { na
   return { name, planmap: pm };
 }
 
+/** Decode a `WI_*.LUA` world template into placements + plan map references. */
+export function worldFor(name: string): { error: string; name: string } | { name: string; world: WorldNode } {
+  const found = findAsset(name);
+  if (!found) return { error: 'not found: ' + name, name };
+  const data = chunkToData(readEntry(found.d, found.e), 300_000_000) as Record<string, unknown>;
+  if (!data || !data.WORLD_TEMPLET) return { error: 'no WORLD_TEMPLET in ' + name, name };
+  const am = getAssetMap();
+  // Build the upper-case name set once per request (asset map is already cached).
+  const upper = new Set<string>();
+  for (const loc of am.values()) upper.add(loc.name.toUpperCase());
+  const world = parseWorld(data, (n) => upper.has(n.toUpperCase()));
+  if (!world) return { error: 'no WORLD_TEMPLET in ' + name, name };
+  return { name, world };
+}
+
 export function partsForX(name: string) {
   const names: string[] = [];
   for (const loc of getAssetMap().values()) if (loc.name.toUpperCase().endsWith('.X')) names.push(loc.name);
@@ -470,6 +486,13 @@ const server: ReturnType<typeof Bun.serve> | null = import.meta.main ? Bun.serve
         const limit = Math.min(500, Number(url.searchParams.get('limit') ?? 100));
         const offset = Number(url.searchParams.get('offset') ?? 0);
         return Response.json(listAssets(q, ext, limit, offset));
+      }
+
+      if (p === '/api/world') {
+        const name = url.searchParams.get('name') ?? '';
+        if (!name) return Response.json({ error: 'missing name' }, { status: 400 });
+        const res = worldFor(name);
+        return Response.json(res, { status: 'error' in res ? 404 : 200 });
       }
 
       if (p === '/api/planmap') {

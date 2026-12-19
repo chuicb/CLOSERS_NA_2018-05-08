@@ -9,7 +9,7 @@ three.js browser viewer for the Closers NA 2018-05-08 client dumps.
 cd web
 npm i                      # installs bun, typescript (7.1), three, @types/*
 bun run dev                # bun run src/server/index.ts  → http://0.0.0.0:5173
-bun test                   # 35 unit/parity tests
+bun test                   # 38 unit/parity tests
 bun run typecheck          # tsc --noEmit -p tsconfig.json
 bun run build              # bundle client → dist/main.js
 ```
@@ -25,10 +25,11 @@ requests are relative `/api/...` URLs).
 | `src/shared/skin.ts` | pure D3DX row-vector matrix / quaternion / clip-sampling helpers shared by client and tests. |
 | `src/shared/parts.ts` | character part-set grouping (`parsePartName`, `selectParts`). |
 | `src/shared/planmap.ts` | `m_PlanMapData` extraction (`parsePlanMap`: collision planes → triangles, checkpoints → nodes/edges, routes → polylines, bounds/stats). |
+| `src/shared/world.ts` | `WORLD_TEMPLET` extraction (`parseWorld`: placed scene objects + sky domes with Move/RotateDegree/Scale, layers, planmap refs, fog/light). |
 | `src/server/index.ts` | Bun HTTP server + asset APIs. |
 | `src/client/` | three.js viewer (`main.ts`) and DDS DXT1/3/5 decoder (`dds.ts`). |
 | `public/` | `index.html`, `app.css`. |
-| `test/` | `cmf`, `xmesh` (DAT55 FOOT.X xdeflate fallback), `xmd_lua`, `parity` (40 `.X`, 30 `.XMD`, 20 LUA vs the Python reference), `anim` (XMD bone order, bind-pose quats, `matrixOffset` skinning, helper math), `xglb` (GLB export structure, skin matrices, `--merge`), `api` (`animFor` strict set lookup, `partsForX`), `planmap` (`m_PlanMapData` → geometry, routes, bounds). |
+| `test/` | `cmf`, `xmesh` (DAT55 FOOT.X xdeflate fallback), `xmd_lua`, `parity` (40 `.X`, 30 `.XMD`, 20 LUA vs the Python reference), `anim` (XMD bone order, bind-pose quats, `matrixOffset` skinning, helper math), `xglb` (GLB export structure, skin matrices, `--merge`), `api` (`animFor` strict set lookup, `partsForX`), `planmap` (`m_PlanMapData` → geometry, routes, bounds), `world` (`WORLD_TEMPLET` placements, sky, planmap resolution). |
 
 ## HTTP API
 
@@ -41,6 +42,7 @@ requests are relative `/api/...` URLs).
 | `GET /api/anim?xmd=<name>[&set=<set>&ref=<X>&skel=<MOTION_X>]` | set list, or sampled tracks (base64 f32 times + `[key][bone][7]` tracks); unknown `set` → 404 `{error:'set not found', sets}` |
 | `GET /api/parts?name=<X>` | sibling character parts (`{ group, parts: [{ name, slot, kind }] }`) |
 | `GET /api/planmap?name=<*_PLANMAP.LUA>` | decoded `m_PlanMapData` (`{ name, planmap: { checkpoints, planes, routes, stats } }`); 404 for non-planmap Lua |
+| `GET /api/world?name=<WI_*.LUA>` | decoded `WORLD_TEMPLET` (`{ name, world: { id, bgm, planMap*, placements[{mesh, move, rotateDeg, scale, layer, …}], stats } }`); 404 for non-world Lua |
 | `GET /api/export.glb?name=<X>[&xmd=&set=&skel=][&merge=1][&parts=A.X,B.X]` | runs `tools/xglb.py`, streams a binary `.glb` (meshes, skins, PNG textures, animation); `merge=1` adds all sibling character parts, `parts=` picks an explicit list |
 | `GET /api/exts` | asset counts per extension across DAT + SCRIPT_PACK |
 | `GET /` `/app.js` `/app.css` | viewer UI (client bundled on first request with `bun build`) |
@@ -66,6 +68,11 @@ scene), `.LUA` (`kind:"lua"`, global-name → value tree), and raw bytes for `.D
   (with an edge overlay), checkpoints as spheres joined by their `Next` edges, and
   `m_mapRoute` polylines in cyan. Clicking the Lua entry in the list shows the map
   instead of the raw table summary; other `.LUA` files still show the globals list.
+* `WI_*.LUA` worlds (425 `WORLD_TEMPLET` files, 23,290 placed objects): clicking one
+  loads every `m_vecWorldObjData` + `m_SkyData` dome mesh, places it with
+  `T(Move)·Rz·Ry·Rx·S(Scale)` in a group, overlays the referenced plan map when
+  it resolves, and fits the camera to the whole scene. Missing meshes are counted
+  and skipped. See `docs/06-worlds.md`.
 * `.X`: skinned meshes are CPU-skinned every frame from the selected motion
   (`.XMD` sets listed in the bottom bar, `▶/❚❚` toggle, time readout). Bind pose is
   shown when no motion is selected. `.XMD`: lists animation sets (name, duration
