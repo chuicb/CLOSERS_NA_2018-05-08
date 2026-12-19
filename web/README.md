@@ -40,7 +40,7 @@ requests are relative `/api/...` URLs).
 | `GET /api/motions?name=<X>` | unit type + XMD list for a part (from `XMD_TABLE.LUA`) |
 | `GET /api/anim?xmd=<name>[&set=<set>&ref=<X>&skel=<MOTION_X>]` | set list, or sampled tracks (base64 f32 times + `[key][bone][7]` tracks) |
 | `GET /api/parts?name=<X>` | sibling character parts (`{ group, parts: [{ name, slot, kind }] }`) |
-| `GET /api/export.glb?name=<X>[&xmd=&set=&skel=]` | runs `tools/xglb.py`, streams a binary `.glb` (meshes, skin, PNG textures, animation) |
+| `GET /api/export.glb?name=<X>[&xmd=&set=&skel=][&merge=1]` | runs `tools/xglb.py`, streams a binary `.glb` (meshes, skins, PNG textures, animation); `merge=1` adds all sibling character parts |
 | `GET /api/exts` | asset counts per extension across DAT + SCRIPT_PACK |
 | `GET /` `/app.js` `/app.css` | viewer UI (client bundled on first request with `bun build`) |
 
@@ -69,7 +69,7 @@ scene), `.LUA` (`kind:"lua"`, global-name → value tree), and raw bytes for `.D
 ## GLB export (`tools/xglb.py`)
 
 ```sh
-python3 tools/xglb.py OUT.glb <PART.X> [MOTION.XMD [SET]] [--skeleton MOTION.X]
+python3 tools/xglb.py OUT.glb <PART.X> [MOTION.XMD [SET]] [--skeleton MOTION.X] [--merge B.X,C.X]
 python3 tools/xglb.py --list-motions <PART.X>
 ```
 
@@ -88,8 +88,15 @@ python3 tools/xglb.py --list-motions <PART.X>
   transforms / IBMs / animation TRS and reversed triangle winding. A D3DX
   row-vector matrix array has the same memory layout as its transposed
   column-vector matrix, so `row_to_col` is the identity.
+* `--merge B.X,C.X` (or the server's `merge=1`) loads sibling character parts
+  into one document: a shared skeleton (the `MOTION_*.X` frames when an
+  animation is given, otherwise the union of the parts' frames), one skin per
+  skinned mesh (each with its own `matrixOffset` IBMs), mesh nodes named
+  `part/mesh`, and one animation driving every part. The Striker BASIC set
+  exports as 9 meshes / 9 skins / 122 joints / 1 animation.
 * The viewer's "導出 GLB" button calls `GET /api/export.glb` with the currently
-  selected motion/set.
+  selected motion/set; when "角色拼合" is ticked (default) it also sends
+  `merge=1` so the whole character is exported in one file.
 
 ## Notes / limits
 

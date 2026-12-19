@@ -114,8 +114,8 @@ TypeScript viewer, verified by `web/test/anim.test.ts` and the `oneskin` probe.
 
 ## 6. GLB export (`tools/xglb.py`)
 
-`tools/xglb.py OUT.glb <PART.X> [MOTION.XMD [SET]] [--skeleton MOTION.X]` writes a
-binary glTF 2.0 file:
+`tools/xglb.py OUT.glb <PART.X> [MOTION.XMD [SET]] [--skeleton MOTION.X] [--merge B.X,C.X]`
+writes a binary glTF 2.0 file:
 
 * **Conversion**: a D3DX row-vector matrix stored row-major has the same array
   layout as its transpose stored column-major, so no transposition is needed
@@ -135,6 +135,16 @@ binary glTF 2.0 file:
   by the XMD `time` floats (LINEAR interpolation).
 * **Textures**: `.png` embedded as-is, `.dds` DXT1/3/5 first mip decoded to RGBA
   and re-encoded as PNG (stdlib `zlib`).
-* **Server**: `GET /api/export.glb?name=<X>[&xmd=&set=&skel=]` spawns the script
-  and streams the file; the viewer has a "導出 GLB" button. Tests:
-  `web/test/xglb.test.ts` (4 cases).
+* **Multi-part merge (`--merge`)**: extra `.X` parts are loaded into the same
+  document. All parts share one union frame hierarchy: when a `MOTION_*.X`
+  skeleton is given the joint list is exactly its frames (122 for Striker), and
+  parts contribute only frames outside that set; otherwise the joint list is the
+  union of all part frames. Each mesh keeps its own skin (IBM = its own
+  `matrixOffset`), mesh nodes are named `part/mesh`, and all parts are driven by
+  the same single animation. A full Striker BASIC character (hair + weapon +
+  upbody + lowbody + foot + hand) exports as 9 meshes / 9 skins / 1 animation
+  (`--merge` test in `web/test/xglb.test.ts`).
+* **Server**: `GET /api/export.glb?name=<X>[&xmd=&set=&skel=][&merge=1]` spawns the
+  script and streams the file; `merge=1` adds every sibling part from
+  `/api/parts` (the viewer's "角色拼合" toggle, on by default, sends it). Tests:
+  `web/test/xglb.test.ts` (6 cases).

@@ -777,11 +777,13 @@ $<HTMLInputElement>('grid').addEventListener('change', (e) => {
 $<HTMLButtonElement>('exportGlb').addEventListener('click', async () => {
   const nm = listState.selected;
   if (!nm) return;
+  // merge=1 is set from the 角色拼合 toggle below
   const idx = Number($<HTMLSelectElement>('animSet').value);
   const ms = idx >= 0 ? motionSets[idx] : null;
   let q = '/api/export.glb?name=' + encodeURIComponent(nm);
   if (ms) q += '&xmd=' + encodeURIComponent(ms.xmd) + '&set=' + encodeURIComponent(ms.set);
   if (motionSkeletonOverride) q += '&skel=' + encodeURIComponent(motionSkeletonOverride);
+  if ($<HTMLInputElement>('groupToggle').checked) q += '&merge=1';
   const btn = $<HTMLButtonElement>('exportGlb');
   const old = btn.textContent;
   btn.textContent = '…';

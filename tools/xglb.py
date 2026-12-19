@@ -719,61 +719,101 @@ def flip_z(v):
     return [v[0], v[1], -v[2]]
 
 
-def build_gltf(arch, part_name, xmd_name=None, set_name=None, skeleton_name=None, flip=True):
-    """Build a GLB bytes object for one .X part (+ optional .XMD clip)."""
-    kind, sc = load_x(arch, part_name)
-    names, parent, local = frames_of(sc)
-    bind_world = worlds_of(names, parent, local)
+def build_gltf(arch, part_names, xmd_name=None, set_name=None, skeleton_name=None, flip=True):
+    """Build a GLB bytes object for one or more .X parts (+ optional .XMD clip).
 
-    # Skeleton:
-    #  - if an animation is given, use the companion skeleton .X (same frame names
-    #    as the parts) so all frames exist in the joint list;
-    #  - otherwise use the part's own frames.
+    `part_names` may be a single name or a list; sibling parts of one character
+    set share the skeleton frames and are merged into one scene with one joint
+    hierarchy and one skin per skinned mesh.
+    """
+    if isinstance(part_names, str):
+        part_names = [part_names]
+    part_names = list(part_names)
+    if not part_names:
+        raise ValueError('no part names')
+
+    # Load all parts; union their frame hierarchies with the skeleton's.
+    part_scenes = []
+    for pn in part_names:
+        kind, sc = load_x(arch, pn)
+        names, parent, local = frames_of(sc)
+        part_scenes.append({'name': pn, 'scene': sc, 'names': names, 'parent': parent, 'local': local,
+                            'bind_world': worlds_of(names, parent, local)})
+
+    # Skeleton: with an XMD use the companion MOTION_*.X (all bones present);
+    # otherwise build a union of the parts' own frames.
     skel_scene = None
-    skel_frames_source = part_name
+    skel_source = part_names[0]
     if xmd_name:
         cand = skeleton_name or skeleton_for_xmd(arch, xmd_name)
         if cand and arch.has(cand):
-            skel_frames_source = cand
-            skel_scene = sc if cand.upper() == part_name.upper() else load_x(arch, cand)[1]
+            skel_source = cand
+            skel_scene = part_scenes[0]['scene'] if cand.upper() == part_names[0].upper() else load_x(arch, cand)[1]
+    if skeleton_name and arch.has(skeleton_name) and (skel_scene is None):
+        skel_source = skeleton_name
+        skel_scene = load_x(arch, skeleton_name)[1]
+
+    union_names = []
+    union_parent = {}
+    union_local = {}
     if skel_scene is not None:
         s_names, s_parent, s_local = frames_of(skel_scene)
-        s_world = worlds_of(s_names, s_parent, s_local)
-    else:
-        s_names, s_parent, s_local = names, parent, local
-        s_world = bind_world
-    # Bind skeleton used for skinning: part's own bind worlds when the frame exists
-    # there (identical matrices), else the skeleton's.
-    def bind_world_of(n):
-        return bind_world.get(n, s_world.get(n, IDENT))
+        for n in s_names:
+            if n not in union_parent:
+                union_names.append(n)
+                union_parent[n] = s_parent.get(n)
+                union_local[n] = s_local.get(n, IDENT)
+    for ps in part_scenes:
+        for n in ps['names']:
+            if n not in union_parent:
+                union_names.append(n)
+                union_parent[n] = ps['parent'].get(n)
+                union_local[n] = ps['local'].get(n, IDENT)
+    # A part frame's parent may itself only exist in that part; union_parent holds
+    # the name so worlds_of resolves through the union.
+    union_world = worlds_of(union_names, union_parent, union_local)
 
-    meshes_out = extract_meshes(sc)
+    def bind_world_of(n):
+        for ps in part_scenes:
+            if n in ps['bind_world']:
+                return ps['bind_world'][n]
+        return union_world.get(n, IDENT)
+
+    total_meshes = 0
+    part_meshes = []
+    for ps in part_scenes:
+        ms = extract_meshes(ps['scene'])
+        part_meshes.append(ms)
+        total_meshes += len(ms)
+
     glb = Glb()
     nodes = []
     scene_roots = []
 
-    # ---- joints: one node per frame name of the skeleton.
-    joint_order = list(s_names)
+    # Joints: when an animation/skeleton .X is present use exactly its frames
+    # (that is the bone list the XMD key records are ordered by); otherwise the
+    # union of all part frames.
+    if skel_scene is not None:
+        joint_order = [n for n in union_names if n in set(s_names)]
+    else:
+        joint_order = list(union_names)
     joint_index = {n: i for i, n in enumerate(joint_order)}
+    joint_base = total_meshes
+    # Names the XMD records are ordered by (lexicographic sort of the skeleton).
+    anim_bones = sorted(s_names) if skel_scene is not None else sorted(joint_order)
 
-    # The joint nodes live after all mesh nodes. Compute their base lazily: we
-    # know there is exactly one mesh node per mesh, so base = len(meshes_out).
-    joint_base = len(meshes_out)
+    def joint_node_of(jn):
+        return joint_base + joint_index[jn]
 
-    def joint_base_placeholder(jn):
-        return joint_index[jn]
-
-    # pre-compute flipped bind local/world for the joint nodes
+    # Joint nodes: parent-local TRS derived from the flipped local matrix.
     joint_nodes = []
-    # glTF node transforms are parent-local; we use local matrices (transposed).
     for n in joint_order:
-        loc_row = s_local.get(n, IDENT)
+        loc_row = union_local.get(n, IDENT)
         loc_col = row_to_col(loc_row)
         if flip:
             loc_col = flip_z_matrix(loc_col)
-        trs = mat_to_trs(loc_col)
+        t, q, sc_ = mat_to_trs(loc_col)
         node = {'name': n}
-        t, q, sc_ = trs
         if any(abs(x) > 1e-7 for x in t):
             node['translation'] = t
         if abs(q[3] - 1.0) > 1e-7 or any(abs(q[i]) > 1e-7 for i in range(3)):
@@ -782,167 +822,157 @@ def build_gltf(arch, part_name, xmd_name=None, set_name=None, skeleton_name=None
             node['scale'] = sc_
         joint_nodes.append(node)
 
-    # ---- meshes
     total_prims = 0
-    for mi, m in enumerate(meshes_out):
-        V = m['vertices']
-        # bind-pose skinning into model space: vertices are authored in mesh-local
-        # space; if the mesh has SkinWeights, evaluate them at bind pose so the
-        # exported mesh is in model space and each joint's inverse bind matrix is
-        # the inverse of the joint's bind world.
-        skinned = bool(m['skin'])
-        if skinned:
-            # Vertices stay in mesh-local space; the glTF skin does the work:
-            #   glTF: p = W_bone_anim * IBM * v_local
-            #   D3DX: p = v_local * matrixOffset * W_bone_anim  (row-vector)
-            # so IBM_joint = column-form(matrixOffset) and the joint nodes carry
-            # the skeleton world transforms.  Bind pose reproduces the original
-            # render because matrixOffset * W_bone_bind == W_mesh (see
-            # docs/05-animation.md).
-            out_v = [list(v) for v in V]
-        else:
-            # non-skinned mesh: apply its host frame's bind world so everything is
-            # in model space (the mesh node itself is placed at identity)
-            fw = bind_world.get(m['frame'], IDENT)
-            out_v = [mat_apply(fw, v) for v in V]
-        # normals: transform by the same bind matrix's rotation (or host frame).
-        # Simplify: export normals only when MeshNormals count == vertex count;
-        # transform with the 3x3 of the bind matrix used for the vertices.
-        if flip:
-            pos_flat = []
-            for v in out_v:
-                pos_flat.extend((v[0], v[1], -v[2]))
-        else:
-            pos_flat = [c for v in out_v for c in v]
-
-        # material assignment: per-face matIndex -> primitive per material/texture
-        faces = m['faces']
-        mat_idx = m['matIndex']
-        materials = m['materials'] or [{'color': [1, 1, 1, 1], 'power': None, 'texture': None}]
-
-        def tri_mat(fi):
-            if mat_idx and fi < len(mat_idx):
-                return mat_idx[fi]
-            return 0
-
-        # Skinning attributes: per-vertex top-4 (joint node index, weight)
-        joints_flat = None
-        weights_flat = None
-        if skinned:
-            nverts = len(V)
-            per_v = [[] for _ in range(nverts)]
-            for sw in m['skin']:
-                jn = sw['node']
-                if jn not in joint_index:
-                    continue
-                gnode = joint_base_placeholder(jn)
-                for i, vi in enumerate(sw['indices']):
-                    if 0 <= vi < nverts:
-                        per_v[vi].append((gnode, sw['weights'][i]))
-            joints_flat = [0] * (nverts * 4)
-            weights_flat = [0.0] * (nverts * 4)
-            for vi, lst in enumerate(per_v):
-                lst.sort(key=lambda x: -x[1])
-                lst = lst[:4]
-                tot = sum(w for _, w in lst) or 1.0
-                for k, (gn, w) in enumerate(lst):
-                    joints_flat[vi * 4 + k] = gn
-                    weights_flat[vi * 4 + k] = w / tot
-            # glTF requires byte weights if the file is small; we use FLOAT weights
-            # (valid per spec).
-
-        buckets = {}
-        for fi, f in enumerate(faces):
-            mi_ = tri_mat(fi)
-            if mi_ >= len(materials):
-                mi_ = 0
-            b = buckets.setdefault(mi_, [])
-            for k in range(1, len(f) - 1):
-                tri = [f[0], f[k], f[k + 1]]
-                if flip:
-                    tri = [tri[0], tri[2], tri[1]]
-                b.append(tri)
-
-        prims = []
-        for mi_, tris in buckets.items():
-            if not tris:
-                continue
+    mesh_meta = []  # (node_index, mesh_dict, part_scene)
+    for pi, ps in enumerate(part_scenes):
+        meshes_out = part_meshes[pi]
+        bw = ps['bind_world']
+        for mi, m in enumerate(meshes_out):
+            V = m['vertices']
+            skinned = bool(m['skin'])
             if skinned:
-                # keep the full vertex set so JOINTS_0/WEIGHTS_0 line up
-                used = list(range(len(V)))
+                # Vertices stay in mesh-local space; the glTF skin does the work:
+                #   glTF: p = W_bone_anim * IBM * v_local
+                #   D3DX: p = v_local * matrixOffset * W_bone_anim  (row-vector)
+                out_v = [list(v) for v in V]
             else:
-                used = sorted(set(i for t in tris for i in t))
-            remap = {old: new for new, old in enumerate(used)}
-            p_flat = []
-            for old in used:
-                p_flat.extend(pos_flat[old * 3:old * 3 + 3])
-            nrm_acc = None
-            normals = m.get('normals')
-            if normals and len(normals) == len(V):
+                fw = bw.get(m['frame'], union_world.get(m['frame'], IDENT))
+                out_v = [mat_apply(fw, v) for v in V]
+            if flip:
+                pos_flat = []
+                for v in out_v:
+                    pos_flat.extend((v[0], v[1], -v[2]))
+            else:
+                pos_flat = [c for v in out_v for c in v]
+
+            faces = m['faces']
+            mat_idx = m['matIndex']
+            materials = m['materials'] or [{'color': [1, 1, 1, 1], 'power': None, 'texture': None}]
+
+            def tri_mat(fi):
+                if mat_idx and fi < len(mat_idx):
+                    return mat_idx[fi]
+                return 0
+
+            joints_flat = None
+            weights_flat = None
+            if skinned:
+                nverts = len(V)
+                per_v = [[] for _ in range(nverts)]
+                for sw in m['skin']:
+                    jn = sw['node']
+                    if jn not in joint_index:
+                        continue
+                    gnode = joint_index[jn]
+                    for i, vi in enumerate(sw['indices']):
+                        if 0 <= vi < nverts:
+                            per_v[vi].append((gnode, sw['weights'][i]))
+                joints_flat = [0] * (nverts * 4)
+                weights_flat = [0.0] * (nverts * 4)
+                for vi, lst in enumerate(per_v):
+                    lst.sort(key=lambda x: -x[1])
+                    lst = lst[:4]
+                    tot = sum(w for _, w in lst) or 1.0
+                    for k, (gn, w) in enumerate(lst):
+                        joints_flat[vi * 4 + k] = gn
+                        weights_flat[vi * 4 + k] = w / tot
+
+            buckets = {}
+            for fi, f in enumerate(faces):
+                mi_ = tri_mat(fi)
+                if mi_ >= len(materials):
+                    mi_ = 0
+                b = buckets.setdefault(mi_, [])
+                for k in range(1, len(f) - 1):
+                    tri = [f[0], f[k], f[k + 1]]
+                    if flip:
+                        tri = [tri[0], tri[2], tri[1]]
+                    b.append(tri)
+
+            prims = []
+            for mi_, tris in buckets.items():
+                if not tris:
+                    continue
                 if skinned:
-                    n_flat = []
-                    for old in used:
-                        n = normals[old]
-                        if flip:
-                            n_flat.extend((n[0], n[1], -n[2]))
-                        else:
-                            n_flat.extend((n[0], n[1], n[2]))
-                    nrm_acc = glb.f32_accessor(n_flat, 'VEC3')
+                    used = list(range(len(V)))
                 else:
-                    fw = bind_world.get(m['frame'], IDENT)
-                    n_flat = []
-                    for old in used:
-                        n = normals[old]
-                        nx = n[0] * fw[0] + n[1] * fw[4] + n[2] * fw[8]
-                        ny = n[0] * fw[1] + n[1] * fw[5] + n[2] * fw[9]
-                        nz = n[0] * fw[2] + n[1] * fw[6] + n[2] * fw[10]
-                        ln = math.sqrt(nx * nx + ny * ny + nz * nz) or 1.0
-                        nx, ny, nz = nx / ln, ny / ln, nz / ln
-                        if flip:
-                            nz = -nz
-                        n_flat.extend((nx, ny, nz))
-                    nrm_acc = glb.f32_accessor(n_flat, 'VEC3')
-            uv_acc = None
-            if m['uvs'] and len(m['uvs']) == len(V):
-                uv_flat = []
+                    used = sorted(set(i for t in tris for i in t))
+                remap = {old: new for new, old in enumerate(used)}
+                p_flat = []
                 for old in used:
-                    uv = m['uvs'][old]
-                    uv_flat.extend((uv[0], 1.0 - uv[1]))
-                uv_acc = glb.f32_accessor(uv_flat, 'VEC2')
-            idx_flat = []
-            for t in tris:
-                idx_flat.extend((remap[t[0]], remap[t[1]], remap[t[2]]))
-            if len(used) > 65535:
-                idx_acc = glb.u32_accessor(idx_flat)
-            else:
-                idx_acc = glb.u16_accessor(idx_flat)
-            pos_acc = glb.f32_accessor(p_flat, 'VEC3', target=34962, minmax=True)
-            attrs = {'POSITION': pos_acc}
-            if nrm_acc is not None:
-                attrs['NORMAL'] = nrm_acc
-            if uv_acc is not None:
-                attrs['TEXCOORD_0'] = uv_acc
-            if skinned and joints_flat is not None and len(used) == len(V):
-                attrs['JOINTS_0'] = glb.u8v4_accessor(joints_flat)
-                attrs['WEIGHTS_0'] = glb.f32v4_accessor(weights_flat)
-            matdef = materials[mi_] if mi_ < len(materials) else materials[0]
-            gmat = glb.material_for_texture(arch, matdef.get('texture'), matdef.get('color', [1, 1, 1, 1]))
-            prim = {'attributes': attrs, 'indices': idx_acc, 'material': gmat, 'mode': 4}
-            prims.append(prim)
+                    p_flat.extend(pos_flat[old * 3:old * 3 + 3])
+                nrm_acc = None
+                normals = m.get('normals')
+                if normals and len(normals) == len(V):
+                    if skinned:
+                        n_flat = []
+                        for old in used:
+                            n = normals[old]
+                            if flip:
+                                n_flat.extend((n[0], n[1], -n[2]))
+                            else:
+                                n_flat.extend((n[0], n[1], n[2]))
+                        nrm_acc = glb.f32_accessor(n_flat, 'VEC3')
+                    else:
+                        fw = bw.get(m['frame'], IDENT)
+                        n_flat = []
+                        for old in used:
+                            n = normals[old]
+                            nx = n[0] * fw[0] + n[1] * fw[4] + n[2] * fw[8]
+                            ny = n[0] * fw[1] + n[1] * fw[5] + n[2] * fw[9]
+                            nz = n[0] * fw[2] + n[1] * fw[6] + n[2] * fw[10]
+                            ln = math.sqrt(nx * nx + ny * ny + nz * nz) or 1.0
+                            nx, ny, nz = nx / ln, ny / ln, nz / ln
+                            if flip:
+                                nz = -nz
+                            n_flat.extend((nx, ny, nz))
+                        nrm_acc = glb.f32_accessor(n_flat, 'VEC3')
+                uv_acc = None
+                if m['uvs'] and len(m['uvs']) == len(V):
+                    uv_flat = []
+                    for old in used:
+                        uv = m['uvs'][old]
+                        uv_flat.extend((uv[0], 1.0 - uv[1]))
+                    uv_acc = glb.f32_accessor(uv_flat, 'VEC2')
+                idx_flat = []
+                for t in tris:
+                    idx_flat.extend((remap[t[0]], remap[t[1]], remap[t[2]]))
+                if len(used) > 65535:
+                    idx_acc = glb.u32_accessor(idx_flat)
+                else:
+                    idx_acc = glb.u16_accessor(idx_flat)
+                pos_acc = glb.f32_accessor(p_flat, 'VEC3', target=34962, minmax=True)
+                attrs = {'POSITION': pos_acc}
+                if nrm_acc is not None:
+                    attrs['NORMAL'] = nrm_acc
+                if uv_acc is not None:
+                    attrs['TEXCOORD_0'] = uv_acc
+                if skinned and joints_flat is not None and len(used) == len(V):
+                    attrs['JOINTS_0'] = glb.u8v4_accessor(joints_flat)
+                    attrs['WEIGHTS_0'] = glb.f32v4_accessor(weights_flat)
+                matdef = materials[mi_] if mi_ < len(materials) else materials[0]
+                gmat = glb.material_for_texture(arch, matdef.get('texture'), matdef.get('color', [1, 1, 1, 1]))
+                prims.append({'attributes': attrs, 'indices': idx_acc, 'material': gmat, 'mode': 4})
 
-        if not prims:
-            continue
-        glb.meshes.append({'name': m['name'], 'primitives': prims})
-        mesh_node = {'name': m['name'], 'mesh': len(glb.meshes) - 1}
-        nodes.append(mesh_node)
-        scene_roots.append(len(nodes) - 1)
-        total_prims += len(prims)
+            if not prims:
+                continue
+            glb.meshes.append({'name': m['name'], 'primitives': prims})
+            mesh_node = {'name': (ps['name'] if len(part_scenes) > 1 else '') + ('/' if len(part_scenes) > 1 else '') + m['name'], 'mesh': len(glb.meshes) - 1}
+            nodes.append(mesh_node)
+            scene_roots.append(len(nodes) - 1)
+            mesh_meta.append({'node': len(nodes) - 1, 'mesh': m, 'part': ps})
+            total_prims += len(prims)
 
-    # joint nodes appended after mesh nodes; connect parents among joints
+    # Pad nodes so index math matches (in case some mesh emitted no primitives).
+    gltf_nodes_prefix = len(nodes)
+    # joint_base was computed from total_meshes; if fewer nodes were emitted the
+    # difference is normal (unused meshes are dropped). Joints are appended here.
+    joint_base = len(nodes)
+
     for jn in joint_nodes:
         nodes.append(jn)
     for idx, n in enumerate(joint_order):
-        p = s_parent.get(n)
+        p = union_parent.get(n)
         if p is not None and p in joint_index:
             pi = joint_base + joint_index[p]
             nodes[pi].setdefault('children', []).append(joint_base + idx)
@@ -952,7 +982,7 @@ def build_gltf(arch, part_name, xmd_name=None, set_name=None, skeleton_name=None
     gltf = {
         'asset': {'version': '2.0', 'generator': 'closers-xglb'},
         'scene': 0,
-        'scenes': [{'nodes': scene_roots, 'name': part_name}],
+        'scenes': [{'nodes': scene_roots, 'name': '+'.join(part_names)}],
         'nodes': nodes,
         'meshes': glb.meshes,
         'materials': glb.materials,
@@ -966,13 +996,13 @@ def build_gltf(arch, part_name, xmd_name=None, set_name=None, skeleton_name=None
         gltf['samplers'] = glb.samplers
     if not glb.materials:
         gltf['materials'] = [{'name': 'default', 'pbrMetallicRoughness': {'baseColorFactor': [1, 1, 1, 1]}}]
-        # ensure primitives reference material 0 if any exist without material index
-    # skin (one per glTF): joints = all skeleton frames, inverseBindMatrices from bind world
+
     # ---- skins: one per skinned mesh (inverse bind = that mesh's matrixOffset)
     if joint_order:
         gltf['skins'] = []
-        for mi, m in enumerate(meshes_out):
-            if not m['skin'] or 'mesh' not in nodes[mi]:
+        for meta in mesh_meta:
+            m = meta['mesh']
+            if not m['skin']:
                 continue
             offset_by_node = {}
             for sw in m['skin']:
@@ -984,7 +1014,6 @@ def build_gltf(arch, part_name, xmd_name=None, set_name=None, skeleton_name=None
                 if off is not None:
                     col = row_to_col(list(off))
                 else:
-                    # unused joint: identity inverse-bind keeps the file consistent
                     col = IDENT_COL
                 if flip:
                     col = flip_z_matrix(col)
@@ -997,7 +1026,7 @@ def build_gltf(arch, part_name, xmd_name=None, set_name=None, skeleton_name=None
                     'inverseBindMatrices': ibm_idx,
                     'skeleton': joint_base + joint_index[joint_order[0]]}
             gltf['skins'].append(skin)
-            nodes[mi]['skin'] = len(gltf['skins']) - 1
+            nodes[meta['node']]['skin'] = len(gltf['skins']) - 1
 
     # ---- animation
     if xmd_name:
@@ -1022,40 +1051,23 @@ def build_gltf(arch, part_name, xmd_name=None, set_name=None, skeleton_name=None
             s = s or sets[0]
         times, recs, stride = set_records(s)
         nb = len(recs[0]) if recs else 0
-        # bone order = lexicographic sort of the skeleton's frame names
-        sorted_bones = sorted(joint_order)
-        # Which joint does record i drive? sorted_bones[i] if it's in the joint list.
+        sorted_bones = anim_bones
         channels = []
         samplers = []
-        # export channels only for bones that exist as joints in this skeleton
         driven = []
         for i, bn in enumerate(sorted_bones[:nb]):
             if bn in joint_index:
                 driven.append((i, joint_index[bn]))
-
-        # times accessor (shared)
         t_acc = glb.f32_accessor(times, 'SCALAR', minmax=True)
-
-        def q_mul(a, b):
-            return [a[3] * b[0] + a[0] * b[3] + a[1] * b[2] - a[2] * b[1],
-                    a[3] * b[1] - a[0] * b[2] + a[1] * b[3] + a[2] * b[0],
-                    a[3] * b[2] + a[0] * b[1] - a[1] * b[0] + a[2] * b[3],
-                    a[3] * b[3] - a[0] * b[0] - a[1] * b[1] - a[2] * b[2]]
-
         for rec_i, ji in driven:
-            # sampled local TRS at each key (in D3DX row-vector space)
             t_list = []
             r_list = []
             for k in range(len(times)):
                 r = recs[k][rec_i]
                 q = r[0:4]
                 p = r[7:10] if len(r) >= 10 else r[4:7]
-                # D3DX local row matrix = R(q)^T with translation p; column-vector
-                # local matrix = R(q) with translation p.
                 col_local = mat_from_quat_pos(q, p)
                 col = row_to_col(col_local)
-                # NOTE: mat_from_quat_pos already returns the row-vector local
-                # matrix; transposing gives the column-vector matrix.
                 if flip:
                     col = flip_z_matrix(col)
                 t, qq, sc_ = mat_to_trs(col)
@@ -1079,7 +1091,6 @@ def build_gltf(arch, part_name, xmd_name=None, set_name=None, skeleton_name=None
     gltf['accessors'] = glb.accessors
     gltf['bufferViews'] = glb.buffer_views
 
-    # ---- pack GLB
     json_bytes = json.dumps(gltf, separators=(',', ':')).encode('utf-8')
     while len(json_bytes) % 4:
         json_bytes += b' '
@@ -1109,7 +1120,7 @@ def main(argv):
             print('  %-12s %s' % (state, xmd))
         return 0
     if len(argv) < 3:
-        print('usage: xglb.py OUT.glb <PART.X> [MOTION.XMD [SET]] [--skeleton MOTION.X]')
+        print('usage: xglb.py OUT.glb <PART.X> [MOTION.XMD [SET]] [--skeleton MOTION.X] [--merge PART2.X[,PART3.X...]]')
         return 2
     out_path = argv[1]
     part = argv[2]
@@ -1117,10 +1128,18 @@ def main(argv):
     xmd = None
     setn = None
     skel = None
+    parts = [part]
     i = 0
     while i < len(rest):
         if rest[i] == '--skeleton' and i + 1 < len(rest):
             skel = rest[i + 1]
+            i += 2
+            continue
+        if rest[i] == '--merge' and i + 1 < len(rest):
+            for extra in rest[i + 1].split(','):
+                extra = extra.strip()
+                if extra and extra not in parts:
+                    parts.append(extra)
             i += 2
             continue
         if xmd is None:
@@ -1128,10 +1147,10 @@ def main(argv):
         elif setn is None:
             setn = rest[i]
         i += 1
-    data = build_gltf(arch, part, xmd, setn, skel)
+    data = build_gltf(arch, parts, xmd, setn, skel)
     with open(out_path, 'wb') as fh:
         fh.write(data)
-    print('wrote %s (%d bytes)' % (out_path, len(data)))
+    print('wrote %s (%d bytes, %d parts)' % (out_path, len(data), len(parts)))
     return 0
 
 

@@ -484,7 +484,13 @@ const server = Bun.serve({
         const xmd = url.searchParams.get('xmd') ?? '';
         const set = url.searchParams.get('set') ?? '';
         const skel = url.searchParams.get('skel') ?? '';
+        const merge = url.searchParams.get('merge') === '1';
         if (!name) return Response.json({ error: 'missing name' }, { status: 400 });
+        const extraParts: string[] = [];
+        if (merge) {
+          const pn = partsForX(name);
+          for (const pt of pn.parts.slice(0, 10)) if (pt.name.toUpperCase() !== name.toUpperCase()) extraParts.push(pt.name);
+        }
         const tmpDir = join(WEB, 'build-client');
         if (!existsSync(tmpDir)) mkdirSync(tmpDir, { recursive: true });
         const out = join(tmpDir, `export-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.glb`);
@@ -492,6 +498,7 @@ const server = Bun.serve({
         if (xmd) args.push(xmd);
         if (set) args.push(set);
         if (skel) args.push('--skeleton', skel);
+        if (extraParts.length) args.push('--merge', extraParts.join(','));
         const proc = Bun.spawn(args, { cwd: ROOT, stdout: 'pipe', stderr: 'pipe' });
         const code = await proc.exited;
         if (code !== 0) {

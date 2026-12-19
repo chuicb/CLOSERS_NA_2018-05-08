@@ -202,3 +202,47 @@ describe('tools/xglb.py', () => {
     }
   });
 });
+
+describe('tools/xglb.py --merge (multi-part character)', () => {
+  test('Striker BASIC 6 parts merge into one skinned GLB with shared skeleton', () => {
+    const parts = [
+      '300000101_GUST_USER_STRIKER_BASIC_EP_AVATAR_WEAPON.X',
+      '300000102_GUST_USER_STRIKER_BASIC_EP_AVATAR_DEFENCE_HAIR.X',
+      '300000104_GUST_USER_STRIKER_BASIC_EP_AVATAR_DEFENCE_UPBODY.X',
+      '300000105_GUST_USER_STRIKER_BASIC_EP_AVATAR_DEFENCE_LOWBODY.X',
+      '300000106_GUST_USER_STRIKER_BASIC_EP_AVATAR_DEFENCE_FOOT.X',
+      '300000107_GUST_USER_STRIKER_BASIC_EP_AVATAR_DEFENCE_HAND.X',
+    ];
+    const r = runGlb([parts[1], 'MOTION_STRIKER.XMD', 'RUN', '--merge', parts.filter((p) => p !== parts[1]).join(',')]);
+    expect(r.code).toBe(0);
+    const p = parseGlb(r.out!);
+    const j = p.json;
+    expect(j.meshes.length).toBe(9); // hair 1 + weapon 2 + upbody 1 + lowbody 1 + foot 3 + hand 1
+    expect(j.skins.length).toBe(9);
+    for (const sk of j.skins) expect(sk.joints.length).toBe(122);
+    expect(j.animations[0].channels.length).toBe(244);
+    // joint nodes are unique and no mesh node is a joint
+    const jointSet = new Set<number>();
+    for (const sk of j.skins) for (const n of sk.joints) jointSet.add(n);
+    expect(jointSet.size).toBe(122);
+    for (let i = 0; i < j.meshes.length; i++) expect(jointSet.has(i)).toBe(false);
+    // every material texture resolves to an embedded image
+    for (const m of j.materials) {
+      const tex = m.pbrMetallicRoughness?.baseColorTexture;
+      if (tex) expect(j.images[j.textures[tex.index].source].mimeType).toBe('image/png');
+    }
+  });
+
+  test('no skeleton given: union of part frames is used and no channels emitted', () => {
+    const r = runGlb(['300000102_GUST_USER_STRIKER_BASIC_EP_AVATAR_DEFENCE_HAIR.X', '--merge',
+      '300000104_GUST_USER_STRIKER_BASIC_EP_AVATAR_DEFENCE_UPBODY.X']);
+    expect(r.code).toBe(0);
+    const p = parseGlb(r.out!);
+    const j = p.json;
+    expect(j.meshes.length).toBe(2);
+    expect(j.skins.length).toBe(2);
+    expect(j.skins[0].joints.length).toBe(j.skins[1].joints.length);
+    expect(j.skins[0].joints.length).toBeGreaterThan(110);
+    expect(j.animations ?? []).toEqual([]);
+  });
+});
