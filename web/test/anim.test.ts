@@ -241,3 +241,24 @@ describe('shared/skin helpers', () => {
     expect(t[0]).toBeCloseTo(0, 4);
   });
 });
+
+import { parsePartName, selectParts } from '../src/shared/parts.ts';
+
+describe('character part groups', () => {
+  test('parsePartName splits prefix, set key and slot', () => {
+    const p = parsePartName('300000104_GUST_USER_STRIKER_BASIC_EP_AVATAR_DEFENCE_UPBODY.X')!;
+    expect(p.prefix).toBe('30000010');
+    expect(p.setKey).toBe('GUST_USER_STRIKER_BASIC');
+    expect(p.slot).toBe('UPBODY');
+    expect(parsePartName('MOTION_STRIKER.X')).toBeNull();
+    expect(parsePartName('300000101_GUST_USER_STRIKER_BASIC_EP_AVATAR_WEAPON.X')!.slot).toBe('WEAPON');
+  });
+
+  test('selectParts finds the 7 Striker BASIC parts ordered by slot', () => {
+    const all = unc.flatMap((rec) => rec.entries.map((e) => e[0]));
+    const r = selectParts('300000102_GUST_USER_STRIKER_BASIC_EP_AVATAR_DEFENCE_HAIR.X', all);
+    expect(r.group).toBe('GUST_USER_STRIKER_BASIC');
+    expect(r.parts.map((p) => p.slot)).toEqual(['HAIR', 'FACE', 'UPBODY', 'LOWBODY', 'FOOT', 'HAND', 'WEAPON']);
+    // every part shares the skeleton frame names (checked on the X files in anim.test via framesOfX)
+  });
+});

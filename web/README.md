@@ -23,6 +23,7 @@ requests are relative `/api/...` URLs).
 | --- | --- |
 | `src/core/` | full decoder stack, no I/O: `sboxes/seed/nkseed` (SEED-CBC + NKSeed payload), `cmf` (DAT/UNC container), `deflate`, `xdeflate` (custom inflate for `.X` chunks), `xmesh` (`.X` bzip zlib chunking), `xparse` (D3DX binary/text `.X` parser), `xmd` (CLOSERS_XMD_0001), `lua51` (chunk parser), `luaData` (Lua 5.1 mini-VM → JSON). |
 | `src/shared/skin.ts` | pure D3DX row-vector matrix / quaternion / clip-sampling helpers shared by client and tests. |
+| `src/shared/parts.ts` | character part-set grouping (`parsePartName`, `selectParts`). |
 | `src/server/index.ts` | Bun HTTP server + asset APIs. |
 | `src/client/` | three.js viewer (`main.ts`) and DDS DXT1/3/5 decoder (`dds.ts`). |
 | `public/` | `index.html`, `app.css`. |
@@ -37,7 +38,8 @@ requests are relative `/api/...` URLs).
 | `GET /api/list?q=&ext=&limit=&offset=` | searchable asset list (`name, ext, raw, dat, src`) |
 | `GET /api/asset?name=<name>` | decode a single asset; see below |
 | `GET /api/motions?name=<X>` | unit type + XMD list for a part (from `XMD_TABLE.LUA`) |
-| `GET /api/anim?xmd=<name>[&set=<set>&ref=<X>]` | set list, or sampled tracks (base64 f32 times + `[key][bone][7]` tracks) |
+| `GET /api/anim?xmd=<name>[&set=<set>&ref=<X>&skel=<MOTION_X>]` | set list, or sampled tracks (base64 f32 times + `[key][bone][7]` tracks) |
+| `GET /api/parts?name=<X>` | sibling character parts (`{ group, parts: [{ name, slot, kind }] }`) |
 | `GET /api/exts` | asset counts per extension across DAT + SCRIPT_PACK |
 | `GET /` `/app.js` `/app.css` | viewer UI (client bundled on first request with `bun build`) |
 
@@ -54,6 +56,9 @@ scene), `.LUA` (`kind:"lua"`, global-name → value tree), and raw bytes for `.D
   PNG textures via `createImageBitmap` and DDS DXT1/3/5 via the built-in decoder.
   Skinning data (`SkinWeights`, `XSkinMeshHeader`) is parsed and reported but not
   animated. Camera auto-fits to the bounding box; wireframe / grid / auto-rotate toggles.
+* "角色拼合" (part assembly, on by default) loads the sibling parts of the same
+  outfit (`30000010x_…_EP_AVATAR_*` → HAIR/FACE/UPBODY/LOWBODY/FOOT/HAND/WEAPON)
+  around the shared `MOTION_*.X` skeleton and animates them together.
 * `.X`: skinned meshes are CPU-skinned every frame from the selected motion
   (`.XMD` sets listed in the bottom bar, `▶/❚❚` toggle, time readout). Bind pose is
   shown when no motion is selected. `.XMD`: lists animation sets (name, duration

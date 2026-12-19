@@ -10,6 +10,7 @@ import { parseXmd } from '../core/xmd.ts';
 import { chunkToData } from '../core/luaData.ts';
 import { parseChunk } from '../core/lua51.ts';
 import type { XmdFile } from '../core/xmd.ts';
+import { selectParts } from '../shared/parts.ts';
 
 const ROOT = resolve(import.meta.dir, '../../..');
 const WEB = resolve(import.meta.dir, '../..');
@@ -352,7 +353,7 @@ function base64F32(arr: Float32Array): string {
   return Buffer.from(bin, 'binary').toString('base64');
 }
 
-function animFor(xmdName: string, setSel: string, refX: string | null) {
+function animFor(xmdName: string, setSel: string, refX: string | null, skelOverride: string | null = null) {
   const found = findAsset(xmdName);
   if (!found) return { error: 'xmd not found: ' + xmdName };
   const parsed = parseXmd(readEntry(found.d, found.e));
@@ -366,8 +367,8 @@ function animFor(xmdName: string, setSel: string, refX: string | null) {
   // Bone name list: sorted frame names of the companion skeleton .X (the XMD
   // key order is the lexicographic order of the skeleton's frame names).
   let boneNames: string[] = [];
-  const skelX = skeletonXForXmd(xmdName);
-  for (const cand of [skelX, refX]) {
+  const skelX = skelOverride ?? skeletonXForXmd(xmdName);
+  for (const cand of [skelOverride, skelX, refX]) {
     if (!cand) continue;
     const f = findAsset(cand);
     if (!f) continue;
@@ -409,6 +410,12 @@ function animFor(xmdName: string, setSel: string, refX: string | null) {
     times: base64F32(times),
     tracks: base64F32(tracks),
   };
+}
+
+function partsForX(name: string) {
+  const names: string[] = [];
+  for (const loc of getAssetMap().values()) if (loc.name.toUpperCase().endsWith('.X')) names.push(loc.name);
+  return selectParts(name, names);
 }
 
 // ---------- HTTP server -----------------------------------------------------
@@ -454,6 +461,11 @@ const server = Bun.serve({
         return Response.json(listAssets(q, ext, limit, offset));
       }
 
+      if (p === '/api/parts') {
+        const name = url.searchParams.get('name') ?? '';
+        return Response.json(partsForX(name));
+      }
+
       if (p === '/api/motions') {
         const name = url.searchParams.get('name') ?? '';
         return Response.json(motionsForX(name));
@@ -463,7 +475,8 @@ const server = Bun.serve({
         const xmd = url.searchParams.get('xmd') ?? '';
         const set = url.searchParams.get('set') ?? '';
         const ref = url.searchParams.get('ref');
-        return Response.json(animFor(xmd, set, ref));
+        const skel = url.searchParams.get('skel');
+        return Response.json(animFor(xmd, set, ref, skel));
       }
 
       if (p === '/api/asset') {

@@ -87,3 +87,27 @@ TypeScript viewer, verified by `web/test/anim.test.ts` and the `oneskin` probe.
     `▶/❚❚` toggles playback; time cursor shown as `t / duration`.
   * Bind pose is applied via the skinning path at load (`applyAnimation(0)`) so
     weapon/rigid parts land in model space; camera fit uses the skinned bbox.
+
+## 5. Character part groups
+
+* Sibling part `.X` files share a 9-digit id prefix up to the last digit
+  (`30000010x` = `GUST_USER_STRIKER_BASIC`) and the `..._EP_AVATAR_...` name
+  middle; the trailing token is the slot: `WEAPON` (id digit 1), `DEFENCE_HAIR`
+  (2), `DEFENCE_FACE` (3), `DEFENCE_UPBODY` (4), `DEFENCE_LOWBODY` (5),
+  `DEFENCE_FOOT` (6), `DEFENCE_HAND` (7), `ONE_PIECE` (8) and `*_ALPHA`
+  variants of the same slots. Group sizes across the dump: 1,978 singletons,
+  152×2, 144×3, 376×4, 1,540×5, 804×6, 56×7, 72×8, 27×9, 10×10.
+* Shared frame names in every part `.X` have **identical local matrices** to the
+  companion `MOTION_*.X` skeleton (max diff 0.0001 over 113 shared frames), so
+  the skeleton's world matrices can drive all parts.
+* `src/shared/parts.ts` implements `parsePartName` / `selectParts`;
+  `GET /api/parts?name=<X>` returns `{ group, parts: [{ name, slot, kind }] }`
+  ordered by slot.
+* Viewer "角色拼合" toggle (default on): selecting a part .X loads up to 10
+  sibling parts, builds the skeleton from the first `MOTION_*.X` found in the
+  part's motion table (`/api/motions` → `motions[i].x`), CPU-skins all parts and
+  drives them with the same clip. `/api/anim` accepts `&skel=<MOTION_X>` so the
+  track `boneNames` come from the shared skeleton.
+* Motion dropdown is grouped by `.XMD` (`<optgroup>`), lists every set of every
+  motion of the unit, and only fetches tracks when a set is chosen (~30 ms per
+  XMD to parse server-side even for the 4.7 MB `MOTION_STRIKER_SKILL.XMD`).
