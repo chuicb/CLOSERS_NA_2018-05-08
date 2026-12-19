@@ -111,3 +111,30 @@ TypeScript viewer, verified by `web/test/anim.test.ts` and the `oneskin` probe.
 * Motion dropdown is grouped by `.XMD` (`<optgroup>`), lists every set of every
   motion of the unit, and only fetches tracks when a set is chosen (~30 ms per
   XMD to parse server-side even for the 4.7 MB `MOTION_STRIKER_SKILL.XMD`).
+
+## 6. GLB export (`tools/xglb.py`)
+
+`tools/xglb.py OUT.glb <PART.X> [MOTION.XMD [SET]] [--skeleton MOTION.X]` writes a
+binary glTF 2.0 file:
+
+* **Conversion**: a D3DX row-vector matrix stored row-major has the same array
+  layout as its transpose stored column-major, so no transposition is needed
+  (`row_to_col` is the identity). Because the source is DirectX left-handed, a
+  Z mirror `S = diag(1,1,-1)` is applied to joint local matrices, IBMs and
+  animation TRS (`S * M * S`), and triangle winding is reversed.
+* **Skin**: vertices stay in mesh-local space. Every frame of the companion
+  `MOTION_*.X` becomes a joint; for each skinned mesh the IBM of a joint is the
+  column-form of that mesh's `SkinWeights.matrixOffset` (other joints identity).
+  This makes glTF's `world(joint) * IBM * v` equal D3DX's
+  `v * matrixOffset * W_bone`. Verified frame-exact on `MOTION_STRIKER.XMD RUN`
+  key 4 (max abs error 1.2e-5 over 18 bones for the Striker upbody; 1.1e-5 over
+  `BIP01_HEAD` for the hair), and GLTFLoader (three r187) loads the files with
+  the expected 244 channel tracks.
+* **Animation**: the sorted-bone key order maps each XMD record to the joint
+  with the matching name; translation + rotation channels per driven bone, keyed
+  by the XMD `time` floats (LINEAR interpolation).
+* **Textures**: `.png` embedded as-is, `.dds` DXT1/3/5 first mip decoded to RGBA
+  and re-encoded as PNG (stdlib `zlib`).
+* **Server**: `GET /api/export.glb?name=<X>[&xmd=&set=&skel=]` spawns the script
+  and streams the file; the viewer has a "導出 GLB" button. Tests:
+  `web/test/xglb.test.ts` (4 cases).

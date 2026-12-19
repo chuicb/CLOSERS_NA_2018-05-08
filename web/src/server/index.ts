@@ -479,6 +479,35 @@ const server = Bun.serve({
         return Response.json(animFor(xmd, set, ref, skel));
       }
 
+      if (p === '/api/export.glb') {
+        const name = url.searchParams.get('name') ?? '';
+        const xmd = url.searchParams.get('xmd') ?? '';
+        const set = url.searchParams.get('set') ?? '';
+        const skel = url.searchParams.get('skel') ?? '';
+        if (!name) return Response.json({ error: 'missing name' }, { status: 400 });
+        const out = join(WEB, 'build-client', `export-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.glb`);
+        const args = ['python3', join(ROOT, 'tools/xglb.py'), out, name];
+        if (xmd) args.push(xmd);
+        if (set) args.push(set);
+        if (skel) args.push('--skeleton', skel);
+        const proc = Bun.spawn(args, { cwd: ROOT, stdout: 'pipe', stderr: 'pipe' });
+        const code = await proc.exited;
+        if (code !== 0) {
+          const err = await new Response(proc.stderr).text();
+          return Response.json({ error: 'glb export failed', detail: err.slice(0, 2000) }, { status: 500 });
+        }
+        const bytes = readFileSync(out);
+        try { await Bun.file(out).delete(); } catch { /* ignore */ }
+        const fname = name.replace(/[^A-Za-z0-9_.-]/g, '_').replace(/\.X$/i, '') + (xmd ? '-' + set.replace(/[^A-Za-z0-9_]/g, '_') : '') + '.glb';
+        return new Response(new Blob([bytes as unknown as BlobPart]), {
+          headers: {
+            'content-type': 'model/gltf-binary',
+            'content-disposition': `attachment; filename="${fname}"`,
+            'content-length': String(bytes.length),
+          },
+        });
+      }
+
       if (p === '/api/asset') {
         const name = url.searchParams.get('name') ?? '';
         const found = findAsset(name);

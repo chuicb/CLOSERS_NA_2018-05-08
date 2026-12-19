@@ -47,3 +47,6 @@ aside { background: var(--panel); display: flex; flex-direction: column; min-hei
 #animctrl { display: inline-flex; gap: 6px; align-items: center; }
 #animctrl select, #animctrl button { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 4px; font: inherit; padding: 2px 6px; }
 #animctrl[hidden] { display: none; }
+
+#exportGlb { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 4px; font: inherit; padding: 2px 8px; cursor: pointer; }
+#exportGlb:disabled { opacity: .5; }

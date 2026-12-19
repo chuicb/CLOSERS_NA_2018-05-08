@@ -287,6 +287,8 @@ def decode_body(type_name, values):
         if dw:
             return {'values': dw[:3]}
     if type_name == 'SkinWeights':
+        # binary template appends the trailing Matrix4x4 matrixOffset as 16
+        # floats after the weights (see docs/05-animation.md).
         d = {}
         if strs:
             d['transformNodeName'] = strs[0]
@@ -295,6 +297,10 @@ def decode_body(type_name, values):
             d['nWeights'] = n
             d['vertexIndices'] = dw[1:1 + n]
             d['weights'] = fl[:n]
+            if len(fl) >= n + 16:
+                d['matrixOffset'] = fl[n:n + 16]
+            elif len(fl) > n:
+                d['matrixOffset'] = fl[n:]
         return d
     if type_name == 'AnimationKey':
         d = {'keyType': dw[0] if dw else None, 'nKeys': dw[1] if len(dw) > 1 else None}

@@ -27,7 +27,7 @@ requests are relative `/api/...` URLs).
 | `src/server/index.ts` | Bun HTTP server + asset APIs. |
 | `src/client/` | three.js viewer (`main.ts`) and DDS DXT1/3/5 decoder (`dds.ts`). |
 | `public/` | `index.html`, `app.css`. |
-| `test/` | `cmf`, `xmesh` (DAT55 FOOT.X xdeflate fallback), `xmd_lua`, `parity` (40 `.X`, 30 `.XMD`, 20 LUA vs the Python reference), `anim` (XMD bone order, bind-pose quats, `matrixOffset` skinning, helper math). |
+| `test/` | `cmf`, `xmesh` (DAT55 FOOT.X xdeflate fallback), `xmd_lua`, `parity` (40 `.X`, 30 `.XMD`, 20 LUA vs the Python reference), `anim` (XMD bone order, bind-pose quats, `matrixOffset` skinning, helper math), `xglb` (GLB export structure + skin matrices). |
 
 ## HTTP API
 
@@ -40,6 +40,7 @@ requests are relative `/api/...` URLs).
 | `GET /api/motions?name=<X>` | unit type + XMD list for a part (from `XMD_TABLE.LUA`) |
 | `GET /api/anim?xmd=<name>[&set=<set>&ref=<X>&skel=<MOTION_X>]` | set list, or sampled tracks (base64 f32 times + `[key][bone][7]` tracks) |
 | `GET /api/parts?name=<X>` | sibling character parts (`{ group, parts: [{ name, slot, kind }] }`) |
+| `GET /api/export.glb?name=<X>[&xmd=&set=&skel=]` | runs `tools/xglb.py`, streams a binary `.glb` (meshes, skin, PNG textures, animation) |
 | `GET /api/exts` | asset counts per extension across DAT + SCRIPT_PACK |
 | `GET /` `/app.js` `/app.css` | viewer UI (client bundled on first request with `bun build`) |
 
@@ -65,6 +66,31 @@ scene), `.LUA` (`kind:"lua"`, global-name → value tree), and raw bytes for `.D
   `value_f32`, key counts, `v40`/`v28` record sizes). `.LUA`: shows top-level globals
   and shapes.
 
+## GLB export (`tools/xglb.py`)
+
+```sh
+python3 tools/xglb.py OUT.glb <PART.X> [MOTION.XMD [SET]] [--skeleton MOTION.X]
+python3 tools/xglb.py --list-motions <PART.X>
+```
+
+* Self-contained Python (uses `tools/{cmf,xmesh,xparse,xmd,lua51,lua_data}.py`),
+  no numpy. Reads assets straight from `DAT/`.
+* Exports meshes (per-material primitives, NORMAL/TEXCOORD_0), PNG/OGG-free PNG
+  textures (DDS DXT1/3/5 first mip transcoded to PNG), a skin (joints = every
+  frame of the companion `MOTION_*.X`, inverse bind = `matrixOffset` of each
+  bone that references the mesh), and a glTF animation (translation + rotation
+  channels per driven bone, LINEAR, keyed on the original XMD times).
+* Vertices stay in mesh-local space; glTF's `world(joint) * IBM * v` reproduces
+  D3DX's `v * matrixOffset * W_bone`. Verified frame-exact against the D3DX
+  reference (max error ~1e-5 on `MOTION_STRIKER RUN` key 4) for hair and upbody.
+* Coordinates: D3DX left-handed (row-vector, row-major) -> glTF column-major
+  without transposing the array, plus a Z mirror `S = diag(1,1,-1)` on node
+  transforms / IBMs / animation TRS and reversed triangle winding. A D3DX
+  row-vector matrix array has the same memory layout as its transposed
+  column-vector matrix, so `row_to_col` is the identity.
+* The viewer's "導出 GLB" button calls `GET /api/export.glb` with the currently
+  selected motion/set.
+
 ## Notes / limits
 
 * `src/core/deflate.ts` imports `node:zlib`; it is used only server-side, so the client
@@ -77,5 +103,3 @@ scene), `.LUA` (`kind:"lua"`, global-name → value tree), and raw bytes for `.D
 * `SkinWeights.matrixOffset` is parsed (16 floats appended after the weights in the
   binary template) and used as `matrixOffset · W_bone` in CPU skinning; verified
   against the mesh frame world matrix in `test/anim.test.ts`.
-* `tools/xglb.py` (GLB export) is not implemented; the viewer works from the JSON scene
-  representation.

@@ -774,6 +774,38 @@ $<HTMLInputElement>('groupToggle').addEventListener('change', () => {
 $<HTMLInputElement>('grid').addEventListener('change', (e) => {
   grid.visible = (e.target as HTMLInputElement).checked;
 });
+$<HTMLButtonElement>('exportGlb').addEventListener('click', async () => {
+  const nm = listState.selected;
+  if (!nm) return;
+  const idx = Number($<HTMLSelectElement>('animSet').value);
+  const ms = idx >= 0 ? motionSets[idx] : null;
+  let q = '/api/export.glb?name=' + encodeURIComponent(nm);
+  if (ms) q += '&xmd=' + encodeURIComponent(ms.xmd) + '&set=' + encodeURIComponent(ms.set);
+  if (motionSkeletonOverride) q += '&skel=' + encodeURIComponent(motionSkeletonOverride);
+  const btn = $<HTMLButtonElement>('exportGlb');
+  const old = btn.textContent;
+  btn.textContent = '…';
+  btn.disabled = true;
+  try {
+    const r = await fetch(q);
+    if (!r.ok) {
+      const t = await r.text();
+      alert('GLB 導出失敗：' + t.slice(0, 300));
+      return;
+    }
+    const blob = await r.blob();
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = (nm.replace(/\.X$/i, '') + (ms ? '-' + ms.set : '') + '.glb').replace(/[^A-Za-z0-9_.-]/g, '_');
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  } catch (e) {
+    alert('GLB 導出錯誤：' + String(e));
+  } finally {
+    btn.textContent = old;
+    btn.disabled = false;
+  }
+});
 $<HTMLSelectElement>('animSet').addEventListener('change', (e) => {
   const v = Number((e.target as HTMLSelectElement).value);
   selectMotion(v, listState.selected);
