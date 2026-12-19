@@ -11,6 +11,7 @@ import { chunkToData } from '../core/luaData.ts';
 import { parseChunk } from '../core/lua51.ts';
 import type { XmdFile } from '../core/xmd.ts';
 import { selectParts } from '../shared/parts.ts';
+import { parsePlanMap, type PlanMap } from '../shared/planmap.ts';
 
 const ROOT = resolve(import.meta.dir, '../../..');
 const WEB = resolve(import.meta.dir, '../..');
@@ -412,6 +413,16 @@ export function animFor(xmdName: string, setSel: string, refX: string | null, sk
   };
 }
 
+/** Decode a `*_PLANMAP.LUA` / `*_PLAN_MAP.LUA` asset into a plan map. */
+export function planMapFor(name: string): { error: string; name: string } | { name: string; planmap: PlanMap } {
+  const found = findAsset(name);
+  if (!found) return { error: 'not found: ' + name, name };
+  const data = chunkToData(readEntry(found.d, found.e), 300_000_000) as Record<string, unknown>;
+  const pm = parsePlanMap(data);
+  if (!pm) return { error: 'no m_PlanMapData in ' + name, name };
+  return { name, planmap: pm };
+}
+
 export function partsForX(name: string) {
   const names: string[] = [];
   for (const loc of getAssetMap().values()) if (loc.name.toUpperCase().endsWith('.X')) names.push(loc.name);
@@ -459,6 +470,13 @@ const server: ReturnType<typeof Bun.serve> | null = import.meta.main ? Bun.serve
         const limit = Math.min(500, Number(url.searchParams.get('limit') ?? 100));
         const offset = Number(url.searchParams.get('offset') ?? 0);
         return Response.json(listAssets(q, ext, limit, offset));
+      }
+
+      if (p === '/api/planmap') {
+        const name = url.searchParams.get('name') ?? '';
+        if (!name) return Response.json({ error: 'missing name' }, { status: 400 });
+        const res = planMapFor(name);
+        return Response.json(res, { status: 'error' in res ? 404 : 200 });
       }
 
       if (p === '/api/parts') {

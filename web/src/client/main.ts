@@ -5,6 +5,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { decodeDds } from './dds.ts';
+import { parsePlanMap } from '../shared/planmap.ts';
 
 const $ = <T extends HTMLElement>(id: string): T => document.getElementById(id) as T;
 const canvas = $<HTMLCanvasElement>('canvas');
@@ -689,6 +690,135 @@ async function showXmd(res: any, name: string) {
   $('info').textContent = `${sets.length} sets`;
 }
 
+// ---------- plan map (m_PlanMapData) ---------------------------------------
+// Collision planes are drawn as translucent triangles (flat shading), check
+// points as spheres joined by their Next edges, and routes as polylines.
+async function showPlanMap(data: any, name: string) {
+  clearContent();
+  const pm = parsePlanMap(data);
+  $('overlay').querySelector('#title')!.textContent = name;
+  if (!pm) {
+    $('d-body').textContent = 'no m_PlanMapData';
+    $('info').textContent = '';
+    return;
+  }
+  const st = pm.stats;
+  const group = new THREE.Group();
+  group.name = 'planmap';
+  // planes: one merged BufferGeometry, double-sided, world coordinates
+  const pos: number[] = [];
+  const col: number[] = [];
+  const stageColor = new Map<string, THREE.Color>();
+  let ci = 0;
+  for (const pl of pm.planes) {
+    if (!stageColor.has(pl.stageId)) {
+      const c = new THREE.Color().setHSL(((ci += 0.137) % 1), 0.55, 0.55);
+      stageColor.set(pl.stageId, c);
+    }
+    const c = stageColor.get(pl.stageId)!;
+    for (const [a, b, cc] of pl.triangles) {
+      for (const idx of [a, b, cc]) {
+        const v = pl.vertices[idx];
+        pos.push(v[0], v[1], v[2]);
+        col.push(c.r, c.g, c.b);
+      }
+    }
+  }
+  if (pos.length) {
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(pos), 3));
+    geo.setAttribute('color', new THREE.BufferAttribute(new Float32Array(col), 3));
+    geo.computeVertexNormals();
+    const mat = new THREE.MeshBasicMaterial({
+      vertexColors: true, transparent: true, opacity: 0.55, side: THREE.DoubleSide,
+      depthWrite: false, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1,
+    });
+    group.add(new THREE.Mesh(geo, mat));
+    geo.computeBoundingBox();
+    if (geo.boundingBox) {
+      const wire = new THREE.LineSegments(
+        new THREE.EdgesGeometry(geo, 1),
+        new THREE.LineBasicMaterial({ color: 0x8899aa, transparent: true, opacity: 0.35 }),
+      );
+      group.add(wire);
+    }
+  }
+  // checkpoints: spheres at m_Pos (or the first Next pos) + directed edges
+  const ptMat = new THREE.MeshBasicMaterial({ color: 0xffcc33 });
+  const sphere = new THREE.SphereGeometry(1, 10, 8);
+  const cpByPos = new Map<string, THREE.Vector3>();
+  const keyOf = (v: number[]) => `${v[0].toFixed(2)},${v[1].toFixed(2)},${v[2].toFixed(2)}`;
+  const cpPos: [number[], number | null][] = [];
+  for (const cp of pm.checkpoints) {
+    const p = cp.pos ?? cp.nextPos[0] ?? null;
+    if (!p) continue;
+    cpPos.push([p, cp.id]);
+    cpByPos.set(keyOf(p), new THREE.Vector3(p[0], p[1], p[2]));
+  }
+  // edge list from Next positions (falls back to Next ids resolved by position)
+  const idPos = new Map<number, number[]>();
+  for (const cp of pm.checkpoints) { const p = cp.pos ?? cp.nextPos[0]; if (p && cp.id !== null) idPos.set(cp.id, p); }
+  const lines: number[] = [];
+  for (const cp of pm.checkpoints) {
+    const from = cp.pos ?? cp.nextPos[0];
+    if (!from) continue;
+    for (const np of cp.nextPos) lines.push(from[0], from[1], from[2], np[0], np[1], np[2]);
+    if (!cp.nextPos.length) {
+      for (const nid of cp.nextIds) {
+        const np = idPos.get(nid);
+        if (np) lines.push(from[0], from[1], from[2], np[0], np[1], np[2]);
+      }
+    }
+  }
+  if (lines.length) {
+    const lg = new THREE.BufferGeometry();
+    lg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(lines), 3));
+    group.add(new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: 0xffaa22 })));
+  }
+  // scale markers relative to map size
+  const extent = st.min && st.max ? Math.max(st.max[0] - st.min[0], st.max[2] - st.min[2], 1) : 1000;
+  const r = Math.max(extent * 0.004, 1);
+  for (const [p] of cpPos) {
+    const m = new THREE.Mesh(sphere, ptMat);
+    m.position.set(p[0], p[1], p[2]);
+    m.scale.setScalar(r);
+    group.add(m);
+  }
+  // routes: polylines
+  for (const rt of pm.routes) {
+    if (rt.points.length < 2) continue;
+    const pts: number[] = [];
+    for (let i = 0; i + 1 < rt.points.length; i++) {
+      const a = rt.points[i], b = rt.points[i + 1];
+      pts.push(a[0], a[1], a[2], b[0], b[1], b[2]);
+    }
+    const rg = new THREE.BufferGeometry();
+    rg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(pts), 3));
+    group.add(new THREE.LineSegments(rg, new THREE.LineBasicMaterial({ color: 0x55ddff })));
+  }
+  contentRoot.add(group);
+  const box = new THREE.Box3();
+  if (st.min && st.max) box.set(new THREE.Vector3(...st.min), new THREE.Vector3(...st.max));
+  fitCamera(box);
+  $('overlay').querySelector('#meta')!.textContent =
+    `PlanMap · ${st.planes} planes · ${st.checkpoints} checkpoints · ${st.routes} routes`;
+  $('info').textContent =
+    `${st.planes} planes · ${st.vertices} verts · ${st.triangles} tris · ${st.checkpoints} checkpoints · ${st.stages.length} stages`;
+  $('d-body').textContent = JSON.stringify({
+    stages: st.stages,
+    planes: pm.planes.map((p) => ({
+      name: p.name, stage: p.stageId, verts: p.vertices.length, tris: p.triangles.length,
+      variables: Object.keys(p.variables).length ? p.variables : undefined,
+      bounds: p.boundingRect,
+    })),
+    checkpoints: pm.checkpoints.map((c) => ({ id: c.id, pos: c.pos, next: c.nextIds, before: c.beforeIds })),
+    routes: pm.routes.map((r) => ({ name: r.name, points: r.points.length })),
+  }, null, 1).slice(0, 40000);
+  $('d-extra').innerHTML = st.stages
+    .map((s: string) => `<div class="mats"><b>${escapeHtml(s)}</b> ${pm.planes.filter((p) => p.stageId === s).length} planes</div>`)
+    .join('');
+}
+
 async function showLua(res: any, name: string) {
   clearContent();
   $('overlay').querySelector('#title')!.textContent = name;
@@ -788,7 +918,8 @@ async function selectAsset(name: string) {
     } else if (res.kind === 'xmd') {
       await showXmd(res, name);
     } else if (res.kind === 'lua') {
-      await showLua(res, name);
+      if (res.data && res.data.m_PlanMapData) await showPlanMap(res.data, name);
+      else await showLua(res, name);
     } else {
       $('d-body').textContent = JSON.stringify(res, null, 1).slice(0, 20000);
     }

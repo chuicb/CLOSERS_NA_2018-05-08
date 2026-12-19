@@ -138,3 +138,19 @@ Triangle 索引（**已全量驗證**：92,518 個三角形、0 個越界）：
 - 空表 `{}` 在 Lua 原文中是 `{}`，不是缺欄位；`m_vecCPIDNext = {}` 表示終點。
 - `m_vecPosBefore/Next` 及 `m_vecDir*` 都是**包一層 table 的陣列**（元素仍叫同名 key），
   非直接 `[x,y,z]`，解析時需取 `item["m_vecPosNext"]` 等。
+
+## 5. 檢視器 / API
+
+- `web/src/shared/planmap.ts`：`parsePlanMap(luaData)` 把 `m_PlanMapData` 轉成
+  幾何陣列（`planes[].vertices/triangles`、`checkpoints[].pos/nextPos/nextIds`、
+  `routes[].points`、`stats.min/max/stages`）。忠實對應本文件的規則：`VertexList`
+  為 1-based dict、`TriangleList` 為 0-based 且缺欄位 = 0、`m_vecPosNext` 等為
+  包一層 table 的陣列、`m_CPID` 可能缺席。
+- 伺服器 `GET /api/planmap?name=<*_PLANMAP.LUA>`：以 Lua VM 執行該檔（`chunkToData`）
+  後回傳 `{ name, planmap }`；非 planmap 檔或不存在回 404 `{ error }`。
+- 檢視器點選 `*_PLANMAP.LUA` 直接以 three.js 畫出：碰撞平面（依 `m_StageID` 上色、
+  半透明雙面 + 邊線疊層）、檢查點球體與 `Next` 連線（橘色）、`m_mapRoute` 折線（青色），
+  並自動對焦到 `stats.min/max`。右側面板列出各 stage / plane / 檢查點 / route 摘要。
+- 測試：`web/test/planmap.test.ts`（3 個案例，`ABANDONED_STATION_STAGE1_PLANMAP.LUA`
+  的 12 平面 / 7 檢查點 / 4 stage、索引界內檢查，`DI_GANGNAM_DEFENCE_STAGE1_PLAN_MAP.LUA`
+  的 route 折線，以及錯誤處理）。
