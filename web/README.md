@@ -27,7 +27,7 @@ requests are relative `/api/...` URLs).
 | `src/server/index.ts` | Bun HTTP server + asset APIs. |
 | `src/client/` | three.js viewer (`main.ts`) and DDS DXT1/3/5 decoder (`dds.ts`). |
 | `public/` | `index.html`, `app.css`. |
-| `test/` | `cmf`, `xmesh` (DAT55 FOOT.X xdeflate fallback), `xmd_lua`, `parity` (40 `.X`, 30 `.XMD`, 20 LUA vs the Python reference), `anim` (XMD bone order, bind-pose quats, `matrixOffset` skinning, helper math), `xglb` (GLB export structure + skin matrices). |
+| `test/` | `cmf`, `xmesh` (DAT55 FOOT.X xdeflate fallback), `xmd_lua`, `parity` (40 `.X`, 30 `.XMD`, 20 LUA vs the Python reference), `anim` (XMD bone order, bind-pose quats, `matrixOffset` skinning, helper math), `xglb` (GLB export structure, skin matrices, `--merge`), `api` (`animFor` strict set lookup, `partsForX`). |
 
 ## HTTP API
 
@@ -38,7 +38,7 @@ requests are relative `/api/...` URLs).
 | `GET /api/list?q=&ext=&limit=&offset=` | searchable asset list (`name, ext, raw, dat, src`) |
 | `GET /api/asset?name=<name>` | decode a single asset; see below |
 | `GET /api/motions?name=<X>` | unit type + XMD list for a part (from `XMD_TABLE.LUA`) |
-| `GET /api/anim?xmd=<name>[&set=<set>&ref=<X>&skel=<MOTION_X>]` | set list, or sampled tracks (base64 f32 times + `[key][bone][7]` tracks) |
+| `GET /api/anim?xmd=<name>[&set=<set>&ref=<X>&skel=<MOTION_X>]` | set list, or sampled tracks (base64 f32 times + `[key][bone][7]` tracks); unknown `set` → 404 `{error:'set not found', sets}` |
 | `GET /api/parts?name=<X>` | sibling character parts (`{ group, parts: [{ name, slot, kind }] }`) |
 | `GET /api/export.glb?name=<X>[&xmd=&set=&skel=][&merge=1]` | runs `tools/xglb.py`, streams a binary `.glb` (meshes, skins, PNG textures, animation); `merge=1` adds all sibling character parts |
 | `GET /api/exts` | asset counts per extension across DAT + SCRIPT_PACK |

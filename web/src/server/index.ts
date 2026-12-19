@@ -353,7 +353,7 @@ function base64F32(arr: Float32Array): string {
   return Buffer.from(bin, 'binary').toString('base64');
 }
 
-function animFor(xmdName: string, setSel: string, refX: string | null, skelOverride: string | null = null) {
+export function animFor(xmdName: string, setSel: string, refX: string | null, skelOverride: string | null = null) {
   const found = findAsset(xmdName);
   if (!found) return { error: 'xmd not found: ' + xmdName };
   const parsed = parseXmd(readEntry(found.d, found.e));
@@ -361,8 +361,8 @@ function animFor(xmdName: string, setSel: string, refX: string | null, skelOverr
   const setsOut = parsed.sets.map((s) => ({ name: s.name_a, duration: s.value_f32, keys: s.vec20.length, bones: s.vec20[0] ? (s.vec20[0].v28.length || s.vec20[0].v40.length) : 0 }));
   if (!setSel) return { xmd: xmdName, sets: setsOut, bones: parsed.header?.u32?.[0] ?? null };
 
-  const set = parsed.sets.find((s) => s.name_a === setSel) ?? parsed.sets.find((s) => s.name_b === setSel) ?? parsed.sets[0];
-  if (!set) return { error: 'no sets in ' + xmdName };
+  const set = parsed.sets.find((s) => s.name_a === setSel) ?? parsed.sets.find((s) => s.name_b === setSel);
+  if (!set) return { error: 'set not found: ' + setSel, xmd: xmdName, sets: setsOut };
   const nkeys = set.vec20.length;
   // Bone name list: sorted frame names of the companion skeleton .X (the XMD
   // key order is the lexicographic order of the skeleton's frame names).
@@ -412,7 +412,7 @@ function animFor(xmdName: string, setSel: string, refX: string | null, skelOverr
   };
 }
 
-function partsForX(name: string) {
+export function partsForX(name: string) {
   const names: string[] = [];
   for (const loc of getAssetMap().values()) if (loc.name.toUpperCase().endsWith('.X')) names.push(loc.name);
   return selectParts(name, names);
@@ -441,7 +441,7 @@ async function buildClient(): Promise<Uint8Array> {
   return clientBundle;
 }
 
-const server = Bun.serve({
+const server: ReturnType<typeof Bun.serve> | null = import.meta.main ? Bun.serve({
   port: PORT,
   hostname: '0.0.0.0',
   async fetch(req) {
@@ -476,7 +476,8 @@ const server = Bun.serve({
         const set = url.searchParams.get('set') ?? '';
         const ref = url.searchParams.get('ref');
         const skel = url.searchParams.get('skel');
-        return Response.json(animFor(xmd, set, ref, skel));
+        const a = animFor(xmd, set, ref, skel);
+        return Response.json(a, { status: a.error && String(a.error).startsWith('set not found') ? 404 : 200 });
       }
 
       if (p === '/api/export.glb') {
@@ -568,6 +569,7 @@ const server = Bun.serve({
       return Response.json({ error: String(e instanceof Error ? e.stack : e) }, { status: 500 });
     }
   },
-});
+}) : null;
 
-console.log(`CLOSERS viewer server on http://0.0.0.0:${PORT}`);
+export { server };
+if (import.meta.main) console.log(`CLOSERS viewer server on http://0.0.0.0:${PORT}`);
