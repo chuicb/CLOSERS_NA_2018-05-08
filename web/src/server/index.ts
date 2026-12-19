@@ -1,7 +1,7 @@
 // CLOSERS NA 2018-05-08 asset browser server (Bun).
 // Serves the game client bundle + JSON/binary asset APIs decoded from the
 // original DAT/CMF archives using the TS port of the Python tools.
-import { readFileSync, existsSync, statSync } from 'node:fs';
+import { readFileSync, existsSync, statSync, mkdirSync } from 'node:fs';
 import { join, extname, normalize, resolve } from 'node:path';
 import { parseDatBuffer, readEntry, type DatFile, type Entry } from '../core/cmf.ts';
 import { unpackAny } from '../core/xmesh.ts';
@@ -485,7 +485,9 @@ const server = Bun.serve({
         const set = url.searchParams.get('set') ?? '';
         const skel = url.searchParams.get('skel') ?? '';
         if (!name) return Response.json({ error: 'missing name' }, { status: 400 });
-        const out = join(WEB, 'build-client', `export-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.glb`);
+        const tmpDir = join(WEB, 'build-client');
+        if (!existsSync(tmpDir)) mkdirSync(tmpDir, { recursive: true });
+        const out = join(tmpDir, `export-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.glb`);
         const args = ['python3', join(ROOT, 'tools/xglb.py'), out, name];
         if (xmd) args.push(xmd);
         if (set) args.push(set);
