@@ -53,10 +53,29 @@ def decode_payload(blob: bytes) -> bytes:
     return zlib.decompress(xor_crypt(plain))
 
 
+def xor_encrypt(data: bytes, key=K_TABLE) -> bytes:
+    """Inverse of xor_crypt: E(p)_j = p_{sigma(j)} ^ k_{sigma(j)}, sigma=(0 3)."""
+    out = bytearray(len(data))
+    n = len(data)
+    for off in range(0, n, 4):
+        rem = n - off
+        if rem >= 4:
+            k = key[(off >> 2) % 3]
+            out[off] = data[off + 3] ^ ((k >> 24) & 0xFF)
+            out[off + 1] = data[off + 1] ^ ((k >> 8) & 0xFF)
+            out[off + 2] = data[off + 2] ^ ((k >> 16) & 0xFF)
+            out[off + 3] = data[off] ^ (k & 0xFF)
+        else:
+            k = key[(off >> 2) % 3]
+            for j in range(rem):
+                out[off + j] = data[off + j] ^ ((k >> (8 * j)) & 0xFF)
+    return bytes(out)
+
+
 def encode_payload(raw: bytes) -> bytes:
-    """Inverse of decode_payload: zlib -> XOR -> PKCS#7 -> SEED-CBC."""
+    """Inverse of decode_payload: zlib -> xor_encrypt -> PKCS#7 -> SEED-CBC."""
     comp = zlib.compress(raw, 9)
-    padded = pkcs7_pad(xor_crypt(comp))
+    padded = pkcs7_pad(xor_encrypt(comp))
     return cbc_encrypt(padded, IV, ROUND_KEYS)
 
 

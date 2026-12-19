@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CLOSERS NA 2018-05-08 — Asset Explorer</title>
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <header>
+    <h1>CLOSERS NA <span>2018-05-08</span></h1>
+    <div id="stats">loading…</div>
+  </header>
+  <main>
+    <aside id="sidebar">
+      <div class="searchbar">
+        <input id="q" type="search" placeholder="搜尋資源名稱（如 STRIKER、WI_AIRPORT、MOTION）…" />
+        <select id="ext">
+          <option value="">全部類型</option>
+        </select>
+      </div>
+      <div id="count"></div>
+      <ul id="list"></ul>
+      <button id="more" hidden>更多…</button>
+    </aside>
+    <section id="viewer">
+      <canvas id="canvas"></canvas>
+      <div id="overlay">
+        <div id="title">選擇左側資源</div>
+        <div id="meta"></div>
+      </div>
+      <div id="controls">
+        <label><input type="checkbox" id="wire" /> 線框</label>
+        <label><input type="checkbox" id="grid" checked /> 網格</label>
+        <label><input type="checkbox" id="autoRotate" /> 自動旋轉</label>
+        <span id="info"></span>
+      </div>
+    </section>
+    <aside id="detail">
+      <h2 id="d-title">詳細資料</h2>
+      <pre id="d-body">—</pre>
+      <div id="d-extra"></div>
+    </aside>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

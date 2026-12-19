@@ -1,0 +1,40 @@
+{
+ "dat0": [
+  {
+   "name": "1_121.DDS",
+   "raw": 43920,
+   "comp": 16674,
+   "off": 0,
+   "flag": 1,
+   "sha": "66eb472c469d77cf"
+  },
+  {
+   "name": "20111206_JIN_07.DDS",
+   "raw": 43832,
+   "comp": 16728,
+   "off": 16674,
+   "flag": 1,
+   "sha": "359fbcc2137be6ef"
+  }
+ ],
+ "sp": [
+  {
+   "name": "ABANDONED_STATION_STAGE1_PLANMAP.LUA",
+   "raw": 56252,
+   "sha": "189a96c4727c451b",
+   "len": 56252
+  },
+  {
+   "name": "ABANDONED_STATION_STAGE2_PLANMAP.LUA",
+   "raw": 11715,
+   "sha": "99dfa056bbe7c9a9",
+   "len": 11715
+  },
+  {
+   "name": "ACHIEVEMENT_LEVEL_DATA.LUA",
+   "raw": 346533,
+   "sha": "59a5c458c7f333d0",
+   "len": 346533
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "closers-na-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run src/server/index.ts",
+    "start": "bun run src/server/index.ts",
+    "build": "bun build src/client/main.ts --outdir dist --minify --target=browser",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/three": "0.187.0",
+    "typescript": "7.1.2",
+    "bun": "1.5.0"
+  }
+}
